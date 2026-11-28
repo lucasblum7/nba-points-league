@@ -30,16 +30,16 @@
    "time": "5:00 PM",
    "away": "Oklahoma City Thunder",
    "home": "Milwaukee Bucks",
-   "away_ml": -670,
-   "home_ml": 483
+   "away_ml": -640,
+   "home_ml": 467
   },
   {
    "date": "2026-11-28",
    "time": "2:00 PM",
    "away": "Orlando Magic",
    "home": "Washington Wizards",
-   "away_ml": -196,
-   "home_ml": 164
+   "away_ml": -222,
+   "home_ml": 184
   },
   {
    "date": "2026-11-29",
