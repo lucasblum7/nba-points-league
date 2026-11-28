@@ -2383,10 +2383,10 @@
   "date": "2026-11-28",
   "away": "Indiana Pacers",
   "home": "Chicago Bulls",
-  "fav": "Chicago Bulls",
+  "fav": "Indiana Pacers",
   "spread": 1.5,
-  "away_ml": -107,
-  "home_ml": -111,
+  "away_ml": -115,
+  "home_ml": -103,
   "book": "DraftKings"
  },
  {
@@ -2395,8 +2395,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 13.5,
-  "away_ml": 424,
-  "home_ml": -567,
+  "away_ml": 443,
+  "home_ml": -597,
   "book": "DraftKings"
  },
  {
