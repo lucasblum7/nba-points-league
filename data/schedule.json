@@ -22,8 +22,8 @@
    "time": "5:30 PM",
    "away": "Philadelphia 76ers",
    "home": "Houston Rockets",
-   "away_ml": 443,
-   "home_ml": -597
+   "away_ml": 458,
+   "home_ml": -620
   },
   {
    "date": "2026-11-28",
@@ -38,8 +38,8 @@
    "time": "2:00 PM",
    "away": "Orlando Magic",
    "home": "Washington Wizards",
-   "away_ml": -166,
-   "home_ml": 140
+   "away_ml": -196,
+   "home_ml": 164
   },
   {
    "date": "2026-11-29",
