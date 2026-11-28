@@ -2375,9 +2375,9 @@
   "home": "Charlotte Hornets",
   "fav": "Charlotte Hornets",
   "spread": 6.5,
-  "away_ml": 221,
-  "home_ml": -270,
-  "book": "DraftKings"
+  "away_ml": 211,
+  "home_ml": -257,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2387,7 +2387,7 @@
   "spread": 1.5,
   "away_ml": -120,
   "home_ml": 102,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2397,7 +2397,7 @@
   "spread": 13.5,
   "away_ml": 453,
   "home_ml": -620,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2407,7 +2407,7 @@
   "spread": 12.5,
   "away_ml": -640,
   "home_ml": 467,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2427,7 +2427,7 @@
   "spread": 1.5,
   "away_ml": 105,
   "home_ml": -124,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-29",
@@ -2437,6 +2437,6 @@
   "spread": 5.5,
   "away_ml": 167,
   "home_ml": -200,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]

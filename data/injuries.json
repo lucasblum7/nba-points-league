@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28T12",
+ "as_of": "2026-11-28T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -550,6 +550,23 @@
   },
   {
    "team": "Indiana Pacers",
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "status": "Out",
+   "comment": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 35.0,
+    "min": 18.37143,
+    "pts": 5.142857,
+    "reb": 4.3714285,
+    "ast": 1.1714286,
+    "this_season": false
+   }
+  },
+  {
+   "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "status": "Out",
@@ -890,6 +907,23 @@
   },
   {
    "team": "New York Knicks",
+   "id": "3062679",
+   "name": "Josh Hart",
+   "status": "Day-To-Day",
+   "comment": "Hart compiled 15 points (6-14 FG, 1-5 3Pt, 2-3 FT), seven rebounds, 11 assists, three steals and one block in 36 minutes during Wednesday's 121-102 win over Cleveland.",
+   "return": "2026-11-29",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 16.0,
+    "min": 31.1875,
+    "pts": 7.0625,
+    "reb": 6.875,
+    "ast": 4.6875,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
    "id": "4431823",
    "name": "Miles McBride",
    "status": "Out",
@@ -926,10 +960,10 @@
    "team": "Orlando Magic",
    "id": "4712849",
    "name": "Anthony Black",
-   "status": "Day-To-Day",
-   "comment": "Black (back) is questionable for Saturday's game against the Wizards.",
-   "return": "2026-11-28",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+   "return": "2026-11-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
     "min": 32.714287,
@@ -1392,9 +1426,9 @@
    "id": "4432823",
    "name": "Jaylin Williams",
    "status": "Out",
-   "comment": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
-   "return": "2026-11-28",
-   "fantasy": "GTD",
+   "comment": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+   "return": "2026-11-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 9.0,
     "min": 17.11111,
@@ -1486,6 +1520,23 @@
     "pts": 7.25,
     "reb": 7.5,
     "ast": 1.25,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "6583",
+   "name": "Anthony Davis",
+   "status": "Out",
+   "comment": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+   "return": "2026-11-30",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 17.0,
+    "min": 34.0,
+    "pts": 25.588236,
+    "reb": 10.117647,
+    "ast": 2.0,
     "this_season": true
    }
   },
@@ -1678,23 +1729,6 @@
    "return": "2026-11-28",
    "fantasy": "GTD",
    "stats": null
-  },
-  {
-   "team": "Charlotte Hornets",
-   "id": "3135045",
-   "name": "Grayson Allen",
-   "status": "Out",
-   "comment": "Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.",
-   "return": "2026-11-28",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 27.076923,
-    "pts": 14.923077,
-    "reb": 3.0769231,
-    "ast": 3.3076923,
-    "this_season": true
-   }
   },
   {
    "team": "Charlotte Hornets",
