@@ -3,7 +3,7 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 92.6,
+   "playoffs": 92.7,
    "top6": 70.4,
    "playin": 29.3,
    "proj_w": 47.5,
@@ -68,6 +68,13 @@
      "games": 29,
      "impact": 1.49,
      "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+    },
+    {
+     "name": "Moritz Wagner",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.72,
+     "comment": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports."
     }
    ],
    "injury_wins": -0.8,
@@ -78,10 +85,10 @@
   "Charlotte Hornets": {
    "playoffs": 5.4,
    "top6": 0.1,
-   "playin": 22.0,
+   "playin": 22.1,
    "proj_w": 28.8,
    "proj_l": 53.2,
-   "seed": 11.9,
+   "seed": 11.8,
    "conf": "East",
    "rating": -3.8,
    "rating_wins": 30.7,
@@ -105,7 +112,7 @@
   "Chicago Bulls": {
    "playoffs": 3.5,
    "top6": 0.2,
-   "playin": 20.0,
+   "playin": 20.1,
    "proj_w": 28.7,
    "proj_l": 53.3,
    "seed": 11.9,
@@ -156,9 +163,9 @@
    "prev": 84.6
   },
   "Dallas Mavericks": {
-   "playoffs": 42.0,
-   "top6": 14.4,
-   "playin": 71.1,
+   "playoffs": 41.8,
+   "top6": 14.2,
+   "playin": 71.2,
    "proj_w": 42.8,
    "proj_l": 39.2,
    "seed": 8.6,
@@ -176,8 +183,8 @@
   },
   "Denver Nuggets": {
    "playoffs": 93.5,
-   "top6": 78.5,
-   "playin": 21.0,
+   "top6": 78.4,
+   "playin": 21.1,
    "proj_w": 52.0,
    "proj_l": 30.0,
    "seed": 4.8,
@@ -281,18 +288,26 @@
    "prior_wins": 48.5,
    "last5_margin": 2.4,
    "season_margin": 8.1,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Steven Adams",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.07,
+     "comment": "Adams (knee) has been ruled out for Saturday's game against the 76ers."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 23,
    "games_left": 63,
    "prev": 99.4
   },
   "Indiana Pacers": {
-   "playoffs": 15.6,
+   "playoffs": 15.5,
    "top6": 0.9,
-   "playin": 51.8,
-   "proj_w": 32.8,
-   "proj_l": 49.2,
+   "playin": 51.5,
+   "proj_w": 32.7,
+   "proj_l": 49.3,
    "seed": 10.5,
    "conf": "East",
    "rating": -2.8,
@@ -307,6 +322,13 @@
      "games": 5,
      "impact": 4.71,
      "comment": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report."
+    },
+    {
+     "name": "Quenton Jackson",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.97,
+     "comment": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons."
     }
    ],
    "injury_wins": -0.5,
@@ -342,9 +364,9 @@
    "prev": 0.1
   },
   "Los Angeles Lakers": {
-   "playoffs": 93.4,
-   "top6": 79.3,
-   "playin": 20.3,
+   "playoffs": 93.3,
+   "top6": 79.2,
+   "playin": 20.4,
    "proj_w": 52.2,
    "proj_l": 29.8,
    "seed": 4.7,
@@ -362,11 +384,11 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 60.1,
-   "top6": 25.6,
-   "playin": 66.6,
+   "top6": 25.4,
+   "playin": 66.7,
    "proj_w": 45.0,
    "proj_l": 37.0,
-   "seed": 7.7,
+   "seed": 7.8,
    "conf": "West",
    "rating": 0.7,
    "rating_wins": 42.9,
@@ -431,25 +453,54 @@
    "playoffs": 0.1,
    "top6": 0.0,
    "playin": 1.0,
-   "proj_w": 20.7,
-   "proj_l": 61.3,
-   "seed": 14.2,
+   "proj_w": 20.5,
+   "proj_l": 61.5,
+   "seed": 14.3,
    "conf": "East",
    "rating": -7.7,
    "rating_wins": 20.2,
    "prior_wins": 25.5,
    "last5_margin": -6.0,
    "season_margin": -11.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Tyler Herro",
+     "status": "Out",
+     "games": 1,
+     "impact": 4.07,
+     "comment": "Herro (foot) has been ruled out for Saturday's game against the Thunder."
+    },
+    {
+     "name": "Jaime Jaquez Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.41,
+     "comment": "Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement."
+    },
+    {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.94,
+     "comment": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness."
+    },
+    {
+     "name": "Kasparas Jakucionis",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.67,
+     "comment": "Jakucionis (ankle) is out for Saturday's game against the Thunder."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 26,
    "games_left": 62,
    "prev": 0.1
   },
   "Minnesota Timberwolves": {
-   "playoffs": 89.1,
-   "top6": 66.1,
-   "playin": 33.0,
+   "playoffs": 88.9,
+   "top6": 65.9,
+   "playin": 33.2,
    "proj_w": 50.1,
    "proj_l": 31.9,
    "seed": 5.6,
@@ -519,12 +570,12 @@
    "prev": 99.2
   },
   "Oklahoma City Thunder": {
-   "playoffs": 83.9,
-   "top6": 51.6,
-   "playin": 46.2,
-   "proj_w": 48.2,
-   "proj_l": 33.8,
-   "seed": 6.4,
+   "playoffs": 84.4,
+   "top6": 52.6,
+   "playin": 45.4,
+   "proj_w": 48.4,
+   "proj_l": 33.6,
+   "seed": 6.3,
    "conf": "West",
    "rating": 4.7,
    "rating_wins": 53.6,
@@ -619,7 +670,7 @@
      "status": "Out",
      "games": 1,
      "impact": 4.24,
-     "comment": "Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com repo"
+     "comment": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111"
     },
     {
      "name": "Jaylen Brown",
@@ -634,6 +685,13 @@
      "games": 1,
      "impact": 3.8,
      "comment": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN."
+    },
+    {
+     "name": "Dominick Barlow",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.84,
+     "comment": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management."
     }
    ],
    "injury_wins": -0.2,
@@ -642,8 +700,8 @@
    "prev": 98.3
   },
   "Phoenix Suns": {
-   "playoffs": 26.8,
-   "top6": 5.9,
+   "playoffs": 26.7,
+   "top6": 5.8,
    "playin": 62.8,
    "proj_w": 40.1,
    "proj_l": 41.9,
@@ -670,8 +728,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 93.1,
-   "top6": 78.0,
-   "playin": 21.4,
+   "top6": 77.8,
+   "playin": 21.6,
    "proj_w": 51.8,
    "proj_l": 30.2,
    "seed": 4.9,
@@ -757,7 +815,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 52.2,
+   "playoffs": 52.3,
    "top6": 10.4,
    "playin": 77.8,
    "proj_w": 38.5,
@@ -791,7 +849,7 @@
    "prev": 50.8
   },
   "Utah Jazz": {
-   "playoffs": 0.0,
+   "playoffs": 0.1,
    "top6": 0.0,
    "playin": 0.5,
    "proj_w": 23.8,
@@ -827,7 +885,7 @@
   "Washington Wizards": {
    "playoffs": 4.9,
    "top6": 0.2,
-   "playin": 27.7,
+   "playin": 27.8,
    "proj_w": 29.8,
    "proj_l": 52.2,
    "seed": 11.5,
