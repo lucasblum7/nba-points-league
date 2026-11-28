@@ -2384,9 +2384,9 @@
   "away": "Indiana Pacers",
   "home": "Chicago Bulls",
   "fav": "Indiana Pacers",
-  "spread": 1.5,
-  "away_ml": 119,
-  "home_ml": -141,
+  "spread": 2.5,
+  "away_ml": -135,
+  "home_ml": 114,
   "book": "Draft Kings"
  },
  {
@@ -2437,6 +2437,16 @@
   "spread": 3.5,
   "away_ml": -171,
   "home_ml": 144,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-11-29",
+  "away": "Atlanta Hawks",
+  "home": "New York Knicks",
+  "fav": "New York Knicks",
+  "spread": 7.5,
+  "away_ml": 203,
+  "home_ml": -246,
   "book": "Draft Kings"
  },
  {

@@ -5,22 +5,22 @@
    "id": "401910046",
    "time": "2:00 PM",
    "state": "in",
-   "detail": "8:08 - 3rd",
+   "detail": "3:23 - 3rd",
    "away": "Orlando Magic",
    "home": "Washington Wizards",
-   "away_score": 77,
-   "home_score": 42,
+   "away_score": 91,
+   "home_score": 57,
    "cup": false
   },
   {
    "id": "401910047",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "2:43 - 1st",
+   "detail": "8:35 - 2nd",
    "away": "Brooklyn Nets",
    "home": "Charlotte Hornets",
-   "away_score": 27,
-   "home_score": 18,
+   "away_score": 52,
+   "home_score": 29,
    "cup": false
   },
   {
