@@ -14,16 +14,16 @@
    "time": "5:00 PM",
    "away": "Indiana Pacers",
    "home": "Chicago Bulls",
-   "away_ml": 110,
-   "home_ml": -130
+   "away_ml": -103,
+   "home_ml": -115
   },
   {
    "date": "2026-11-28",
    "time": "5:30 PM",
    "away": "Philadelphia 76ers",
    "home": "Houston Rockets",
-   "away_ml": 411,
-   "home_ml": -545
+   "away_ml": 424,
+   "home_ml": -567
   },
   {
    "date": "2026-11-28",
