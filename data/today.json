@@ -4,12 +4,12 @@
   {
    "id": "401910046",
    "time": "2:00 PM",
-   "state": "pre",
-   "detail": "11/28 - 5:00 PM EST",
+   "state": "in",
+   "detail": "9:14 - 1st",
    "away": "Orlando Magic",
    "home": "Washington Wizards",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 2,
+   "home_score": 5,
    "cup": false
   },
   {
