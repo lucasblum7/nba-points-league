@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28T06",
+ "as_of": "2026-11-28T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -25,7 +25,7 @@
    "status": "Out",
    "comment": "Landale (hip) is out for Friday's game against the Celtics.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 9.0,
     "min": 15.444445,
@@ -86,7 +86,7 @@
    "status": "Out",
    "comment": "Robinson has been ruled out Marc D'Amico of the Celtics' official sitefor Friday's game.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 17.571428,
@@ -239,7 +239,7 @@
    "status": "Out",
    "comment": "Tomlin (back) will remain on the inactive list for Wednesday's game against the Grizzlies.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 64.0,
     "min": 15.6875,
@@ -348,10 +348,10 @@
    "team": "Detroit Pistons",
    "id": "4432166",
    "name": "Cade Cunningham",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Cunningham (knee) is out for Friday's game against the Bucks.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 34.8,
@@ -419,7 +419,7 @@
    "status": "Out",
    "comment": "Robinson (quadriceps) is out for Friday's game against the Bucks.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 30.5,
@@ -501,10 +501,10 @@
    "team": "Golden State Warriors",
    "id": "4997536",
    "name": "Gui Santos",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 18.75,
@@ -536,7 +536,7 @@
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "status": "Out",
-   "comment": "Haliburton (hamstring) has been ruled out per Scott Agness of FieldhouseFiles.com for Friday's game against the 76ers. The guard participated in practice activities earlier this week as he continues working toward his return.",
+   "comment": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
@@ -654,10 +654,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432816",
    "name": "LaMelo Ball",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 28.368422,
@@ -759,7 +759,7 @@
    "status": "Out",
    "comment": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 33.933334,
@@ -776,7 +776,7 @@
    "status": "Out",
    "comment": "Clarkson (foot) is out for Friday's game against the Heat.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 9.833333,
@@ -810,7 +810,7 @@
    "status": "Out",
    "comment": "McBride (groin) is out for Friday's game against the Heat.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 17.1875,
@@ -1055,10 +1055,10 @@
    "team": "Portland Trail Blazers",
    "id": "6606",
    "name": "Damian Lillard",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1306,10 +1306,10 @@
    "team": "Utah Jazz",
    "id": "4277919",
    "name": "Mo Bamba",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Bamba (illness) has been ruled out for Friday's game against the Nuggets.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 21.333334,
@@ -1440,16 +1440,6 @@
   },
   {
    "team": "Toronto Raptors",
-   "id": "4432586",
-   "name": "Nate Bittle",
-   "status": "Out",
-   "comment": "Bittle (foot) has been ruled out for Monday's game against the Bucks, Blake Murphy of Sportsnet.ca reports.",
-   "return": "2026-11-27",
-   "fantasy": "GTD",
-   "stats": null
-  },
-  {
-   "team": "Toronto Raptors",
    "id": "6450",
    "name": "Kawhi Leonard",
    "status": "Out",
@@ -1564,10 +1554,10 @@
    "team": "Memphis Grizzlies",
    "id": "4432810",
    "name": "Isaiah Stewart",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports.",
    "return": "2026-11-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 18.214285,
@@ -1576,6 +1566,16 @@
     "ast": 0.85714287,
     "this_season": true
    }
+  },
+  {
+   "team": "Charlotte Hornets",
+   "id": "5176517",
+   "name": "Michael Ajayi",
+   "status": "Day-To-Day",
+   "comment": "Charlotte transferred Ajayi to the G League on Tuesday.",
+   "return": "2026-11-28",
+   "fantasy": "GTD",
+   "stats": null
   },
   {
    "team": "Charlotte Hornets",
