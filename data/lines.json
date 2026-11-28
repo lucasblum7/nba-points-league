@@ -2384,9 +2384,9 @@
   "away": "Indiana Pacers",
   "home": "Chicago Bulls",
   "fav": "Chicago Bulls",
-  "spread": 2.5,
-  "away_ml": 110,
-  "home_ml": -130,
+  "spread": 1.5,
+  "away_ml": -103,
+  "home_ml": -115,
   "book": "DraftKings"
  },
  {
