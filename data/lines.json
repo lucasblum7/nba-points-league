@@ -2377,7 +2377,7 @@
   "spread": 6.5,
   "away_ml": 216,
   "home_ml": -263,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2385,9 +2385,9 @@
   "home": "Chicago Bulls",
   "fav": "Indiana Pacers",
   "spread": 1.5,
-  "away_ml": -115,
-  "home_ml": -103,
-  "book": "DraftKings"
+  "away_ml": -120,
+  "home_ml": 102,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2397,17 +2397,17 @@
   "spread": 13.5,
   "away_ml": 443,
   "home_ml": -597,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
   "away": "Oklahoma City Thunder",
   "home": "Milwaukee Bucks",
   "fav": "Oklahoma City Thunder",
-  "spread": 12.5,
-  "away_ml": -561,
-  "home_ml": 420,
-  "book": "DraftKings"
+  "spread": 13.5,
+  "away_ml": -700,
+  "home_ml": 500,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-11-28",
@@ -2417,6 +2417,6 @@
   "spread": 3.5,
   "away_ml": -166,
   "home_ml": 140,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
