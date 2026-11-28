@@ -2377,7 +2377,7 @@
   "spread": 6.5,
   "away_ml": 216,
   "home_ml": -263,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-11-28",
@@ -2387,7 +2387,7 @@
   "spread": 1.5,
   "away_ml": -120,
   "home_ml": 102,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-11-28",
@@ -2397,7 +2397,7 @@
   "spread": 13.5,
   "away_ml": 443,
   "home_ml": -597,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-11-28",
@@ -2407,7 +2407,7 @@
   "spread": 13.5,
   "away_ml": -670,
   "home_ml": 483,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-11-28",
@@ -2417,6 +2417,6 @@
   "spread": 3.5,
   "away_ml": -166,
   "home_ml": 140,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
