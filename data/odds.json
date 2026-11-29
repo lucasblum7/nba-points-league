@@ -1,11 +1,11 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-11-29",
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 92.9,
-   "top6": 71.1,
-   "playin": 28.7,
+   "playoffs": 92.5,
+   "top6": 71.2,
+   "playin": 28.6,
    "proj_w": 47.5,
    "proj_l": 34.5,
    "seed": 5.3,
@@ -34,12 +34,12 @@
    "injury_wins": -0.3,
    "sos_rank": 20,
    "games_left": 64,
-   "prev": 93.5
+   "prev": 92.9
   },
   "Boston Celtics": {
-   "playoffs": 99.9,
-   "top6": 98.6,
-   "playin": 1.4,
+   "playoffs": 99.8,
+   "top6": 98.3,
+   "playin": 1.7,
    "proj_w": 55.6,
    "proj_l": 26.4,
    "seed": 2.3,
@@ -56,9 +56,9 @@
    "prev": 99.9
   },
   "Brooklyn Nets": {
-   "playoffs": 0.4,
+   "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 3.8,
+   "playin": 3.9,
    "proj_w": 23.9,
    "proj_l": 58.1,
    "seed": 13.5,
@@ -80,14 +80,14 @@
    "injury_wins": -0.8,
    "sos_rank": 6,
    "games_left": 63,
-   "prev": 0.2
+   "prev": 0.4
   },
   "Charlotte Hornets": {
-   "playoffs": 3.9,
-   "top6": 0.1,
-   "playin": 18.4,
-   "proj_w": 27.8,
-   "proj_l": 54.2,
+   "playoffs": 3.3,
+   "top6": 0.0,
+   "playin": 17.4,
+   "proj_w": 27.9,
+   "proj_l": 54.1,
    "seed": 12.1,
    "conf": "East",
    "rating": -4.0,
@@ -107,17 +107,17 @@
    "injury_wins": -0.1,
    "sos_rank": 5,
    "games_left": 64,
-   "prev": 6.0
+   "prev": 3.9
   },
   "Chicago Bulls": {
    "playoffs": 4.2,
-   "top6": 0.1,
-   "playin": 23.8,
+   "top6": 0.2,
+   "playin": 24.4,
    "proj_w": 29.1,
    "proj_l": 52.9,
    "seed": 11.7,
    "conf": "East",
-   "rating": -5.5,
+   "rating": -5.4,
    "rating_wins": 26.3,
    "prior_wins": 29.5,
    "last5_margin": 1.4,
@@ -134,14 +134,14 @@
    "injury_wins": -0.3,
    "sos_rank": 24,
    "games_left": 63,
-   "prev": 4.4
+   "prev": 4.2
   },
   "Cleveland Cavaliers": {
-   "playoffs": 81.5,
+   "playoffs": 81.9,
    "top6": 40.3,
-   "playin": 58.6,
-   "proj_w": 43.8,
-   "proj_l": 38.2,
+   "playin": 58.4,
+   "proj_w": 43.9,
+   "proj_l": 38.1,
    "seed": 6.7,
    "conf": "East",
    "rating": 1.3,
@@ -161,14 +161,14 @@
    "injury_wins": -0.0,
    "sos_rank": 25,
    "games_left": 63,
-   "prev": 84.6
+   "prev": 81.5
   },
   "Dallas Mavericks": {
-   "playoffs": 43.8,
-   "top6": 16.3,
-   "playin": 69.1,
-   "proj_w": 42.9,
-   "proj_l": 39.1,
+   "playoffs": 43.6,
+   "top6": 17.2,
+   "playin": 66.6,
+   "proj_w": 42.8,
+   "proj_l": 39.2,
    "seed": 8.5,
    "conf": "West",
    "rating": -0.4,
@@ -180,14 +180,14 @@
    "injury_wins": 0.0,
    "sos_rank": 7,
    "games_left": 63,
-   "prev": 42.4
+   "prev": 43.8
   },
   "Denver Nuggets": {
-   "playoffs": 94.1,
+   "playoffs": 94.2,
    "top6": 81.1,
-   "playin": 18.6,
-   "proj_w": 52.2,
-   "proj_l": 29.8,
+   "playin": 18.5,
+   "proj_w": 52.1,
+   "proj_l": 29.9,
    "seed": 4.7,
    "conf": "West",
    "rating": 4.0,
@@ -199,18 +199,18 @@
    "injury_wins": 0.0,
    "sos_rank": 18,
    "games_left": 65,
-   "prev": 92.4
+   "prev": 94.1
   },
   "Detroit Pistons": {
    "playoffs": 98.6,
-   "top6": 93.1,
-   "playin": 6.9,
-   "proj_w": 52.4,
-   "proj_l": 29.6,
+   "top6": 92.8,
+   "playin": 7.2,
+   "proj_w": 52.3,
+   "proj_l": 29.7,
    "seed": 3.5,
    "conf": "East",
    "rating": 3.8,
-   "rating_wins": 51.1,
+   "rating_wins": 51.2,
    "prior_wins": 49.5,
    "last5_margin": 6.6,
    "season_margin": 6.1,
@@ -233,12 +233,12 @@
    "injury_wins": -0.2,
    "sos_rank": 27,
    "games_left": 64,
-   "prev": 98.9
+   "prev": 98.6
   },
   "Golden State Warriors": {
    "playoffs": 18.3,
    "top6": 3.5,
-   "playin": 50.5,
+   "playin": 51.2,
    "proj_w": 38.4,
    "proj_l": 43.6,
    "seed": 10.0,
@@ -281,10 +281,10 @@
    "injury_wins": -1.6,
    "sos_rank": 16,
    "games_left": 63,
-   "prev": 18.5
+   "prev": 18.3
   },
   "Houston Rockets": {
-   "playoffs": 99.7,
+   "playoffs": 99.6,
    "top6": 98.3,
    "playin": 1.7,
    "proj_w": 58.3,
@@ -300,17 +300,17 @@
    "injury_wins": 0.0,
    "sos_rank": 26,
    "games_left": 62,
-   "prev": 99.4
+   "prev": 99.7
   },
   "Indiana Pacers": {
-   "playoffs": 12.4,
-   "top6": 0.6,
-   "playin": 51.3,
-   "proj_w": 32.3,
-   "proj_l": 49.7,
+   "playoffs": 13.4,
+   "top6": 0.9,
+   "playin": 51.4,
+   "proj_w": 32.4,
+   "proj_l": 49.6,
    "seed": 10.6,
    "conf": "East",
-   "rating": -2.9,
+   "rating": -2.8,
    "rating_wins": 33.3,
    "prior_wins": 44.5,
    "last5_margin": -7.2,
@@ -334,14 +334,14 @@
    "injury_wins": -0.4,
    "sos_rank": 23,
    "games_left": 62,
-   "prev": 15.3
+   "prev": 12.4
   },
   "LA Clippers": {
-   "playoffs": 0.1,
+   "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 1.1,
-   "proj_w": 26.8,
-   "proj_l": 55.2,
+   "playin": 1.6,
+   "proj_w": 26.9,
+   "proj_l": 55.1,
    "seed": 12.8,
    "conf": "West",
    "rating": -4.5,
@@ -364,9 +364,9 @@
    "prev": 0.1
   },
   "Los Angeles Lakers": {
-   "playoffs": 94.9,
-   "top6": 83.0,
-   "playin": 16.7,
+   "playoffs": 94.6,
+   "top6": 82.5,
+   "playin": 17.2,
    "proj_w": 52.6,
    "proj_l": 29.4,
    "seed": 4.5,
@@ -380,12 +380,12 @@
    "injury_wins": 0.0,
    "sos_rank": 3,
    "games_left": 63,
-   "prev": 92.6
+   "prev": 94.9
   },
   "Memphis Grizzlies": {
-   "playoffs": 58.0,
-   "top6": 24.7,
-   "playin": 66.5,
+   "playoffs": 57.6,
+   "top6": 24.6,
+   "playin": 67.0,
    "proj_w": 44.6,
    "proj_l": 37.4,
    "seed": 7.8,
@@ -428,14 +428,14 @@
    "injury_wins": -0.9,
    "sos_rank": 1,
    "games_left": 62,
-   "prev": 60.5
+   "prev": 58.0
   },
   "Miami Heat": {
-   "playoffs": 96.5,
-   "top6": 83.6,
-   "playin": 16.3,
-   "proj_w": 49.7,
-   "proj_l": 32.3,
+   "playoffs": 96.9,
+   "top6": 83.7,
+   "playin": 16.2,
+   "proj_w": 49.6,
+   "proj_l": 32.4,
    "seed": 4.5,
    "conf": "East",
    "rating": 2.7,
@@ -447,18 +447,18 @@
    "injury_wins": 0.0,
    "sos_rank": 30,
    "games_left": 64,
-   "prev": 96.2
+   "prev": 96.5
   },
   "Milwaukee Bucks": {
-   "playoffs": 0.2,
+   "playoffs": 0.1,
    "top6": 0.0,
-   "playin": 1.7,
-   "proj_w": 21.9,
-   "proj_l": 60.1,
-   "seed": 14.0,
+   "playin": 1.4,
+   "proj_w": 21.8,
+   "proj_l": 60.2,
+   "seed": 14.1,
    "conf": "East",
    "rating": -7.4,
-   "rating_wins": 21.0,
+   "rating_wins": 21.1,
    "prior_wins": 25.5,
    "last5_margin": -2.4,
    "season_margin": -10.4,
@@ -466,17 +466,17 @@
    "injury_wins": 0.0,
    "sos_rank": 28,
    "games_left": 61,
-   "prev": 0.1
+   "prev": 0.2
   },
   "Minnesota Timberwolves": {
-   "playoffs": 87.2,
-   "top6": 64.6,
-   "playin": 34.4,
-   "proj_w": 49.5,
-   "proj_l": 32.5,
+   "playoffs": 88.6,
+   "top6": 65.6,
+   "playin": 33.4,
+   "proj_w": 49.7,
+   "proj_l": 32.3,
    "seed": 5.7,
    "conf": "West",
-   "rating": 3.5,
+   "rating": 3.6,
    "rating_wins": 50.6,
    "prior_wins": 48.5,
    "last5_margin": 6.8,
@@ -507,14 +507,14 @@
    "injury_wins": -1.6,
    "sos_rank": 8,
    "games_left": 62,
-   "prev": 88.9
+   "prev": 87.2
   },
   "New Orleans Pelicans": {
-   "playoffs": 0.1,
+   "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 1.3,
-   "proj_w": 26.6,
-   "proj_l": 55.4,
+   "playin": 1.4,
+   "proj_w": 26.7,
+   "proj_l": 55.3,
    "seed": 12.9,
    "conf": "West",
    "rating": -5.4,
@@ -529,11 +529,11 @@
    "prev": 0.1
   },
   "New York Knicks": {
-   "playoffs": 99.4,
-   "top6": 95.5,
-   "playin": 4.5,
-   "proj_w": 53.3,
-   "proj_l": 28.7,
+   "playoffs": 99.6,
+   "top6": 96.1,
+   "playin": 3.9,
+   "proj_w": 53.4,
+   "proj_l": 28.6,
    "seed": 3.1,
    "conf": "East",
    "rating": 4.8,
@@ -553,15 +553,15 @@
    "injury_wins": -0.0,
    "sos_rank": 29,
    "games_left": 63,
-   "prev": 99.2
+   "prev": 99.4
   },
   "Oklahoma City Thunder": {
-   "playoffs": 80.0,
-   "top6": 42.3,
-   "playin": 54.3,
+   "playoffs": 79.2,
+   "top6": 42.6,
+   "playin": 54.0,
    "proj_w": 47.0,
    "proj_l": 35.0,
-   "seed": 6.9,
+   "seed": 6.8,
    "conf": "West",
    "rating": 4.4,
    "rating_wins": 52.8,
@@ -594,14 +594,14 @@
    "injury_wins": -2.7,
    "sos_rank": 17,
    "games_left": 62,
-   "prev": 83.9
+   "prev": 80.0
   },
   "Orlando Magic": {
-   "playoffs": 59.6,
-   "top6": 17.6,
-   "playin": 76.9,
-   "proj_w": 40.2,
-   "proj_l": 41.8,
+   "playoffs": 60.0,
+   "top6": 17.0,
+   "playin": 76.7,
+   "proj_w": 40.3,
+   "proj_l": 41.7,
    "seed": 8.0,
    "conf": "East",
    "rating": -0.3,
@@ -613,14 +613,14 @@
    "injury_wins": 0.0,
    "sos_rank": 13,
    "games_left": 64,
-   "prev": 47.1
+   "prev": 59.6
   },
   "Philadelphia 76ers": {
-   "playoffs": 97.5,
-   "top6": 89.2,
-   "playin": 10.8,
-   "proj_w": 50.8,
-   "proj_l": 31.2,
+   "playoffs": 97.8,
+   "top6": 89.4,
+   "playin": 10.5,
+   "proj_w": 50.9,
+   "proj_l": 31.1,
    "seed": 4.0,
    "conf": "East",
    "rating": 2.0,
@@ -632,12 +632,12 @@
    "injury_wins": 0.0,
    "sos_rank": 22,
    "games_left": 61,
-   "prev": 98.3
+   "prev": 97.5
   },
   "Phoenix Suns": {
-   "playoffs": 29.8,
-   "top6": 7.6,
-   "playin": 64.7,
+   "playoffs": 30.4,
+   "top6": 7.4,
+   "playin": 64.9,
    "proj_w": 40.5,
    "proj_l": 41.5,
    "seed": 9.3,
@@ -659,14 +659,14 @@
    "injury_wins": -0.6,
    "sos_rank": 12,
    "games_left": 64,
-   "prev": 27.2
+   "prev": 29.8
   },
   "Portland Trail Blazers": {
-   "playoffs": 94.1,
-   "top6": 79.0,
-   "playin": 20.7,
-   "proj_w": 51.6,
-   "proj_l": 30.4,
+   "playoffs": 93.3,
+   "top6": 77.3,
+   "playin": 22.1,
+   "proj_w": 51.5,
+   "proj_l": 30.5,
    "seed": 4.9,
    "conf": "West",
    "rating": 4.0,
@@ -693,14 +693,14 @@
    "injury_wins": -1.5,
    "sos_rank": 14,
    "games_left": 63,
-   "prev": 94.0
+   "prev": 94.1
   },
   "Sacramento Kings": {
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 19.0,
-   "proj_l": 63.0,
+   "proj_w": 18.9,
+   "proj_l": 63.1,
    "seed": 14.5,
    "conf": "West",
    "rating": -8.5,
@@ -723,9 +723,9 @@
    "prev": 0.0
   },
   "San Antonio Spurs": {
-   "playoffs": 99.9,
-   "top6": 99.8,
-   "playin": 0.2,
+   "playoffs": 100.0,
+   "top6": 99.9,
+   "playin": 0.1,
    "proj_w": 62.2,
    "proj_l": 19.8,
    "seed": 1.5,
@@ -747,18 +747,18 @@
    "injury_wins": -0.1,
    "sos_rank": 9,
    "games_left": 62,
-   "prev": 100.0
+   "prev": 99.9
   },
   "Toronto Raptors": {
-   "playoffs": 50.2,
-   "top6": 10.2,
+   "playoffs": 48.8,
+   "top6": 10.1,
    "playin": 79.5,
    "proj_w": 38.5,
    "proj_l": 43.5,
-   "seed": 8.5,
+   "seed": 8.6,
    "conf": "East",
    "rating": -0.2,
-   "rating_wins": 40.5,
+   "rating_wins": 40.6,
    "prior_wins": 46.5,
    "last5_margin": 1.8,
    "season_margin": 1.2,
@@ -781,15 +781,15 @@
    "injury_wins": -0.5,
    "sos_rank": 15,
    "games_left": 64,
-   "prev": 50.8
+   "prev": 50.2
   },
   "Utah Jazz": {
-   "playoffs": 0.0,
+   "playoffs": 0.1,
    "top6": 0.0,
-   "playin": 0.2,
+   "playin": 0.3,
    "proj_w": 23.7,
    "proj_l": 58.3,
-   "seed": 13.6,
+   "seed": 13.5,
    "conf": "West",
    "rating": -5.4,
    "rating_wins": 26.5,
@@ -818,12 +818,12 @@
    "prev": 0.0
   },
   "Washington Wizards": {
-   "playoffs": 2.7,
+   "playoffs": 3.0,
    "top6": 0.0,
-   "playin": 17.4,
-   "proj_w": 28.1,
-   "proj_l": 53.9,
-   "seed": 12.1,
+   "playin": 18.7,
+   "proj_w": 28.2,
+   "proj_l": 53.8,
+   "seed": 12.0,
    "conf": "East",
    "rating": -5.0,
    "rating_wins": 27.5,
@@ -849,7 +849,7 @@
    "injury_wins": -1.0,
    "sos_rank": 11,
    "games_left": 62,
-   "prev": 5.3
+   "prev": 2.7
   }
  }
 }
