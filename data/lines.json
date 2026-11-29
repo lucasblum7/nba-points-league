@@ -2423,10 +2423,10 @@
   "date": "2026-11-29",
   "away": "Miami Heat",
   "home": "Cleveland Cavaliers",
-  "fav": "Cleveland Cavaliers",
+  "fav": "Miami Heat",
   "spread": 1.5,
-  "away_ml": 101,
-  "home_ml": -119,
+  "away_ml": -110,
+  "home_ml": -107,
   "book": "Draft Kings"
  },
  {
