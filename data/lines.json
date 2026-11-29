@@ -2444,7 +2444,7 @@
   "away": "LA Clippers",
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
-  "spread": 3.5,
+  "spread": 2.5,
   "away_ml": 130,
   "home_ml": -154,
   "book": "DraftKings"
@@ -2515,8 +2515,8 @@
   "home": "Utah Jazz",
   "fav": "Phoenix Suns",
   "spread": 4.5,
-  "away_ml": -203,
-  "home_ml": 169,
+  "away_ml": -204,
+  "home_ml": 170,
   "book": "DraftKings"
  }
 ]
