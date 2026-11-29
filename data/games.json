@@ -2346,5 +2346,13 @@
   "home": "Washington Wizards",
   "away_score": 116,
   "home_score": 91
+ },
+ {
+  "id": "401910054",
+  "date": "2026-11-29",
+  "away": "Miami Heat",
+  "home": "Cleveland Cavaliers",
+  "away_score": 124,
+  "home_score": 119
  }
 ]
