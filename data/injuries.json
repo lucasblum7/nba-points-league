@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29T06",
+ "as_of": "2026-11-29T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -119,7 +119,7 @@
    "name": "Dejounte Murray",
    "status": "Out",
    "comment": "Murray (ankle) is out for Friday's game against Memphis.",
-   "return": "2026-11-29",
+   "return": "2026-12-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 9.0,
@@ -204,7 +204,7 @@
    "name": "Evan Mobley",
    "status": "Out",
    "comment": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
-   "return": "2026-11-29",
+   "return": "2026-12-01",
    "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
@@ -263,10 +263,10 @@
    "team": "Dallas Mavericks",
    "id": "6442",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
    "return": "2026-11-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 30.933332,
@@ -349,7 +349,7 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Wednesday.",
+   "comment": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
    "return": "2026-11-30",
    "fantasy": "OUT",
    "stats": {
@@ -804,6 +804,23 @@
    }
   },
   {
+   "team": "Minnesota Timberwolves",
+   "id": "5157587",
+   "name": "Rocco Zikarsky",
+   "status": "Day-To-Day",
+   "comment": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
+   "return": "2026-12-04",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 1.0,
+    "min": 2.0,
+    "pts": 0,
+    "reb": 1.0,
+    "ast": 0,
+    "this_season": true
+   }
+  },
+  {
    "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
@@ -824,10 +841,10 @@
    "team": "Brooklyn Nets",
    "id": "3150844",
    "name": "Moritz Wagner",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
    "return": "2026-11-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 17.058823,
@@ -842,7 +859,7 @@
    "id": "3934719",
    "name": "OG Anunoby",
    "status": "Out",
-   "comment": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
+   "comment": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
    "return": "2026-11-29",
    "fantasy": "GTD",
    "stats": {
@@ -1697,10 +1714,10 @@
    "team": "Memphis Grizzlies",
    "id": "4600663",
    "name": "Zach Edey",
-   "status": "Day-To-Day",
-   "comment": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
+   "return": "2026-12-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 19.75,
