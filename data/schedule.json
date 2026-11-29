@@ -261,8 +261,8 @@
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
    "cup": true,
-   "away_ml": -117,
-   "home_ml": -101
+   "away_ml": -113,
+   "home_ml": -105
   },
   {
    "date": "2026-12-04",
@@ -270,8 +270,8 @@
    "away": "San Antonio Spurs",
    "home": "Dallas Mavericks",
    "cup": true,
-   "away_ml": -336,
-   "home_ml": 270
+   "away_ml": -324,
+   "home_ml": 261
   },
   {
    "date": "2026-12-05",
@@ -288,8 +288,8 @@
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
    "cup": true,
-   "away_ml": 177,
-   "home_ml": -212
+   "away_ml": 165,
+   "home_ml": -197
   },
   {
    "date": "2026-12-06",
