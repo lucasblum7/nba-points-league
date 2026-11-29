@@ -85,7 +85,9 @@
    "date": "2026-11-29",
    "time": "3:00 PM",
    "away": "Denver Nuggets",
-   "home": "Toronto Raptors"
+   "home": "Toronto Raptors",
+   "away_ml": -169,
+   "home_ml": 142
   },
   {
    "date": "2026-11-29",
@@ -273,8 +275,8 @@
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
    "cup": true,
-   "away_ml": -117,
-   "home_ml": -101
+   "away_ml": -116,
+   "home_ml": -102
   },
   {
    "date": "2026-12-04",
