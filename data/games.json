@@ -2308,6 +2308,14 @@
   "cup": true
  },
  {
+  "id": "401910047",
+  "date": "2026-11-28",
+  "away": "Brooklyn Nets",
+  "home": "Charlotte Hornets",
+  "away_score": 118,
+  "home_score": 116
+ },
+ {
   "id": "401910046",
   "date": "2026-11-28",
   "away": "Orlando Magic",

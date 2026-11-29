@@ -2431,6 +2431,26 @@
  },
  {
   "date": "2026-11-29",
+  "away": "Orlando Magic",
+  "home": "Detroit Pistons",
+  "fav": "Detroit Pistons",
+  "spread": 5.5,
+  "away_ml": 163,
+  "home_ml": -195,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-11-29",
+  "away": "LA Clippers",
+  "home": "Golden State Warriors",
+  "fav": "Golden State Warriors",
+  "spread": 2.5,
+  "away_ml": 121,
+  "home_ml": -144,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-11-29",
   "away": "Los Angeles Lakers",
   "home": "Memphis Grizzlies",
   "fav": "Los Angeles Lakers",
@@ -2447,6 +2467,16 @@
   "spread": 7.5,
   "away_ml": 203,
   "home_ml": -246,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-11-29",
+  "away": "New Orleans Pelicans",
+  "home": "Portland Trail Blazers",
+  "fav": "Portland Trail Blazers",
+  "spread": 9.5,
+  "away_ml": 300,
+  "home_ml": -378,
   "book": "Draft Kings"
  },
  {
