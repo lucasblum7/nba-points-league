@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.4,
-   "top6": 70.4,
-   "playin": 29.4,
+   "top6": 70.3,
+   "playin": 29.5,
    "proj_w": 47.4,
    "proj_l": 34.6,
    "seed": 5.4,
@@ -22,6 +22,13 @@
      "games": 7,
      "impact": 2.27,
      "comment": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
+    },
+    {
+     "name": "Jock Landale",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.48,
+     "comment": "Landale (toe) has been ruled out for Sunday's game against the Knicks."
     }
    ],
    "injury_wins": -0.3,
@@ -131,7 +138,7 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 82.4,
-   "top6": 42.2,
+   "top6": 42.3,
    "playin": 56.7,
    "proj_w": 44.0,
    "proj_l": 38.0,
@@ -591,7 +598,7 @@
   },
   "Orlando Magic": {
    "playoffs": 59.6,
-   "top6": 17.4,
+   "top6": 17.5,
    "playin": 77.0,
    "proj_w": 40.2,
    "proj_l": 41.8,
@@ -743,8 +750,8 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 50.2,
-   "top6": 10.3,
+   "playoffs": 50.3,
+   "top6": 10.4,
    "playin": 79.3,
    "proj_w": 38.5,
    "proj_l": 43.5,

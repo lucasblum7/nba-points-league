@@ -14,8 +14,8 @@
    "time": "3:00 PM",
    "away": "Orlando Magic",
    "home": "Detroit Pistons",
-   "away_ml": 163,
-   "home_ml": -195
+   "away_ml": 171,
+   "home_ml": -205
   },
   {
    "date": "2026-11-29",
@@ -46,8 +46,8 @@
    "time": "3:00 PM",
    "away": "New Orleans Pelicans",
    "home": "Portland Trail Blazers",
-   "away_ml": 362,
-   "home_ml": -470
+   "away_ml": 351,
+   "home_ml": -452
   },
   {
    "date": "2026-11-29",
@@ -62,8 +62,8 @@
    "time": "1:00 PM",
    "away": "Boston Celtics",
    "home": "San Antonio Spurs",
-   "away_ml": 166,
-   "home_ml": -199
+   "away_ml": 160,
+   "home_ml": -191
   },
   {
    "date": "2026-11-29",
