@@ -464,7 +464,12 @@
   "close|401910051|Lucas": "2026-11-29",
   "close|401910051|Rahul": "2026-11-29",
   "hot|401910051|3945274|30": "2026-11-29",
-  "hot|401910052|5104157|40": "2026-11-29"
+  "hot|401910052|5104157|40": "2026-11-29",
+  "final|401910051|Lucas": "2026-11-29",
+  "final|401910051|Rahul": "2026-11-29",
+  "final|401910052|Lucas": "2026-11-29",
+  "final|401910052|OJ": "2026-11-29",
+  "move|Lucas|2|2026-11-29": "2026-11-29"
  },
  "state": {
   "leads": {
@@ -478,7 +483,7 @@
   "places": {
    "Darin": 5,
    "Dom": 6,
-   "Lucas": 3,
+   "Lucas": 2,
    "OJ": 2,
    "Parker": 4,
    "Rahul": 1
@@ -492,7 +497,7 @@
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
    "Denver Nuggets": "mid",
-   "Detroit Pistons": "mid",
+   "Detroit Pistons": "lock",
    "Golden State Warriors": "mid",
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
