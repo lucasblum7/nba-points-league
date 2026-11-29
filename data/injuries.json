@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29T12",
+ "as_of": "2026-11-29T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -144,6 +144,23 @@
     "pts": 1.0,
     "reb": 1.0,
     "ast": 0.16666667,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "id": "4395628",
+   "name": "Zion Williamson",
+   "status": "Out",
+   "comment": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+   "return": "2026-11-30",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 18.0,
+    "min": 32.666668,
+    "pts": 22.055555,
+    "reb": 5.4444447,
+    "ast": 2.7777777,
     "this_season": true
    }
   },
@@ -501,10 +518,10 @@
    "team": "Houston Rockets",
    "id": "2991235",
    "name": "Steven Adams",
-   "status": "Day-To-Day",
-   "comment": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Adams (knee) won't play in Monday's game against the Lakers.",
+   "return": "2026-12-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 6.0,
     "min": 13.5,
@@ -620,50 +637,16 @@
    "team": "LA Clippers",
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
-   "status": "Day-To-Day",
-   "comment": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
+   "return": "2026-12-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
     "pts": 3.2,
     "reb": 2.8,
     "ast": 0.4,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "4395725",
-   "name": "Tyler Herro",
-   "status": "Day-To-Day",
-   "comment": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 31.526316,
-    "pts": 22.157894,
-    "reb": 4.3157897,
-    "ast": 4.5263157,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "5214640",
-   "name": "Kasparas Jakucionis",
-   "status": "Day-To-Day",
-   "comment": "Jakucionis (ankle) is out for Saturday's game against the Thunder.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 17.555555,
-    "pts": 8.222222,
-    "reb": 2.5,
-    "ast": 3.2777777,
     "this_season": true
    }
   },
@@ -705,10 +688,10 @@
    "team": "Milwaukee Bucks",
    "id": "3133628",
    "name": "Myles Turner",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "Turner (knee) did not return to Saturday's 119-111 win over the Thunder. He finished with eight points (3-5 FG, 1-3 3Pt, 1-1 FT), three rebounds, one assist and two blocks across 15 minutes.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 26.210526,
@@ -841,50 +824,16 @@
    "team": "Brooklyn Nets",
    "id": "3150844",
    "name": "Moritz Wagner",
-   "status": "Day-To-Day",
-   "comment": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Wagner (knee) has been ruled out for Monday's game against the Thunder.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 17.058823,
     "pts": 9.470589,
     "reb": 3.1176472,
     "ast": 1.4705882,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
-   "id": "3934719",
-   "name": "OG Anunoby",
-   "status": "Out",
-   "comment": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 33.933334,
-    "pts": 16.266666,
-    "reb": 5.4,
-    "ast": 2.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
-   "id": "2528426",
-   "name": "Jordan Clarkson",
-   "status": "Out",
-   "comment": "Clarkson (foot) is probable to play Sunday's game against the Hawks.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 12.0,
-    "min": 9.833333,
-    "pts": 4.9166665,
-    "reb": 1.5833334,
-    "ast": 0.41666666,
     "this_season": true
    }
   },
@@ -909,33 +858,16 @@
    "team": "New York Knicks",
    "id": "3062679",
    "name": "Josh Hart",
-   "status": "Day-To-Day",
-   "comment": "Hart (calf) is questionable for Sunday's game against the Hawks.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hart (calf) won't play in Sunday's game against the Hawks.",
+   "return": "2026-12-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 31.1875,
     "pts": 7.0625,
     "reb": 6.875,
     "ast": 4.6875,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
-   "id": "4431823",
-   "name": "Miles McBride",
-   "status": "Out",
-   "comment": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 17.1875,
-    "pts": 6.75,
-    "reb": 1.1875,
-    "ast": 1.0,
     "this_season": true
    }
   },
@@ -953,23 +885,6 @@
     "pts": 24.5,
     "reb": 6.5,
     "ast": 7.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Orlando Magic",
-   "id": "4712849",
-   "name": "Anthony Black",
-   "status": "Day-To-Day",
-   "comment": "Black (back soreness) is questionable to play Sunday's game against the Pistons.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 32.714287,
-    "pts": 15.285714,
-    "reb": 5.0,
-    "ast": 5.142857,
     "this_season": true
    }
   },
@@ -1206,23 +1121,6 @@
   },
   {
    "team": "Portland Trail Blazers",
-   "id": "4279888",
-   "name": "Ja Morant",
-   "status": "Out",
-   "comment": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 4.0,
-    "min": 25.75,
-    "pts": 15.75,
-    "reb": 2.5,
-    "ast": 5.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
    "id": "4914336",
    "name": "Shaedon Sharpe",
    "status": "Out",
@@ -1236,6 +1134,23 @@
     "reb": 4.34,
     "ast": 2.64,
     "this_season": false
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "id": "4066211",
+   "name": "Robert Williams III",
+   "status": "Out",
+   "comment": "Williams (illness) is out for Sunday's game against the Pelicans.",
+   "return": "2026-12-01",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 16.0,
+    "min": 16.625,
+    "pts": 6.5,
+    "reb": 6.1875,
+    "ast": 1.0,
+    "this_season": true
    }
   },
   {
@@ -1318,23 +1233,6 @@
   },
   {
    "team": "San Antonio Spurs",
-   "id": "4395723",
-   "name": "Keldon Johnson",
-   "status": "Day-To-Day",
-   "comment": "Johnson (knee) is questionable to play in Sunday's game against the Celtics.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 24.3,
-    "pts": 8.35,
-    "reb": 5.65,
-    "ast": 2.4,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
@@ -1365,9 +1263,9 @@
    "id": "5174983",
    "name": "Aday Mara",
    "status": "Out",
-   "comment": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "comment": "Mara (shin) has been ruled out for Monday's game against the Nets.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 22.375,
@@ -1443,8 +1341,8 @@
    "id": "4432823",
    "name": "Jaylin Williams",
    "status": "Out",
-   "comment": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
-   "return": "2026-11-30",
+   "comment": "Williams (back) has been ruled out for Monday's game against the Nets.",
+   "return": "2026-12-02",
    "fantasy": "OUT",
    "stats": {
     "gp": 9.0,
@@ -1452,23 +1350,6 @@
     "pts": 2.8888888,
     "reb": 3.3333333,
     "ast": 1.4444444,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Utah Jazz",
-   "id": "4277919",
-   "name": "Mo Bamba",
-   "status": "Day-To-Day",
-   "comment": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 21.333334,
-    "pts": 8.533334,
-    "reb": 6.866667,
-    "ast": 1.0666667,
     "this_season": true
    }
   },
@@ -1510,10 +1391,10 @@
    "team": "Utah Jazz",
    "id": "3133602",
    "name": "Svi Mykhailiuk",
-   "status": "Day-To-Day",
-   "comment": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
+   "return": "2026-12-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 20.05,
@@ -1559,18 +1440,18 @@
   },
   {
    "team": "Washington Wizards",
-   "id": "6583",
-   "name": "Anthony Davis",
-   "status": "Day-To-Day",
-   "comment": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "id": "5105841",
+   "name": "Felix Okpara",
+   "status": "Suspension",
+   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
+   "return": "2026-12-15",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 17.0,
-    "min": 34.0,
-    "pts": 25.588236,
-    "reb": 10.117647,
-    "ast": 2.0,
+    "gp": 3.0,
+    "min": 1.6666666,
+    "pts": 1.0,
+    "reb": 0.6666667,
+    "ast": 0,
     "this_season": true
    }
   },
@@ -1639,57 +1520,6 @@
     "pts": 19.5,
     "reb": 7.5,
     "ast": 1.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "5093267",
-   "name": "Collin Murray-Boyles",
-   "status": "Day-To-Day",
-   "comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 23.625,
-    "pts": 9.6875,
-    "reb": 5.125,
-    "ast": 1.6875,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "4395724",
-   "name": "Immanuel Quickley",
-   "status": "Day-To-Day",
-   "comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 32.375,
-    "pts": 17.875,
-    "reb": 3.875,
-    "ast": 6.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "4684272",
-   "name": "Ja'Kobe Walter",
-   "status": "Day-To-Day",
-   "comment": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 31.222221,
-    "pts": 11.611111,
-    "reb": 4.0,
-    "ast": 2.2222223,
     "this_season": true
    }
   },
@@ -1787,40 +1617,6 @@
    "return": "2026-12-01",
    "fantasy": "OUT",
    "stats": null
-  },
-  {
-   "team": "Memphis Grizzlies",
-   "id": "4432810",
-   "name": "Isaiah Stewart",
-   "status": "Day-To-Day",
-   "comment": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers.",
-   "return": "2026-11-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 18.214285,
-    "pts": 10.571428,
-    "reb": 3.2857144,
-    "ast": 0.85714287,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Charlotte Hornets",
-   "id": "4433249",
-   "name": "Moussa Diabate",
-   "status": "Day-To-Day",
-   "comment": "Diabate (illness) did not play in Saturday's 118-116 loss to Brooklyn.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 30.533333,
-    "pts": 9.933333,
-    "reb": 10.8,
-    "ast": 2.0666666,
-    "this_season": true
-   }
   },
   {
    "team": "Charlotte Hornets",
