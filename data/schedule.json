@@ -46,16 +46,16 @@
    "time": "3:00 PM",
    "away": "New Orleans Pelicans",
    "home": "Portland Trail Blazers",
-   "away_ml": 331,
-   "home_ml": -423
+   "away_ml": 362,
+   "home_ml": -470
   },
   {
    "date": "2026-11-29",
    "time": "6:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",
-   "away_ml": -356,
-   "home_ml": 284
+   "away_ml": -310,
+   "home_ml": 251
   },
   {
    "date": "2026-11-29",
