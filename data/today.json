@@ -27,33 +27,33 @@
    "id": "401910048",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "7:29 - 2nd",
+   "detail": "Halftime",
    "away": "Indiana Pacers",
    "home": "Chicago Bulls",
-   "away_score": 44,
-   "home_score": 35,
+   "away_score": 58,
+   "home_score": 50,
    "cup": false
   },
   {
    "id": "401910049",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "7:05 - 2nd",
+   "detail": "1:02 - 2nd",
    "away": "Oklahoma City Thunder",
    "home": "Milwaukee Bucks",
-   "away_score": 40,
-   "home_score": 40,
+   "away_score": 60,
+   "home_score": 54,
    "cup": false
   },
   {
    "id": "401910050",
    "time": "5:30 PM",
    "state": "in",
-   "detail": "8:32 - 1st",
+   "detail": "0.0 - 1st",
    "away": "Philadelphia 76ers",
    "home": "Houston Rockets",
-   "away_score": 10,
-   "home_score": 4,
+   "away_score": 20,
+   "home_score": 23,
    "cup": false
   }
  ]

@@ -2425,8 +2425,8 @@
   "home": "Cleveland Cavaliers",
   "fav": "Cleveland Cavaliers",
   "spread": 1.5,
-  "away_ml": 105,
-  "home_ml": -124,
+  "away_ml": 101,
+  "home_ml": -119,
   "book": "Draft Kings"
  },
  {
@@ -2444,9 +2444,9 @@
   "away": "LA Clippers",
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
-  "spread": 2.5,
-  "away_ml": 121,
-  "home_ml": -144,
+  "spread": 3.5,
+  "away_ml": 130,
+  "home_ml": -155,
   "book": "Draft Kings"
  },
  {
@@ -2504,9 +2504,9 @@
   "away": "Phoenix Suns",
   "home": "Utah Jazz",
   "fav": "Phoenix Suns",
-  "spread": 5.5,
-  "away_ml": -218,
-  "home_ml": 181,
+  "spread": 4.5,
+  "away_ml": -205,
+  "home_ml": 171,
   "book": "Draft Kings"
  }
 ]
