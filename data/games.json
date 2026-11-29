@@ -2306,5 +2306,13 @@
   "away_score": 120,
   "home_score": 107,
   "cup": true
+ },
+ {
+  "id": "401910046",
+  "date": "2026-11-28",
+  "away": "Orlando Magic",
+  "home": "Washington Wizards",
+  "away_score": 116,
+  "home_score": 91
  }
 ]
