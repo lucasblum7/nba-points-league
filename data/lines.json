@@ -2445,8 +2445,8 @@
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
   "spread": 2.5,
-  "away_ml": 130,
-  "home_ml": -154,
+  "away_ml": 125,
+  "home_ml": -148,
   "book": "DraftKings"
  },
  {
@@ -2495,8 +2495,8 @@
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
   "spread": 4.5,
-  "away_ml": 159,
-  "home_ml": -190,
+  "away_ml": 154,
+  "home_ml": -183,
   "book": "DraftKings"
  },
  {
