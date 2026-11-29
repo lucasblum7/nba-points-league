@@ -30,8 +30,8 @@
    "time": "1:00 PM",
    "away": "Los Angeles Lakers",
    "home": "Memphis Grizzlies",
-   "away_ml": -191,
-   "home_ml": 160
+   "away_ml": -203,
+   "home_ml": 169
   },
   {
    "date": "2026-11-29",
@@ -70,8 +70,8 @@
    "time": "3:00 PM",
    "away": "Denver Nuggets",
    "home": "Toronto Raptors",
-   "away_ml": -169,
-   "home_ml": 142
+   "away_ml": -148,
+   "home_ml": 125
   },
   {
    "date": "2026-11-29",
