@@ -6,16 +6,16 @@
    "time": "12:30 PM",
    "away": "Miami Heat",
    "home": "Cleveland Cavaliers",
-   "away_ml": 101,
-   "home_ml": -119
+   "away_ml": -110,
+   "home_ml": -107
   },
   {
    "date": "2026-11-29",
    "time": "3:00 PM",
    "away": "Orlando Magic",
    "home": "Detroit Pistons",
-   "away_ml": 171,
-   "home_ml": -205
+   "away_ml": 164,
+   "home_ml": -197
   },
   {
    "date": "2026-11-29",
