@@ -4,12 +4,12 @@
   {
    "id": "401910054",
    "time": "12:30 PM",
-   "state": "pre",
-   "detail": "11/29 - 3:30 PM EST",
+   "state": "in",
+   "detail": "9:59 - 1st",
    "away": "Miami Heat",
    "home": "Cleveland Cavaliers",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 9,
+   "home_score": 4,
    "cup": false
   },
   {
