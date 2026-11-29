@@ -2434,7 +2434,7 @@
   "away": "Orlando Magic",
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
-  "spread": 4.5,
+  "spread": 3.5,
   "away_ml": 150,
   "home_ml": -179,
   "book": "DraftKings"
@@ -2474,7 +2474,7 @@
   "away": "New Orleans Pelicans",
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
-  "spread": 11.5,
+  "spread": 12.5,
   "away_ml": 394,
   "home_ml": -518,
   "book": "DraftKings"
@@ -2505,9 +2505,9 @@
   "home": "Toronto Raptors",
   "fav": "Denver Nuggets",
   "spread": 2.5,
-  "away_ml": -148,
-  "home_ml": 125,
-  "book": "Draft Kings"
+  "away_ml": -143,
+  "home_ml": 121,
+  "book": "DraftKings"
  },
  {
   "date": "2026-11-29",
