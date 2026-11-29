@@ -1,5 +1,4 @@
-2026-11-29T03:09:20+00:00 ok
+2026-11-29T03:15:13+00:00 ok
 checked 2026-11-25 through 2026-11-29
 fetched 35 events
-push: sent 3 notification(s)
-changed: today
+changed: lines, today, odds
