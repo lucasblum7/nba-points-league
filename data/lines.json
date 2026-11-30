@@ -2534,9 +2534,9 @@
   "away": "Washington Wizards",
   "home": "Charlotte Hornets",
   "fav": "Charlotte Hornets",
-  "spread": 2.5,
-  "away_ml": 119,
-  "home_ml": -141,
+  "spread": 3.5,
+  "away_ml": 124,
+  "home_ml": -147,
   "book": "Draft Kings"
  },
  {
