@@ -3,14 +3,6 @@
  "games": [
   {
    "date": "2026-11-29",
-   "time": "5:30 PM",
-   "away": "LA Clippers",
-   "home": "Golden State Warriors",
-   "away_ml": 130,
-   "home_ml": -154
-  },
-  {
-   "date": "2026-11-29",
    "time": "6:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",

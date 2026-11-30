@@ -81,23 +81,23 @@
   {
    "id": "401910058",
    "time": "3:00 PM",
-   "state": "in",
-   "detail": "19.0 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "New Orleans Pelicans",
    "home": "Portland Trail Blazers",
-   "away_score": 108,
-   "home_score": 110,
+   "away_score": 109,
+   "home_score": 112,
    "cup": false
   },
   {
    "id": "401910059",
    "time": "5:30 PM",
    "state": "in",
-   "detail": "9:33 - 1st",
+   "detail": "1:18 - 1st",
    "away": "LA Clippers",
    "home": "Golden State Warriors",
-   "away_score": 11,
-   "home_score": 2,
+   "away_score": 31,
+   "home_score": 19,
    "cup": false
   },
   {

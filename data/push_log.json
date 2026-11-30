@@ -493,7 +493,10 @@
   "close|401910058|Dom": "2026-11-29",
   "final|401910055|Darin": "2026-11-29",
   "final|401910055|OJ": "2026-11-29",
-  "hot|401910058|4397688|30": "2026-11-29"
+  "hot|401910058|4397688|30": "2026-11-29",
+  "final|401910058|Dom": "2026-11-29",
+  "final|401910058|Parker": "2026-11-29",
+  "odds|New York Knicks|lock": "2026-11-29"
  },
  "state": {
   "leads": {
@@ -532,7 +535,7 @@
    "Milwaukee Bucks": "out",
    "Minnesota Timberwolves": "mid",
    "New Orleans Pelicans": "out",
-   "New York Knicks": "mid",
+   "New York Knicks": "lock",
    "Oklahoma City Thunder": "mid",
    "Orlando Magic": "mid",
    "Philadelphia 76ers": "mid",
