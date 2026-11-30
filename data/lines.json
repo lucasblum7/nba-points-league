@@ -2518,5 +2518,15 @@
   "away_ml": -191,
   "home_ml": 160,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-11-30",
+  "away": "Oklahoma City Thunder",
+  "home": "Brooklyn Nets",
+  "fav": "Oklahoma City Thunder",
+  "spread": 7.5,
+  "away_ml": -261,
+  "home_ml": 214,
+  "book": "DraftKings"
  }
 ]
