@@ -2524,10 +2524,10 @@
   "away": "Oklahoma City Thunder",
   "home": "Brooklyn Nets",
   "fav": "Oklahoma City Thunder",
-  "spread": 7.5,
-  "away_ml": -333,
-  "home_ml": 268,
-  "book": "Draft Kings"
+  "spread": 8.5,
+  "away_ml": -349,
+  "home_ml": 279,
+  "book": "DraftKings"
  },
  {
   "date": "2026-11-30",
@@ -2537,6 +2537,16 @@
   "spread": 2.5,
   "away_ml": 119,
   "home_ml": -141,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-11-30",
+  "away": "Los Angeles Lakers",
+  "home": "Houston Rockets",
+  "fav": "Houston Rockets",
+  "spread": 7.5,
+  "away_ml": 216,
+  "home_ml": -263,
+  "book": "DraftKings"
  }
 ]

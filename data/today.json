@@ -93,21 +93,21 @@
    "id": "401910059",
    "time": "5:30 PM",
    "state": "in",
-   "detail": "9:53 - 4th",
+   "detail": "4:22 - 4th",
    "away": "LA Clippers",
    "home": "Golden State Warriors",
-   "away_score": 90,
-   "home_score": 84,
+   "away_score": 97,
+   "home_score": 96,
    "cup": false
   },
   {
    "id": "401910060",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "9:58 - 3rd",
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",
-   "away_score": 61,
+   "away_score": 64,
    "home_score": 47,
    "cup": false
   }
