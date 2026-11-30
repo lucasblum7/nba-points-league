@@ -92,8 +92,8 @@
   {
    "id": "401910059",
    "time": "5:30 PM",
-   "state": "in",
-   "detail": "End of 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "LA Clippers",
    "home": "Golden State Warriors",
    "away_score": 103,
@@ -104,11 +104,11 @@
    "id": "401910060",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "4:20 - 3rd",
+   "detail": "11:12 - 4th",
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",
-   "away_score": 77,
-   "home_score": 57,
+   "away_score": 87,
+   "home_score": 70,
    "cup": false
   }
  ]
