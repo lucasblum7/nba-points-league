@@ -2544,9 +2544,9 @@
   "away": "Boston Celtics",
   "home": "Dallas Mavericks",
   "fav": "Boston Celtics",
-  "spread": 1.5,
-  "away_ml": -130,
-  "home_ml": 110,
+  "spread": 2.5,
+  "away_ml": -135,
+  "home_ml": 114,
   "book": "DraftKings"
  },
  {
@@ -2554,9 +2554,9 @@
   "away": "Denver Nuggets",
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
-  "spread": 1.5,
-  "away_ml": 102,
-  "home_ml": -121,
+  "spread": 4.5,
+  "away_ml": 146,
+  "home_ml": -173,
   "book": "DraftKings"
  },
  {
