@@ -2525,8 +2525,8 @@
   "home": "Brooklyn Nets",
   "fav": "Oklahoma City Thunder",
   "spread": 8.5,
-  "away_ml": -324,
-  "home_ml": 261,
+  "away_ml": -336,
+  "home_ml": 270,
   "book": "Draft Kings"
  },
  {
@@ -2535,7 +2535,7 @@
   "home": "Charlotte Hornets",
   "fav": "Charlotte Hornets",
   "spread": 3.5,
-  "away_ml": 130,
+  "away_ml": 131,
   "home_ml": -155,
   "book": "Draft Kings"
  },
@@ -2544,9 +2544,9 @@
   "away": "Boston Celtics",
   "home": "Dallas Mavericks",
   "fav": "Boston Celtics",
-  "spread": 3.5,
-  "away_ml": -157,
-  "home_ml": 132,
+  "spread": 2.5,
+  "away_ml": -142,
+  "home_ml": 120,
   "book": "Draft Kings"
  },
  {
@@ -2556,7 +2556,7 @@
   "fav": "Detroit Pistons",
   "spread": 1.5,
   "away_ml": 105,
-  "home_ml": -124,
+  "home_ml": -125,
   "book": "Draft Kings"
  },
  {
@@ -2564,7 +2564,7 @@
   "away": "Los Angeles Lakers",
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
-  "spread": 6.5,
+  "spread": 7.5,
   "away_ml": 201,
   "home_ml": -244,
   "book": "Draft Kings"
@@ -2575,8 +2575,8 @@
   "home": "Milwaukee Bucks",
   "fav": "San Antonio Spurs",
   "spread": 13.5,
-  "away_ml": -710,
-  "home_ml": 506,
+  "away_ml": -700,
+  "home_ml": 505,
   "book": "Draft Kings"
  },
  {
@@ -2585,8 +2585,8 @@
   "home": "Sacramento Kings",
   "fav": "New Orleans Pelicans",
   "spread": 2.5,
-  "away_ml": -133,
-  "home_ml": 112,
+  "away_ml": -142,
+  "home_ml": 120,
   "book": "Draft Kings"
  }
 ]

@@ -11,7 +11,7 @@
    "seed": 4.7,
    "conf": "East",
    "rating": 2.1,
-   "rating_wins": 46.6,
+   "rating_wins": 46.5,
    "prior_wins": 44.5,
    "last5_margin": 10.8,
    "season_margin": 4.1,
@@ -33,12 +33,12 @@
    "playoffs": 99.7,
    "top6": 97.8,
    "playin": 2.2,
-   "proj_w": 54.9,
-   "proj_l": 27.1,
-   "seed": 2.4,
+   "proj_w": 54.8,
+   "proj_l": 27.2,
+   "seed": 2.5,
    "conf": "East",
    "rating": 6.0,
-   "rating_wins": 57.2,
+   "rating_wins": 57.1,
    "prior_wins": 51.5,
    "last5_margin": -1.8,
    "season_margin": 7.4,
@@ -83,11 +83,11 @@
    "prev": 0.3
   },
   "Charlotte Hornets": {
-   "playoffs": 3.0,
+   "playoffs": 2.9,
    "top6": 0.0,
    "playin": 17.0,
-   "proj_w": 27.9,
-   "proj_l": 54.1,
+   "proj_w": 27.8,
+   "proj_l": 54.2,
    "seed": 12.2,
    "conf": "East",
    "rating": -4.0,
@@ -112,7 +112,7 @@
   "Chicago Bulls": {
    "playoffs": 3.6,
    "top6": 0.1,
-   "playin": 22.1,
+   "playin": 22.0,
    "proj_w": 29.0,
    "proj_l": 53.0,
    "seed": 11.8,
@@ -137,9 +137,9 @@
    "prev": 3.4
   },
   "Cleveland Cavaliers": {
-   "playoffs": 77.1,
+   "playoffs": 77.3,
    "top6": 33.2,
-   "playin": 65.4,
+   "playin": 65.3,
    "proj_w": 43.2,
    "proj_l": 38.8,
    "seed": 7.0,
@@ -164,15 +164,15 @@
    "prev": 76.6
   },
   "Dallas Mavericks": {
-   "playoffs": 45.9,
-   "top6": 16.2,
-   "playin": 69.7,
+   "playoffs": 46.6,
+   "top6": 16.7,
+   "playin": 69.5,
    "proj_w": 43.0,
    "proj_l": 39.0,
    "seed": 8.4,
    "conf": "West",
    "rating": -0.3,
-   "rating_wins": 40.1,
+   "rating_wins": 40.2,
    "prior_wins": 34.5,
    "last5_margin": 11.4,
    "season_margin": 1.2,
@@ -193,13 +193,13 @@
   "Denver Nuggets": {
    "playoffs": 91.9,
    "top6": 74.2,
-   "playin": 25.1,
+   "playin": 25.0,
    "proj_w": 50.9,
    "proj_l": 31.1,
    "seed": 5.2,
    "conf": "West",
    "rating": 3.8,
-   "rating_wins": 51.1,
+   "rating_wins": 51.2,
    "prior_wins": 49.5,
    "last5_margin": -0.8,
    "season_margin": 0.4,
@@ -210,7 +210,7 @@
    "prev": 92.9
   },
   "Detroit Pistons": {
-   "playoffs": 97.6,
+   "playoffs": 97.5,
    "top6": 89.7,
    "playin": 10.3,
    "proj_w": 51.3,
@@ -229,11 +229,11 @@
    "prev": 98.0
   },
   "Golden State Warriors": {
-   "playoffs": 21.9,
-   "top6": 4.5,
-   "playin": 56.8,
-   "proj_w": 39.1,
-   "proj_l": 42.9,
+   "playoffs": 21.6,
+   "top6": 4.4,
+   "playin": 56.5,
+   "proj_w": 39.0,
+   "proj_l": 43.0,
    "seed": 9.8,
    "conf": "West",
    "rating": -1.2,
@@ -262,9 +262,16 @@
      "games": 1,
      "impact": 5.02,
      "comment": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports."
+    },
+    {
+     "name": "Moses Moody",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.76,
+     "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthon"
     }
    ],
-   "injury_wins": -1.1,
+   "injury_wins": -1.2,
    "sos_rank": 14,
    "games_left": 62,
    "prev": 21.1
@@ -273,12 +280,12 @@
    "playoffs": 99.6,
    "top6": 98.2,
    "playin": 1.8,
-   "proj_w": 58.3,
-   "proj_l": 23.7,
+   "proj_w": 58.4,
+   "proj_l": 23.6,
    "seed": 2.5,
    "conf": "West",
    "rating": 6.4,
-   "rating_wins": 58.2,
+   "rating_wins": 58.3,
    "prior_wins": 48.5,
    "last5_margin": 13.6,
    "season_margin": 9.6,
@@ -297,7 +304,7 @@
    "prev": 99.6
   },
   "Indiana Pacers": {
-   "playoffs": 11.8,
+   "playoffs": 11.9,
    "top6": 0.7,
    "playin": 48.7,
    "proj_w": 32.2,
@@ -305,7 +312,7 @@
    "seed": 10.7,
    "conf": "East",
    "rating": -2.9,
-   "rating_wins": 33.2,
+   "rating_wins": 33.3,
    "prior_wins": 44.5,
    "last5_margin": -7.2,
    "season_margin": -4.2,
@@ -365,15 +372,15 @@
    "prev": 0.3
   },
   "Los Angeles Lakers": {
-   "playoffs": 96.5,
-   "top6": 87.0,
-   "playin": 12.8,
+   "playoffs": 96.3,
+   "top6": 86.4,
+   "playin": 13.3,
    "proj_w": 53.2,
    "proj_l": 28.8,
-   "seed": 4.2,
+   "seed": 4.3,
    "conf": "West",
    "rating": 3.5,
-   "rating_wins": 50.5,
+   "rating_wins": 50.4,
    "prior_wins": 46.5,
    "last5_margin": 2.0,
    "season_margin": 6.2,
@@ -384,9 +391,9 @@
    "prev": 96.2
   },
   "Memphis Grizzlies": {
-   "playoffs": 53.7,
-   "top6": 20.1,
-   "playin": 70.3,
+   "playoffs": 53.6,
+   "top6": 20.2,
+   "playin": 70.2,
    "proj_w": 43.9,
    "proj_l": 38.1,
    "seed": 8.1,
@@ -433,7 +440,7 @@
   },
   "Miami Heat": {
    "playoffs": 96.2,
-   "top6": 84.6,
+   "top6": 84.7,
    "playin": 15.3,
    "proj_w": 50.0,
    "proj_l": 32.0,
@@ -458,8 +465,8 @@
    "proj_l": 60.2,
    "seed": 14.1,
    "conf": "East",
-   "rating": -7.3,
-   "rating_wins": 21.2,
+   "rating": -7.4,
+   "rating_wins": 21.1,
    "prior_wins": 25.5,
    "last5_margin": -2.4,
    "season_margin": -10.4,
@@ -479,7 +486,7 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 90.9,
-   "top6": 71.8,
+   "top6": 71.7,
    "playin": 27.6,
    "proj_w": 50.5,
    "proj_l": 31.5,
@@ -539,9 +546,9 @@
    "prev": 0.2
   },
   "New York Knicks": {
-   "playoffs": 98.7,
-   "top6": 93.1,
-   "playin": 6.9,
+   "playoffs": 98.6,
+   "top6": 93.0,
+   "playin": 7.0,
    "proj_w": 52.1,
    "proj_l": 29.9,
    "seed": 3.5,
@@ -558,8 +565,8 @@
    "prev": 98.5
   },
   "Oklahoma City Thunder": {
-   "playoffs": 79.3,
-   "top6": 43.0,
+   "playoffs": 79.4,
+   "top6": 43.1,
    "playin": 53.3,
    "proj_w": 47.1,
    "proj_l": 34.9,
@@ -606,7 +613,7 @@
    "prev": 79.4
   },
   "Orlando Magic": {
-   "playoffs": 63.0,
+   "playoffs": 62.9,
    "top6": 20.7,
    "playin": 75.3,
    "proj_w": 41.2,
@@ -652,7 +659,7 @@
    "prev": 97.1
   },
   "Phoenix Suns": {
-   "playoffs": 24.9,
+   "playoffs": 24.7,
    "top6": 5.0,
    "playin": 60.2,
    "proj_w": 39.5,
@@ -681,10 +688,10 @@
   "Portland Trail Blazers": {
    "playoffs": 94.9,
    "top6": 80.2,
-   "playin": 19.4,
+   "playin": 19.5,
    "proj_w": 51.7,
    "proj_l": 30.3,
-   "seed": 4.8,
+   "seed": 4.9,
    "conf": "West",
    "rating": 3.9,
    "rating_wins": 51.6,
@@ -760,7 +767,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 54.0,
+   "playoffs": 53.9,
    "top6": 12.8,
    "playin": 79.7,
    "proj_w": 39.6,
@@ -797,8 +804,8 @@
    "playoffs": 0.1,
    "top6": 0.0,
    "playin": 0.3,
-   "proj_w": 24.6,
-   "proj_l": 57.4,
+   "proj_w": 24.7,
+   "proj_l": 57.3,
    "seed": 13.3,
    "conf": "West",
    "rating": -5.2,
@@ -828,9 +835,9 @@
    "prev": 0.1
   },
   "Washington Wizards": {
-   "playoffs": 3.2,
+   "playoffs": 3.3,
    "top6": 0.0,
-   "playin": 19.9,
+   "playin": 19.8,
    "proj_w": 28.5,
    "proj_l": 53.5,
    "seed": 12.0,
@@ -854,6 +861,13 @@
      "games": 56,
      "impact": 0.27,
      "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    },
+    {
+     "name": "Tristan Vukcevic",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.26,
+     "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston."
     }
    ],
    "injury_wins": -1.0,
