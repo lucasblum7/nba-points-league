@@ -519,7 +519,10 @@
    "5|Darin|Dom": "Dom",
    "6|Lucas|Parker": "Lucas",
    "6|Rahul|Darin": "Rahul",
-   "6|Dom|OJ": "OJ"
+   "6|Dom|OJ": "OJ",
+   "7|Lucas|Rahul": null,
+   "7|Parker|Dom": null,
+   "7|Darin|OJ": null
   },
   "places": {
    "Darin": 4,
