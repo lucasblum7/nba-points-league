@@ -14,8 +14,8 @@
    "time": "4:00 PM",
    "away": "Washington Wizards",
    "home": "Charlotte Hornets",
-   "away_ml": 131,
-   "home_ml": -155
+   "away_ml": 125,
+   "home_ml": -148
   },
   {
    "date": "2026-11-30",
@@ -54,7 +54,7 @@
    "time": "7:00 PM",
    "away": "New Orleans Pelicans",
    "home": "Sacramento Kings",
-   "away_ml": -132,
+   "away_ml": -133,
    "home_ml": 112
   },
   {
