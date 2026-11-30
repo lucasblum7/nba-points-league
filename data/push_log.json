@@ -481,7 +481,16 @@
   "close|401910057|Lucas": "2026-11-29",
   "close|401910055|Darin": "2026-11-29",
   "close|401910055|OJ": "2026-11-29",
-  "hot|401910057|4433134|30": "2026-11-29"
+  "hot|401910057|4433134|30": "2026-11-29",
+  "final|401910056|Parker": "2026-11-29",
+  "final|401910056|Rahul": "2026-11-29",
+  "final|401910057|Lucas": "2026-11-29",
+  "final|401910057|Dom": "2026-11-29",
+  "soon|401910060|Darin": "2026-11-29",
+  "soon|401910060|Dom": "2026-11-29",
+  "move|OJ|3|2026-11-29": "2026-11-29",
+  "close|401910058|Parker": "2026-11-29",
+  "close|401910058|Dom": "2026-11-29"
  },
  "state": {
   "leads": {
@@ -496,7 +505,7 @@
    "Darin": 5,
    "Dom": 6,
    "Lucas": 2,
-   "OJ": 2,
+   "OJ": 3,
    "Parker": 4,
    "Rahul": 1
   },
@@ -520,7 +529,7 @@
    "Milwaukee Bucks": "out",
    "Minnesota Timberwolves": "mid",
    "New Orleans Pelicans": "out",
-   "New York Knicks": "lock",
+   "New York Knicks": "mid",
    "Oklahoma City Thunder": "mid",
    "Orlando Magic": "mid",
    "Philadelphia 76ers": "mid",
