@@ -2545,8 +2545,8 @@
   "home": "Dallas Mavericks",
   "fav": "Boston Celtics",
   "spread": 1.5,
-  "away_ml": -121,
-  "home_ml": 102,
+  "away_ml": -120,
+  "home_ml": 101,
   "book": "DraftKings"
  },
  {
@@ -2555,8 +2555,8 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 2.5,
-  "away_ml": 119,
-  "home_ml": -141,
+  "away_ml": 114,
+  "home_ml": -135,
   "book": "DraftKings"
  },
  {
@@ -2575,8 +2575,8 @@
   "home": "Milwaukee Bucks",
   "fav": "San Antonio Spurs",
   "spread": 8.5,
-  "away_ml": -348,
-  "home_ml": 279,
+  "away_ml": -352,
+  "home_ml": 282,
   "book": "DraftKings"
  },
  {
