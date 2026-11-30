@@ -472,7 +472,9 @@
   "move|Lucas|2|2026-11-29": "2026-11-29",
   "close|401910053|OJ": "2026-11-29",
   "close|401910053|Darin": "2026-11-29",
-  "hot|401910053|3102530|td": "2026-11-29"
+  "hot|401910053|3102530|td": "2026-11-29",
+  "final|401910053|Darin": "2026-11-29",
+  "final|401910053|OJ": "2026-11-29"
  },
  "state": {
   "leads": {
@@ -500,7 +502,7 @@
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
    "Denver Nuggets": "mid",
-   "Detroit Pistons": "lock",
+   "Detroit Pistons": "mid",
    "Golden State Warriors": "mid",
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
