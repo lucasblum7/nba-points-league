@@ -48,12 +48,12 @@
   {
    "id": "401910055",
    "time": "3:00 PM",
-   "state": "in",
-   "detail": "15.7 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Orlando Magic",
    "home": "Detroit Pistons",
-   "away_score": 105,
-   "home_score": 100,
+   "away_score": 108,
+   "home_score": 101,
    "cup": false
   },
   {
@@ -82,22 +82,22 @@
    "id": "401910058",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "4:34 - 4th",
+   "detail": "19.0 - 4th",
    "away": "New Orleans Pelicans",
    "home": "Portland Trail Blazers",
-   "away_score": 99,
-   "home_score": 96,
+   "away_score": 108,
+   "home_score": 110,
    "cup": false
   },
   {
    "id": "401910059",
    "time": "5:30 PM",
-   "state": "pre",
-   "detail": "11/29 - 8:30 PM EST",
+   "state": "in",
+   "detail": "9:33 - 1st",
    "away": "LA Clippers",
    "home": "Golden State Warriors",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 11,
+   "home_score": 2,
    "cup": false
   },
   {
