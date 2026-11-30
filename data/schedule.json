@@ -22,8 +22,8 @@
    "time": "5:00 PM",
    "away": "Boston Celtics",
    "home": "Dallas Mavericks",
-   "away_ml": -142,
-   "home_ml": 120
+   "away_ml": -141,
+   "home_ml": 119
   },
   {
    "date": "2026-11-30",
@@ -47,7 +47,7 @@
    "away": "San Antonio Spurs",
    "home": "Milwaukee Bucks",
    "away_ml": -700,
-   "home_ml": 505
+   "home_ml": 504
   },
   {
    "date": "2026-11-30",
