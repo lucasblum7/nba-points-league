@@ -2584,9 +2584,9 @@
   "away": "New Orleans Pelicans",
   "home": "Sacramento Kings",
   "fav": "New Orleans Pelicans",
-  "spread": 1.5,
-  "away_ml": -120,
-  "home_ml": 101,
+  "spread": 2.5,
+  "away_ml": -133,
+  "home_ml": 113,
   "book": "DraftKings"
  }
 ]
