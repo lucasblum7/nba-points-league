@@ -2524,7 +2524,7 @@
   "away": "Oklahoma City Thunder",
   "home": "Brooklyn Nets",
   "fav": "Oklahoma City Thunder",
-  "spread": 9.5,
+  "spread": 8.5,
   "away_ml": -336,
   "home_ml": 270,
   "book": "DraftKings"
@@ -2555,8 +2555,8 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 2.5,
-  "away_ml": 112,
-  "home_ml": -132,
+  "away_ml": 116,
+  "home_ml": -138,
   "book": "DraftKings"
  },
  {
