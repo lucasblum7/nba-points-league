@@ -14,8 +14,8 @@
    "time": "4:00 PM",
    "away": "Washington Wizards",
    "home": "Charlotte Hornets",
-   "away_ml": 131,
-   "home_ml": -155
+   "away_ml": 136,
+   "home_ml": -161
   },
   {
    "date": "2026-11-30",
@@ -30,8 +30,8 @@
    "time": "4:00 PM",
    "away": "Denver Nuggets",
    "home": "Detroit Pistons",
-   "away_ml": 105,
-   "home_ml": -125
+   "away_ml": 119,
+   "home_ml": -141
   },
   {
    "date": "2026-11-30",
