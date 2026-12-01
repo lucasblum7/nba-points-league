@@ -1,48 +1,6 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "games": [
-  {
-   "date": "2026-11-30",
-   "time": "4:30 PM",
-   "away": "Oklahoma City Thunder",
-   "home": "Brooklyn Nets"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "4:00 PM",
-   "away": "Washington Wizards",
-   "home": "Charlotte Hornets"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "5:00 PM",
-   "away": "Boston Celtics",
-   "home": "Dallas Mavericks"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "4:00 PM",
-   "away": "Denver Nuggets",
-   "home": "Detroit Pistons"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "4:30 PM",
-   "away": "Los Angeles Lakers",
-   "home": "Houston Rockets"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "5:00 PM",
-   "away": "San Antonio Spurs",
-   "home": "Milwaukee Bucks"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "7:00 PM",
-   "away": "New Orleans Pelicans",
-   "home": "Sacramento Kings"
-  },
   {
    "date": "2026-12-01",
    "time": "5:00 PM",
