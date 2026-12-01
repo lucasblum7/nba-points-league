@@ -2604,9 +2604,9 @@
   "away": "Indiana Pacers",
   "home": "Cleveland Cavaliers",
   "fav": "Cleveland Cavaliers",
-  "spread": 2.5,
-  "away_ml": 119,
-  "home_ml": -141,
+  "spread": 1.5,
+  "away_ml": 102,
+  "home_ml": -121,
   "book": "DraftKings"
  },
  {
@@ -2635,8 +2635,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 3.5,
-  "away_ml": 143,
-  "home_ml": -170,
+  "away_ml": 124,
+  "home_ml": -147,
   "book": "DraftKings"
  },
  {
