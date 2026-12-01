@@ -2588,5 +2588,55 @@
   "away_ml": -125,
   "home_ml": 105,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-01",
+  "away": "New York Knicks",
+  "home": "Chicago Bulls",
+  "fav": "New York Knicks",
+  "spread": 9.5,
+  "away_ml": -335,
+  "home_ml": 269,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-01",
+  "away": "Indiana Pacers",
+  "home": "Cleveland Cavaliers",
+  "fav": "Cleveland Cavaliers",
+  "spread": 5.5,
+  "away_ml": 133,
+  "home_ml": -158,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-01",
+  "away": "Atlanta Hawks",
+  "home": "Miami Heat",
+  "fav": "Miami Heat",
+  "spread": 3.5,
+  "away_ml": 124,
+  "home_ml": -147,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-01",
+  "away": "Memphis Grizzlies",
+  "home": "Philadelphia 76ers",
+  "fav": "Philadelphia 76ers",
+  "spread": 5.5,
+  "away_ml": 173,
+  "home_ml": -208,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-01",
+  "away": "Minnesota Timberwolves",
+  "home": "Portland Trail Blazers",
+  "fav": "Portland Trail Blazers",
+  "spread": 3.5,
+  "away_ml": 119,
+  "home_ml": -141,
+  "book": "DraftKings"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T15",
+ "as_of": "2026-11-30T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -93,23 +93,6 @@
     "pts": 19.17647,
     "reb": 5.2352943,
     "ast": 3.9411764,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Boston Celtics",
-   "id": "4351852",
-   "name": "Mitchell Robinson",
-   "status": "Out",
-   "comment": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 17.571428,
-    "pts": 5.142857,
-    "reb": 5.357143,
-    "ast": 0.85714287,
     "this_season": true
    }
   },
@@ -346,23 +329,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "4278049",
-   "name": "Daniel Gafford",
-   "status": "Day-To-Day",
-   "comment": "Gafford (shoulder) has been upgraded to probable for Monday's game against Boston.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 22.31579,
-    "pts": 8.894737,
-    "reb": 5.5263157,
-    "ast": 2.0526316,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "5106040",
    "name": "Tobi Lawal",
    "status": "Out",
@@ -399,10 +365,10 @@
    "team": "Dallas Mavericks",
    "id": "3138160",
    "name": "Caleb Martin",
-   "status": "Day-To-Day",
-   "comment": "Martin (ankle) is doubtful to play in Monday's game against the Celtics.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Martin (ankle) won't play Monday against the Celtics.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 21.933332,
@@ -535,10 +501,10 @@
    "team": "Detroit Pistons",
    "id": "4066372",
    "name": "Kevin Huerter",
-   "status": "Day-To-Day",
-   "comment": "Huerter (calf) is questionable for Monday's game against Denver.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 27.052631,
@@ -586,33 +552,16 @@
    "team": "Detroit Pistons",
    "id": "4278562",
    "name": "Paul Reed",
-   "status": "Day-To-Day",
-   "comment": "Reed (wrist) is listed as questionable for Monday's game against the Nuggets.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 25.894737,
     "pts": 11.894737,
     "reb": 7.1578946,
     "ast": 2.1578948,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
-   "id": "3157465",
-   "name": "Duncan Robinson",
-   "status": "Out",
-   "comment": "Robinson (quadriceps) is listed as questionable for Monday's game against Denver.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 12.0,
-    "min": 30.5,
-    "pts": 17.416666,
-    "reb": 1.8333334,
-    "ast": 2.0833333,
     "this_season": true
    }
   },
@@ -859,7 +808,7 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "status": "Day-To-Day",
-   "comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
+   "comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
    "return": "2026-12-01",
    "fantasy": "GTD",
    "stats": {
@@ -926,10 +875,10 @@
    "team": "Milwaukee Bucks",
    "id": "4432848",
    "name": "Jaime Jaquez Jr.",
-   "status": "Day-To-Day",
-   "comment": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jaquez (ankle) won't play Monday against San Antonio.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 27.75,
@@ -1046,8 +995,8 @@
    "id": "3150844",
    "name": "Moritz Wagner",
    "status": "Out",
-   "comment": "Wagner (knee) has been ruled out for Monday's game against the Thunder.",
-   "return": "2026-12-02",
+   "comment": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
+   "return": "2026-12-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
@@ -1055,6 +1004,23 @@
     "pts": 9.470589,
     "reb": 3.1176472,
     "ast": 1.4705882,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "2528426",
+   "name": "Jordan Clarkson",
+   "status": "Day-To-Day",
+   "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
+   "return": "2026-12-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 9.615385,
+    "pts": 4.923077,
+    "reb": 1.5384616,
+    "ast": 0.3846154,
     "this_season": true
    }
   },
@@ -1260,7 +1226,7 @@
    "id": "4683021",
    "name": "Deni Avdija",
    "status": "Day-To-Day",
-   "comment": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.",
+   "comment": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
    "return": "2026-12-01",
    "fantasy": "GTD",
    "stats": {
@@ -1276,10 +1242,10 @@
    "team": "Portland Trail Blazers",
    "id": "5217746",
    "name": "Yang Hansen",
-   "status": "Day-To-Day",
-   "comment": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+   "return": "2026-12-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
@@ -1310,10 +1276,10 @@
    "team": "Portland Trail Blazers",
    "id": "6606",
    "name": "Damian Lillard",
-   "status": "Day-To-Day",
-   "comment": "Lillard (calf) is out for Sunday's game against the Pelicans.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
+   "return": "2026-12-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1345,7 +1311,7 @@
    "id": "4066211",
    "name": "Robert Williams III",
    "status": "Day-To-Day",
-   "comment": "Williams (illness) is out for Sunday's game against the Pelicans.",
+   "comment": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
    "return": "2026-12-01",
    "fantasy": "GTD",
    "stats": {
@@ -1362,9 +1328,9 @@
    "id": "4706557",
    "name": "Chris Youngblood",
    "status": "Out",
-   "comment": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
-   "return": "2026-12-05",
-   "fantasy": "OUT",
+   "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
+   "return": "2026-12-01",
+   "fantasy": "GTD",
    "stats": {
     "gp": 6.0,
     "min": 13.333333,
@@ -1450,23 +1416,6 @@
     "reb": 5.126984,
     "ast": 2.4920635,
     "this_season": false
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "4395723",
-   "name": "Keldon Johnson",
-   "status": "Day-To-Day",
-   "comment": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
-   "return": "2026-11-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 24.142857,
-    "pts": 8.380953,
-    "reb": 5.4761906,
-    "ast": 2.3333333,
-    "this_season": true
    }
   },
   {
@@ -1646,10 +1595,10 @@
    "team": "Utah Jazz",
    "id": "3133602",
    "name": "Svi Mykhailiuk",
-   "status": "Day-To-Day",
-   "comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
+   "return": "2026-12-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 20.05,
