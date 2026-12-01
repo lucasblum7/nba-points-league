@@ -14,8 +14,8 @@
    "time": "4:00 PM",
    "away": "Indiana Pacers",
    "home": "Cleveland Cavaliers",
-   "away_ml": 133,
-   "home_ml": -158
+   "away_ml": 125,
+   "home_ml": -148
   },
   {
    "date": "2026-12-01",
@@ -30,8 +30,8 @@
    "time": "5:30 PM",
    "away": "Toronto Raptors",
    "home": "Houston Rockets",
-   "away_ml": 217,
-   "home_ml": -264
+   "away_ml": 205,
+   "home_ml": -249
   },
   {
    "date": "2026-12-01",
