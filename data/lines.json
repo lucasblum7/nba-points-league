@@ -2634,9 +2634,9 @@
   "away": "Atlanta Hawks",
   "home": "Miami Heat",
   "fav": "Miami Heat",
-  "spread": 1.5,
-  "away_ml": 100,
-  "home_ml": -119,
+  "spread": 3.5,
+  "away_ml": 124,
+  "home_ml": -147,
   "book": "DraftKings"
  },
  {
