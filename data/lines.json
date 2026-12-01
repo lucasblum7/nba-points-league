@@ -2644,7 +2644,7 @@
   "away": "Memphis Grizzlies",
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
-  "spread": 4.5,
+  "spread": 5.5,
   "away_ml": 169,
   "home_ml": -203,
   "book": "Draft Kings"
@@ -2664,7 +2664,7 @@
   "away": "Minnesota Timberwolves",
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
-  "spread": 2.5,
+  "spread": 3.5,
   "away_ml": 119,
   "home_ml": -141,
   "book": "Draft Kings"
