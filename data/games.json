@@ -2426,5 +2426,21 @@
   "home": "Utah Jazz",
   "away_score": 105,
   "home_score": 112
+ },
+ {
+  "id": "401910061",
+  "date": "2026-11-30",
+  "away": "Washington Wizards",
+  "home": "Charlotte Hornets",
+  "away_score": 103,
+  "home_score": 115
+ },
+ {
+  "id": "401910062",
+  "date": "2026-11-30",
+  "away": "Denver Nuggets",
+  "home": "Detroit Pistons",
+  "away_score": 99,
+  "home_score": 112
  }
 ]
