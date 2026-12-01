@@ -2644,7 +2644,7 @@
   "away": "Memphis Grizzlies",
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
-  "spread": 4.5,
+  "spread": 3.5,
   "away_ml": 150,
   "home_ml": -179,
   "book": "DraftKings"
@@ -2655,8 +2655,8 @@
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
   "spread": 6.5,
-  "away_ml": 202,
-  "home_ml": -245,
+  "away_ml": 206,
+  "home_ml": -249,
   "book": "DraftKings"
  },
  {
@@ -2665,8 +2665,8 @@
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
   "spread": 2.5,
-  "away_ml": 120,
-  "home_ml": -142,
+  "away_ml": 125,
+  "home_ml": -148,
   "book": "DraftKings"
  }
 ]
