@@ -8,7 +8,8 @@
   "recap|2026-11-25",
   "recap|2026-11-27",
   "recap|2026-11-28",
-  "recap|2026-11-29"
+  "recap|2026-11-29",
+  "recap|2026-11-30"
  ],
  "sent": {
   "final|401909305|Parker": "2026-11-21",
@@ -575,7 +576,14 @@
   "close|401910067|Parker": "2026-11-30",
   "close|401910067|Dom": "2026-11-30",
   "hot|401910067|4395628|30": "2026-11-30",
-  "hot|401910067|5142620|30": "2026-11-30"
+  "hot|401910067|5142620|30": "2026-11-30",
+  "final|401910067|Parker": "2026-11-30",
+  "final|401910067|Dom": "2026-11-30",
+  "recap|2026-11-30|Darin": "2026-11-30",
+  "recap|2026-11-30|Dom": "2026-11-30",
+  "recap|2026-11-30|Lucas": "2026-11-30",
+  "recap|2026-11-30|OJ": "2026-11-30",
+  "recap|2026-11-30|Parker": "2026-11-30"
  },
  "state": {
   "leads": {
@@ -617,7 +625,7 @@
    "Milwaukee Bucks": "out",
    "Minnesota Timberwolves": "mid",
    "New Orleans Pelicans": "out",
-   "New York Knicks": "lock",
+   "New York Knicks": "mid",
    "Oklahoma City Thunder": "mid",
    "Orlando Magic": "mid",
    "Philadelphia 76ers": "mid",

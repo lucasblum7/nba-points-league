@@ -2474,5 +2474,13 @@
   "home": "Milwaukee Bucks",
   "away_score": 125,
   "home_score": 132
+ },
+ {
+  "id": "401910067",
+  "date": "2026-11-30",
+  "away": "New Orleans Pelicans",
+  "home": "Sacramento Kings",
+  "away_score": 113,
+  "home_score": 105
  }
 ]
