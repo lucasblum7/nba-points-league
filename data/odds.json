@@ -5,7 +5,7 @@
   "Atlanta Hawks": {
    "playoffs": 94.1,
    "top6": 79.4,
-   "playin": 20.4,
+   "playin": 20.5,
    "proj_w": 49.2,
    "proj_l": 32.8,
    "seed": 4.8,
@@ -56,7 +56,7 @@
    "prev": 99.7
   },
   "Brooklyn Nets": {
-   "playoffs": 0.3,
+   "playoffs": 0.4,
    "top6": 0.0,
    "playin": 2.8,
    "proj_w": 23.7,
@@ -119,7 +119,7 @@
   "Chicago Bulls": {
    "playoffs": 3.2,
    "top6": 0.0,
-   "playin": 19.8,
+   "playin": 19.7,
    "proj_w": 28.9,
    "proj_l": 53.1,
    "seed": 11.9,
@@ -151,9 +151,9 @@
    "prev": 3.2
   },
   "Cleveland Cavaliers": {
-   "playoffs": 73.2,
-   "top6": 28.0,
-   "playin": 69.6,
+   "playoffs": 73.1,
+   "top6": 27.9,
+   "playin": 69.7,
    "proj_w": 42.6,
    "proj_l": 39.4,
    "seed": 7.3,
@@ -185,7 +185,7 @@
    "prev": 72.6
   },
   "Dallas Mavericks": {
-   "playoffs": 41.7,
+   "playoffs": 41.6,
    "top6": 13.0,
    "playin": 70.9,
    "proj_w": 42.1,
@@ -204,7 +204,7 @@
    "prev": 41.4
   },
   "Denver Nuggets": {
-   "playoffs": 90.9,
+   "playoffs": 91.0,
    "top6": 69.2,
    "playin": 29.9,
    "proj_w": 50.0,
@@ -224,19 +224,27 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.4,
-   "top6": 92.3,
-   "playin": 7.7,
+   "top6": 92.1,
+   "playin": 7.9,
    "proj_w": 52.3,
    "proj_l": 29.7,
    "seed": 3.5,
    "conf": "East",
-   "rating": 3.8,
+   "rating": 3.9,
    "rating_wins": 51.4,
    "prior_wins": 49.5,
    "last5_margin": 5.8,
    "season_margin": 5.8,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.94,
+     "comment": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 26,
    "games_left": 62,
    "prev": 98.5
@@ -244,7 +252,7 @@
   "Golden State Warriors": {
    "playoffs": 20.6,
    "top6": 3.8,
-   "playin": 56.1,
+   "playin": 56.2,
    "proj_w": 38.7,
    "proj_l": 43.3,
    "seed": 9.8,
@@ -293,12 +301,12 @@
    "playoffs": 99.7,
    "top6": 98.5,
    "playin": 1.5,
-   "proj_w": 58.4,
-   "proj_l": 23.6,
+   "proj_w": 58.3,
+   "proj_l": 23.7,
    "seed": 2.4,
    "conf": "West",
-   "rating": 6.2,
-   "rating_wins": 57.7,
+   "rating": 6.1,
+   "rating_wins": 57.6,
    "prior_wins": 48.5,
    "last5_margin": 11.6,
    "season_margin": 9.4,
@@ -317,9 +325,9 @@
    "prev": 99.7
   },
   "Indiana Pacers": {
-   "playoffs": 13.8,
+   "playoffs": 13.5,
    "top6": 0.8,
-   "playin": 54.6,
+   "playin": 54.4,
    "proj_w": 33.0,
    "proj_l": 49.0,
    "seed": 10.5,
@@ -380,7 +388,7 @@
   "Los Angeles Lakers": {
    "playoffs": 95.9,
    "top6": 86.5,
-   "playin": 13.3,
+   "playin": 13.4,
    "proj_w": 53.0,
    "proj_l": 29.0,
    "seed": 4.3,
@@ -397,9 +405,9 @@
    "prev": 96.5
   },
   "Memphis Grizzlies": {
-   "playoffs": 55.4,
-   "top6": 22.1,
-   "playin": 69.6,
+   "playoffs": 55.7,
+   "top6": 22.2,
+   "playin": 69.5,
    "proj_w": 44.1,
    "proj_l": 37.9,
    "seed": 7.9,
@@ -446,8 +454,8 @@
   },
   "Miami Heat": {
    "playoffs": 96.5,
-   "top6": 85.0,
-   "playin": 15.0,
+   "top6": 84.9,
+   "playin": 15.1,
    "proj_w": 50.1,
    "proj_l": 31.9,
    "seed": 4.4,
@@ -472,7 +480,7 @@
    "seed": 13.8,
    "conf": "East",
    "rating": -6.8,
-   "rating_wins": 22.7,
+   "rating_wins": 22.8,
    "prior_wins": 25.5,
    "last5_margin": -0.4,
    "season_margin": -9.6,
@@ -493,7 +501,7 @@
   "Minnesota Timberwolves": {
    "playoffs": 92.9,
    "top6": 73.3,
-   "playin": 26.2,
+   "playin": 26.3,
    "proj_w": 50.6,
    "proj_l": 31.4,
    "seed": 5.2,
@@ -634,14 +642,14 @@
    "prev": 83.0
   },
   "Orlando Magic": {
-   "playoffs": 63.7,
-   "top6": 21.5,
+   "playoffs": 63.5,
+   "top6": 21.6,
    "playin": 74.1,
    "proj_w": 41.4,
    "proj_l": 40.6,
    "seed": 7.7,
    "conf": "East",
-   "rating": -0.0,
+   "rating": 0.0,
    "rating_wins": 41.0,
    "prior_wins": 44.5,
    "last5_margin": -0.8,
@@ -662,8 +670,8 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 97.3,
-   "top6": 87.3,
-   "playin": 12.7,
+   "top6": 87.1,
+   "playin": 12.9,
    "proj_w": 50.8,
    "proj_l": 31.2,
    "seed": 4.1,
@@ -695,9 +703,9 @@
    "prev": 97.6
   },
   "Phoenix Suns": {
-   "playoffs": 24.8,
+   "playoffs": 24.7,
    "top6": 5.0,
-   "playin": 60.3,
+   "playin": 60.2,
    "proj_w": 39.3,
    "proj_l": 42.7,
    "seed": 9.6,
@@ -724,7 +732,7 @@
   "Portland Trail Blazers": {
    "playoffs": 94.7,
    "top6": 80.4,
-   "playin": 19.3,
+   "playin": 19.4,
    "proj_w": 51.7,
    "proj_l": 30.3,
    "seed": 4.8,
@@ -748,9 +756,16 @@
      "games": 1,
      "impact": 3.61,
      "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves."
+    },
+    {
+     "name": "Robert Williams III",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.53,
+     "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves."
     }
    ],
-   "injury_wins": -1.5,
+   "injury_wins": -1.6,
    "sos_rank": 13,
    "games_left": 62,
    "prev": 94.5
@@ -802,15 +817,15 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 54.7,
-   "top6": 13.8,
-   "playin": 79.0,
-   "proj_w": 40.0,
-   "proj_l": 42.0,
+   "playoffs": 55.3,
+   "top6": 14.4,
+   "playin": 78.6,
+   "proj_w": 40.1,
+   "proj_l": 41.9,
    "seed": 8.2,
    "conf": "East",
-   "rating": 0.2,
-   "rating_wins": 41.7,
+   "rating": 0.3,
+   "rating_wins": 41.8,
    "prior_wins": 46.5,
    "last5_margin": 6.2,
    "season_margin": 1.8,
@@ -844,7 +859,7 @@
    "seed": 13.3,
    "conf": "West",
    "rating": -5.2,
-   "rating_wins": 27.0,
+   "rating_wins": 26.9,
    "prior_wins": 38.5,
    "last5_margin": -6.6,
    "season_margin": -7.1,
@@ -877,7 +892,7 @@
    "prev": 0.0
   },
   "Washington Wizards": {
-   "playoffs": 2.2,
+   "playoffs": 2.1,
    "top6": 0.0,
    "playin": 15.1,
    "proj_w": 27.9,

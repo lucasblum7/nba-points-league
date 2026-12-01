@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T12",
+ "as_of": "2026-12-01T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -97,28 +97,11 @@
    "stats": null
   },
   {
-   "team": "Boston Celtics",
-   "id": "4251",
-   "name": "Paul George",
-   "status": "Day-To-Day",
-   "comment": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 30.0,
-    "pts": 19.17647,
-    "reb": 5.2352943,
-    "ast": 3.9411764,
-    "this_season": true
-   }
-  },
-  {
    "team": "New Orleans Pelicans",
    "id": "4277813",
    "name": "Herbert Jones",
    "status": "Day-To-Day",
-   "comment": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+   "comment": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -132,10 +115,27 @@
   },
   {
    "team": "New Orleans Pelicans",
+   "id": "4683634",
+   "name": "Bennedict Mathurin",
+   "status": "Day-To-Day",
+   "comment": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 14.538462,
+    "pts": 5.076923,
+    "reb": 1.6153846,
+    "ast": 1.0769231,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New Orleans Pelicans",
    "id": "5061589",
    "name": "Yves Missi",
    "status": "Day-To-Day",
-   "comment": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
+   "comment": "Missi (knee) is listed as questionable for Wednesday's game against the Lakers.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -152,7 +152,7 @@
    "id": "4397688",
    "name": "Trey Murphy III",
    "status": "Day-To-Day",
-   "comment": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+   "comment": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -246,6 +246,23 @@
     "pts": 18.9,
     "reb": 6.2,
     "ast": 1.9,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "id": "3992",
+   "name": "James Harden",
+   "status": "Day-To-Day",
+   "comment": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+   "return": "2026-12-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 33.894737,
+    "pts": 19.105263,
+    "reb": 4.631579,
+    "ast": 6.263158,
     "this_season": true
    }
   },
@@ -383,7 +400,7 @@
    "id": "4431767",
    "name": "Christian Braun",
    "status": "Day-To-Day",
-   "comment": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+   "comment": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -397,46 +414,12 @@
   },
   {
    "team": "Denver Nuggets",
-   "id": "3978",
-   "name": "DeMar DeRozan",
-   "status": "Day-To-Day",
-   "comment": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 22.058823,
-    "pts": 9.588235,
-    "reb": 2.0588236,
-    "ast": 2.235294,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Denver Nuggets",
-   "id": "3064290",
-   "name": "Aaron Gordon",
-   "status": "Day-To-Day",
-   "comment": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 29.222221,
-    "pts": 11.277778,
-    "reb": 4.9444447,
-    "ast": 2.1666667,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Denver Nuggets",
    "id": "4592427",
    "name": "Spencer Jones",
-   "status": "Day-To-Day",
-   "comment": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
     "min": 17.727272,
@@ -447,28 +430,11 @@
    }
   },
   {
-   "team": "Denver Nuggets",
-   "id": "3936299",
-   "name": "Jamal Murray",
-   "status": "Day-To-Day",
-   "comment": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 36.72222,
-    "pts": 25.944445,
-    "reb": 4.7222223,
-    "ast": 5.3333335,
-    "this_season": true
-   }
-  },
-  {
    "team": "Detroit Pistons",
    "id": "4432166",
    "name": "Cade Cunningham",
    "status": "Out",
-   "comment": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
+   "comment": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -486,8 +452,8 @@
    "name": "Jalen Duren",
    "status": "Out",
    "comment": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "return": "2026-12-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
     "min": 19.0,
@@ -502,7 +468,7 @@
    "id": "4066372",
    "name": "Kevin Huerter",
    "status": "Day-To-Day",
-   "comment": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
+   "comment": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -553,7 +519,7 @@
    "id": "4278562",
    "name": "Paul Reed",
    "status": "Day-To-Day",
-   "comment": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
+   "comment": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -754,23 +720,6 @@
   },
   {
    "team": "Indiana Pacers",
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "comment": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 8.0,
-    "min": 13.625,
-    "pts": 7.125,
-    "reb": 2.125,
-    "ast": 4.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
    "id": "4433076",
    "name": "Ben Sheppard",
    "status": "Out",
@@ -834,40 +783,6 @@
     "pts": 3.2,
     "reb": 2.8,
     "ast": 0.4,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "3032977",
-   "name": "Giannis Antetokounmpo",
-   "status": "Day-To-Day",
-   "comment": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 32.333332,
-    "pts": 28.5,
-    "reb": 13.055555,
-    "ast": 5.1666665,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "4601025",
-   "name": "Pelle Larsson",
-   "status": "Day-To-Day",
-   "comment": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 28.625,
-    "pts": 11.3125,
-    "reb": 3.25,
-    "ast": 3.4375,
     "this_season": true
    }
   },
@@ -1137,23 +1052,6 @@
    }
   },
   {
-   "team": "Orlando Magic",
-   "id": "4397140",
-   "name": "Kevin Porter Jr.",
-   "status": "Day-To-Day",
-   "comment": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 38.0,
-    "min": 33.18421,
-    "pts": 17.394737,
-    "reb": 5.2105265,
-    "ast": 7.368421,
-    "this_season": false
-   }
-  },
-  {
    "team": "Philadelphia 76ers",
    "id": "4870562",
    "name": "Dominick Barlow",
@@ -1327,10 +1225,10 @@
    "team": "Portland Trail Blazers",
    "id": "4066211",
    "name": "Robert Williams III",
-   "status": "Day-To-Day",
-   "comment": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "return": "2026-12-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 16.625,
