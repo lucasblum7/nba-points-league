@@ -5,22 +5,22 @@
    "id": "401910061",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "7:41 - 1st",
+   "detail": "2:22 - 1st",
    "away": "Washington Wizards",
    "home": "Charlotte Hornets",
-   "away_score": 12,
-   "home_score": 11,
+   "away_score": 21,
+   "home_score": 23,
    "cup": false
   },
   {
    "id": "401910062",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "8:42 - 1st",
+   "detail": "2:57 - 1st",
    "away": "Denver Nuggets",
    "home": "Detroit Pistons",
-   "away_score": 4,
-   "home_score": 8,
+   "away_score": 21,
+   "home_score": 18,
    "cup": false
   },
   {
