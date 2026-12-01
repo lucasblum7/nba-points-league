@@ -48,12 +48,12 @@
   {
    "id": "401910065",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "6:54 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Boston Celtics",
    "home": "Dallas Mavericks",
-   "away_score": 108,
-   "home_score": 79,
+   "away_score": 125,
+   "home_score": 101,
    "cup": false
   },
   {
@@ -71,11 +71,11 @@
    "id": "401910067",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "8:31 - 1st",
+   "detail": "2:56 - 1st",
    "away": "New Orleans Pelicans",
    "home": "Sacramento Kings",
-   "away_score": 8,
-   "home_score": 6,
+   "away_score": 24,
+   "home_score": 15,
    "cup": false
   }
  ]

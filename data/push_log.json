@@ -569,7 +569,9 @@
   "final|401910066|Darin": "2026-11-30",
   "final|401910066|Lucas": "2026-11-30",
   "lead|7|Lucas|Rahul|Rahul|2026-11-30": "2026-11-30",
-  "lead|7|Darin|OJ|Darin|2026-11-30": "2026-11-30"
+  "lead|7|Darin|OJ|Darin|2026-11-30": "2026-11-30",
+  "final|401910065|OJ": "2026-11-30",
+  "move|Lucas|3|2026-11-30": "2026-11-30"
  },
  "state": {
   "leads": {
@@ -586,7 +588,7 @@
   "places": {
    "Darin": 5,
    "Dom": 6,
-   "Lucas": 2,
+   "Lucas": 3,
    "OJ": 2,
    "Parker": 4,
    "Rahul": 1
@@ -611,7 +613,7 @@
    "Milwaukee Bucks": "out",
    "Minnesota Timberwolves": "mid",
    "New Orleans Pelicans": "out",
-   "New York Knicks": "mid",
+   "New York Knicks": "lock",
    "Oklahoma City Thunder": "mid",
    "Orlando Magic": "mid",
    "Philadelphia 76ers": "mid",
