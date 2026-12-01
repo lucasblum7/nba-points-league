@@ -1,6 +1,23 @@
 {
- "as_of": "2026-12-01T09",
+ "as_of": "2026-12-01T12",
  "players": [
+  {
+   "team": "Atlanta Hawks",
+   "id": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "status": "Day-To-Day",
+   "comment": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+   "return": "2026-12-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 31.473684,
+    "pts": 21.105263,
+    "reb": 3.4736843,
+    "ast": 2.8421052,
+    "this_season": true
+   }
+  },
   {
    "team": "Atlanta Hawks",
    "id": "4712863",
@@ -183,23 +200,6 @@
   },
   {
    "team": "Chicago Bulls",
-   "id": "4871145",
-   "name": "Josh Giddey",
-   "status": "Day-To-Day",
-   "comment": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 28.5,
-    "pts": 10.444445,
-    "reb": 6.388889,
-    "ast": 9.222222,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
    "id": "5044385",
    "name": "Leonard Miller",
    "status": "Day-To-Day",
@@ -263,6 +263,23 @@
     "pts": 16.916666,
     "reb": 7.3333335,
     "ast": 3.5833333,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "id": "4702134",
+   "name": "Norchad Omier",
+   "status": "Out",
+   "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+   "return": "2027-01-13",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 7.0,
+    "min": 12.285714,
+    "pts": 3.2857144,
+    "reb": 4.428571,
+    "ast": 1.2857143,
     "this_season": true
    }
   },
@@ -671,10 +688,10 @@
    "team": "Houston Rockets",
    "id": "4592857",
    "name": "Isaiah Crawford",
-   "status": "Day-To-Day",
-   "comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 5.3846154,
@@ -688,10 +705,10 @@
    "team": "Houston Rockets",
    "id": "2991230",
    "name": "Fred VanVleet",
-   "status": "Day-To-Day",
-   "comment": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -807,10 +824,10 @@
    "team": "LA Clippers",
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
-   "status": "Day-To-Day",
-   "comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
@@ -825,7 +842,7 @@
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
    "status": "Day-To-Day",
-   "comment": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
+   "comment": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
    "return": "2026-12-01",
    "fantasy": "GTD",
    "stats": {
@@ -1011,10 +1028,10 @@
    "team": "New York Knicks",
    "id": "2528426",
    "name": "Jordan Clarkson",
-   "status": "Day-To-Day",
-   "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -1045,10 +1062,10 @@
    "team": "New York Knicks",
    "id": "3062679",
    "name": "Josh Hart",
-   "status": "Day-To-Day",
-   "comment": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hart (calf) is out for Tuesday's game against the Bulls.",
+   "return": "2026-12-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 31.1875,
