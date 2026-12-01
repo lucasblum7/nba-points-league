@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T03",
+ "as_of": "2026-12-01T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -416,10 +416,10 @@
    "team": "Denver Nuggets",
    "id": "4592427",
    "name": "Spencer Jones",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 17.727272,
@@ -470,7 +470,7 @@
    "status": "Out",
    "comment": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 2.0,
     "min": 19.0,
@@ -681,6 +681,23 @@
     "pts": 2.3846154,
     "reb": 1.1538461,
     "ast": 0.23076923,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Houston Rockets",
+   "id": "2991230",
+   "name": "Fred VanVleet",
+   "status": "Day-To-Day",
+   "comment": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
+   "return": "2026-12-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 18.0,
+    "min": 29.88889,
+    "pts": 13.5,
+    "reb": 2.7222223,
+    "ast": 5.7222223,
     "this_season": true
    }
   },
@@ -1632,7 +1649,7 @@
    "status": "Out",
    "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 49.0,
     "min": 13.693877,
