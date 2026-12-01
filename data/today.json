@@ -71,11 +71,11 @@
    "id": "401910067",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "3:44 - 2nd",
+   "detail": "Halftime",
    "away": "New Orleans Pelicans",
    "home": "Sacramento Kings",
-   "away_score": 42,
-   "home_score": 33,
+   "away_score": 52,
+   "home_score": 43,
    "cup": false
   }
  ]
