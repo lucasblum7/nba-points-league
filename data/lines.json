@@ -2675,18 +2675,18 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 13.5,
-  "away_ml": 426,
-  "home_ml": -569,
+  "away_ml": 442,
+  "home_ml": -596,
   "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
   "away": "Orlando Magic",
   "home": "Dallas Mavericks",
-  "fav": "Orlando Magic",
+  "fav": "Dallas Mavericks",
   "spread": 1.5,
-  "away_ml": -109,
-  "home_ml": -109,
+  "away_ml": -103,
+  "home_ml": -114,
   "book": "DraftKings"
  },
  {
