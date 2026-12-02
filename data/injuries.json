@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T00",
+ "as_of": "2026-12-02T03",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -659,11 +659,11 @@
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
-    "gp": 4.0,
-    "min": 33.0,
-    "pts": 21.75,
-    "reb": 4.5,
-    "ast": 9.5,
+    "gp": 5.0,
+    "min": 29.6,
+    "pts": 19.8,
+    "reb": 4.0,
+    "ast": 8.8,
     "this_season": true
    }
   },
@@ -1362,11 +1362,11 @@
    "return": "2026-12-03",
    "fantasy": "OUT",
    "stats": {
-    "gp": 19.0,
-    "min": 20.789474,
-    "pts": 4.5263157,
-    "reb": 1.8421053,
-    "ast": 0.94736844,
+    "gp": 20.0,
+    "min": 19.9,
+    "pts": 4.4,
+    "reb": 1.75,
+    "ast": 0.95,
     "this_season": true
    }
   },
