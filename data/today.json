@@ -4,23 +4,23 @@
   {
    "id": "401910068",
    "time": "4:00 PM",
-   "state": "pre",
-   "detail": "12/1 - 7:00 PM EST",
+   "state": "in",
+   "detail": "10:25 - 1st",
    "away": "Indiana Pacers",
    "home": "Cleveland Cavaliers",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 2,
+   "home_score": 2,
    "cup": false
   },
   {
    "id": "401910069",
    "time": "4:00 PM",
-   "state": "pre",
-   "detail": "12/1 - 7:00 PM EST",
+   "state": "in",
+   "detail": "8:47 - 1st",
    "away": "Memphis Grizzlies",
    "home": "Philadelphia 76ers",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 6,
+   "home_score": 9,
    "cup": false
   },
   {
