@@ -2522,5 +2522,13 @@
   "home": "Philadelphia 76ers",
   "away_score": 97,
   "home_score": 103
+ },
+ {
+  "id": "401910073",
+  "date": "2026-12-01",
+  "away": "LA Clippers",
+  "home": "Phoenix Suns",
+  "away_score": 104,
+  "home_score": 94
  }
 ]
