@@ -2677,7 +2677,7 @@
   "spread": 5.5,
   "away_ml": 180,
   "home_ml": -217,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2687,7 +2687,7 @@
   "spread": 12.5,
   "away_ml": 448,
   "home_ml": -610,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2697,7 +2697,7 @@
   "spread": 1.5,
   "away_ml": 102,
   "home_ml": -121,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2707,17 +2707,17 @@
   "spread": 6.5,
   "away_ml": 205,
   "home_ml": -249,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
   "away": "Minnesota Timberwolves",
   "home": "LA Clippers",
   "fav": "Minnesota Timberwolves",
-  "spread": 4.5,
-  "away_ml": -197,
-  "home_ml": 164,
-  "book": "Draft Kings"
+  "spread": 5.5,
+  "away_ml": -217,
+  "home_ml": 180,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2727,7 +2727,7 @@
   "spread": 7.5,
   "away_ml": -298,
   "home_ml": 242,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2737,7 +2737,7 @@
   "spread": 8.5,
   "away_ml": -378,
   "home_ml": 299,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2747,7 +2747,7 @@
   "spread": 11.5,
   "away_ml": 455,
   "home_ml": -620,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2757,7 +2757,7 @@
   "spread": 6.5,
   "away_ml": -237,
   "home_ml": 196,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2767,7 +2767,7 @@
   "spread": 9.5,
   "away_ml": 320,
   "home_ml": -408,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-02",
@@ -2777,6 +2777,6 @@
   "spread": 13.5,
   "away_ml": 484,
   "home_ml": -670,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
