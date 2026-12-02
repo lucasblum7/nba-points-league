@@ -2724,9 +2724,9 @@
   "away": "New York Knicks",
   "home": "Milwaukee Bucks",
   "fav": "New York Knicks",
-  "spread": 7.5,
-  "away_ml": -284,
-  "home_ml": 231,
+  "spread": 6.5,
+  "away_ml": -270,
+  "home_ml": 221,
   "book": "DraftKings"
  },
  {
@@ -2735,8 +2735,8 @@
   "home": "New Orleans Pelicans",
   "fav": "Los Angeles Lakers",
   "spread": 8.5,
-  "away_ml": -359,
-  "home_ml": 286,
+  "away_ml": -344,
+  "home_ml": 276,
   "book": "DraftKings"
  },
  {

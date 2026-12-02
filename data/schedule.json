@@ -6,8 +6,8 @@
    "time": "5:00 PM",
    "away": "Indiana Pacers",
    "home": "Atlanta Hawks",
-   "away_ml": 180,
-   "home_ml": -217
+   "away_ml": 196,
+   "home_ml": -237
   },
   {
    "date": "2026-12-02",
@@ -30,8 +30,8 @@
    "time": "4:00 PM",
    "away": "Memphis Grizzlies",
    "home": "Detroit Pistons",
-   "away_ml": 200,
-   "home_ml": -242
+   "away_ml": 141,
+   "home_ml": -168
   },
   {
    "date": "2026-12-02",
@@ -46,16 +46,16 @@
    "time": "5:00 PM",
    "away": "New York Knicks",
    "home": "Milwaukee Bucks",
-   "away_ml": -284,
-   "home_ml": 231
+   "away_ml": -270,
+   "home_ml": 221
   },
   {
    "date": "2026-12-02",
    "time": "5:00 PM",
    "away": "Los Angeles Lakers",
    "home": "New Orleans Pelicans",
-   "away_ml": -359,
-   "home_ml": 286
+   "away_ml": -344,
+   "home_ml": 276
   },
   {
    "date": "2026-12-02",
@@ -70,8 +70,8 @@
    "time": "4:00 PM",
    "away": "Denver Nuggets",
    "home": "Philadelphia 76ers",
-   "away_ml": -237,
-   "home_ml": 196
+   "away_ml": -279,
+   "home_ml": 228
   },
   {
    "date": "2026-12-02",
@@ -86,8 +86,8 @@
    "time": "5:00 PM",
    "away": "Toronto Raptors",
    "home": "San Antonio Spurs",
-   "away_ml": 505,
-   "home_ml": -700
+   "away_ml": 580,
+   "home_ml": -840
   },
   {
    "date": "2026-12-03",
@@ -112,28 +112,36 @@
    "time": "4:00 PM",
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
-   "cup": true
+   "cup": true,
+   "away_ml": -114,
+   "home_ml": -104
   },
   {
    "date": "2026-12-04",
    "time": "6:30 PM",
    "away": "San Antonio Spurs",
    "home": "Dallas Mavericks",
-   "cup": true
+   "cup": true,
+   "away_ml": -310,
+   "home_ml": 251
   },
   {
    "date": "2026-12-05",
    "time": "4:30 PM",
    "away": "Boston Celtics",
    "home": "Detroit Pistons",
-   "cup": true
+   "cup": true,
+   "away_ml": -135,
+   "home_ml": 114
   },
   {
    "date": "2026-12-05",
    "time": "7:00 PM",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
-   "cup": true
+   "cup": true,
+   "away_ml": 180,
+   "home_ml": -217
   },
   {
    "date": "2026-12-06",
