@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T03",
+ "as_of": "2026-12-02T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -25,7 +25,7 @@
    "status": "Out",
    "comment": "Landale (toe) is out for Tuesday's game against Miami.",
    "return": "2026-12-04",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 9.0,
     "min": 15.444445,
@@ -78,6 +78,23 @@
    "return": "2027-07-01",
    "fantasy": "OFS",
    "stats": null
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "id": "4712862",
+   "name": "Malik Dia",
+   "status": "Day-To-Day",
+   "comment": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 2.0,
+    "min": 4.5,
+    "pts": 2.0,
+    "reb": 0.5,
+    "ast": 0.5,
+    "this_season": true
+   }
   },
   {
    "team": "New Orleans Pelicans",
@@ -185,10 +202,10 @@
    "team": "Chicago Bulls",
    "id": "5044385",
    "name": "Leonard Miller",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 14.0,
@@ -205,7 +222,7 @@
    "status": "Out",
    "comment": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 29.461538,
@@ -236,10 +253,10 @@
    "team": "Cleveland Cavaliers",
    "id": "3992",
    "name": "James Harden",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 33.894737,
@@ -555,7 +572,7 @@
    "status": "Out",
    "comment": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
    "return": "2026-12-07",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 10.0,
     "min": 26.3,
@@ -603,10 +620,10 @@
    "team": "Houston Rockets",
    "id": "4592857",
    "name": "Isaiah Crawford",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
    "return": "2026-12-06",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 5.3846154,
@@ -620,10 +637,10 @@
    "team": "Houston Rockets",
    "id": "2991230",
    "name": "Fred VanVleet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
    "return": "2026-12-06",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -638,7 +655,7 @@
    "id": "5157066",
    "name": "Johnny Furphy",
    "status": "Out",
-   "comment": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
@@ -722,10 +739,10 @@
    "team": "LA Clippers",
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
@@ -749,23 +766,6 @@
     "pts": 7.5238094,
     "reb": 2.4285715,
     "ast": 0.95238096,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "5214640",
-   "name": "Kasparas Jakucionis",
-   "status": "Out",
-   "comment": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
-   "return": "2026-12-06",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 18.0,
-    "min": 17.555555,
-    "pts": 8.222222,
-    "reb": 2.5,
-    "ast": 3.2777777,
     "this_season": true
    }
   },
@@ -809,7 +809,7 @@
    "name": "LaMelo Ball",
    "status": "Out",
    "comment": "Ball (ankle) is out for Tuesday's game against Portland.",
-   "return": "2026-12-02",
+   "return": "2026-12-06",
    "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
@@ -909,10 +909,10 @@
    "team": "New York Knicks",
    "id": "2528426",
    "name": "Jordan Clarkson",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -929,7 +929,7 @@
    "status": "Out",
    "comment": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 13.666667,
@@ -943,10 +943,10 @@
    "team": "New York Knicks",
    "id": "3062679",
    "name": "Josh Hart",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hart (calf) is out for Tuesday's game against the Bulls.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 31.1875,
@@ -1024,7 +1024,7 @@
    "status": "Out",
    "comment": "Brown (hamstring) won't play Tuesday against Memphis.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 33.1875,
@@ -1058,7 +1058,7 @@
    "status": "Out",
    "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 26.6,
@@ -1089,10 +1089,10 @@
    "team": "Portland Trail Blazers",
    "id": "5217746",
    "name": "Yang Hansen",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
@@ -1126,7 +1126,7 @@
    "status": "Out",
    "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1157,10 +1157,10 @@
    "team": "Portland Trail Blazers",
    "id": "4066211",
    "name": "Robert Williams III",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 16.625,
@@ -1177,7 +1177,7 @@
    "status": "Out",
    "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 6.0,
     "min": 13.333333,
@@ -1357,10 +1357,10 @@
    "team": "Utah Jazz",
    "id": "4432811",
    "name": "Josh Green",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 19.9,
@@ -1408,10 +1408,10 @@
    "team": "Utah Jazz",
    "id": "3133602",
    "name": "Svi Mykhailiuk",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
    "return": "2026-12-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 20.05,
@@ -1544,10 +1544,10 @@
    "team": "Memphis Grizzlies",
    "id": "4600663",
    "name": "Zach Edey",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
    "return": "2026-12-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 19.75,

@@ -6,8 +6,8 @@
    "time": "5:00 PM",
    "away": "Indiana Pacers",
    "home": "Atlanta Hawks",
-   "away_ml": 191,
-   "home_ml": -230
+   "away_ml": 180,
+   "home_ml": -217
   },
   {
    "date": "2026-12-02",
@@ -22,32 +22,32 @@
    "time": "5:00 PM",
    "away": "Orlando Magic",
    "home": "Dallas Mavericks",
-   "away_ml": -103,
-   "home_ml": -114
+   "away_ml": 102,
+   "home_ml": -121
   },
   {
    "date": "2026-12-02",
    "time": "4:00 PM",
    "away": "Memphis Grizzlies",
    "home": "Detroit Pistons",
-   "away_ml": 216,
-   "home_ml": -263
+   "away_ml": 205,
+   "home_ml": -249
   },
   {
    "date": "2026-12-02",
    "time": "7:30 PM",
    "away": "Minnesota Timberwolves",
    "home": "LA Clippers",
-   "away_ml": -200,
-   "home_ml": 167
+   "away_ml": -197,
+   "home_ml": 164
   },
   {
    "date": "2026-12-02",
    "time": "5:00 PM",
    "away": "New York Knicks",
    "home": "Milwaukee Bucks",
-   "away_ml": -324,
-   "home_ml": 261
+   "away_ml": -298,
+   "home_ml": 242
   },
   {
    "date": "2026-12-02",
@@ -62,32 +62,32 @@
    "time": "5:00 PM",
    "away": "Brooklyn Nets",
    "home": "Oklahoma City Thunder",
-   "away_ml": 470,
-   "home_ml": -650
+   "away_ml": 455,
+   "home_ml": -620
   },
   {
    "date": "2026-12-02",
    "time": "4:00 PM",
    "away": "Denver Nuggets",
    "home": "Philadelphia 76ers",
-   "away_ml": -224,
-   "home_ml": 186
+   "away_ml": -237,
+   "home_ml": 196
   },
   {
    "date": "2026-12-02",
    "time": "6:00 PM",
    "away": "Sacramento Kings",
    "home": "Phoenix Suns",
-   "away_ml": 315,
-   "home_ml": -400
+   "away_ml": 320,
+   "home_ml": -408
   },
   {
    "date": "2026-12-02",
    "time": "5:00 PM",
    "away": "Toronto Raptors",
    "home": "San Antonio Spurs",
-   "away_ml": 455,
-   "home_ml": -620
+   "away_ml": 484,
+   "home_ml": -670
   },
   {
    "date": "2026-12-03",
@@ -113,8 +113,8 @@
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
    "cup": true,
-   "away_ml": -123,
-   "home_ml": 104
+   "away_ml": -124,
+   "home_ml": 105
   },
   {
    "date": "2026-12-04",
@@ -131,8 +131,8 @@
    "away": "Boston Celtics",
    "home": "Detroit Pistons",
    "cup": true,
-   "away_ml": -125,
-   "home_ml": 105
+   "away_ml": -126,
+   "home_ml": 106
   },
   {
    "date": "2026-12-05",
