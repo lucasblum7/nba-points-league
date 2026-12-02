@@ -621,7 +621,11 @@
   "close|401910071|Rahul": "2026-12-01",
   "close|401910071|Lucas": "2026-12-01",
   "final|401910070|Rahul": "2026-12-01",
-  "final|401910070|Parker": "2026-12-01"
+  "final|401910070|Parker": "2026-12-01",
+  "soon|401910074|Darin": "2026-12-01",
+  "soon|401910074|Dom": "2026-12-01",
+  "close|401910072|Lucas": "2026-12-01",
+  "close|401910072|Parker": "2026-12-01"
  },
  "state": {
   "leads": {
@@ -663,7 +667,7 @@
    "Milwaukee Bucks": "out",
    "Minnesota Timberwolves": "mid",
    "New Orleans Pelicans": "out",
-   "New York Knicks": "mid",
+   "New York Knicks": "lock",
    "Oklahoma City Thunder": "mid",
    "Orlando Magic": "mid",
    "Philadelphia 76ers": "mid",
