@@ -2705,8 +2705,8 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 3.5,
-  "away_ml": 131,
-  "home_ml": -155,
+  "away_ml": 136,
+  "home_ml": -161,
   "book": "Draft Kings"
  },
  {
@@ -2735,8 +2735,8 @@
   "home": "New Orleans Pelicans",
   "fav": "Los Angeles Lakers",
   "spread": 8.5,
-  "away_ml": -345,
-  "home_ml": 276,
+  "away_ml": -337,
+  "home_ml": 270,
   "book": "Draft Kings"
  },
  {
