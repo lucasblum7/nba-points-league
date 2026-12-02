@@ -2675,8 +2675,8 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 5.5,
-  "away_ml": 189,
-  "home_ml": -228,
+  "away_ml": 196,
+  "home_ml": -237,
   "book": "DraftKings"
  },
  {
@@ -2774,9 +2774,9 @@
   "away": "Toronto Raptors",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 15.5,
-  "away_ml": 600,
-  "home_ml": -880,
+  "spread": 14.5,
+  "away_ml": 580,
+  "home_ml": -840,
   "book": "DraftKings"
  }
 ]
