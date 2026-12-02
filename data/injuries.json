@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T06",
+ "as_of": "2026-12-02T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -788,6 +788,23 @@
   },
   {
    "team": "Milwaukee Bucks",
+   "id": "4397114",
+   "name": "Cormac Ryan",
+   "status": "Day-To-Day",
+   "comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 11.0,
+    "min": 24.636364,
+    "pts": 14.272727,
+    "reb": 2.5454545,
+    "ast": 1.7272727,
+    "this_season": false
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
    "id": "3133628",
    "name": "Myles Turner",
    "status": "Out",
@@ -808,7 +825,7 @@
    "id": "4432816",
    "name": "LaMelo Ball",
    "status": "Out",
-   "comment": "Ball (ankle) is out for Tuesday's game against Portland.",
+   "comment": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
    "return": "2026-12-06",
    "fantasy": "OUT",
    "stats": {
