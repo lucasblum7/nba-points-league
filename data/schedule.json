@@ -22,24 +22,24 @@
    "time": "5:00 PM",
    "away": "Orlando Magic",
    "home": "Dallas Mavericks",
-   "away_ml": 101,
-   "home_ml": -120
+   "away_ml": -108,
+   "home_ml": -109
   },
   {
    "date": "2026-12-02",
    "time": "4:00 PM",
    "away": "Memphis Grizzlies",
    "home": "Detroit Pistons",
-   "away_ml": 141,
-   "home_ml": -168
+   "away_ml": 136,
+   "home_ml": -161
   },
   {
    "date": "2026-12-02",
    "time": "7:30 PM",
    "away": "Minnesota Timberwolves",
    "home": "LA Clippers",
-   "away_ml": -217,
-   "home_ml": 180
+   "away_ml": -197,
+   "home_ml": 164
   },
   {
    "date": "2026-12-02",
