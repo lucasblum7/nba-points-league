@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T18",
+ "as_of": "2026-12-01T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -652,6 +652,23 @@
   },
   {
    "team": "Indiana Pacers",
+   "id": "4396993",
+   "name": "Tyrese Haliburton",
+   "status": "Out",
+   "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 4.0,
+    "min": 33.0,
+    "pts": 21.75,
+    "reb": 4.5,
+    "ast": 9.5,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Indiana Pacers",
    "id": "4433076",
    "name": "Ben Sheppard",
    "status": "Out",
@@ -1070,23 +1087,6 @@
   },
   {
    "team": "Portland Trail Blazers",
-   "id": "4683021",
-   "name": "Deni Avdija",
-   "status": "Day-To-Day",
-   "comment": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 31.944445,
-    "pts": 23.944445,
-    "reb": 6.611111,
-    "ast": 5.8333335,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
    "id": "5217746",
    "name": "Yang Hansen",
    "status": "Out",
@@ -1175,9 +1175,9 @@
    "id": "4706557",
    "name": "Chris Youngblood",
    "status": "Out",
-   "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
-   "return": "2026-12-01",
-   "fantasy": "GTD",
+   "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
+   "return": "2026-12-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 6.0,
     "min": 13.333333,
@@ -1350,6 +1350,23 @@
     "pts": 2.8888888,
     "reb": 3.3333333,
     "ast": 1.4444444,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Utah Jazz",
+   "id": "4432811",
+   "name": "Josh Green",
+   "status": "Out",
+   "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+   "return": "2026-12-03",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 19.0,
+    "min": 20.789474,
+    "pts": 4.5263157,
+    "reb": 1.8421053,
+    "ast": 0.94736844,
     "this_season": true
    }
   },

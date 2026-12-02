@@ -71,22 +71,22 @@
    "id": "401910075",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "2:06 - 3rd",
+   "detail": "8:43 - 4th",
    "away": "Utah Jazz",
    "home": "Golden State Warriors",
-   "away_score": 72,
-   "home_score": 70,
+   "away_score": 84,
+   "home_score": 78,
    "cup": false
   },
   {
    "id": "401910074",
    "time": "8:00 PM",
    "state": "in",
-   "detail": "8:16 - 2nd",
+   "detail": "3:29 - 2nd",
    "away": "Minnesota Timberwolves",
    "home": "Portland Trail Blazers",
-   "away_score": 30,
-   "home_score": 35,
+   "away_score": 49,
+   "home_score": 47,
    "cup": false
   }
  ]
