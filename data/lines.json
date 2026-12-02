@@ -2668,5 +2668,15 @@
   "away_ml": 120,
   "home_ml": -142,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-02",
+  "away": "Charlotte Hornets",
+  "home": "Boston Celtics",
+  "fav": "Boston Celtics",
+  "spread": 13.5,
+  "away_ml": 426,
+  "home_ml": -569,
+  "book": "DraftKings"
  }
 ]
