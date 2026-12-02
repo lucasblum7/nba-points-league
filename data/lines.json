@@ -2774,9 +2774,9 @@
   "away": "Toronto Raptors",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 12.5,
-  "away_ml": 426,
-  "home_ml": -569,
+  "spread": 13.5,
+  "away_ml": 455,
+  "home_ml": -620,
   "book": "DraftKings"
  }
 ]
