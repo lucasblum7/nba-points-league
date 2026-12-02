@@ -3,19 +3,11 @@
  "games": [
   {
    "date": "2026-12-01",
-   "time": "7:00 PM",
-   "away": "Utah Jazz",
-   "home": "Golden State Warriors",
-   "away_ml": 160,
-   "home_ml": -191
-  },
-  {
-   "date": "2026-12-01",
    "time": "8:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Portland Trail Blazers",
-   "away_ml": 145,
-   "home_ml": -173
+   "away_ml": 150,
+   "home_ml": -179
   },
   {
    "date": "2026-12-02",
