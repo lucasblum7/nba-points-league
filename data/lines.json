@@ -2695,8 +2695,8 @@
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
   "spread": 1.5,
-  "away_ml": 102,
-  "home_ml": -121,
+  "away_ml": 101,
+  "home_ml": -120,
   "book": "DraftKings"
  },
  {
@@ -2775,8 +2775,8 @@
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
   "spread": 13.5,
-  "away_ml": 484,
-  "home_ml": -670,
+  "away_ml": 505,
+  "home_ml": -700,
   "book": "DraftKings"
  }
 ]
