@@ -2594,7 +2594,7 @@
   "away": "New York Knicks",
   "home": "Chicago Bulls",
   "fav": "New York Knicks",
-  "spread": 7.5,
+  "spread": 8.5,
   "away_ml": -324,
   "home_ml": 261,
   "book": "DraftKings"
@@ -2677,6 +2677,26 @@
   "spread": 13.5,
   "away_ml": 426,
   "home_ml": -569,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-02",
+  "away": "Orlando Magic",
+  "home": "Dallas Mavericks",
+  "fav": "Orlando Magic",
+  "spread": 1.5,
+  "away_ml": -109,
+  "home_ml": -109,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-02",
+  "away": "Brooklyn Nets",
+  "home": "Oklahoma City Thunder",
+  "fav": "Oklahoma City Thunder",
+  "spread": 11.5,
+  "away_ml": 373,
+  "home_ml": -486,
   "book": "DraftKings"
  }
 ]
