@@ -2674,7 +2674,7 @@
   "away": "Indiana Pacers",
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
-  "spread": 5.5,
+  "spread": 6.5,
   "away_ml": 196,
   "home_ml": -237,
   "book": "DraftKings"
@@ -2725,8 +2725,8 @@
   "home": "Milwaukee Bucks",
   "fav": "New York Knicks",
   "spread": 7.5,
-  "away_ml": -284,
-  "home_ml": 231,
+  "away_ml": -298,
+  "home_ml": 242,
   "book": "DraftKings"
  },
  {
