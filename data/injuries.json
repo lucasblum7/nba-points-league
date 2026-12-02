@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T12",
+ "as_of": "2026-12-02T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -203,7 +203,7 @@
    "id": "5044385",
    "name": "Leonard Miller",
    "status": "Day-To-Day",
-   "comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
+   "comment": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
    "return": "2026-12-03",
    "fantasy": "GTD",
    "stats": {
@@ -220,9 +220,9 @@
    "id": "2595516",
    "name": "Norman Powell",
    "status": "Out",
-   "comment": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "comment": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 29.461538,
@@ -434,8 +434,8 @@
    "id": "4592427",
    "name": "Spencer Jones",
    "status": "Out",
-   "comment": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
-   "return": "2026-12-06",
+   "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+   "return": "2026-12-17",
    "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
@@ -468,7 +468,7 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
+   "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
@@ -737,6 +737,40 @@
   },
   {
    "team": "LA Clippers",
+   "id": "4066648",
+   "name": "Rui Hachimura",
+   "status": "Day-To-Day",
+   "comment": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 18.0,
+    "min": 30.444445,
+    "pts": 14.722222,
+    "reb": 6.1666665,
+    "ast": 1.9444444,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
+   "id": "3913176",
+   "name": "Brandon Ingram",
+   "status": "Out",
+   "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 5.0,
+    "min": 30.0,
+    "pts": 15.0,
+    "reb": 6.0,
+    "ast": 4.8,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
    "id": "4396818",
    "name": "Jordan Miller",
    "status": "Out",
@@ -756,10 +790,10 @@
    "team": "LA Clippers",
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
-   "status": "Day-To-Day",
-   "comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
@@ -906,6 +940,23 @@
    }
   },
   {
+   "team": "Minnesota Timberwolves",
+   "id": "3032976",
+   "name": "Rudy Gobert",
+   "status": "Day-To-Day",
+   "comment": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 29.47619,
+    "pts": 8.523809,
+    "reb": 10.238095,
+    "ast": 1.9047619,
+    "this_season": true
+   }
+  },
+  {
    "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
@@ -978,7 +1029,7 @@
    "id": "3062679",
    "name": "Josh Hart",
    "status": "Day-To-Day",
-   "comment": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
+   "comment": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
    "return": "2026-12-02",
    "fantasy": "GTD",
    "stats": {
@@ -1123,10 +1174,10 @@
    "team": "Philadelphia 76ers",
    "id": "1966",
    "name": "LeBron James",
-   "status": "Day-To-Day",
-   "comment": "James (back) is doubtful for Wednesday's game against Denver.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "return": "2026-12-04",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 32.64706,
@@ -1150,6 +1201,23 @@
     "pts": 4.6666665,
     "reb": 4.4,
     "ast": 1.6666666,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Phoenix Suns",
+   "id": "4437244",
+   "name": "Jalen Green",
+   "status": "Day-To-Day",
+   "comment": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 27.3,
+    "pts": 13.05,
+    "reb": 3.6,
+    "ast": 3.0,
     "this_season": true
    }
   },
@@ -1277,8 +1345,8 @@
    "id": "3064440",
    "name": "Zach LaVine",
    "status": "Out",
-   "comment": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
-   "return": "2026-12-06",
+   "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
+   "return": "2026-12-16",
    "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
@@ -1545,9 +1613,9 @@
    "id": "4997537",
    "name": "Tristan Vukcevic",
    "status": "Out",
-   "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 49.0,
     "min": 13.693877,
