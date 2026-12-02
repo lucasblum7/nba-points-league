@@ -81,11 +81,11 @@
   {
    "id": "401910074",
    "time": "8:00 PM",
-   "state": "in",
-   "detail": "1:05 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Minnesota Timberwolves",
    "home": "Portland Trail Blazers",
-   "away_score": 112,
+   "away_score": 113,
    "home_score": 104,
    "cup": false
   }

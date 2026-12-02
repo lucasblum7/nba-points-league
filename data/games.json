@@ -2538,5 +2538,13 @@
   "home": "Phoenix Suns",
   "away_score": 104,
   "home_score": 94
+ },
+ {
+  "id": "401910074",
+  "date": "2026-12-01",
+  "away": "Minnesota Timberwolves",
+  "home": "Portland Trail Blazers",
+  "away_score": 113,
+  "home_score": 104
  }
 ]
