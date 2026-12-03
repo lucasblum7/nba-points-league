@@ -2784,10 +2784,10 @@
   "away": "Cleveland Cavaliers",
   "home": "Chicago Bulls",
   "fav": "Cleveland Cavaliers",
-  "spread": 4.5,
-  "away_ml": -156,
-  "home_ml": 131,
-  "book": "Draft Kings"
+  "spread": 3.5,
+  "away_ml": -155,
+  "home_ml": 130,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-03",
@@ -2797,7 +2797,7 @@
   "spread": 10.5,
   "away_ml": 368,
   "home_ml": -478,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-03",
@@ -2807,6 +2807,6 @@
   "spread": 10.5,
   "away_ml": 319,
   "home_ml": -406,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]

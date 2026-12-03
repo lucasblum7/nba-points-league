@@ -9,7 +9,8 @@
   "recap|2026-11-28",
   "recap|2026-11-29",
   "recap|2026-11-30",
-  "recap|2026-12-01"
+  "recap|2026-12-01",
+  "recap|2026-12-02"
  ],
  "sent": {
   "soon|401910029|OJ": "2026-11-22",
@@ -690,7 +691,15 @@
   "final|401910083|Dom": "2026-12-02",
   "close|401910084|Darin": "2026-12-02",
   "close|401910084|Lucas": "2026-12-02",
-  "hot|401910084|4592492|30": "2026-12-02"
+  "hot|401910084|4592492|30": "2026-12-02",
+  "final|401910084|Darin": "2026-12-02",
+  "final|401910084|Lucas": "2026-12-02",
+  "recap|2026-12-02|Darin": "2026-12-02",
+  "recap|2026-12-02|Dom": "2026-12-02",
+  "recap|2026-12-02|Lucas": "2026-12-02",
+  "recap|2026-12-02|OJ": "2026-12-02",
+  "recap|2026-12-02|Parker": "2026-12-02",
+  "recap|2026-12-02|Rahul": "2026-12-02"
  },
  "state": {
   "leads": {
@@ -721,7 +730,7 @@
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
    "Denver Nuggets": "mid",
-   "Detroit Pistons": "lock",
+   "Detroit Pistons": "mid",
    "Golden State Warriors": "mid",
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
