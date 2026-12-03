@@ -2548,6 +2548,14 @@
   "home_score": 104
  },
  {
+  "id": "401910085",
+  "date": "2026-12-02",
+  "away": "Indiana Pacers",
+  "home": "Atlanta Hawks",
+  "away_score": 127,
+  "home_score": 119
+ },
+ {
   "id": "401910078",
   "date": "2026-12-02",
   "away": "Charlotte Hornets",
@@ -2562,6 +2570,14 @@
   "home": "Detroit Pistons",
   "away_score": 89,
   "home_score": 97
+ },
+ {
+  "id": "401910080",
+  "date": "2026-12-02",
+  "away": "New York Knicks",
+  "home": "Milwaukee Bucks",
+  "away_score": 103,
+  "home_score": 114
  },
  {
   "id": "401910077",
