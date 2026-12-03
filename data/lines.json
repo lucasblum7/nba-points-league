@@ -2785,8 +2785,8 @@
   "home": "Chicago Bulls",
   "fav": "Cleveland Cavaliers",
   "spread": 4.5,
-  "away_ml": -163,
-  "home_ml": 137,
+  "away_ml": -156,
+  "home_ml": 131,
   "book": "Draft Kings"
  },
  {
@@ -2805,8 +2805,8 @@
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
   "spread": 10.5,
-  "away_ml": 330,
-  "home_ml": -422,
+  "away_ml": 319,
+  "home_ml": -406,
   "book": "Draft Kings"
  }
 ]
