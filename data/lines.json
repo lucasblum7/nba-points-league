@@ -2774,9 +2774,19 @@
   "away": "Toronto Raptors",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 15.5,
-  "away_ml": 599,
-  "home_ml": -880,
+  "spread": 16.5,
+  "away_ml": 670,
+  "home_ml": -1040,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-03",
+  "away": "Washington Wizards",
+  "home": "Miami Heat",
+  "fav": "Miami Heat",
+  "spread": 10.5,
+  "away_ml": 368,
+  "home_ml": -478,
   "book": "DraftKings"
  }
 ]
