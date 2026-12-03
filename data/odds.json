@@ -3,11 +3,11 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 91.5,
-   "top6": 70.7,
-   "playin": 29.0,
-   "proj_w": 47.3,
-   "proj_l": 34.7,
+   "playoffs": 91.8,
+   "top6": 71.4,
+   "playin": 28.5,
+   "proj_w": 47.4,
+   "proj_l": 34.6,
    "seed": 5.3,
    "conf": "East",
    "rating": 1.6,
@@ -138,8 +138,8 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 64.9,
-   "top6": 23.0,
-   "playin": 72.3,
+   "top6": 22.8,
+   "playin": 72.4,
    "proj_w": 41.3,
    "proj_l": 40.7,
    "seed": 7.7,
@@ -217,8 +217,8 @@
    "prev": 92.3
   },
   "Detroit Pistons": {
-   "playoffs": 98.8,
-   "top6": 94.3,
+   "playoffs": 98.7,
+   "top6": 94.2,
    "playin": 5.7,
    "proj_w": 52.5,
    "proj_l": 29.5,
@@ -297,7 +297,7 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 21.3,
+   "playoffs": 21.2,
    "top6": 2.1,
    "playin": 65.4,
    "proj_w": 35.2,
@@ -418,8 +418,8 @@
    "prev": 57.2
   },
   "Miami Heat": {
-   "playoffs": 96.9,
-   "top6": 87.5,
+   "playoffs": 96.8,
+   "top6": 87.4,
    "playin": 12.5,
    "proj_w": 50.3,
    "proj_l": 31.7,
@@ -517,9 +517,9 @@
    "prev": 0.2
   },
   "New York Knicks": {
-   "playoffs": 97.2,
+   "playoffs": 97.3,
    "top6": 86.0,
-   "playin": 13.9,
+   "playin": 14.0,
    "proj_w": 49.5,
    "proj_l": 32.5,
    "seed": 4.4,
@@ -577,9 +577,9 @@
    "prev": 81.2
   },
   "Orlando Magic": {
-   "playoffs": 69.4,
+   "playoffs": 69.3,
    "top6": 30.1,
-   "playin": 66.1,
+   "playin": 66.2,
    "proj_w": 42.4,
    "proj_l": 39.6,
    "seed": 7.3,
@@ -597,19 +597,34 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 98.1,
-   "top6": 93.1,
-   "playin": 6.9,
-   "proj_w": 51.7,
-   "proj_l": 30.3,
-   "seed": 3.5,
+   "top6": 92.9,
+   "playin": 7.1,
+   "proj_w": 51.6,
+   "proj_l": 30.4,
+   "seed": 3.6,
    "conf": "East",
    "rating": 2.2,
    "rating_wins": 46.8,
    "prior_wins": 50.5,
    "last5_margin": 3.0,
    "season_margin": 2.1,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jaylen Brown",
+     "status": "Out",
+     "games": 1,
+     "impact": 4.0,
+     "comment": "Brown (hamstring) is out for Friday's game against Atlanta."
+    },
+    {
+     "name": "Dean Wade",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.18,
+     "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 25,
    "games_left": 59,
    "prev": 98.0
@@ -643,7 +658,7 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 93.4,
-   "top6": 76.3,
+   "top6": 76.2,
    "playin": 23.3,
    "proj_w": 50.5,
    "proj_l": 31.5,
@@ -668,6 +683,13 @@
      "games": 1,
      "impact": 3.61,
      "comment": "Lillard (calf) is listed as out for Thursday's game against Utah."
+    },
+    {
+     "name": "Robert Williams III",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.53,
+     "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz."
     }
    ],
    "injury_wins": -1.5,
@@ -722,9 +744,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 53.3,
-   "top6": 14.2,
-   "playin": 76.2,
+   "playoffs": 53.2,
+   "top6": 14.1,
+   "playin": 76.3,
    "proj_w": 39.6,
    "proj_l": 42.4,
    "seed": 8.4,

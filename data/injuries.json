@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T12",
+ "as_of": "2026-12-03T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -264,9 +264,9 @@
    "id": "5106040",
    "name": "Tobi Lawal",
    "status": "Out",
-   "comment": "Lawal (groin) won't play Wednesday versus the Magic.",
-   "return": "2026-12-14",
-   "fantasy": "OUT",
+   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+   "return": "2026-12-04",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 4.5,
@@ -298,7 +298,7 @@
    "id": "3138160",
    "name": "Caleb Martin",
    "status": "Day-To-Day",
-   "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
+   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
    "return": "2026-12-04",
    "fantasy": "GTD",
    "stats": {
@@ -315,7 +315,7 @@
    "id": "4432107",
    "name": "Marcus Sasser",
    "status": "Day-To-Day",
-   "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
    "return": "2026-12-04",
    "fantasy": "GTD",
    "stats": {
@@ -1002,52 +1002,18 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "4870562",
-   "name": "Dominick Barlow",
-   "status": "Day-To-Day",
-   "comment": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 5.0,
-    "min": 18.2,
-    "pts": 11.0,
-    "reb": 6.2,
-    "ast": 0.6,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
+   "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
+   "return": "2026-12-08",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 33.1875,
     "pts": 21.375,
     "reb": 6.0,
     "ast": 3.4375,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "status": "Day-To-Day",
-   "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 32.0,
-    "pts": 19.625,
-    "reb": 9.1875,
-    "ast": 4.375,
     "this_season": true
    }
   },
@@ -1070,29 +1036,12 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "1966",
-   "name": "LeBron James",
-   "status": "Day-To-Day",
-   "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 32.64706,
-    "pts": 17.529411,
-    "reb": 6.9411764,
-    "ast": 6.8235292,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
+   "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+   "return": "2026-12-08",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 26.6,
@@ -1208,32 +1157,15 @@
    "team": "Portland Trail Blazers",
    "id": "4066211",
    "name": "Robert Williams III",
-   "status": "Day-To-Day",
-   "comment": "Williams (illness) is questionable for Thursday's game against the Jazz.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+   "return": "2026-12-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 16.625,
     "pts": 6.5,
     "reb": 6.1875,
-    "ast": 1.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "id": "4706557",
-   "name": "Chris Youngblood",
-   "status": "Out",
-   "comment": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 6.0,
-    "min": 13.333333,
-    "pts": 6.0,
-    "reb": 1.3333334,
     "ast": 1.0,
     "this_season": true
    }

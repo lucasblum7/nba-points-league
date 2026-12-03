@@ -22,8 +22,8 @@
    "time": "7:00 PM",
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",
-   "away_ml": 331,
-   "home_ml": -423
+   "away_ml": 342,
+   "home_ml": -440
   },
   {
    "date": "2026-12-04",
@@ -31,15 +31,17 @@
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
    "cup": true,
-   "away_ml": -125,
-   "home_ml": 106
+   "away_ml": -117,
+   "home_ml": -101
   },
   {
    "date": "2026-12-04",
    "time": "6:30 PM",
    "away": "San Antonio Spurs",
    "home": "Dallas Mavericks",
-   "cup": true
+   "cup": true,
+   "away_ml": -345,
+   "home_ml": 276
   },
   {
    "date": "2026-12-05",
