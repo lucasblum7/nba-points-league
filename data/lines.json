@@ -2781,10 +2781,30 @@
  },
  {
   "date": "2026-12-03",
+  "away": "Cleveland Cavaliers",
+  "home": "Chicago Bulls",
+  "fav": "Cleveland Cavaliers",
+  "spread": 4.5,
+  "away_ml": -163,
+  "home_ml": 137,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-03",
   "away": "Washington Wizards",
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 10.5,
+  "away_ml": 368,
+  "home_ml": -478,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-03",
+  "away": "Utah Jazz",
+  "home": "Portland Trail Blazers",
+  "fav": "Portland Trail Blazers",
+  "spread": 11.5,
   "away_ml": 368,
   "home_ml": -478,
   "book": "DraftKings"

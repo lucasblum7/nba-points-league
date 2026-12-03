@@ -104,22 +104,22 @@
    "id": "401910083",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "9:08 - 4th",
+   "detail": "3:51 - 4th",
    "away": "Sacramento Kings",
    "home": "Phoenix Suns",
-   "away_score": 81,
-   "home_score": 100,
+   "away_score": 93,
+   "home_score": 112,
    "cup": false
   },
   {
    "id": "401910084",
    "time": "7:30 PM",
    "state": "in",
-   "detail": "2:12 - 1st",
+   "detail": "8:26 - 2nd",
    "away": "Minnesota Timberwolves",
    "home": "LA Clippers",
-   "away_score": 14,
-   "home_score": 29,
+   "away_score": 28,
+   "home_score": 48,
    "cup": false
   }
  ]
