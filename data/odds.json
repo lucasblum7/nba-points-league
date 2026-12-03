@@ -171,7 +171,7 @@
    "prev": 64.9
   },
   "Dallas Mavericks": {
-   "playoffs": 39.9,
+   "playoffs": 40.0,
    "top6": 11.1,
    "playin": 72.7,
    "proj_w": 41.3,
@@ -199,8 +199,8 @@
   },
   "Denver Nuggets": {
    "playoffs": 92.2,
-   "top6": 71.5,
-   "playin": 27.9,
+   "top6": 71.6,
+   "playin": 27.8,
    "proj_w": 49.9,
    "proj_l": 32.1,
    "seed": 5.4,
@@ -327,8 +327,8 @@
    "playoffs": 0.6,
    "top6": 0.0,
    "playin": 3.5,
-   "proj_w": 27.6,
-   "proj_l": 54.4,
+   "proj_w": 27.7,
+   "proj_l": 54.3,
    "seed": 12.7,
    "conf": "West",
    "rating": -4.2,
@@ -391,9 +391,9 @@
    "prev": 97.2
   },
   "Memphis Grizzlies": {
-   "playoffs": 58.2,
+   "playoffs": 58.1,
    "top6": 22.3,
-   "playin": 70.2,
+   "playin": 70.1,
    "proj_w": 43.6,
    "proj_l": 38.4,
    "seed": 7.9,
@@ -485,12 +485,12 @@
    "prev": 0.1
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.2,
-   "top6": 81.5,
-   "playin": 18.2,
+   "playoffs": 95.0,
+   "top6": 81.3,
+   "playin": 18.4,
    "proj_w": 51.4,
    "proj_l": 30.6,
-   "seed": 4.7,
+   "seed": 4.8,
    "conf": "West",
    "rating": 3.7,
    "rating_wins": 51.0,
@@ -518,9 +518,16 @@
      "games": 1,
      "impact": 3.28,
      "comment": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports."
+    },
+    {
+     "name": "Rudy Gobert",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.8,
+     "comment": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports."
     }
    ],
-   "injury_wins": -1.3,
+   "injury_wins": -1.4,
    "sos_rank": 7,
    "games_left": 60,
    "prev": 94.1

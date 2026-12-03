@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T18",
+ "as_of": "2026-12-02T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -584,6 +584,23 @@
   },
   {
    "team": "Indiana Pacers",
+   "id": "4592829",
+   "name": "Quenton Jackson",
+   "status": "Day-To-Day",
+   "comment": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta.",
+   "return": "2026-12-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 21.35,
+    "pts": 8.9,
+    "reb": 3.3,
+    "ast": 2.6,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Indiana Pacers",
    "id": "2530530",
    "name": "T.J. McConnell",
    "status": "Out",
@@ -698,6 +715,23 @@
     "pts": 3.2,
     "reb": 2.8,
     "ast": 0.4,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "id": "3907498",
+   "name": "Matisse Thybulle",
+   "status": "Out",
+   "comment": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 21.0,
+    "min": 24.619047,
+    "pts": 7.5238094,
+    "reb": 2.4285715,
+    "ast": 0.95238096,
     "this_season": true
    }
   },
@@ -824,10 +858,10 @@
    "team": "Minnesota Timberwolves",
    "id": "3032976",
    "name": "Rudy Gobert",
-   "status": "Day-To-Day",
-   "comment": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 29.47619,
@@ -1311,6 +1345,23 @@
   },
   {
    "team": "Oklahoma City Thunder",
+   "id": "4900671",
+   "name": "Ajay Mitchell",
+   "status": "Day-To-Day",
+   "comment": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 28.842106,
+    "pts": 17.473684,
+    "reb": 3.7368422,
+    "ast": 3.8421052,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Oklahoma City Thunder",
    "id": "5061603",
    "name": "Thomas Sorber",
    "status": "Out",
@@ -1545,7 +1596,7 @@
    "id": "4431684",
    "name": "Trayce Jackson-Davis",
    "status": "Out",
-   "comment": "Jackson-Davis (illness) isn't listed on the injury report for Sunday's game against New York, Zulfi Sheikh of Sportsnet.ca reports.",
+   "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
    "return": "2026-12-07",
    "fantasy": "OUT",
    "stats": {
