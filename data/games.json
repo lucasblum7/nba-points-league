@@ -2564,6 +2564,14 @@
   "home_score": 105
  },
  {
+  "id": "401910079",
+  "date": "2026-12-02",
+  "away": "Orlando Magic",
+  "home": "Dallas Mavericks",
+  "away_score": 104,
+  "home_score": 96
+ },
+ {
   "id": "401910076",
   "date": "2026-12-02",
   "away": "Memphis Grizzlies",
@@ -2580,11 +2588,35 @@
   "home_score": 114
  },
  {
+  "id": "401910081",
+  "date": "2026-12-02",
+  "away": "Los Angeles Lakers",
+  "home": "New Orleans Pelicans",
+  "away_score": 129,
+  "home_score": 123
+ },
+ {
+  "id": "401910082",
+  "date": "2026-12-02",
+  "away": "Brooklyn Nets",
+  "home": "Oklahoma City Thunder",
+  "away_score": 119,
+  "home_score": 111
+ },
+ {
   "id": "401910077",
   "date": "2026-12-02",
   "away": "Denver Nuggets",
   "home": "Philadelphia 76ers",
   "away_score": 103,
   "home_score": 119
+ },
+ {
+  "id": "401910088",
+  "date": "2026-12-02",
+  "away": "Toronto Raptors",
+  "home": "San Antonio Spurs",
+  "away_score": 109,
+  "home_score": 120
  }
 ]
