@@ -2805,8 +2805,8 @@
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
   "spread": 10.5,
-  "away_ml": 320,
-  "home_ml": -408,
+  "away_ml": 331,
+  "home_ml": -423,
   "book": "DraftKings"
  },
  {
@@ -2824,9 +2824,9 @@
   "away": "San Antonio Spurs",
   "home": "Dallas Mavericks",
   "fav": "San Antonio Spurs",
-  "spread": 9.5,
-  "away_ml": -310,
-  "home_ml": 251,
+  "spread": 8.5,
+  "away_ml": -337,
+  "home_ml": 271,
   "book": "DraftKings"
  }
 ]
