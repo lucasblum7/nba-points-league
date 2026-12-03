@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T09",
+ "as_of": "2026-12-03T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -61,23 +61,6 @@
    "return": "2027-07-01",
    "fantasy": "OFS",
    "stats": null
-  },
-  {
-   "team": "New Orleans Pelicans",
-   "id": "4712862",
-   "name": "Malik Dia",
-   "status": "Day-To-Day",
-   "comment": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 2.0,
-    "min": 4.5,
-    "pts": 2.0,
-    "reb": 0.5,
-    "ast": 0.5,
-    "this_season": true
-   }
   },
   {
    "team": "New Orleans Pelicans",
@@ -144,23 +127,6 @@
     "pts": 1.0,
     "reb": 1.0,
     "ast": 0.16666667,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
-   "id": "5044385",
-   "name": "Leonard Miller",
-   "status": "Day-To-Day",
-   "comment": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 12.0,
-    "min": 14.0,
-    "pts": 5.4166665,
-    "reb": 3.1666667,
-    "ast": 1.0,
     "this_season": true
    }
   },
