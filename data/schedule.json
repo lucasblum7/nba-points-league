@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "games": [
   {
    "date": "2026-12-03",
    "time": "5:00 PM",
    "away": "Cleveland Cavaliers",
    "home": "Chicago Bulls",
-   "away_ml": -155,
-   "home_ml": 130
+   "away_ml": -148,
+   "home_ml": 125
   },
   {
    "date": "2026-12-03",
@@ -452,6 +452,24 @@
    "time": "4:30 PM",
    "away": "San Antonio Spurs",
    "home": "Toronto Raptors"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "6:00 PM",
+   "away": "Atlanta Hawks",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "4:00 PM",
+   "away": "Portland Trail Blazers",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "4:00 PM",
+   "away": "Dallas Mavericks",
+   "home": "Philadelphia 76ers"
   }
  ]
 }
