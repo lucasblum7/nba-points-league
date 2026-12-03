@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T15",
+ "as_of": "2026-12-02T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -16,23 +16,6 @@
     "reb": 3.5714285,
     "ast": 0.8961039,
     "this_season": false
-   }
-  },
-  {
-   "team": "Atlanta Hawks",
-   "id": "3146557",
-   "name": "Jock Landale",
-   "status": "Out",
-   "comment": "Landale (toe) is listed as questionable for Wednesday's game against Indiana.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 9.0,
-    "min": 15.444445,
-    "pts": 6.7777777,
-    "reb": 4.888889,
-    "ast": 1.6666666,
-    "this_season": true
    }
   },
   {
@@ -132,40 +115,6 @@
   },
   {
    "team": "New Orleans Pelicans",
-   "id": "5061589",
-   "name": "Yves Missi",
-   "status": "Day-To-Day",
-   "comment": "Missi (knee) has been upgraded to probable for Wednesday's game against the Lakers.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 10.0,
-    "min": 22.4,
-    "pts": 5.3,
-    "reb": 8.9,
-    "ast": 1.4,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New Orleans Pelicans",
-   "id": "4397688",
-   "name": "Trey Murphy III",
-   "status": "Day-To-Day",
-   "comment": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 32.846153,
-    "pts": 17.0,
-    "reb": 4.8461537,
-    "ast": 2.9230769,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New Orleans Pelicans",
    "id": "3907497",
    "name": "Dejounte Murray",
    "status": "Out",
@@ -254,7 +203,7 @@
    "id": "3992",
    "name": "James Harden",
    "status": "Day-To-Day",
-   "comment": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
+   "comment": "Harden (illness) is questionable for Thursday's game against Chicago.",
    "return": "2026-12-03",
    "fantasy": "GTD",
    "stats": {
@@ -382,10 +331,10 @@
    "team": "Dallas Mavericks",
    "id": "3138160",
    "name": "Caleb Martin",
-   "status": "Day-To-Day",
-   "comment": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
+   "return": "2026-12-04",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 21.933332,
@@ -409,23 +358,6 @@
     "pts": 4.6923075,
     "reb": 1.0769231,
     "ast": 1.5384616,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Denver Nuggets",
-   "id": "4431767",
-   "name": "Christian Braun",
-   "status": "Day-To-Day",
-   "comment": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 33.444443,
-    "pts": 14.0,
-    "reb": 4.6666665,
-    "ast": 2.6666667,
     "this_season": true
    }
   },
@@ -482,23 +414,6 @@
   },
   {
    "team": "Detroit Pistons",
-   "id": "4066372",
-   "name": "Kevin Huerter",
-   "status": "Day-To-Day",
-   "comment": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 27.052631,
-    "pts": 10.105263,
-    "reb": 2.8421052,
-    "ast": 2.8947368,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
    "id": "5258459",
    "name": "Ebuka Okorie",
    "status": "Out",
@@ -528,23 +443,6 @@
     "pts": 2.0,
     "reb": 0.6666667,
     "ast": 0.33333334,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
-   "id": "4278562",
-   "name": "Paul Reed",
-   "status": "Day-To-Day",
-   "comment": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 25.894737,
-    "pts": 11.894737,
-    "reb": 7.1578946,
-    "ast": 2.1578948,
     "this_season": true
    }
   },
@@ -739,10 +637,10 @@
    "team": "LA Clippers",
    "id": "4066648",
    "name": "Rui Hachimura",
-   "status": "Day-To-Day",
-   "comment": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 30.444445,
@@ -817,23 +715,6 @@
     "pts": 8.222222,
     "reb": 2.5,
     "ast": 3.2777777,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "4432848",
-   "name": "Jaime Jaquez Jr.",
-   "status": "Day-To-Day",
-   "comment": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 27.75,
-    "pts": 14.45,
-    "reb": 5.1,
-    "ast": 2.9,
     "this_season": true
    }
   },
@@ -1026,18 +907,18 @@
   },
   {
    "team": "New York Knicks",
-   "id": "3062679",
-   "name": "Josh Hart",
-   "status": "Day-To-Day",
-   "comment": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "id": "3136195",
+   "name": "Karl-Anthony Towns",
+   "status": "Out",
+   "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 16.0,
-    "min": 31.1875,
-    "pts": 7.0625,
-    "reb": 6.875,
-    "ast": 4.6875,
+    "gp": 20.0,
+    "min": 32.65,
+    "pts": 21.5,
+    "reb": 13.3,
+    "ast": 4.3,
     "this_season": true
    }
   },
@@ -1208,10 +1089,10 @@
    "team": "Phoenix Suns",
    "id": "4437244",
    "name": "Jalen Green",
-   "status": "Day-To-Day",
-   "comment": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 27.3,
@@ -1242,10 +1123,10 @@
    "team": "Portland Trail Blazers",
    "id": "5217746",
    "name": "Yang Hansen",
-   "status": "Day-To-Day",
-   "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
+   "return": "2026-12-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
@@ -1277,9 +1158,9 @@
    "id": "6606",
    "name": "Damian Lillard",
    "status": "Out",
-   "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+   "return": "2026-12-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1311,7 +1192,7 @@
    "id": "4066211",
    "name": "Robert Williams III",
    "status": "Day-To-Day",
-   "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "comment": "Williams (illness) is questionable for Thursday's game against the Jazz.",
    "return": "2026-12-03",
    "fantasy": "GTD",
    "stats": {
@@ -1328,7 +1209,7 @@
    "id": "4706557",
    "name": "Chris Youngblood",
    "status": "Out",
-   "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
+   "comment": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
    "return": "2026-12-03",
    "fantasy": "GTD",
    "stats": {
@@ -1381,23 +1262,6 @@
     "pts": 17.636364,
     "reb": 5.4545455,
     "ast": 6.6363635,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "4592479",
-   "name": "Julian Champagnie",
-   "status": "Day-To-Day",
-   "comment": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 27.818182,
-    "pts": 11.727273,
-    "reb": 4.5454545,
-    "ast": 1.6363636,
     "this_season": true
    }
   },
@@ -1510,10 +1374,10 @@
    "team": "Utah Jazz",
    "id": "4432811",
    "name": "Josh Green",
-   "status": "Day-To-Day",
-   "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 19.9,
@@ -1561,10 +1425,10 @@
    "team": "Utah Jazz",
    "id": "3133602",
    "name": "Svi Mykhailiuk",
-   "status": "Day-To-Day",
-   "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
+   "return": "2026-12-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 20.05,
@@ -1646,10 +1510,10 @@
    "team": "Toronto Raptors",
    "id": "4433134",
    "name": "Scottie Barnes",
-   "status": "Day-To-Day",
-   "comment": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",
-   "return": "2026-12-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+   "return": "2026-12-07",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 34.933334,
@@ -1673,6 +1537,23 @@
     "pts": 20.857143,
     "reb": 6.428571,
     "ast": 4.285714,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "4431684",
+   "name": "Trayce Jackson-Davis",
+   "status": "Out",
+   "comment": "Jackson-Davis (illness) isn't listed on the injury report for Sunday's game against New York, Zulfi Sheikh of Sportsnet.ca reports.",
+   "return": "2026-12-07",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 14.0,
+    "min": 9.0,
+    "pts": 3.5,
+    "reb": 2.9285715,
+    "ast": 0.5714286,
     "this_season": true
    }
   },
