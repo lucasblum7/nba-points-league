@@ -6,16 +6,8 @@
    "time": "7:30 PM",
    "away": "Minnesota Timberwolves",
    "home": "LA Clippers",
-   "away_ml": -191,
-   "home_ml": 160
-  },
-  {
-   "date": "2026-12-02",
-   "time": "6:00 PM",
-   "away": "Sacramento Kings",
-   "home": "Phoenix Suns",
-   "away_ml": 278,
-   "home_ml": -347
+   "away_ml": -167,
+   "home_ml": 140
   },
   {
    "date": "2026-12-03",
