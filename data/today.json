@@ -15,23 +15,23 @@
   {
    "id": "401910087",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "39.7 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Cleveland Cavaliers",
    "home": "Chicago Bulls",
    "away_score": 116,
-   "home_score": 101,
+   "home_score": 104,
    "cup": false
   },
   {
    "id": "401910089",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "2:52 - 1st",
+   "detail": "10:00 - 2nd",
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",
-   "away_score": 18,
-   "home_score": 10,
+   "away_score": 30,
+   "home_score": 15,
    "cup": false
   }
  ]
