@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T03",
+ "as_of": "2026-12-04T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -910,7 +910,7 @@
    "id": "6585",
    "name": "Andre Drummond",
    "status": "Out",
-   "comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
+   "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
    "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
@@ -1202,7 +1202,7 @@
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
-   "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
+   "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
