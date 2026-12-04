@@ -5,22 +5,22 @@
    "id": "401910086",
    "time": "4:30 PM",
    "state": "in",
-   "detail": "4:10 - 4th",
+   "detail": "36.6 - 4th",
    "away": "Washington Wizards",
    "home": "Miami Heat",
-   "away_score": 105,
-   "home_score": 105,
+   "away_score": 112,
+   "home_score": 120,
    "cup": false
   },
   {
    "id": "401910087",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "2:56 - 3rd",
+   "detail": "10:13 - 4th",
    "away": "Cleveland Cavaliers",
    "home": "Chicago Bulls",
-   "away_score": 81,
-   "home_score": 67,
+   "away_score": 90,
+   "home_score": 83,
    "cup": false
   },
   {
