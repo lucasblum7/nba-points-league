@@ -4,12 +4,12 @@
   {
    "id": "401910086",
    "time": "4:30 PM",
-   "state": "pre",
-   "detail": "12/3 - 7:30 PM EST",
+   "state": "in",
+   "detail": "9:11 - 1st",
    "away": "Washington Wizards",
    "home": "Miami Heat",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 6,
+   "home_score": 6,
    "cup": false
   },
   {
