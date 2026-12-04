@@ -76,7 +76,7 @@
    "prev": 0.6
   },
   "Charlotte Hornets": {
-   "playoffs": 3.2,
+   "playoffs": 3.1,
    "top6": 0.1,
    "playin": 14.6,
    "proj_w": 28.6,
@@ -137,7 +137,7 @@
    "prev": 3.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 65.5,
+   "playoffs": 65.7,
    "top6": 23.1,
    "playin": 72.7,
    "proj_w": 41.4,
@@ -173,7 +173,7 @@
   "Dallas Mavericks": {
    "playoffs": 38.5,
    "top6": 9.5,
-   "playin": 72.2,
+   "playin": 72.1,
    "proj_w": 41.0,
    "proj_l": 41.0,
    "seed": 8.9,
@@ -199,7 +199,7 @@
   },
   "Denver Nuggets": {
    "playoffs": 92.1,
-   "top6": 72.4,
+   "top6": 72.5,
    "playin": 27.1,
    "proj_w": 50.0,
    "proj_l": 32.0,
@@ -217,9 +217,9 @@
    "prev": 92.3
   },
   "Detroit Pistons": {
-   "playoffs": 98.8,
-   "top6": 94.2,
-   "playin": 5.8,
+   "playoffs": 98.9,
+   "top6": 94.1,
+   "playin": 5.9,
    "proj_w": 52.5,
    "proj_l": 29.5,
    "seed": 3.2,
@@ -297,9 +297,9 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 21.7,
+   "playoffs": 21.6,
    "top6": 2.6,
-   "playin": 65.0,
+   "playin": 64.9,
    "proj_w": 35.2,
    "proj_l": 46.8,
    "seed": 9.9,
@@ -352,7 +352,7 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.4,
-   "top6": 90.0,
+   "top6": 90.1,
    "playin": 9.9,
    "proj_w": 53.4,
    "proj_l": 28.6,
@@ -371,7 +371,7 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 57.7,
-   "top6": 21.2,
+   "top6": 21.1,
    "playin": 71.6,
    "proj_w": 43.6,
    "proj_l": 38.4,
@@ -418,8 +418,8 @@
    "prev": 57.2
   },
   "Miami Heat": {
-   "playoffs": 96.3,
-   "top6": 86.3,
+   "playoffs": 96.4,
+   "top6": 86.4,
    "playin": 13.6,
    "proj_w": 50.1,
    "proj_l": 31.9,
@@ -428,8 +428,8 @@
    "rating": 2.5,
    "rating_wins": 47.8,
    "prior_wins": 46.5,
-   "last5_margin": 1.6,
-   "season_margin": 1.3,
+   "last5_margin": 2.0,
+   "season_margin": 1.4,
    "injuries": [
     {
      "name": "Pelle Larsson",
@@ -473,8 +473,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.9,
-   "top6": 83.5,
-   "playin": 16.4,
+   "top6": 83.6,
+   "playin": 16.3,
    "proj_w": 51.7,
    "proj_l": 30.3,
    "seed": 4.6,
@@ -546,7 +546,7 @@
   "Oklahoma City Thunder": {
    "playoffs": 80.1,
    "top6": 40.4,
-   "playin": 56.8,
+   "playin": 56.9,
    "proj_w": 46.2,
    "proj_l": 35.8,
    "seed": 6.9,
@@ -585,7 +585,7 @@
    "prev": 81.2
   },
   "Orlando Magic": {
-   "playoffs": 69.1,
+   "playoffs": 69.0,
    "top6": 30.0,
    "playin": 66.4,
    "proj_w": 42.4,
@@ -638,7 +638,7 @@
    "prev": 98.0
   },
   "Phoenix Suns": {
-   "playoffs": 24.6,
+   "playoffs": 24.7,
    "top6": 4.0,
    "playin": 61.6,
    "proj_w": 38.7,
@@ -760,14 +760,14 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 51.8,
-   "top6": 13.1,
-   "playin": 77.2,
-   "proj_w": 39.5,
-   "proj_l": 42.5,
+   "playoffs": 51.9,
+   "top6": 13.0,
+   "playin": 77.3,
+   "proj_w": 39.4,
+   "proj_l": 42.6,
    "seed": 8.4,
    "conf": "East",
-   "rating": 0.2,
+   "rating": 0.1,
    "rating_wins": 41.4,
    "prior_wins": 46.5,
    "last5_margin": 3.2,
@@ -835,11 +835,11 @@
    "proj_l": 54.2,
    "seed": 12.6,
    "conf": "East",
-   "rating": -4.8,
-   "rating_wins": 27.9,
+   "rating": -4.9,
+   "rating_wins": 27.8,
    "prior_wins": 34.5,
-   "last5_margin": -6.8,
-   "season_margin": -6.6,
+   "last5_margin": -7.2,
+   "season_margin": -6.7,
    "injuries": [
     {
      "name": "Justin Champagnie",
