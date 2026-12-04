@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 91.7,
-   "top6": 71.4,
-   "playin": 28.4,
+   "top6": 71.3,
+   "playin": 28.5,
    "proj_w": 47.5,
    "proj_l": 34.5,
    "seed": 5.3,
@@ -78,7 +78,7 @@
   "Charlotte Hornets": {
    "playoffs": 3.2,
    "top6": 0.1,
-   "playin": 16.3,
+   "playin": 16.2,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 12.2,
@@ -137,11 +137,11 @@
    "prev": 2.8
   },
   "Cleveland Cavaliers": {
-   "playoffs": 68.4,
-   "top6": 25.2,
+   "playoffs": 68.5,
+   "top6": 25.3,
    "playin": 71.3,
-   "proj_w": 41.9,
-   "proj_l": 40.1,
+   "proj_w": 42.0,
+   "proj_l": 40.0,
    "seed": 7.5,
    "conf": "East",
    "rating": 0.9,
@@ -171,9 +171,9 @@
    "prev": 68.7
   },
   "Dallas Mavericks": {
-   "playoffs": 37.9,
+   "playoffs": 38.1,
    "top6": 10.0,
-   "playin": 73.0,
+   "playin": 73.3,
    "proj_w": 41.2,
    "proj_l": 40.8,
    "seed": 8.8,
@@ -199,10 +199,10 @@
   },
   "Denver Nuggets": {
    "playoffs": 92.5,
-   "top6": 71.8,
-   "playin": 27.6,
-   "proj_w": 49.9,
-   "proj_l": 32.1,
+   "top6": 71.9,
+   "playin": 27.5,
+   "proj_w": 50.0,
+   "proj_l": 32.0,
    "seed": 5.4,
    "conf": "West",
    "rating": 3.6,
@@ -218,7 +218,7 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.7,
-   "top6": 94.1,
+   "top6": 94.0,
    "playin": 5.9,
    "proj_w": 52.3,
    "proj_l": 29.7,
@@ -244,11 +244,11 @@
    "prev": 98.6
   },
   "Golden State Warriors": {
-   "playoffs": 19.9,
-   "top6": 3.6,
-   "playin": 56.3,
-   "proj_w": 37.9,
-   "proj_l": 44.1,
+   "playoffs": 18.8,
+   "top6": 3.2,
+   "playin": 54.9,
+   "proj_w": 37.7,
+   "proj_l": 44.3,
    "seed": 9.9,
    "conf": "West",
    "rating": -1.5,
@@ -270,9 +270,16 @@
      "games": 13,
      "impact": 1.41,
      "comment": "Porzingis announced on his social media that he's stepping away from basketball."
+    },
+    {
+     "name": "Moses Moody",
+     "status": "Out",
+     "games": 12,
+     "impact": 0.76,
+     "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthon"
     }
    ],
-   "injury_wins": -1.0,
+   "injury_wins": -1.2,
    "sos_rank": 15,
    "games_left": 61,
    "prev": 21.1
@@ -283,7 +290,7 @@
    "playin": 0.8,
    "proj_w": 58.4,
    "proj_l": 23.6,
-   "seed": 2.3,
+   "seed": 2.4,
    "conf": "West",
    "rating": 6.1,
    "rating_wins": 57.4,
@@ -297,9 +304,9 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 22.0,
+   "playoffs": 21.9,
    "top6": 2.6,
-   "playin": 65.6,
+   "playin": 65.7,
    "proj_w": 35.3,
    "proj_l": 46.7,
    "seed": 9.9,
@@ -326,7 +333,7 @@
   "LA Clippers": {
    "playoffs": 0.5,
    "top6": 0.0,
-   "playin": 2.4,
+   "playin": 2.6,
    "proj_w": 27.3,
    "proj_l": 54.7,
    "seed": 12.7,
@@ -352,8 +359,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.5,
-   "top6": 91.3,
-   "playin": 8.6,
+   "top6": 91.2,
+   "playin": 8.7,
    "proj_w": 53.4,
    "proj_l": 28.6,
    "seed": 4.0,
@@ -370,9 +377,9 @@
    "prev": 96.9
   },
   "Memphis Grizzlies": {
-   "playoffs": 58.3,
-   "top6": 21.1,
-   "playin": 71.3,
+   "playoffs": 58.5,
+   "top6": 21.2,
+   "playin": 71.4,
    "proj_w": 43.6,
    "proj_l": 38.4,
    "seed": 7.9,
@@ -464,9 +471,9 @@
    "prev": 0.4
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.8,
-   "top6": 82.8,
-   "playin": 17.0,
+   "playoffs": 96.0,
+   "top6": 83.0,
+   "playin": 16.8,
    "proj_w": 51.6,
    "proj_l": 30.4,
    "seed": 4.7,
@@ -503,7 +510,7 @@
    "playin": 1.2,
    "proj_w": 26.5,
    "proj_l": 55.5,
-   "seed": 13.0,
+   "seed": 12.9,
    "conf": "West",
    "rating": -5.4,
    "rating_wins": 26.4,
@@ -536,9 +543,9 @@
    "prev": 96.8
   },
   "Oklahoma City Thunder": {
-   "playoffs": 80.0,
+   "playoffs": 80.1,
    "top6": 39.0,
-   "playin": 57.9,
+   "playin": 58.0,
    "proj_w": 46.1,
    "proj_l": 35.9,
    "seed": 6.9,
@@ -596,9 +603,9 @@
    "prev": 68.8
   },
   "Philadelphia 76ers": {
-   "playoffs": 98.6,
-   "top6": 93.1,
-   "playin": 6.9,
+   "playoffs": 98.5,
+   "top6": 93.0,
+   "playin": 7.0,
    "proj_w": 51.7,
    "proj_l": 30.3,
    "seed": 3.5,
@@ -630,9 +637,9 @@
    "prev": 98.3
   },
   "Phoenix Suns": {
-   "playoffs": 23.7,
+   "playoffs": 24.1,
    "top6": 3.7,
-   "playin": 60.8,
+   "playin": 61.6,
    "proj_w": 38.4,
    "proj_l": 43.6,
    "seed": 9.7,
@@ -738,8 +745,8 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 50.7,
-   "top6": 13.2,
+   "playoffs": 50.8,
+   "top6": 13.3,
    "playin": 76.9,
    "proj_w": 39.5,
    "proj_l": 42.5,
