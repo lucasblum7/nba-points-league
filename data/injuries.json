@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T09",
+ "as_of": "2026-12-04T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -535,10 +535,10 @@
    "team": "Indiana Pacers",
    "id": "4592829",
    "name": "Quenton Jackson",
-   "status": "Day-To-Day",
-   "comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+   "return": "2027-02-26",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 21.047619,
@@ -944,9 +944,9 @@
    "id": "4432573",
    "name": "Paolo Banchero",
    "status": "Out",
-   "comment": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
     "min": 34.0,
