@@ -105,7 +105,7 @@
   "Chicago Bulls": {
    "playoffs": 2.6,
    "top6": 0.2,
-   "playin": 16.3,
+   "playin": 16.4,
    "proj_w": 29.2,
    "proj_l": 52.8,
    "seed": 12.0,
@@ -299,7 +299,7 @@
   "Indiana Pacers": {
    "playoffs": 21.3,
    "top6": 2.6,
-   "playin": 65.8,
+   "playin": 65.7,
    "proj_w": 35.2,
    "proj_l": 46.8,
    "seed": 10.0,
@@ -418,8 +418,8 @@
    "prev": 57.2
   },
   "Miami Heat": {
-   "playoffs": 96.2,
-   "top6": 86.6,
+   "playoffs": 96.3,
+   "top6": 86.7,
    "playin": 13.3,
    "proj_w": 50.2,
    "proj_l": 31.8,
@@ -430,16 +430,8 @@
    "prior_wins": 46.5,
    "last5_margin": 2.0,
    "season_margin": 1.4,
-   "injuries": [
-    {
-     "name": "Pelle Larsson",
-     "status": "Day-To-Day",
-     "games": 1,
-     "impact": 1.6,
-     "comment": ""
-    }
-   ],
-   "injury_wins": -0.0,
+   "injuries": [],
+   "injury_wins": 0.0,
    "sos_rank": 29,
    "games_left": 61,
    "prev": 96.7
@@ -760,7 +752,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 51.8,
+   "playoffs": 51.7,
    "top6": 13.7,
    "playin": 76.8,
    "proj_w": 39.6,

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T18",
+ "as_of": "2026-12-03T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -706,9 +706,9 @@
    "id": "4601025",
    "name": "Pelle Larsson",
    "status": "Day-To-Day",
-   "comment": "",
-   "return": "",
-   "fantasy": "",
+   "comment": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 28.647058,
