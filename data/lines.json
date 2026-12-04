@@ -2817,7 +2817,7 @@
   "spread": 1.5,
   "away_ml": -114,
   "home_ml": -104,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-04",
@@ -2827,7 +2827,7 @@
   "spread": 8.5,
   "away_ml": -327,
   "home_ml": 263,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-05",
@@ -2837,7 +2837,7 @@
   "spread": 2.5,
   "away_ml": -148,
   "home_ml": 124,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-05",
@@ -2847,6 +2847,6 @@
   "spread": 4.5,
   "away_ml": 171,
   "home_ml": -205,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
