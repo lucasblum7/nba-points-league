@@ -3,14 +3,6 @@
  "games": [
   {
    "date": "2026-12-03",
-   "time": "5:00 PM",
-   "away": "Cleveland Cavaliers",
-   "home": "Chicago Bulls",
-   "away_ml": -188,
-   "home_ml": 157
-  },
-  {
-   "date": "2026-12-03",
    "time": "7:00 PM",
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",

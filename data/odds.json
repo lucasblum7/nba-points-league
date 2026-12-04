@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 91.8,
+   "playoffs": 91.9,
    "top6": 71.4,
-   "playin": 28.5,
+   "playin": 28.4,
    "proj_w": 47.4,
    "proj_l": 34.6,
    "seed": 5.3,
@@ -138,7 +138,7 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 64.9,
-   "top6": 22.8,
+   "top6": 22.9,
    "playin": 72.4,
    "proj_w": 41.3,
    "proj_l": 40.7,
@@ -172,8 +172,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 38.0,
-   "top6": 10.9,
-   "playin": 71.0,
+   "top6": 11.0,
+   "playin": 70.9,
    "proj_w": 41.1,
    "proj_l": 40.9,
    "seed": 8.8,
@@ -218,7 +218,7 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.7,
-   "top6": 94.2,
+   "top6": 94.3,
    "playin": 5.7,
    "proj_w": 52.5,
    "proj_l": 29.5,
@@ -299,7 +299,7 @@
   "Indiana Pacers": {
    "playoffs": 21.2,
    "top6": 2.1,
-   "playin": 65.4,
+   "playin": 65.3,
    "proj_w": 35.2,
    "proj_l": 46.8,
    "seed": 9.9,
@@ -419,8 +419,8 @@
   },
   "Miami Heat": {
    "playoffs": 96.8,
-   "top6": 87.4,
-   "playin": 12.5,
+   "top6": 87.3,
+   "playin": 12.7,
    "proj_w": 50.3,
    "proj_l": 31.7,
    "seed": 4.1,
@@ -430,8 +430,16 @@
    "prior_wins": 46.5,
    "last5_margin": 3.2,
    "season_margin": 1.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Pelle Larsson",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 1.6,
+     "comment": ""
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 29,
    "games_left": 62,
    "prev": 96.7
@@ -464,7 +472,7 @@
    "prev": 0.3
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.8,
+   "playoffs": 95.7,
    "top6": 84.0,
    "playin": 15.9,
    "proj_w": 51.7,
@@ -577,9 +585,9 @@
    "prev": 81.2
   },
   "Orlando Magic": {
-   "playoffs": 69.3,
+   "playoffs": 69.4,
    "top6": 30.1,
-   "playin": 66.2,
+   "playin": 66.1,
    "proj_w": 42.4,
    "proj_l": 39.6,
    "seed": 7.3,
@@ -631,7 +639,7 @@
   },
   "Phoenix Suns": {
    "playoffs": 24.5,
-   "top6": 4.0,
+   "top6": 3.9,
    "playin": 60.0,
    "proj_w": 38.5,
    "proj_l": 43.5,
@@ -737,8 +745,16 @@
    "prior_wins": 60.5,
    "last5_margin": 4.6,
    "season_margin": 10.5,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Tobias Harris",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.06,
+     "comment": "Harris (calf) is out for Friday's game against the Mavericks."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 9,
    "games_left": 59,
    "prev": 100.0
@@ -814,9 +830,9 @@
   "Washington Wizards": {
    "playoffs": 1.4,
    "top6": 0.0,
-   "playin": 9.3,
-   "proj_w": 27.6,
-   "proj_l": 54.4,
+   "playin": 9.5,
+   "proj_w": 27.7,
+   "proj_l": 54.3,
    "seed": 12.6,
    "conf": "East",
    "rating": -5.0,

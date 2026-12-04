@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T15",
+ "as_of": "2026-12-03T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -161,23 +161,6 @@
     "pts": 18.9,
     "reb": 6.2,
     "ast": 1.9,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Cleveland Cavaliers",
-   "id": "3992",
-   "name": "James Harden",
-   "status": "Day-To-Day",
-   "comment": "Harden (illness) is questionable for Thursday's game against Chicago.",
-   "return": "2026-12-03",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 33.894737,
-    "pts": 19.105263,
-    "reb": 4.631579,
-    "ast": 6.263158,
     "this_season": true
    }
   },
@@ -719,6 +702,23 @@
    }
   },
   {
+   "team": "Miami Heat",
+   "id": "4601025",
+   "name": "Pelle Larsson",
+   "status": "Day-To-Day",
+   "comment": "",
+   "return": "",
+   "fantasy": "",
+   "stats": {
+    "gp": 17.0,
+    "min": 28.647058,
+    "pts": 11.411765,
+    "reb": 3.1176472,
+    "ast": 3.4117646,
+    "this_season": true
+   }
+  },
+  {
    "team": "Milwaukee Bucks",
    "id": "5214640",
    "name": "Kasparas Jakucionis",
@@ -1199,29 +1199,12 @@
   },
   {
    "team": "San Antonio Spurs",
-   "id": "4845367",
-   "name": "Stephon Castle",
-   "status": "Day-To-Day",
-   "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 30.772728,
-    "pts": 17.636364,
-    "reb": 5.4545455,
-    "ast": 6.6363635,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
-   "comment": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
+   "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 63.0,
     "min": 27.698412,
@@ -1236,9 +1219,9 @@
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
-   "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
+   "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": null
   },
   {
