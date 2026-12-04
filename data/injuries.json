@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T12",
+ "as_of": "2026-12-04T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -332,9 +332,9 @@
    "id": "4432166",
    "name": "Cade Cunningham",
    "status": "Out",
-   "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "return": "2026-12-05",
-   "fantasy": "GTD",
+   "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 34.8,
@@ -366,9 +366,9 @@
    "id": "5258459",
    "name": "Ebuka Okorie",
    "status": "Out",
-   "comment": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
+   "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "return": "2026-12-05",
+   "fantasy": "GTD",
    "stats": {
     "gp": 5.0,
     "min": 4.0,
@@ -461,40 +461,6 @@
     "reb": 5.21875,
     "ast": 2.53125,
     "this_season": false
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "4592857",
-   "name": "Isaiah Crawford",
-   "status": "Day-To-Day",
-   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 5.3846154,
-    "pts": 2.3846154,
-    "reb": 1.1538461,
-    "ast": 0.23076923,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "2991230",
-   "name": "Fred VanVleet",
-   "status": "Day-To-Day",
-   "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 29.88889,
-    "pts": 13.5,
-    "reb": 2.7222223,
-    "ast": 5.7222223,
-    "this_season": true
    }
   },
   {
@@ -672,9 +638,9 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "status": "Out",
-   "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
@@ -1511,9 +1477,9 @@
    "id": "6450",
    "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
     "min": 26.0,
