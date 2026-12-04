@@ -26,12 +26,12 @@
   {
    "id": "401910089",
    "time": "7:00 PM",
-   "state": "in",
-   "detail": "3:45 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",
-   "away_score": 99,
-   "home_score": 108,
+   "away_score": 109,
+   "home_score": 118,
    "cup": false
   }
  ]
