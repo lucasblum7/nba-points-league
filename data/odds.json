@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 91.8,
-   "top6": 71.4,
-   "playin": 28.5,
+   "playoffs": 91.9,
+   "top6": 71.3,
+   "playin": 28.6,
    "proj_w": 47.4,
    "proj_l": 34.6,
    "seed": 5.3,
@@ -25,7 +25,7 @@
     }
    ],
    "injury_wins": -0.2,
-   "sos_rank": 20,
+   "sos_rank": 21,
    "games_left": 61,
    "prev": 92.0
   },
@@ -76,12 +76,12 @@
    "prev": 0.6
   },
   "Charlotte Hornets": {
-   "playoffs": 3.2,
+   "playoffs": 3.1,
    "top6": 0.2,
    "playin": 14.6,
    "proj_w": 28.7,
    "proj_l": 53.3,
-   "seed": 12.3,
+   "seed": 12.2,
    "conf": "East",
    "rating": -3.6,
    "rating_wins": 31.2,
@@ -103,15 +103,15 @@
    "prev": 3.3
   },
   "Chicago Bulls": {
-   "playoffs": 3.4,
+   "playoffs": 3.3,
    "top6": 0.1,
-   "playin": 20.2,
-   "proj_w": 29.8,
-   "proj_l": 52.2,
+   "playin": 19.8,
+   "proj_w": 29.7,
+   "proj_l": 52.3,
    "seed": 11.9,
    "conf": "East",
-   "rating": -5.3,
-   "rating_wins": 26.6,
+   "rating": -5.4,
+   "rating_wins": 26.5,
    "prior_wins": 29.5,
    "last5_margin": 3.4,
    "season_margin": -5.2,
@@ -137,15 +137,15 @@
    "prev": 3.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 64.9,
-   "top6": 22.8,
-   "playin": 72.4,
-   "proj_w": 41.3,
-   "proj_l": 40.7,
+   "playoffs": 65.3,
+   "top6": 23.1,
+   "playin": 72.3,
+   "proj_w": 41.4,
+   "proj_l": 40.6,
    "seed": 7.7,
    "conf": "East",
-   "rating": 0.7,
-   "rating_wins": 43.0,
+   "rating": 0.8,
+   "rating_wins": 43.1,
    "prior_wins": 48.5,
    "last5_margin": -9.2,
    "season_margin": -0.7,
@@ -171,9 +171,9 @@
    "prev": 64.6
   },
   "Dallas Mavericks": {
-   "playoffs": 38.0,
+   "playoffs": 37.8,
    "top6": 10.9,
-   "playin": 71.0,
+   "playin": 70.9,
    "proj_w": 41.1,
    "proj_l": 40.9,
    "seed": 8.8,
@@ -212,14 +212,14 @@
    "season_margin": -1.1,
    "injuries": [],
    "injury_wins": 0.0,
-   "sos_rank": 21,
+   "sos_rank": 20,
    "games_left": 62,
    "prev": 92.3
   },
   "Detroit Pistons": {
    "playoffs": 98.7,
    "top6": 94.2,
-   "playin": 5.7,
+   "playin": 5.8,
    "proj_w": 52.5,
    "proj_l": 29.5,
    "seed": 3.2,
@@ -245,7 +245,7 @@
   },
   "Golden State Warriors": {
    "playoffs": 19.8,
-   "top6": 3.0,
+   "top6": 3.1,
    "playin": 57.5,
    "proj_w": 38.0,
    "proj_l": 44.0,
@@ -297,9 +297,9 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 21.2,
+   "playoffs": 21.1,
    "top6": 2.1,
-   "playin": 65.4,
+   "playin": 65.5,
    "proj_w": 35.2,
    "proj_l": 46.8,
    "seed": 9.9,
@@ -353,7 +353,7 @@
   "Los Angeles Lakers": {
    "playoffs": 97.6,
    "top6": 89.9,
-   "playin": 10.0,
+   "playin": 9.9,
    "proj_w": 53.3,
    "proj_l": 28.7,
    "seed": 4.0,
@@ -370,9 +370,9 @@
    "prev": 97.8
   },
   "Memphis Grizzlies": {
-   "playoffs": 57.3,
-   "top6": 20.1,
-   "playin": 72.2,
+   "playoffs": 57.5,
+   "top6": 20.2,
+   "playin": 72.1,
    "proj_w": 43.6,
    "proj_l": 38.4,
    "seed": 7.9,
@@ -439,7 +439,7 @@
   "Milwaukee Bucks": {
    "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 3.1,
+   "playin": 3.2,
    "proj_w": 24.7,
    "proj_l": 57.3,
    "seed": 13.6,
@@ -518,8 +518,8 @@
   },
   "New York Knicks": {
    "playoffs": 97.3,
-   "top6": 86.0,
-   "playin": 14.0,
+   "top6": 85.9,
+   "playin": 14.1,
    "proj_w": 49.5,
    "proj_l": 32.5,
    "seed": 4.4,
@@ -577,9 +577,9 @@
    "prev": 81.2
   },
   "Orlando Magic": {
-   "playoffs": 69.3,
-   "top6": 30.1,
-   "playin": 66.2,
+   "playoffs": 69.2,
+   "top6": 30.0,
+   "playin": 66.3,
    "proj_w": 42.4,
    "proj_l": 39.6,
    "seed": 7.3,
@@ -631,8 +631,8 @@
   },
   "Phoenix Suns": {
    "playoffs": 24.5,
-   "top6": 4.0,
-   "playin": 60.0,
+   "top6": 3.9,
+   "playin": 60.1,
    "proj_w": 38.5,
    "proj_l": 43.5,
    "seed": 9.7,
@@ -657,7 +657,7 @@
    "prev": 23.9
   },
   "Portland Trail Blazers": {
-   "playoffs": 93.4,
+   "playoffs": 93.5,
    "top6": 76.2,
    "playin": 23.3,
    "proj_w": 50.5,
@@ -746,7 +746,7 @@
   "Toronto Raptors": {
    "playoffs": 53.2,
    "top6": 14.1,
-   "playin": 76.3,
+   "playin": 76.4,
    "proj_w": 39.6,
    "proj_l": 42.4,
    "seed": 8.4,
