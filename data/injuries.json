@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T21",
+ "as_of": "2026-12-04T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -1092,7 +1092,7 @@
    "status": "Out",
    "comment": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
    "return": "2026-12-05",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
@@ -1126,7 +1126,7 @@
    "status": "Out",
    "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
    "return": "2026-12-05",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1160,7 +1160,7 @@
    "status": "Out",
    "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
    "return": "2026-12-05",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 16.625,
@@ -1323,10 +1323,10 @@
    "team": "Utah Jazz",
    "id": "4432811",
    "name": "Josh Green",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
    "return": "2026-12-06",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 19.9,
@@ -1377,7 +1377,7 @@
    "status": "Out",
    "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
    "return": "2026-12-06",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 20.05,

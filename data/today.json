@@ -1,38 +1,27 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "games": [
   {
-   "id": "401910086",
-   "time": "4:30 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Washington Wizards",
-   "home": "Miami Heat",
-   "away_score": 121,
-   "home_score": 125,
-   "cup": false
+   "id": "401909450",
+   "time": "4:00 PM",
+   "state": "pre",
+   "detail": "12/4 - 7:00 PM EST",
+   "away": "Philadelphia 76ers",
+   "home": "Atlanta Hawks",
+   "away_score": null,
+   "home_score": null,
+   "cup": true
   },
   {
-   "id": "401910087",
-   "time": "5:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Cleveland Cavaliers",
-   "home": "Chicago Bulls",
-   "away_score": 116,
-   "home_score": 104,
-   "cup": false
-  },
-  {
-   "id": "401910089",
-   "time": "7:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Utah Jazz",
-   "home": "Portland Trail Blazers",
-   "away_score": 109,
-   "home_score": 118,
-   "cup": false
+   "id": "401909451",
+   "time": "6:30 PM",
+   "state": "pre",
+   "detail": "12/4 - 9:30 PM EST",
+   "away": "San Antonio Spurs",
+   "home": "Dallas Mavericks",
+   "away_score": null,
+   "home_score": null,
+   "cup": true
   }
  ]
 }

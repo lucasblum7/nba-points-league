@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "games": [
   {
    "date": "2026-12-04",
@@ -179,15 +179,15 @@
   },
   {
    "date": "2026-12-10",
-   "time": "9:00 PM",
-   "away": "TBD",
-   "home": "TBD"
-  },
-  {
-   "date": "2026-12-10",
    "time": "4:00 PM",
    "away": "Indiana Pacers",
    "home": "Washington Wizards"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "5:00 PM",
+   "away": "TBD",
+   "home": "TBD"
   },
   {
    "date": "2026-12-12",
@@ -446,6 +446,78 @@
    "time": "4:00 PM",
    "away": "Dallas Mavericks",
    "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:30 PM",
+   "away": "Utah Jazz",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:30 PM",
+   "away": "Orlando Magic",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:00 PM",
+   "away": "Oklahoma City Thunder",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:30 PM",
+   "away": "Cleveland Cavaliers",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "5:00 PM",
+   "away": "Houston Rockets",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:00 PM",
+   "away": "LA Clippers",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "5:00 PM",
+   "away": "Phoenix Suns",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "5:00 PM",
+   "away": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "5:00 PM",
+   "away": "Sacramento Kings",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "5:00 PM",
+   "away": "Chicago Bulls",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:30 PM",
+   "away": "Golden State Warriors",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "4:00 PM",
+   "away": "New York Knicks",
+   "home": "Washington Wizards"
   }
  ]
 }

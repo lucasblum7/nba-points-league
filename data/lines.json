@@ -2817,7 +2817,7 @@
   "spread": 1.5,
   "away_ml": -117,
   "home_ml": -101,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-04",
@@ -2827,6 +2827,26 @@
   "spread": 8.5,
   "away_ml": -345,
   "home_ml": 276,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-05",
+  "away": "Boston Celtics",
+  "home": "Detroit Pistons",
+  "fav": "Boston Celtics",
+  "spread": 2.5,
+  "away_ml": -148,
+  "home_ml": 124,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-05",
+  "away": "Memphis Grizzlies",
+  "home": "Portland Trail Blazers",
+  "fav": "Portland Trail Blazers",
+  "spread": 4.5,
+  "away_ml": 171,
+  "home_ml": -205,
+  "book": "DraftKings"
  }
 ]
