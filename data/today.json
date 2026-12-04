@@ -4,34 +4,34 @@
   {
    "id": "401910086",
    "time": "4:30 PM",
-   "state": "in",
-   "detail": "36.6 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Washington Wizards",
    "home": "Miami Heat",
-   "away_score": 112,
-   "home_score": 120,
+   "away_score": 121,
+   "home_score": 123,
    "cup": false
   },
   {
    "id": "401910087",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "10:13 - 4th",
+   "detail": "6:25 - 4th",
    "away": "Cleveland Cavaliers",
    "home": "Chicago Bulls",
-   "away_score": 90,
-   "home_score": 83,
+   "away_score": 106,
+   "home_score": 87,
    "cup": false
   },
   {
    "id": "401910089",
    "time": "7:00 PM",
-   "state": "pre",
-   "detail": "12/3 - 10:00 PM EST",
+   "state": "in",
+   "detail": "9:09 - 1st",
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 6,
+   "home_score": 6,
    "cup": false
   }
  ]
