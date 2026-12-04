@@ -27,11 +27,11 @@
    "id": "401910089",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "10:00 - 2nd",
+   "detail": "2:45 - 2nd",
    "away": "Utah Jazz",
    "home": "Portland Trail Blazers",
-   "away_score": 30,
-   "home_score": 15,
+   "away_score": 45,
+   "home_score": 37,
    "cup": false
   }
  ]
