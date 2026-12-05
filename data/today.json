@@ -15,12 +15,12 @@
   {
    "id": "401909451",
    "time": "6:30 PM",
-   "state": "pre",
-   "detail": "12/4 - 9:30 PM EST",
+   "state": "in",
+   "detail": "4:57 - 1st",
    "away": "San Antonio Spurs",
    "home": "Dallas Mavericks",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 21,
+   "home_score": 21,
    "cup": true
   }
  ]
