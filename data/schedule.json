@@ -67,7 +67,9 @@
    "date": "2026-12-06",
    "time": "2:00 PM",
    "away": "Milwaukee Bucks",
-   "home": "Utah Jazz"
+   "home": "Utah Jazz",
+   "away_ml": 119,
+   "home_ml": -142
   },
   {
    "date": "2026-12-07",
