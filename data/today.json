@@ -4,12 +4,12 @@
   {
    "id": "401909450",
    "time": "4:00 PM",
-   "state": "in",
-   "detail": "50.2 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
-   "away_score": 94,
-   "home_score": 101,
+   "away_score": 98,
+   "home_score": 107,
    "cup": true
   },
   {
