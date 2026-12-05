@@ -3,15 +3,6 @@
  "games": [
   {
    "date": "2026-12-04",
-   "time": "4:00 PM",
-   "away": "Philadelphia 76ers",
-   "home": "Atlanta Hawks",
-   "cup": true,
-   "away_ml": -115,
-   "home_ml": -103
-  },
-  {
-   "date": "2026-12-04",
    "time": "6:30 PM",
    "away": "San Antonio Spurs",
    "home": "Dallas Mavericks",
@@ -73,7 +64,9 @@
    "date": "2026-12-06",
    "time": "4:00 PM",
    "away": "Los Angeles Lakers",
-   "home": "Oklahoma City Thunder"
+   "home": "Oklahoma City Thunder",
+   "away_ml": -136,
+   "home_ml": 115
   },
   {
    "date": "2026-12-06",
