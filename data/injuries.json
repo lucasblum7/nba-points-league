@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T09",
+ "as_of": "2026-12-05T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -84,7 +84,7 @@
    "id": "4437244",
    "name": "Jalen Green",
    "status": "Day-To-Day",
-   "comment": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
+   "comment": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
@@ -152,7 +152,7 @@
    "id": "2595516",
    "name": "Norman Powell",
    "status": "Out",
-   "comment": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+   "comment": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports.",
    "return": "2026-12-10",
    "fantasy": "OUT",
    "stats": {
@@ -363,23 +363,6 @@
   },
   {
    "team": "Detroit Pistons",
-   "id": "5258459",
-   "name": "Ebuka Okorie",
-   "status": "Out",
-   "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-   "return": "2026-12-05",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 5.0,
-    "min": 4.0,
-    "pts": 2.2,
-    "reb": 0.4,
-    "ast": 0.6,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
    "id": "2990962",
    "name": "Taurean Prince",
    "status": "Out",
@@ -460,23 +443,6 @@
     "pts": 16.65625,
     "reb": 5.21875,
     "ast": 2.53125,
-    "this_season": false
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "status": "Out",
-   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 35.0,
-    "min": 18.37143,
-    "pts": 5.142857,
-    "reb": 4.3714285,
-    "ast": 1.1714286,
     "this_season": false
    }
   },
@@ -672,7 +638,7 @@
    "id": "4601025",
    "name": "Pelle Larsson",
    "status": "Day-To-Day",
-   "comment": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+   "comment": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
@@ -876,7 +842,7 @@
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Day-To-Day",
-   "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
+   "comment": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
    "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
@@ -893,7 +859,7 @@
    "id": "6585",
    "name": "Andre Drummond",
    "status": "Out",
-   "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "comment": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
    "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
@@ -910,7 +876,7 @@
    "id": "3136195",
    "name": "Karl-Anthony Towns",
    "status": "Day-To-Day",
-   "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+   "comment": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
    "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
@@ -944,9 +910,9 @@
    "id": "4065654",
    "name": "Jonathan Isaac",
    "status": "Out",
-   "comment": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 52.0,
     "min": 10.019231,
@@ -961,9 +927,9 @@
    "id": "5107251",
    "name": "Izaiyah Nelson",
    "status": "Out",
-   "comment": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": null
   },
   {
@@ -971,9 +937,9 @@
    "id": "5214637",
    "name": "Noah Penda",
    "status": "Out",
-   "comment": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 59.0,
     "min": 12.830508,
@@ -1457,27 +1423,10 @@
   },
   {
    "team": "Toronto Raptors",
-   "id": "4433134",
-   "name": "Scottie Barnes",
-   "status": "Day-To-Day",
-   "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 34.933334,
-    "pts": 27.466667,
-    "reb": 6.6,
-    "ast": 5.2,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
    "id": "4395625",
    "name": "RJ Barrett",
    "status": "Out",
-   "comment": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
+   "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
@@ -1520,40 +1469,6 @@
     "pts": 19.5,
     "reb": 7.5,
     "ast": 1.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "5093267",
-   "name": "Collin Murray-Boyles",
-   "status": "Day-To-Day",
-   "comment": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 23.88889,
-    "pts": 9.944445,
-    "reb": 5.111111,
-    "ast": 1.5555556,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "4395724",
-   "name": "Immanuel Quickley",
-   "status": "Day-To-Day",
-   "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 32.444443,
-    "pts": 17.722221,
-    "reb": 3.6666667,
-    "ast": 7.0555553,
     "this_season": true
    }
   },

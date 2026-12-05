@@ -40,8 +40,8 @@
    "time": "12:30 PM",
    "away": "Phoenix Suns",
    "home": "Houston Rockets",
-   "away_ml": 312,
-   "home_ml": -395
+   "away_ml": 322,
+   "home_ml": -410
   },
   {
    "date": "2026-12-06",
@@ -72,8 +72,8 @@
    "time": "2:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Utah Jazz",
-   "away_ml": 129,
-   "home_ml": -153
+   "away_ml": 136,
+   "home_ml": -162
   },
   {
    "date": "2026-12-07",
