@@ -171,7 +171,7 @@
    "prev": 69.6
   },
   "Dallas Mavericks": {
-   "playoffs": 36.7,
+   "playoffs": 36.8,
    "top6": 9.5,
    "playin": 71.1,
    "proj_w": 40.7,
@@ -190,8 +190,8 @@
    "prev": 37.1
   },
   "Denver Nuggets": {
-   "playoffs": 92.5,
-   "top6": 73.2,
+   "playoffs": 92.6,
+   "top6": 73.3,
    "playin": 26.3,
    "proj_w": 49.9,
    "proj_l": 32.1,
@@ -243,9 +243,9 @@
    "prev": 98.7
   },
   "Golden State Warriors": {
-   "playoffs": 20.3,
+   "playoffs": 20.2,
    "top6": 3.2,
-   "playin": 56.9,
+   "playin": 56.8,
    "proj_w": 37.9,
    "proj_l": 44.1,
    "seed": 9.9,
@@ -376,11 +376,11 @@
    "prev": 97.6
   },
   "Memphis Grizzlies": {
-   "playoffs": 60.8,
-   "top6": 22.7,
-   "playin": 70.7,
-   "proj_w": 43.8,
-   "proj_l": 38.2,
+   "playoffs": 61.1,
+   "top6": 23.1,
+   "playin": 70.4,
+   "proj_w": 43.9,
+   "proj_l": 38.1,
    "seed": 7.8,
    "conf": "West",
    "rating": 0.5,
@@ -470,12 +470,12 @@
    "prev": 0.3
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.0,
-   "top6": 82.1,
-   "playin": 17.7,
-   "proj_w": 51.5,
-   "proj_l": 30.5,
-   "seed": 4.7,
+   "playoffs": 94.8,
+   "top6": 81.7,
+   "playin": 18.2,
+   "proj_w": 51.4,
+   "proj_l": 30.6,
+   "seed": 4.8,
    "conf": "West",
    "rating": 3.6,
    "rating_wins": 50.6,
@@ -496,9 +496,16 @@
      "games": 13,
      "impact": 0.97,
      "comment": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski o"
+    },
+    {
+     "name": "LaMelo Ball",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.28,
+     "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers."
     }
    ],
-   "injury_wins": -1.1,
+   "injury_wins": -1.2,
    "sos_rank": 6,
    "games_left": 59,
    "prev": 95.6
@@ -543,8 +550,8 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 78.0,
-   "top6": 37.5,
-   "playin": 58.8,
+   "top6": 37.6,
+   "playin": 58.6,
    "proj_w": 45.7,
    "proj_l": 36.3,
    "seed": 7.1,
@@ -630,7 +637,7 @@
   },
   "Phoenix Suns": {
    "playoffs": 23.9,
-   "top6": 4.3,
+   "top6": 4.4,
    "playin": 60.8,
    "proj_w": 38.6,
    "proj_l": 43.4,
@@ -656,11 +663,11 @@
    "prev": 23.8
   },
   "Portland Trail Blazers": {
-   "playoffs": 93.9,
-   "top6": 76.2,
-   "playin": 23.5,
-   "proj_w": 50.4,
-   "proj_l": 31.6,
+   "playoffs": 93.7,
+   "top6": 76.0,
+   "playin": 23.7,
+   "proj_w": 50.3,
+   "proj_l": 31.7,
    "seed": 5.2,
    "conf": "West",
    "rating": 3.6,
@@ -682,6 +689,13 @@
      "games": 1,
      "impact": 3.61,
      "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis."
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.33,
+     "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies."
     }
    ],
    "injury_wins": -1.5,
