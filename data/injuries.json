@@ -1,14 +1,14 @@
 {
- "as_of": "2026-12-04T21",
+ "as_of": "2026-12-05T00",
  "players": [
   {
    "team": "Atlanta Hawks",
    "id": "4397020",
    "name": "Luguentz Dort",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 25.428572,
