@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T06",
+ "as_of": "2026-12-05T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -7,7 +7,7 @@
    "name": "Luguentz Dort",
    "status": "Day-To-Day",
    "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "return": "2026-12-12",
+   "return": "2026-12-08",
    "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
@@ -24,7 +24,7 @@
    "name": "Mouhamed Gueye",
    "status": "Out",
    "comment": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-   "return": "2026-12-12",
+   "return": "2026-12-19",
    "fantasy": "OUT",
    "stats": {
     "gp": 77.0,
@@ -136,7 +136,7 @@
    "name": "Julian Reese",
    "status": "Day-To-Day",
    "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-   "return": "2026-12-04",
+   "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
     "gp": 6.0,
@@ -856,6 +856,23 @@
   },
   {
    "team": "New York Knicks",
+   "id": "4683730",
+   "name": "Jaden Akins",
+   "status": "Day-To-Day",
+   "comment": "",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 2.0,
+    "min": 1.0,
+    "pts": 0,
+    "reb": 0,
+    "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Day-To-Day",
@@ -972,7 +989,7 @@
    "name": "Jaylen Brown",
    "status": "Out",
    "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
-   "return": "2026-12-08",
+   "return": "2026-12-12",
    "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
@@ -1006,7 +1023,7 @@
    "name": "Dean Wade",
    "status": "Out",
    "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-   "return": "2026-12-08",
+   "return": "2026-12-12",
    "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
@@ -1186,8 +1203,8 @@
    "name": "Tobias Harris",
    "status": "Out",
    "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
    "stats": {
     "gp": 63.0,
     "min": 27.698412,
