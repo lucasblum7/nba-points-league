@@ -16,11 +16,11 @@
    "id": "401909451",
    "time": "6:30 PM",
    "state": "in",
-   "detail": "5:02 - 3rd",
+   "detail": "End of 3rd",
    "away": "San Antonio Spurs",
    "home": "Dallas Mavericks",
-   "away_score": 82,
-   "home_score": 70,
+   "away_score": 100,
+   "home_score": 86,
    "cup": true
   }
  ]
