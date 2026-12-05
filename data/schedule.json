@@ -16,8 +16,8 @@
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
    "cup": true,
-   "away_ml": 145,
-   "home_ml": -173
+   "away_ml": 136,
+   "home_ml": -162
   },
   {
    "date": "2026-12-06",
@@ -51,7 +51,9 @@
    "date": "2026-12-06",
    "time": "3:00 PM",
    "away": "Washington Wizards",
-   "home": "New York Knicks"
+   "home": "New York Knicks",
+   "away_ml": 412,
+   "home_ml": -546
   },
   {
    "date": "2026-12-06",
