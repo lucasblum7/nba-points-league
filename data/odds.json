@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 91.9,
-   "top6": 71.9,
-   "playin": 28.0,
+   "top6": 71.8,
+   "playin": 28.1,
    "proj_w": 47.5,
    "proj_l": 34.5,
    "seed": 5.3,
@@ -22,6 +22,13 @@
      "games": 4,
      "impact": 2.27,
      "comment": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
+    },
+    {
+     "name": "Luguentz Dort",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.06,
+     "comment": "Dort (shoulder) won't return to Friday's game against the 76ers."
     }
    ],
    "injury_wins": -0.2,
@@ -171,9 +178,9 @@
    "prev": 68.7
   },
   "Dallas Mavericks": {
-   "playoffs": 38.1,
+   "playoffs": 38.0,
    "top6": 10.1,
-   "playin": 73.1,
+   "playin": 72.9,
    "proj_w": 41.2,
    "proj_l": 40.8,
    "seed": 8.8,
@@ -184,6 +191,13 @@
    "last5_margin": -1.4,
    "season_margin": -0.5,
    "injuries": [
+    {
+     "name": "Caleb Martin",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.54,
+     "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs."
+    },
     {
      "name": "Dereck Lively II",
      "status": "Out",
@@ -198,8 +212,8 @@
    "prev": 38.3
   },
   "Denver Nuggets": {
-   "playoffs": 92.4,
-   "top6": 72.0,
+   "playoffs": 92.5,
+   "top6": 71.9,
    "playin": 27.5,
    "proj_w": 50.0,
    "proj_l": 32.0,
@@ -219,7 +233,7 @@
   "Detroit Pistons": {
    "playoffs": 98.6,
    "top6": 93.5,
-   "playin": 6.5,
+   "playin": 6.4,
    "proj_w": 52.1,
    "proj_l": 29.9,
    "seed": 3.4,
@@ -253,7 +267,7 @@
   "Golden State Warriors": {
    "playoffs": 18.8,
    "top6": 3.3,
-   "playin": 55.1,
+   "playin": 55.0,
    "proj_w": 37.8,
    "proj_l": 44.2,
    "seed": 9.9,
@@ -373,7 +387,7 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.5,
-   "top6": 91.2,
+   "top6": 91.1,
    "playin": 8.8,
    "proj_w": 53.4,
    "proj_l": 28.6,
@@ -391,11 +405,11 @@
    "prev": 96.9
   },
   "Memphis Grizzlies": {
-   "playoffs": 59.0,
-   "top6": 21.4,
-   "playin": 71.2,
-   "proj_w": 43.7,
-   "proj_l": 38.3,
+   "playoffs": 59.3,
+   "top6": 22.0,
+   "playin": 70.8,
+   "proj_w": 43.8,
+   "proj_l": 38.2,
    "seed": 7.9,
    "conf": "West",
    "rating": 0.5,
@@ -486,8 +500,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.9,
-   "top6": 83.0,
-   "playin": 16.8,
+   "top6": 82.9,
+   "playin": 16.9,
    "proj_w": 51.6,
    "proj_l": 30.4,
    "seed": 4.7,
@@ -539,7 +553,7 @@
   },
   "New York Knicks": {
    "playoffs": 97.1,
-   "top6": 85.1,
+   "top6": 85.2,
    "playin": 14.8,
    "proj_w": 49.5,
    "proj_l": 32.5,
@@ -599,8 +613,8 @@
   },
   "Orlando Magic": {
    "playoffs": 66.9,
-   "top6": 27.0,
-   "playin": 68.8,
+   "top6": 27.1,
+   "playin": 68.7,
    "proj_w": 42.0,
    "proj_l": 40.0,
    "seed": 7.5,
@@ -626,8 +640,8 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 98.6,
-   "top6": 93.5,
-   "playin": 6.5,
+   "top6": 93.6,
+   "playin": 6.4,
    "proj_w": 51.9,
    "proj_l": 30.1,
    "seed": 3.5,
@@ -661,7 +675,7 @@
   "Phoenix Suns": {
    "playoffs": 24.2,
    "top6": 3.8,
-   "playin": 61.5,
+   "playin": 61.6,
    "proj_w": 38.4,
    "proj_l": 43.6,
    "seed": 9.7,
@@ -686,11 +700,11 @@
    "prev": 22.8
   },
   "Portland Trail Blazers": {
-   "playoffs": 93.5,
-   "top6": 77.2,
-   "playin": 22.5,
-   "proj_w": 50.6,
-   "proj_l": 31.4,
+   "playoffs": 93.3,
+   "top6": 76.8,
+   "playin": 22.9,
+   "proj_w": 50.5,
+   "proj_l": 31.5,
    "seed": 5.1,
    "conf": "West",
    "rating": 3.6,
@@ -705,9 +719,16 @@
      "games": 38,
      "impact": 1.77,
      "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Damian Lillard",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.61,
+     "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis."
     }
    ],
-   "injury_wins": -1.4,
+   "injury_wins": -1.5,
    "sos_rank": 14,
    "games_left": 60,
    "prev": 93.8
@@ -715,7 +736,7 @@
   "Sacramento Kings": {
    "playoffs": 0.0,
    "top6": 0.0,
-   "playin": 0.0,
+   "playin": 0.1,
    "proj_w": 17.0,
    "proj_l": 65.0,
    "seed": 14.8,
@@ -767,7 +788,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 50.4,
+   "playoffs": 50.5,
    "top6": 13.0,
    "playin": 77.1,
    "proj_w": 39.4,

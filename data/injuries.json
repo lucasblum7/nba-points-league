@@ -1,6 +1,23 @@
 {
- "as_of": "2026-12-04T15",
+ "as_of": "2026-12-04T18",
  "players": [
+  {
+   "team": "Atlanta Hawks",
+   "id": "4397020",
+   "name": "Luguentz Dort",
+   "status": "Out",
+   "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 21.0,
+    "min": 25.428572,
+    "pts": 10.142858,
+    "reb": 3.1904762,
+    "ast": 1.3333334,
+    "this_season": true
+   }
+  },
   {
    "team": "Atlanta Hawks",
    "id": "4712863",
@@ -244,23 +261,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "5106040",
-   "name": "Tobi Lawal",
-   "status": "Out",
-   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 8.0,
-    "min": 4.5,
-    "pts": 1.375,
-    "reb": 1.125,
-    "ast": 0.375,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "4683688",
    "name": "Dereck Lively II",
    "status": "Out",
@@ -280,10 +280,10 @@
    "team": "Dallas Mavericks",
    "id": "3138160",
    "name": "Caleb Martin",
-   "status": "Day-To-Day",
-   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 21.933332,
@@ -297,10 +297,10 @@
    "team": "Dallas Mavericks",
    "id": "4432107",
    "name": "Marcus Sasser",
-   "status": "Day-To-Day",
-   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "return": "2026-12-04",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Sasser (leg) won't play Friday against the Spurs.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 13.769231,
@@ -1056,15 +1056,32 @@
    "id": "5217746",
    "name": "Yang Hansen",
    "status": "Out",
-   "comment": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
-   "return": "2026-12-05",
-   "fantasy": "GTD",
+   "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
     "pts": 2.909091,
     "reb": 2.2727273,
     "ast": 0.8181818,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "id": "3995",
+   "name": "Jrue Holiday",
+   "status": "Day-To-Day",
+   "comment": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+   "return": "2026-12-05",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 22.0,
+    "min": 28.045454,
+    "pts": 13.818182,
+    "reb": 3.8181818,
+    "ast": 4.5454545,
     "this_season": true
    }
   },
@@ -1090,9 +1107,9 @@
    "id": "6606",
    "name": "Damian Lillard",
    "status": "Out",
-   "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
-   "return": "2026-12-05",
-   "fantasy": "GTD",
+   "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1124,7 +1141,7 @@
    "id": "4066211",
    "name": "Robert Williams III",
    "status": "Out",
-   "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+   "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
    "return": "2026-12-05",
    "fantasy": "GTD",
    "stats": {
