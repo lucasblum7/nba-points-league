@@ -1,4 +1,4 @@
-2026-12-06T06:00:19+00:00 ok
+2026-12-06T06:15:12+00:00 ok
 checked 2026-12-02 through 2026-12-06
 fetched 25 events
-changed: schedule
+changed: nothing
