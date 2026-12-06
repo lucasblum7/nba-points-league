@@ -2676,5 +2676,14 @@
   "away_score": 129,
   "home_score": 122,
   "cup": true
+ },
+ {
+  "id": "401909452",
+  "date": "2026-12-05",
+  "away": "Boston Celtics",
+  "home": "Detroit Pistons",
+  "away_score": 117,
+  "home_score": 103,
+  "cup": true
  }
 ]

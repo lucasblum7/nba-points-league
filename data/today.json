@@ -4,23 +4,23 @@
   {
    "id": "401909452",
    "time": "4:30 PM",
-   "state": "in",
-   "detail": "2:01 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Boston Celtics",
    "home": "Detroit Pistons",
-   "away_score": 113,
+   "away_score": 117,
    "home_score": 103,
    "cup": true
   },
   {
    "id": "401909453",
    "time": "7:00 PM",
-   "state": "pre",
-   "detail": "12/5 - 10:00 PM EST",
+   "state": "in",
+   "detail": "10:11 - 1st",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 4,
+   "home_score": 7,
    "cup": true
   }
  ]
