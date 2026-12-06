@@ -2855,8 +2855,8 @@
   "home": "Cleveland Cavaliers",
   "fav": "Cleveland Cavaliers",
   "spread": 1.5,
-  "away_ml": 103,
-  "home_ml": -122,
+  "away_ml": -104,
+  "home_ml": -113,
   "book": "DraftKings"
  },
  {
@@ -2865,8 +2865,8 @@
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
   "spread": 13.5,
-  "away_ml": 630,
-  "home_ml": -940,
+  "away_ml": 600,
+  "home_ml": -890,
   "book": "DraftKings"
  },
  {
@@ -2875,8 +2875,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 9.5,
-  "away_ml": 343,
-  "home_ml": -440,
+  "away_ml": 341,
+  "home_ml": -438,
   "book": "DraftKings"
  },
  {
@@ -2885,8 +2885,8 @@
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
   "spread": 8.5,
-  "away_ml": 262,
-  "home_ml": -326,
+  "away_ml": 286,
+  "home_ml": -358,
   "book": "DraftKings"
  },
  {
@@ -2894,7 +2894,7 @@
   "away": "Washington Wizards",
   "home": "New York Knicks",
   "fav": "New York Knicks",
-  "spread": 10.5,
+  "spread": 9.5,
   "away_ml": 361,
   "home_ml": -468,
   "book": "DraftKings"
@@ -2903,10 +2903,10 @@
   "date": "2026-12-06",
   "away": "Los Angeles Lakers",
   "home": "Oklahoma City Thunder",
-  "fav": "Los Angeles Lakers",
-  "spread": 2.5,
-  "away_ml": -130,
-  "home_ml": 110,
+  "fav": "Oklahoma City Thunder",
+  "spread": 1.5,
+  "away_ml": -105,
+  "home_ml": -113,
   "book": "DraftKings"
  },
  {
@@ -2914,9 +2914,9 @@
   "away": "Milwaukee Bucks",
   "home": "Utah Jazz",
   "fav": "Utah Jazz",
-  "spread": 2.5,
-  "away_ml": 121,
-  "home_ml": -143,
+  "spread": 3.5,
+  "away_ml": 124,
+  "home_ml": -148,
   "book": "DraftKings"
  }
 ]
