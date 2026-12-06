@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.7,
-   "top6": 74.8,
+   "top6": 74.7,
    "playin": 25.0,
    "proj_w": 48.0,
    "proj_l": 34.0,
@@ -52,8 +52,8 @@
    "playoffs": 0.3,
    "top6": 0.0,
    "playin": 3.6,
-   "proj_w": 25.1,
-   "proj_l": 56.9,
+   "proj_w": 25.0,
+   "proj_l": 57.0,
    "seed": 13.5,
    "conf": "East",
    "rating": -6.2,
@@ -78,7 +78,7 @@
   "Charlotte Hornets": {
    "playoffs": 3.4,
    "top6": 0.1,
-   "playin": 17.0,
+   "playin": 16.9,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 12.2,
@@ -105,10 +105,10 @@
   "Chicago Bulls": {
    "playoffs": 3.4,
    "top6": 0.1,
-   "playin": 19.3,
+   "playin": 19.7,
    "proj_w": 29.5,
    "proj_l": 52.5,
-   "seed": 12.0,
+   "seed": 11.9,
    "conf": "East",
    "rating": -5.4,
    "rating_wins": 26.4,
@@ -122,16 +122,9 @@
      "games": 2,
      "impact": 3.31,
      "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports."
-    },
-    {
-     "name": "Norman Powell",
-     "status": "Out",
-     "games": 1,
-     "impact": 3.3,
-     "comment": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Mo"
     }
    ],
-   "injury_wins": -0.2,
+   "injury_wins": -0.1,
    "sos_rank": 25,
    "games_left": 61,
    "prev": 3.0
@@ -171,9 +164,9 @@
    "prev": 68.2
   },
   "Dallas Mavericks": {
-   "playoffs": 36.5,
+   "playoffs": 36.8,
    "top6": 10.3,
-   "playin": 70.7,
+   "playin": 70.8,
    "proj_w": 41.0,
    "proj_l": 41.0,
    "seed": 8.9,
@@ -184,13 +177,6 @@
    "last5_margin": -3.2,
    "season_margin": -0.8,
    "injuries": [
-    {
-     "name": "Caleb Martin",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.54,
-     "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs."
-    },
     {
      "name": "Dereck Lively II",
      "status": "Out",
@@ -225,11 +211,11 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.7,
-   "top6": 92.0,
-   "playin": 8.0,
-   "proj_w": 51.4,
-   "proj_l": 30.6,
-   "seed": 3.6,
+   "top6": 91.8,
+   "playin": 8.2,
+   "proj_w": 51.3,
+   "proj_l": 30.7,
+   "seed": 3.7,
    "conf": "East",
    "rating": 3.4,
    "rating_wins": 50.2,
@@ -243,9 +229,9 @@
    "prev": 98.3
   },
   "Golden State Warriors": {
-   "playoffs": 18.7,
+   "playoffs": 18.8,
    "top6": 3.1,
-   "playin": 54.5,
+   "playin": 54.7,
    "proj_w": 37.8,
    "proj_l": 44.2,
    "seed": 10.0,
@@ -287,8 +273,8 @@
    "playoffs": 99.9,
    "top6": 99.1,
    "playin": 0.9,
-   "proj_w": 58.4,
-   "proj_l": 23.6,
+   "proj_w": 58.5,
+   "proj_l": 23.5,
    "seed": 2.3,
    "conf": "West",
    "rating": 6.1,
@@ -305,7 +291,7 @@
   "Indiana Pacers": {
    "playoffs": 19.9,
    "top6": 1.9,
-   "playin": 60.7,
+   "playin": 60.5,
    "proj_w": 34.5,
    "proj_l": 47.5,
    "seed": 10.1,
@@ -364,8 +350,8 @@
    "prev": 0.4
   },
   "Los Angeles Lakers": {
-   "playoffs": 97.8,
-   "top6": 90.2,
+   "playoffs": 97.7,
+   "top6": 90.1,
    "playin": 9.8,
    "proj_w": 53.4,
    "proj_l": 28.6,
@@ -438,7 +424,7 @@
   "Milwaukee Bucks": {
    "playoffs": 0.5,
    "top6": 0.0,
-   "playin": 3.5,
+   "playin": 3.4,
    "proj_w": 24.7,
    "proj_l": 57.3,
    "seed": 13.6,
@@ -463,7 +449,7 @@
    "prev": 0.5
   },
   "Minnesota Timberwolves": {
-   "playoffs": 96.0,
+   "playoffs": 96.1,
    "top6": 82.7,
    "playin": 17.1,
    "proj_w": 51.4,
@@ -611,10 +597,10 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 98.0,
-   "top6": 91.3,
-   "playin": 8.7,
-   "proj_w": 51.1,
-   "proj_l": 30.9,
+   "top6": 91.6,
+   "playin": 8.4,
+   "proj_w": 51.2,
+   "proj_l": 30.8,
    "seed": 3.7,
    "conf": "East",
    "rating": 2.1,
@@ -622,33 +608,18 @@
    "prior_wins": 50.5,
    "last5_margin": -0.2,
    "season_margin": 1.6,
-   "injuries": [
-    {
-     "name": "Jaylen Brown",
-     "status": "Out",
-     "games": 1,
-     "impact": 4.0,
-     "comment": "Brown (hamstring) is out for Friday's game against Atlanta."
-    },
-    {
-     "name": "Dean Wade",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.18,
-     "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta."
-    }
-   ],
-   "injury_wins": -0.1,
+   "injuries": [],
+   "injury_wins": 0.0,
    "sos_rank": 23,
    "games_left": 58,
    "prev": 98.1
   },
   "Phoenix Suns": {
-   "playoffs": 23.9,
-   "top6": 4.4,
-   "playin": 61.1,
-   "proj_w": 38.6,
-   "proj_l": 43.4,
+   "playoffs": 23.7,
+   "top6": 4.3,
+   "playin": 60.8,
+   "proj_w": 38.5,
+   "proj_l": 43.5,
    "seed": 9.7,
    "conf": "West",
    "rating": -0.7,
@@ -663,6 +634,13 @@
      "games": 28,
      "impact": 0.98,
      "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
+    },
+    {
+     "name": "Dejounte Murray",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.35,
+     "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports."
     }
    ],
    "injury_wins": -0.6,
@@ -672,8 +650,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 90.4,
-   "top6": 68.1,
-   "playin": 31.3,
+   "top6": 68.0,
+   "playin": 31.4,
    "proj_w": 49.2,
    "proj_l": 32.8,
    "seed": 5.6,

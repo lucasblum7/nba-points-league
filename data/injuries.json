@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T09",
+ "as_of": "2026-12-06T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -152,9 +152,9 @@
    "id": "2595516",
    "name": "Norman Powell",
    "status": "Out",
-   "comment": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports.",
-   "return": "2026-12-10",
-   "fantasy": "OUT",
+   "comment": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 29.461538,
@@ -234,6 +234,23 @@
   },
   {
    "team": "Cleveland Cavaliers",
+   "id": "5041951",
+   "name": "Meleek Thomas",
+   "status": "Day-To-Day",
+   "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 22.842106,
+    "pts": 12.263158,
+    "reb": 2.5789473,
+    "ast": 1.7894737,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Cleveland Cavaliers",
    "id": "5106268",
    "name": "Nae'Qwan Tomlin",
    "status": "Out",
@@ -299,8 +316,8 @@
    "name": "Caleb Martin",
    "status": "Out",
    "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
-   "return": "2026-12-14",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 21.933332,
@@ -314,10 +331,10 @@
    "team": "Dallas Mavericks",
    "id": "4432107",
    "name": "Marcus Sasser",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Sasser (leg) won't play Friday against the Spurs.",
-   "return": "2026-12-14",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 13.769231,
@@ -770,6 +787,23 @@
    }
   },
   {
+   "team": "Minnesota Timberwolves",
+   "id": "4431671",
+   "name": "Jaden McDaniels",
+   "status": "Day-To-Day",
+   "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 23.0,
+    "min": 33.608696,
+    "pts": 17.869566,
+    "reb": 6.5652175,
+    "ast": 3.6956522,
+    "this_season": true
+   }
+  },
+  {
    "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
@@ -921,8 +955,8 @@
    "name": "Jaylen Brown",
    "status": "Out",
    "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 33.1875,
@@ -955,8 +989,8 @@
    "name": "Dean Wade",
    "status": "Out",
    "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 26.6,
@@ -971,9 +1005,9 @@
    "id": "3907497",
    "name": "Dejounte Murray",
    "status": "Out",
-   "comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 9.0,
     "min": 31.333334,
@@ -1117,7 +1151,7 @@
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
-   "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "comment": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
    "return": "2026-12-08",
    "fantasy": "GTD",
    "stats": {
@@ -1289,10 +1323,10 @@
    "team": "Washington Wizards",
    "id": "4278129",
    "name": "Deandre Ayton",
-   "status": "Day-To-Day",
-   "comment": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 12.409091,
