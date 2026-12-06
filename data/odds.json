@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.5,
-   "top6": 75.5,
-   "playin": 24.2,
+   "top6": 75.4,
+   "playin": 24.3,
    "proj_w": 48.0,
    "proj_l": 34.0,
    "seed": 5.0,
@@ -137,7 +137,7 @@
    "prev": 3.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 68.7,
+   "playoffs": 68.8,
    "top6": 24.2,
    "playin": 72.1,
    "proj_w": 41.7,
@@ -210,8 +210,8 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.3,
-   "top6": 92.1,
-   "playin": 7.8,
+   "top6": 92.2,
+   "playin": 7.7,
    "proj_w": 51.4,
    "proj_l": 30.6,
    "seed": 3.6,
@@ -221,16 +221,8 @@
    "prior_wins": 49.5,
    "last5_margin": 3.0,
    "season_margin": 5.0,
-   "injuries": [
-    {
-     "name": "Javonte Green",
-     "status": "Out",
-     "games": 5,
-     "impact": 0.28,
-     "comment": ""
-    }
-   ],
-   "injury_wins": -0.0,
+   "injuries": [],
+   "injury_wins": 0.0,
    "sos_rank": 29,
    "games_left": 60,
    "prev": 98.7
@@ -238,7 +230,7 @@
   "Golden State Warriors": {
    "playoffs": 20.7,
    "top6": 3.2,
-   "playin": 56.8,
+   "playin": 56.9,
    "proj_w": 38.0,
    "proj_l": 44.0,
    "seed": 9.9,
@@ -296,7 +288,7 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 19.0,
+   "playoffs": 18.9,
    "top6": 2.0,
    "playin": 61.2,
    "proj_w": 34.6,
@@ -531,8 +523,8 @@
   },
   "New York Knicks": {
    "playoffs": 96.5,
-   "top6": 84.6,
-   "playin": 15.3,
+   "top6": 84.5,
+   "playin": 15.4,
    "proj_w": 49.4,
    "proj_l": 32.6,
    "seed": 4.4,
