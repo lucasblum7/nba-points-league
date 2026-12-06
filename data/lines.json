@@ -2864,9 +2864,9 @@
   "away": "Sacramento Kings",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 14.5,
-  "away_ml": 630,
-  "home_ml": -940,
+  "spread": 13.5,
+  "away_ml": 650,
+  "home_ml": -980,
   "book": "DraftKings"
  },
  {
@@ -2905,8 +2905,8 @@
   "home": "Oklahoma City Thunder",
   "fav": "Los Angeles Lakers",
   "spread": 2.5,
-  "away_ml": -142,
-  "home_ml": 120,
+  "away_ml": -135,
+  "home_ml": 114,
   "book": "DraftKings"
  },
  {
