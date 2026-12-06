@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T15",
+ "as_of": "2026-12-05T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -380,6 +380,23 @@
   },
   {
    "team": "Detroit Pistons",
+   "id": "2596112",
+   "name": "Javonte Green",
+   "status": "Out",
+   "comment": "",
+   "return": "",
+   "fantasy": "",
+   "stats": {
+    "gp": 21.0,
+    "min": 19.095238,
+    "pts": 7.285714,
+    "reb": 3.0,
+    "ast": 0.42857143,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Detroit Pistons",
    "id": "2990962",
    "name": "Taurean Prince",
    "status": "Out",
@@ -464,6 +481,40 @@
    }
   },
   {
+   "team": "Houston Rockets",
+   "id": "4592857",
+   "name": "Isaiah Crawford",
+   "status": "Day-To-Day",
+   "comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 5.3846154,
+    "pts": 2.3846154,
+    "reb": 1.1538461,
+    "ast": 0.23076923,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Houston Rockets",
+   "id": "4433192",
+   "name": "Tari Eason",
+   "status": "Day-To-Day",
+   "comment": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 22.0,
+    "min": 23.772728,
+    "pts": 10.136364,
+    "reb": 5.8636365,
+    "ast": 1.7272727,
+    "this_season": true
+   }
+  },
+  {
    "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
@@ -537,8 +588,8 @@
    "name": "Bradley Beal",
    "status": "Out",
    "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 6.0,
     "min": 20.166666,
@@ -546,57 +597,6 @@
     "reb": 0.8333333,
     "ast": 1.6666666,
     "this_season": false
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "4396907",
-   "name": "Darius Garland",
-   "status": "Day-To-Day",
-   "comment": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 32.285713,
-    "pts": 19.857143,
-    "reb": 2.142857,
-    "ast": 6.714286,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "4066648",
-   "name": "Rui Hachimura",
-   "status": "Day-To-Day",
-   "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 30.444445,
-    "pts": 14.722222,
-    "reb": 6.1666665,
-    "ast": 1.9444444,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "3913176",
-   "name": "Brandon Ingram",
-   "status": "Day-To-Day",
-   "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 5.0,
-    "min": 30.0,
-    "pts": 15.0,
-    "reb": 6.0,
-    "ast": 4.8,
-    "this_season": true
    }
   },
   {
@@ -655,7 +655,7 @@
    "id": "5214640",
    "name": "Kasparas Jakucionis",
    "status": "Out",
-   "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+   "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
    "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
@@ -665,23 +665,6 @@
     "reb": 2.5,
     "ast": 3.2777777,
     "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "4397114",
-   "name": "Cormac Ryan",
-   "status": "Day-To-Day",
-   "comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "return": "2026-12-05",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 11.0,
-    "min": 24.636364,
-    "pts": 14.272727,
-    "reb": 2.5454545,
-    "ast": 1.7272727,
-    "this_season": false
    }
   },
   {
@@ -971,7 +954,7 @@
    "id": "3907497",
    "name": "Dejounte Murray",
    "status": "Out",
-   "comment": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+   "comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
    "return": "2026-12-06",
    "fantasy": "GTD",
    "stats": {
@@ -1273,9 +1256,9 @@
    "id": "3133602",
    "name": "Svi Mykhailiuk",
    "status": "Out",
-   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "comment": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 20.05,
