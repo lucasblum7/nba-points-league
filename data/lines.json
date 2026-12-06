@@ -2865,8 +2865,8 @@
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
   "spread": 14.5,
-  "away_ml": 580,
-  "home_ml": -840,
+  "away_ml": 630,
+  "home_ml": -940,
   "book": "DraftKings"
  },
  {
@@ -2884,9 +2884,9 @@
   "away": "LA Clippers",
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
-  "spread": 6.5,
-  "away_ml": 227,
-  "home_ml": -277,
+  "spread": 7.5,
+  "away_ml": 241,
+  "home_ml": -296,
   "book": "DraftKings"
  },
  {
@@ -2895,8 +2895,8 @@
   "home": "New York Knicks",
   "fav": "New York Knicks",
   "spread": 11.5,
-  "away_ml": 380,
-  "home_ml": -497,
+  "away_ml": 429,
+  "home_ml": -574,
   "book": "DraftKings"
  },
  {
