@@ -5,22 +5,22 @@
    "id": "401937096",
    "time": "12:30 PM",
    "state": "in",
-   "detail": "8:41 - 4th",
+   "detail": "4:44 - 4th",
    "away": "Phoenix Suns",
    "home": "Houston Rockets",
-   "away_score": 83,
-   "home_score": 105,
+   "away_score": 92,
+   "home_score": 112,
    "cup": false
   },
   {
    "id": "401937097",
    "time": "2:00 PM",
    "state": "in",
-   "detail": "3:04 - 1st",
+   "detail": "47.4 - 1st",
    "away": "Milwaukee Bucks",
    "home": "Utah Jazz",
-   "away_score": 25,
-   "home_score": 21,
+   "away_score": 30,
+   "home_score": 28,
    "cup": false
   },
   {
