@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.7,
-   "top6": 74.7,
-   "playin": 25.1,
+   "top6": 74.8,
+   "playin": 25.0,
    "proj_w": 48.0,
    "proj_l": 34.0,
    "seed": 5.0,
@@ -33,9 +33,9 @@
    "playoffs": 99.8,
    "top6": 99.4,
    "playin": 0.6,
-   "proj_w": 56.7,
-   "proj_l": 25.3,
-   "seed": 1.8,
+   "proj_w": 56.6,
+   "proj_l": 25.4,
+   "seed": 1.9,
    "conf": "East",
    "rating": 6.5,
    "rating_wins": 58.6,
@@ -76,9 +76,9 @@
    "prev": 0.6
   },
   "Charlotte Hornets": {
-   "playoffs": 3.5,
+   "playoffs": 3.4,
    "top6": 0.1,
-   "playin": 17.0,
+   "playin": 16.9,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 12.2,
@@ -105,7 +105,7 @@
   "Chicago Bulls": {
    "playoffs": 3.4,
    "top6": 0.1,
-   "playin": 19.3,
+   "playin": 19.4,
    "proj_w": 29.5,
    "proj_l": 52.5,
    "seed": 12.0,
@@ -138,7 +138,7 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 66.8,
-   "top6": 24.7,
+   "top6": 24.6,
    "playin": 71.9,
    "proj_w": 41.8,
    "proj_l": 40.2,
@@ -171,11 +171,11 @@
    "prev": 68.2
   },
   "Dallas Mavericks": {
-   "playoffs": 37.5,
-   "top6": 10.6,
+   "playoffs": 36.6,
+   "top6": 10.3,
    "playin": 70.8,
-   "proj_w": 41.1,
-   "proj_l": 40.9,
+   "proj_w": 41.0,
+   "proj_l": 41.0,
    "seed": 8.9,
    "conf": "West",
    "rating": -0.9,
@@ -205,9 +205,9 @@
    "prev": 35.8
   },
   "Denver Nuggets": {
-   "playoffs": 91.7,
-   "top6": 71.9,
-   "playin": 27.5,
+   "playoffs": 91.9,
+   "top6": 71.7,
+   "playin": 27.7,
    "proj_w": 49.8,
    "proj_l": 32.2,
    "seed": 5.4,
@@ -225,49 +225,27 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.7,
-   "top6": 91.6,
-   "playin": 8.4,
-   "proj_w": 51.3,
-   "proj_l": 30.7,
-   "seed": 3.7,
+   "top6": 92.0,
+   "playin": 8.0,
+   "proj_w": 51.4,
+   "proj_l": 30.6,
+   "seed": 3.6,
    "conf": "East",
    "rating": 3.4,
    "rating_wins": 50.2,
    "prior_wins": 49.5,
    "last5_margin": 3.0,
    "season_margin": 5.0,
-   "injuries": [
-    {
-     "name": "Cade Cunningham",
-     "status": "Out",
-     "games": 1,
-     "impact": 5.12,
-     "comment": "Cunningham (knee) won't play Saturday against the Celtics."
-    },
-    {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "games": 1,
-     "impact": 1.94,
-     "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring "
-    },
-    {
-     "name": "Javonte Green",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.21,
-     "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minute"
-    }
-   ],
-   "injury_wins": -0.2,
+   "injuries": [],
+   "injury_wins": 0.0,
    "sos_rank": 29,
    "games_left": 60,
    "prev": 98.3
   },
   "Golden State Warriors": {
-   "playoffs": 18.6,
+   "playoffs": 18.7,
    "top6": 3.1,
-   "playin": 54.4,
+   "playin": 54.5,
    "proj_w": 37.8,
    "proj_l": 44.2,
    "seed": 10.0,
@@ -325,9 +303,9 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 19.7,
+   "playoffs": 19.8,
    "top6": 1.9,
-   "playin": 60.6,
+   "playin": 60.7,
    "proj_w": 34.5,
    "proj_l": 47.5,
    "seed": 10.1,
@@ -387,8 +365,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.8,
-   "top6": 90.3,
-   "playin": 9.7,
+   "top6": 90.2,
+   "playin": 9.8,
    "proj_w": 53.4,
    "proj_l": 28.6,
    "seed": 4.0,
@@ -405,9 +383,9 @@
    "prev": 97.6
   },
   "Memphis Grizzlies": {
-   "playoffs": 63.5,
-   "top6": 28.8,
-   "playin": 65.7,
+   "playoffs": 63.7,
+   "top6": 28.9,
+   "playin": 65.6,
    "proj_w": 44.6,
    "proj_l": 37.4,
    "seed": 7.5,
@@ -431,20 +409,6 @@
      "games": 19,
      "impact": 0.21,
      "comment": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
-    },
-    {
-     "name": "Jerami Grant",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.96,
-     "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
-    },
-    {
-     "name": "Scotty Pippen Jr.",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.22,
-     "comment": "Pippen (back) is out for Wednesday's game against the Clippers."
     }
    ],
    "injury_wins": -0.6,
@@ -455,7 +419,7 @@
   "Miami Heat": {
    "playoffs": 97.1,
    "top6": 87.7,
-   "playin": 12.2,
+   "playin": 12.3,
    "proj_w": 50.3,
    "proj_l": 31.7,
    "seed": 4.1,
@@ -474,9 +438,9 @@
   "Milwaukee Bucks": {
    "playoffs": 0.5,
    "top6": 0.0,
-   "playin": 3.3,
-   "proj_w": 24.6,
-   "proj_l": 57.4,
+   "playin": 3.4,
+   "proj_w": 24.7,
+   "proj_l": 57.3,
    "seed": 13.6,
    "conf": "East",
    "rating": -6.4,
@@ -500,7 +464,7 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 96.2,
-   "top6": 83.3,
+   "top6": 83.2,
    "playin": 16.6,
    "proj_w": 51.5,
    "proj_l": 30.5,
@@ -559,15 +523,15 @@
    "prev": 0.2
   },
   "New York Knicks": {
-   "playoffs": 97.2,
-   "top6": 85.2,
-   "playin": 14.7,
-   "proj_w": 49.3,
-   "proj_l": 32.7,
-   "seed": 4.5,
+   "playoffs": 97.3,
+   "top6": 85.4,
+   "playin": 14.6,
+   "proj_w": 49.4,
+   "proj_l": 32.6,
+   "seed": 4.4,
    "conf": "East",
-   "rating": 3.7,
-   "rating_wins": 51.1,
+   "rating": 3.8,
+   "rating_wins": 51.2,
    "prior_wins": 52.5,
    "last5_margin": -5.0,
    "season_margin": 3.3,
@@ -579,8 +543,8 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 80.0,
-   "top6": 41.4,
-   "playin": 56.0,
+   "top6": 41.3,
+   "playin": 56.1,
    "proj_w": 46.1,
    "proj_l": 35.9,
    "seed": 6.9,
@@ -619,11 +583,11 @@
    "prev": 77.2
   },
   "Orlando Magic": {
-   "playoffs": 68.7,
-   "top6": 29.1,
-   "playin": 67.2,
-   "proj_w": 42.3,
-   "proj_l": 39.7,
+   "playoffs": 68.6,
+   "top6": 28.9,
+   "playin": 67.4,
+   "proj_w": 42.2,
+   "proj_l": 39.8,
    "seed": 7.4,
    "conf": "East",
    "rating": 0.3,
@@ -646,11 +610,11 @@
    "prev": 68.2
   },
   "Philadelphia 76ers": {
-   "playoffs": 98.1,
-   "top6": 91.7,
-   "playin": 8.3,
-   "proj_w": 51.3,
-   "proj_l": 30.7,
+   "playoffs": 98.0,
+   "top6": 91.4,
+   "playin": 8.6,
+   "proj_w": 51.1,
+   "proj_l": 30.9,
    "seed": 3.7,
    "conf": "East",
    "rating": 2.1,
@@ -680,9 +644,9 @@
    "prev": 98.1
   },
   "Phoenix Suns": {
-   "playoffs": 23.8,
+   "playoffs": 23.9,
    "top6": 4.4,
-   "playin": 61.0,
+   "playin": 61.1,
    "proj_w": 38.6,
    "proj_l": 43.4,
    "seed": 9.7,
@@ -707,11 +671,11 @@
    "prev": 23.6
   },
   "Portland Trail Blazers": {
-   "playoffs": 90.1,
-   "top6": 67.2,
-   "playin": 32.2,
-   "proj_w": 49.1,
-   "proj_l": 32.9,
+   "playoffs": 90.5,
+   "top6": 67.9,
+   "playin": 31.5,
+   "proj_w": 49.2,
+   "proj_l": 32.8,
    "seed": 5.6,
    "conf": "West",
    "rating": 3.3,
@@ -726,16 +690,9 @@
      "games": 38,
      "impact": 1.77,
      "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
-    },
-    {
-     "name": "Damian Lillard",
-     "status": "Out",
-     "games": 1,
-     "impact": 3.61,
-     "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis."
     }
    ],
-   "injury_wins": -1.5,
+   "injury_wins": -1.4,
    "sos_rank": 13,
    "games_left": 59,
    "prev": 90.9
@@ -771,8 +728,8 @@
    "playoffs": 100.0,
    "top6": 99.9,
    "playin": 0.1,
-   "proj_w": 62.0,
-   "proj_l": 20.0,
+   "proj_w": 61.9,
+   "proj_l": 20.1,
    "seed": 1.5,
    "conf": "West",
    "rating": 8.7,
@@ -788,8 +745,8 @@
   },
   "Toronto Raptors": {
    "playoffs": 51.7,
-   "top6": 13.8,
-   "playin": 76.3,
+   "top6": 13.7,
+   "playin": 76.4,
    "proj_w": 39.5,
    "proj_l": 42.5,
    "seed": 8.4,
@@ -862,15 +819,15 @@
    "prev": 0.2
   },
   "Washington Wizards": {
-   "playoffs": 1.9,
+   "playoffs": 1.8,
    "top6": 0.0,
-   "playin": 11.5,
-   "proj_w": 28.0,
-   "proj_l": 54.0,
+   "playin": 11.2,
+   "proj_w": 27.9,
+   "proj_l": 54.1,
    "seed": 12.5,
    "conf": "East",
    "rating": -4.8,
-   "rating_wins": 28.1,
+   "rating_wins": 28.0,
    "prior_wins": 34.5,
    "last5_margin": -7.2,
    "season_margin": -6.7,

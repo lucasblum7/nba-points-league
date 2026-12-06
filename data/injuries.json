@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T06",
+ "as_of": "2026-12-06T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -350,8 +350,8 @@
    "name": "Cade Cunningham",
    "status": "Out",
    "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 34.8,
@@ -367,8 +367,8 @@
    "name": "Jalen Duren",
    "status": "Out",
    "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 2.0,
     "min": 19.0,
@@ -382,10 +382,10 @@
    "team": "Detroit Pistons",
    "id": "2596112",
    "name": "Javonte Green",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 18.363636,
@@ -1006,8 +1006,8 @@
    "name": "Yang Hansen",
    "status": "Out",
    "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
@@ -1021,10 +1021,10 @@
    "team": "Portland Trail Blazers",
    "id": "3995",
    "name": "Jrue Holiday",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-   "return": "2026-12-08",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 28.045454,
@@ -1057,8 +1057,8 @@
    "name": "Damian Lillard",
    "status": "Out",
    "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1444,8 +1444,8 @@
    "name": "Jerami Grant",
    "status": "Out",
    "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 22.266666,
@@ -1478,8 +1478,8 @@
    "name": "Scotty Pippen Jr.",
    "status": "Out",
    "comment": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
    "stats": {
     "gp": 5.0,
     "min": 16.0,

@@ -46,16 +46,16 @@
    "time": "4:00 PM",
    "away": "Los Angeles Lakers",
    "home": "Oklahoma City Thunder",
-   "away_ml": -105,
-   "home_ml": -113
+   "away_ml": 103,
+   "home_ml": -121
   },
   {
    "date": "2026-12-06",
    "time": "2:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Utah Jazz",
-   "away_ml": 124,
-   "home_ml": -148
+   "away_ml": 130,
+   "home_ml": -154
   },
   {
    "date": "2026-12-07",

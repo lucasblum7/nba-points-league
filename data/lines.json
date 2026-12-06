@@ -2894,7 +2894,7 @@
   "away": "Washington Wizards",
   "home": "New York Knicks",
   "fav": "New York Knicks",
-  "spread": 9.5,
+  "spread": 10.5,
   "away_ml": 361,
   "home_ml": -468,
   "book": "DraftKings"
@@ -2905,8 +2905,8 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 1.5,
-  "away_ml": -105,
-  "home_ml": -113,
+  "away_ml": 103,
+  "home_ml": -121,
   "book": "DraftKings"
  },
  {
