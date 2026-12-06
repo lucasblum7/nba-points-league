@@ -15,12 +15,12 @@
   {
    "id": "401909453",
    "time": "7:00 PM",
-   "state": "in",
-   "detail": "3:27 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
-   "away_score": 95,
-   "home_score": 80,
+   "away_score": 102,
+   "home_score": 88,
    "cup": true
   }
  ]

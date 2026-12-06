@@ -2685,5 +2685,14 @@
   "away_score": 117,
   "home_score": 103,
   "cup": true
+ },
+ {
+  "id": "401909453",
+  "date": "2026-12-05",
+  "away": "Memphis Grizzlies",
+  "home": "Portland Trail Blazers",
+  "away_score": 102,
+  "home_score": 88,
+  "cup": true
  }
 ]

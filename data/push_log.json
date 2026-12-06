@@ -9,7 +9,8 @@
   "recap|2026-12-01",
   "recap|2026-12-02",
   "recap|2026-12-03",
-  "recap|2026-12-04"
+  "recap|2026-12-04",
+  "recap|2026-12-05"
  ],
  "sent": {
   "lineup|2026-11-25|Darin": "2026-11-25",
@@ -571,7 +572,14 @@
   "soon|401909453|Dom": "2026-12-05",
   "final|401909452|OJ": "2026-12-05",
   "move|Lucas|3|2026-12-05": "2026-12-05",
-  "move|OJ|1|2026-12-05": "2026-12-05"
+  "move|OJ|1|2026-12-05": "2026-12-05",
+  "final|401909453|Rahul": "2026-12-05",
+  "final|401909453|Dom": "2026-12-05",
+  "recap|2026-12-05|Dom": "2026-12-05",
+  "recap|2026-12-05|OJ": "2026-12-05",
+  "recap|2026-12-05|Rahul": "2026-12-05",
+  "lead|7|Lucas|Rahul|Rahul|2026-12-05": "2026-12-05",
+  "move|OJ|2|2026-12-05": "2026-12-05"
  },
  "state": {
   "leads": {
@@ -581,7 +589,7 @@
    "6|Lucas|Parker": "Lucas",
    "6|Rahul|Darin": "Rahul",
    "6|Dom|OJ": "OJ",
-   "7|Lucas|Rahul": "Lucas",
+   "7|Lucas|Rahul": "Rahul",
    "7|Parker|Dom": "Parker",
    "7|Darin|OJ": "Darin"
   },
@@ -589,7 +597,7 @@
    "Darin": 4,
    "Dom": 6,
    "Lucas": 3,
-   "OJ": 1,
+   "OJ": 2,
    "Parker": 5,
    "Rahul": 1
   },
