@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T12",
+ "as_of": "2026-12-06T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -81,44 +81,10 @@
   },
   {
    "team": "New Orleans Pelicans",
-   "id": "4437244",
-   "name": "Jalen Green",
-   "status": "Day-To-Day",
-   "comment": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 27.3,
-    "pts": 13.05,
-    "reb": 3.6,
-    "ast": 3.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New Orleans Pelicans",
-   "id": "4277813",
-   "name": "Herbert Jones",
-   "status": "Day-To-Day",
-   "comment": "Jones (knee) is out for Wednesday's game against the Lakers.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 25.52381,
-    "pts": 6.428571,
-    "reb": 3.0,
-    "ast": 1.7619047,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New Orleans Pelicans",
    "id": "4683634",
    "name": "Bennedict Mathurin",
    "status": "Day-To-Day",
-   "comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+   "comment": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
@@ -127,6 +93,23 @@
     "pts": 5.076923,
     "reb": 1.6153846,
     "ast": 1.0769231,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "id": "4997538",
+   "name": "Karlo Matkovic",
+   "status": "Day-To-Day",
+   "comment": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 16.0,
+    "pts": 5.6,
+    "reb": 3.45,
+    "ast": 0.75,
     "this_season": true
    }
   },
@@ -183,23 +166,6 @@
   },
   {
    "team": "Cleveland Cavaliers",
-   "id": "4066328",
-   "name": "Jarrett Allen",
-   "status": "Day-To-Day",
-   "comment": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 28.105263,
-    "pts": 13.368421,
-    "reb": 8.736842,
-    "ast": 1.7368422,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Cleveland Cavaliers",
    "id": "4432158",
    "name": "Evan Mobley",
    "status": "Out",
@@ -236,10 +202,10 @@
    "team": "Cleveland Cavaliers",
    "id": "5041951",
    "name": "Meleek Thomas",
-   "status": "Day-To-Day",
-   "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 22.842106,
@@ -515,54 +481,20 @@
    }
   },
   {
-   "team": "Houston Rockets",
-   "id": "4592857",
-   "name": "Isaiah Crawford",
-   "status": "Day-To-Day",
-   "comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 5.3846154,
-    "pts": 2.3846154,
-    "reb": 1.1538461,
-    "ast": 0.23076923,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "4433192",
-   "name": "Tari Eason",
-   "status": "Day-To-Day",
-   "comment": "Eason (illness) is questionable for Sunday's game against the Suns.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 23.772728,
-    "pts": 10.136364,
-    "reb": 5.8636365,
-    "ast": 1.7272727,
-    "this_season": true
-   }
-  },
-  {
    "team": "Indiana Pacers",
-   "id": "4396993",
-   "name": "Tyrese Haliburton",
+   "id": "5157066",
+   "name": "Johnny Furphy",
    "status": "Out",
-   "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 5.0,
-    "min": 29.6,
-    "pts": 19.8,
-    "reb": 4.0,
-    "ast": 8.8,
-    "this_season": true
+    "gp": 35.0,
+    "min": 18.37143,
+    "pts": 5.142857,
+    "reb": 4.3714285,
+    "ast": 1.1714286,
+    "this_season": false
    }
   },
   {
@@ -579,23 +511,6 @@
     "pts": 9.095238,
     "reb": 3.1904762,
     "ast": 2.6190476,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 9.0,
-    "min": 14.111111,
-    "pts": 7.888889,
-    "reb": 2.2222223,
-    "ast": 4.2222223,
     "this_season": true
    }
   },
@@ -669,10 +584,27 @@
   },
   {
    "team": "Miami Heat",
+   "id": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "status": "Day-To-Day",
+   "comment": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 32.4,
+    "pts": 28.45,
+    "reb": 12.85,
+    "ast": 5.05,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Miami Heat",
    "id": "4601025",
    "name": "Pelle Larsson",
    "status": "Day-To-Day",
-   "comment": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
+   "comment": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
@@ -681,23 +613,6 @@
     "pts": 10.777778,
     "reb": 3.0,
     "ast": 3.3333333,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "5214640",
-   "name": "Kasparas Jakucionis",
-   "status": "Out",
-   "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 17.555555,
-    "pts": 8.222222,
-    "reb": 2.5,
-    "ast": 3.2777777,
     "this_season": true
    }
   },
@@ -790,16 +705,33 @@
    "team": "Minnesota Timberwolves",
    "id": "4431671",
    "name": "Jaden McDaniels",
-   "status": "Day-To-Day",
-   "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 33.608696,
     "pts": 17.869566,
     "reb": 6.5652175,
     "ast": 3.6956522,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Brooklyn Nets",
+   "id": "5175643",
+   "name": "Egor Demin",
+   "status": "Day-To-Day",
+   "comment": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 15.0,
+    "min": 22.866667,
+    "pts": 10.733334,
+    "reb": 2.2,
+    "ast": 3.0,
     "this_season": true
    }
   },
@@ -825,9 +757,9 @@
    "id": "3150844",
    "name": "Moritz Wagner",
    "status": "Out",
-   "comment": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 17.058823,
@@ -858,10 +790,10 @@
    "team": "New York Knicks",
    "id": "3934719",
    "name": "OG Anunoby",
-   "status": "Day-To-Day",
-   "comment": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 34.11111,
@@ -1409,9 +1341,9 @@
    "id": "4395625",
    "name": "RJ Barrett",
    "status": "Out",
-   "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
+   "comment": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 34.07143,
@@ -1425,10 +1357,10 @@
    "team": "Toronto Raptors",
    "id": "4431684",
    "name": "Trayce Jackson-Davis",
-   "status": "Day-To-Day",
-   "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 8.733334,
@@ -1552,18 +1484,18 @@
   },
   {
    "team": "Charlotte Hornets",
-   "id": "3032979",
-   "name": "Dennis Schroder",
-   "status": "Out",
-   "comment": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "id": "4395651",
+   "name": "Coby White",
+   "status": "Day-To-Day",
+   "comment": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "return": "2026-12-07",
+   "fantasy": "GTD",
    "stats": {
-    "gp": 9.0,
-    "min": 29.88889,
-    "pts": 10.222222,
-    "reb": 3.5555556,
-    "ast": 4.888889,
+    "gp": 13.0,
+    "min": 23.615385,
+    "pts": 17.384615,
+    "reb": 2.6153846,
+    "ast": 3.8461537,
     "this_season": true
    }
   }

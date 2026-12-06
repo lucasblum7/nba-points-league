@@ -2694,5 +2694,13 @@
   "away_score": 102,
   "home_score": 88,
   "cup": true
+ },
+ {
+  "id": "401937096",
+  "date": "2026-12-06",
+  "away": "Phoenix Suns",
+  "home": "Houston Rockets",
+  "away_score": 110,
+  "home_score": 121
  }
 ]
