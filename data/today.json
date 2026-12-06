@@ -4,12 +4,12 @@
   {
    "id": "401937096",
    "time": "12:30 PM",
-   "state": "pre",
-   "detail": "12/6 - 3:30 PM EST",
+   "state": "in",
+   "detail": "8:49 - 1st",
    "away": "Phoenix Suns",
    "home": "Houston Rockets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 8,
+   "home_score": 8,
    "cup": false
   },
   {
