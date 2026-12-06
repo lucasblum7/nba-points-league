@@ -3,15 +3,6 @@
  "games": [
   {
    "date": "2026-12-05",
-   "time": "4:30 PM",
-   "away": "Boston Celtics",
-   "home": "Detroit Pistons",
-   "cup": true,
-   "away_ml": -205,
-   "home_ml": 171
-  },
-  {
-   "date": "2026-12-05",
    "time": "7:00 PM",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
@@ -56,8 +47,8 @@
    "time": "3:00 PM",
    "away": "Washington Wizards",
    "home": "New York Knicks",
-   "away_ml": 401,
-   "home_ml": -530
+   "away_ml": 380,
+   "home_ml": -497
   },
   {
    "date": "2026-12-06",
