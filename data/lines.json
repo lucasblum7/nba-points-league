@@ -2853,7 +2853,7 @@
   "date": "2026-12-06",
   "away": "Orlando Magic",
   "home": "Cleveland Cavaliers",
-  "fav": "Orlando Magic",
+  "fav": "Cleveland Cavaliers",
   "spread": 1.5,
   "away_ml": -111,
   "home_ml": -107,
@@ -2885,8 +2885,8 @@
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
   "spread": 8.5,
-  "away_ml": 286,
-  "home_ml": -358,
+  "away_ml": 271,
+  "home_ml": -337,
   "book": "DraftKings"
  },
  {
@@ -2905,8 +2905,8 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 1.5,
-  "away_ml": 103,
-  "home_ml": -121,
+  "away_ml": -101,
+  "home_ml": -117,
   "book": "DraftKings"
  },
  {
@@ -2915,8 +2915,8 @@
   "home": "Utah Jazz",
   "fav": "Utah Jazz",
   "spread": 3.5,
-  "away_ml": 130,
-  "home_ml": -154,
+  "away_ml": 125,
+  "home_ml": -148,
   "book": "DraftKings"
  }
 ]
