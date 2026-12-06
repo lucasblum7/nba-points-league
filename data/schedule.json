@@ -87,8 +87,8 @@
    "away": "Boston Celtics",
    "home": "Atlanta Hawks",
    "cup": true,
-   "away_ml": -160,
-   "home_ml": 135
+   "away_ml": -155,
+   "home_ml": 130
   },
   {
    "date": "2026-12-08",
