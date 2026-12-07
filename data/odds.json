@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.0,
-   "top6": 73.9,
-   "playin": 25.8,
+   "top6": 74.0,
+   "playin": 25.7,
    "proj_w": 47.5,
    "proj_l": 34.5,
    "seed": 5.1,
@@ -58,13 +58,13 @@
   "Brooklyn Nets": {
    "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 3.0,
-   "proj_w": 24.7,
-   "proj_l": 57.3,
-   "seed": 13.6,
+   "playin": 3.2,
+   "proj_w": 24.9,
+   "proj_l": 57.1,
+   "seed": 13.5,
    "conf": "East",
-   "rating": -6.3,
-   "rating_wins": 24.0,
+   "rating": -6.2,
+   "rating_wins": 24.2,
    "prior_wins": 24.5,
    "last5_margin": -3.0,
    "season_margin": -7.6,
@@ -92,7 +92,7 @@
   "Charlotte Hornets": {
    "playoffs": 3.6,
    "top6": 0.2,
-   "playin": 16.1,
+   "playin": 16.2,
    "proj_w": 28.9,
    "proj_l": 53.1,
    "seed": 12.2,
@@ -111,13 +111,13 @@
   "Chicago Bulls": {
    "playoffs": 2.6,
    "top6": 0.1,
-   "playin": 17.1,
-   "proj_w": 29.4,
-   "proj_l": 52.6,
-   "seed": 12.0,
+   "playin": 16.1,
+   "proj_w": 29.2,
+   "proj_l": 52.8,
+   "seed": 12.1,
    "conf": "East",
-   "rating": -5.4,
-   "rating_wins": 26.3,
+   "rating": -5.5,
+   "rating_wins": 26.2,
    "prior_wins": 29.5,
    "last5_margin": 2.2,
    "season_margin": -5.5,
@@ -128,16 +128,23 @@
      "games": 2,
      "impact": 3.31,
      "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports."
+    },
+    {
+     "name": "Norman Powell",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.3,
+     "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 24,
    "games_left": 61,
    "prev": 3.2
   },
   "Cleveland Cavaliers": {
    "playoffs": 60.3,
-   "top6": 19.6,
+   "top6": 19.5,
    "playin": 74.7,
    "proj_w": 40.7,
    "proj_l": 41.3,
@@ -164,14 +171,14 @@
   },
   "Dallas Mavericks": {
    "playoffs": 39.0,
-   "top6": 10.9,
-   "playin": 70.0,
+   "top6": 11.0,
+   "playin": 69.9,
    "proj_w": 41.0,
    "proj_l": 41.0,
    "seed": 8.8,
    "conf": "West",
    "rating": -0.8,
-   "rating_wins": 38.8,
+   "rating_wins": 38.9,
    "prior_wins": 34.5,
    "last5_margin": -3.2,
    "season_margin": -0.8,
@@ -190,7 +197,7 @@
    "prev": 37.2
   },
   "Denver Nuggets": {
-   "playoffs": 92.2,
+   "playoffs": 92.3,
    "top6": 75.0,
    "playin": 24.5,
    "proj_w": 50.0,
@@ -228,9 +235,9 @@
    "prev": 98.2
   },
   "Golden State Warriors": {
-   "playoffs": 22.1,
-   "top6": 3.9,
-   "playin": 58.6,
+   "playoffs": 21.9,
+   "top6": 4.0,
+   "playin": 58.4,
    "proj_w": 38.3,
    "proj_l": 43.7,
    "seed": 9.8,
@@ -290,7 +297,7 @@
   "Indiana Pacers": {
    "playoffs": 20.0,
    "top6": 2.4,
-   "playin": 61.3,
+   "playin": 61.6,
    "proj_w": 34.8,
    "proj_l": 47.2,
    "seed": 10.1,
@@ -375,9 +382,9 @@
    "prev": 98.2
   },
   "Memphis Grizzlies": {
-   "playoffs": 64.3,
-   "top6": 28.4,
-   "playin": 65.9,
+   "playoffs": 64.2,
+   "top6": 28.2,
+   "playin": 66.1,
    "proj_w": 44.4,
    "proj_l": 37.6,
    "seed": 7.6,
@@ -401,6 +408,20 @@
      "games": 19,
      "impact": 0.21,
      "comment": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
+    },
+    {
+     "name": "Jerami Grant",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.96,
+     "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
+    },
+    {
+     "name": "Scotty Pippen Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.22,
+     "comment": "Pippen (back) is out for Wednesday's game against the Clippers."
     }
    ],
    "injury_wins": -0.6,
@@ -410,7 +431,7 @@
   },
   "Miami Heat": {
    "playoffs": 96.6,
-   "top6": 86.5,
+   "top6": 86.6,
    "playin": 13.4,
    "proj_w": 50.0,
    "proj_l": 32.0,
@@ -428,7 +449,7 @@
    "prev": 97.1
   },
   "Milwaukee Bucks": {
-   "playoffs": 0.2,
+   "playoffs": 0.3,
    "top6": 0.0,
    "playin": 1.9,
    "proj_w": 23.5,
@@ -455,7 +476,7 @@
    "prev": 0.2
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.3,
+   "playoffs": 95.2,
    "top6": 82.8,
    "playin": 17.0,
    "proj_w": 51.3,
@@ -480,7 +501,7 @@
      "status": "Out",
      "games": 12,
      "impact": 0.97,
-     "comment": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski o"
+     "comment": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday."
     }
    ],
    "injury_wins": -0.9,
@@ -496,13 +517,21 @@
    "proj_l": 55.4,
    "seed": 13.0,
    "conf": "West",
-   "rating": -5.5,
+   "rating": -5.4,
    "rating_wins": 26.3,
    "prior_wins": 28.5,
    "last5_margin": -0.8,
    "season_margin": -6.6,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Karlo Matkovic",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.08,
+     "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 2,
    "games_left": 59,
    "prev": 0.1
@@ -527,8 +556,8 @@
    "prev": 95.2
   },
   "Oklahoma City Thunder": {
-   "playoffs": 75.3,
-   "top6": 34.7,
+   "playoffs": 75.5,
+   "top6": 34.8,
    "playin": 61.1,
    "proj_w": 45.3,
    "proj_l": 36.7,
@@ -596,7 +625,7 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 98.1,
-   "top6": 92.0,
+   "top6": 91.9,
    "playin": 8.0,
    "proj_w": 51.1,
    "proj_l": 30.9,
@@ -614,9 +643,9 @@
    "prev": 98.0
   },
   "Phoenix Suns": {
-   "playoffs": 22.2,
+   "playoffs": 22.3,
    "top6": 4.3,
-   "playin": 57.6,
+   "playin": 57.7,
    "proj_w": 38.3,
    "proj_l": 43.7,
    "seed": 9.8,
@@ -716,9 +745,9 @@
   "Toronto Raptors": {
    "playoffs": 53.3,
    "top6": 15.3,
-   "playin": 75.3,
-   "proj_w": 39.7,
-   "proj_l": 42.3,
+   "playin": 75.4,
+   "proj_w": 39.8,
+   "proj_l": 42.2,
    "seed": 8.3,
    "conf": "East",
    "rating": 0.2,
@@ -777,7 +806,7 @@
   "Washington Wizards": {
    "playoffs": 2.8,
    "top6": 0.1,
-   "playin": 15.9,
+   "playin": 16.0,
    "proj_w": 29.1,
    "proj_l": 52.9,
    "seed": 12.1,

@@ -14,8 +14,8 @@
    "time": "4:00 PM",
    "away": "Miami Heat",
    "home": "Indiana Pacers",
-   "away_ml": 110,
-   "home_ml": -130
+   "away_ml": 114,
+   "home_ml": -135
   },
   {
    "date": "2026-12-07",
@@ -30,8 +30,8 @@
    "time": "4:30 PM",
    "away": "Charlotte Hornets",
    "home": "Toronto Raptors",
-   "away_ml": 196,
-   "home_ml": -237
+   "away_ml": 205,
+   "home_ml": -249
   },
   {
    "date": "2026-12-08",

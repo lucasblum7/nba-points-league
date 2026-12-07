@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T09",
+ "as_of": "2026-12-07T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -83,10 +83,10 @@
    "team": "New Orleans Pelicans",
    "id": "4683634",
    "name": "Bennedict Mathurin",
-   "status": "Day-To-Day",
-   "comment": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -100,10 +100,10 @@
    "team": "New Orleans Pelicans",
    "id": "4997538",
    "name": "Karlo Matkovic",
-   "status": "Day-To-Day",
-   "comment": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
@@ -135,9 +135,9 @@
    "id": "2595516",
    "name": "Norman Powell",
    "status": "Out",
-   "comment": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 29.461538,
@@ -324,6 +324,23 @@
     "pts": 3.4545455,
     "reb": 2.2727273,
     "ast": 0.6363636,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Denver Nuggets",
+   "id": "3936299",
+   "name": "Jamal Murray",
+   "status": "Day-To-Day",
+   "comment": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 36.35,
+    "pts": 26.05,
+    "reb": 4.55,
+    "ast": 5.25,
     "this_season": true
    }
   },
@@ -672,7 +689,7 @@
    "id": "4432247",
    "name": "Jaylen Clark",
    "status": "Out",
-   "comment": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
+   "comment": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -689,7 +706,7 @@
    "id": "3934673",
    "name": "Donte DiVincenzo",
    "status": "Out",
-   "comment": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
+   "comment": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
    "return": "2027-01-03",
    "fantasy": "OUT",
    "stats": {
@@ -737,23 +754,6 @@
   },
   {
    "team": "Brooklyn Nets",
-   "id": "5175643",
-   "name": "Egor Demin",
-   "status": "Day-To-Day",
-   "comment": "Demin (back) is listed as probable for Monday's game against the Bulls.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 22.866667,
-    "pts": 10.733334,
-    "reb": 2.2,
-    "ast": 3.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
    "status": "Out",
@@ -783,23 +783,6 @@
     "pts": 9.470589,
     "reb": 3.1176472,
     "ast": 1.4705882,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
-   "id": "4683730",
-   "name": "Jaden Akins",
-   "status": "Day-To-Day",
-   "comment": "",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 2.0,
-    "min": 1.0,
-    "pts": 0,
-    "reb": 0,
-    "ast": 0,
     "this_season": true
    }
   },
@@ -920,7 +903,7 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
+   "comment": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -954,7 +937,7 @@
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+   "comment": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -1444,8 +1427,8 @@
    "name": "Jerami Grant",
    "status": "Out",
    "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "return": "2026-12-08",
-   "fantasy": "GTD",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 22.266666,
@@ -1478,8 +1461,8 @@
    "name": "Scotty Pippen Jr.",
    "status": "Out",
    "comment": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "return": "2026-12-08",
-   "fantasy": "GTD",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 5.0,
     "min": 16.0,
