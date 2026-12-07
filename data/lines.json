@@ -2924,9 +2924,9 @@
   "away": "Brooklyn Nets",
   "home": "Chicago Bulls",
   "fav": "Chicago Bulls",
-  "spread": 2.5,
-  "away_ml": 111,
-  "home_ml": -132,
+  "spread": 1.5,
+  "away_ml": 106,
+  "home_ml": -125,
   "book": "DraftKings"
  },
  {
@@ -2974,9 +2974,9 @@
   "away": "San Antonio Spurs",
   "home": "Memphis Grizzlies",
   "fav": "San Antonio Spurs",
-  "spread": 7.5,
-  "away_ml": -287,
-  "home_ml": 234,
+  "spread": 8.5,
+  "away_ml": -354,
+  "home_ml": 283,
   "book": "DraftKings"
  }
 ]
