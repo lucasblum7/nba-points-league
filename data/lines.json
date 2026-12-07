@@ -2925,7 +2925,7 @@
   "home": "Chicago Bulls",
   "fav": "Chicago Bulls",
   "spread": 3.5,
-  "away_ml": 122,
+  "away_ml": 121,
   "home_ml": -144,
   "book": "DraftKings"
  },
@@ -2945,7 +2945,7 @@
   "home": "New Orleans Pelicans",
   "fav": "Golden State Warriors",
   "spread": 3.5,
-  "away_ml": -149,
+  "away_ml": -148,
   "home_ml": 125,
   "book": "DraftKings"
  },

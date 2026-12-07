@@ -1,4 +1,5 @@
-2026-12-07T03:48:03+00:00 ok
+2026-12-07T04:00:21+00:00 ok
+day 2026-12-04 failed: URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'))
 checked 2026-12-03 through 2026-12-07
-fetched 18 events
-changed: lines, today, odds
+fetched 16 events
+changed: lines, today, schedule
