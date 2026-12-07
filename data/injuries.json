@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T15",
+ "as_of": "2026-12-06T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -583,6 +583,23 @@
    }
   },
   {
+   "team": "Los Angeles Lakers",
+   "id": "3945274",
+   "name": "Luka Doncic",
+   "status": "Day-To-Day",
+   "comment": "Doncic finished with 45 points (13-25 FG, 7-16 3Pt, 12-15 FT), 12 rebounds, 11 assists, five steals and one block across 38 minutes in Wednesday's 129-123 win over the Pelicans.",
+   "return": "2026-12-06",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 36.45,
+    "pts": 36.3,
+    "reb": 6.6,
+    "ast": 7.85,
+    "this_season": true
+   }
+  },
+  {
    "team": "Miami Heat",
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
@@ -939,7 +956,7 @@
    "status": "Out",
    "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 9.0,
     "min": 31.333334,
@@ -1241,7 +1258,7 @@
    "status": "Out",
    "comment": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 20.05,
