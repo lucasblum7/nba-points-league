@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T18",
+ "as_of": "2026-12-06T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -202,10 +202,10 @@
    "team": "Cleveland Cavaliers",
    "id": "5041951",
    "name": "Meleek Thomas",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 22.842106,
@@ -583,23 +583,6 @@
    }
   },
   {
-   "team": "Los Angeles Lakers",
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic finished with 45 points (13-25 FG, 7-16 3Pt, 12-15 FT), 12 rebounds, 11 assists, five steals and one block across 38 minutes in Wednesday's 129-123 win over the Pelicans.",
-   "return": "2026-12-06",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 36.45,
-    "pts": 36.3,
-    "reb": 6.6,
-    "ast": 7.85,
-    "this_season": true
-   }
-  },
-  {
    "team": "Miami Heat",
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
@@ -722,10 +705,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4431671",
    "name": "Jaden McDaniels",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 33.608696,
@@ -807,10 +790,10 @@
    "team": "New York Knicks",
    "id": "3934719",
    "name": "OG Anunoby",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 34.11111,
@@ -827,7 +810,7 @@
    "status": "Out",
    "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -1190,7 +1173,7 @@
    "status": "Out",
    "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 9.0,
     "min": 17.11111,
@@ -1272,10 +1255,10 @@
    "team": "Washington Wizards",
    "id": "4278129",
    "name": "Deandre Ayton",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 12.409091,
