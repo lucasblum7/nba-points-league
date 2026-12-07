@@ -1,14 +1,14 @@
 {
- "as_of": "2026-12-07T06",
+ "as_of": "2026-12-07T09",
  "players": [
   {
    "team": "Atlanta Hawks",
    "id": "4397020",
    "name": "Luguentz Dort",
-   "status": "Day-To-Day",
-   "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "return": "2026-12-08",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 24.454546,
@@ -621,7 +621,7 @@
    "id": "4601025",
    "name": "Pelle Larsson",
    "status": "Day-To-Day",
-   "comment": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+   "comment": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
@@ -834,6 +834,23 @@
     "pts": 4.923077,
     "reb": 1.5384616,
     "ast": 0.3846154,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "4897943",
+   "name": "Dalton Knecht",
+   "status": "Day-To-Day",
+   "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 4.0,
+    "min": 8.0,
+    "pts": 3.25,
+    "reb": 1.75,
+    "ast": 0.25,
     "this_season": true
    }
   },
