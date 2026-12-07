@@ -2928,5 +2928,15 @@
   "away_ml": -104,
   "home_ml": -114,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-07",
+  "away": "Charlotte Hornets",
+  "home": "Toronto Raptors",
+  "fav": "Toronto Raptors",
+  "spread": 6.5,
+  "away_ml": 176,
+  "home_ml": -212,
+  "book": "DraftKings"
  }
 ]

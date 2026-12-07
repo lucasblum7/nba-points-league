@@ -2696,12 +2696,28 @@
   "cup": true
  },
  {
+  "id": "401937098",
+  "date": "2026-12-06",
+  "away": "Orlando Magic",
+  "home": "Cleveland Cavaliers",
+  "away_score": 118,
+  "home_score": 105
+ },
+ {
   "id": "401937096",
   "date": "2026-12-06",
   "away": "Phoenix Suns",
   "home": "Houston Rockets",
   "away_score": 110,
   "home_score": 121
+ },
+ {
+  "id": "401937099",
+  "date": "2026-12-06",
+  "away": "Washington Wizards",
+  "home": "New York Knicks",
+  "away_score": 115,
+  "home_score": 112
  },
  {
   "id": "401937097",
