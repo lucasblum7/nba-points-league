@@ -48,12 +48,12 @@
   {
    "id": "401937100",
    "time": "4:00 PM",
-   "state": "in",
-   "detail": "1:22 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "LA Clippers",
    "home": "Minnesota Timberwolves",
-   "away_score": 102,
-   "home_score": 101,
+   "away_score": 104,
+   "home_score": 105,
    "cup": false
   },
   {
@@ -71,11 +71,11 @@
    "id": "401937102",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "2:00 - 1st",
+   "detail": "8:58 - 2nd",
    "away": "Sacramento Kings",
    "home": "Denver Nuggets",
-   "away_score": 19,
-   "home_score": 24,
+   "away_score": 24,
+   "home_score": 39,
    "cup": false
   }
  ]
