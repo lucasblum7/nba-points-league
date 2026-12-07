@@ -2935,8 +2935,8 @@
   "home": "Indiana Pacers",
   "fav": "Indiana Pacers",
   "spread": 2.5,
-  "away_ml": 110,
-  "home_ml": -130,
+  "away_ml": 114,
+  "home_ml": -135,
   "book": "Draft Kings"
  },
  {
@@ -2955,8 +2955,8 @@
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
   "spread": 6.5,
-  "away_ml": 196,
-  "home_ml": -237,
+  "away_ml": 205,
+  "home_ml": -249,
   "book": "Draft Kings"
  },
  {
