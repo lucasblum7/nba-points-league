@@ -2936,7 +2936,7 @@
   "fav": "Indiana Pacers",
   "spread": 1.5,
   "away_ml": -103,
-  "home_ml": -114,
+  "home_ml": -115,
   "book": "DraftKings"
  },
  {
@@ -2945,7 +2945,7 @@
   "home": "New Orleans Pelicans",
   "fav": "Golden State Warriors",
   "spread": 3.5,
-  "away_ml": -148,
+  "away_ml": -149,
   "home_ml": 125,
   "book": "DraftKings"
  },

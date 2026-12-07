@@ -71,11 +71,11 @@
    "id": "401937102",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "4:25 - 3rd",
+   "detail": "End of 3rd",
    "away": "Sacramento Kings",
    "home": "Denver Nuggets",
-   "away_score": 56,
-   "home_score": 72,
+   "away_score": 73,
+   "home_score": 85,
    "cup": false
   }
  ]
