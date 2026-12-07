@@ -2702,5 +2702,13 @@
   "home": "Houston Rockets",
   "away_score": 110,
   "home_score": 121
+ },
+ {
+  "id": "401937097",
+  "date": "2026-12-06",
+  "away": "Milwaukee Bucks",
+  "home": "Utah Jazz",
+  "away_score": 109,
+  "home_score": 136
  }
 ]
