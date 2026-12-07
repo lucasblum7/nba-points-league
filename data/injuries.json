@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T12",
+ "as_of": "2026-12-07T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -621,7 +621,7 @@
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
    "status": "Day-To-Day",
-   "comment": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+   "comment": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
@@ -630,23 +630,6 @@
     "pts": 28.45,
     "reb": 12.85,
     "ast": 5.05,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "4601025",
-   "name": "Pelle Larsson",
-   "status": "Day-To-Day",
-   "comment": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 28.0,
-    "pts": 10.777778,
-    "reb": 3.0,
-    "ast": 3.3333333,
     "this_season": true
    }
   },
@@ -689,7 +672,7 @@
    "id": "4432247",
    "name": "Jaylen Clark",
    "status": "Out",
-   "comment": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
+   "comment": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -706,7 +689,7 @@
    "id": "3934673",
    "name": "Donte DiVincenzo",
    "status": "Out",
-   "comment": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
+   "comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
    "return": "2027-01-03",
    "fantasy": "OUT",
    "stats": {
@@ -1101,8 +1084,8 @@
    "name": "Tobias Harris",
    "status": "Out",
    "comment": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
-   "return": "2026-12-08",
-   "fantasy": "GTD",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 63.0,
     "min": 27.698412,
@@ -1358,7 +1341,7 @@
    "id": "4395625",
    "name": "RJ Barrett",
    "status": "Out",
-   "comment": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "comment": "Barrett is listed as doubtful for Monday's game against the Hornets.",
    "return": "2026-12-07",
    "fantasy": "GTD",
    "stats": {
