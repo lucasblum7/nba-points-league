@@ -2925,9 +2925,9 @@
   "home": "Chicago Bulls",
   "fav": "Chicago Bulls",
   "spread": 3.5,
-  "away_ml": 121,
-  "home_ml": -144,
-  "book": "DraftKings"
+  "away_ml": 120,
+  "home_ml": -142,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-07",
@@ -2937,7 +2937,7 @@
   "spread": 1.5,
   "away_ml": -103,
   "home_ml": -115,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-07",
@@ -2947,7 +2947,7 @@
   "spread": 3.5,
   "away_ml": -148,
   "home_ml": 125,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-07",
@@ -2957,6 +2957,6 @@
   "spread": 5.5,
   "away_ml": 181,
   "home_ml": -218,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
