@@ -2954,9 +2954,9 @@
   "away": "Charlotte Hornets",
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
-  "spread": 6.5,
-  "away_ml": 179,
-  "home_ml": -215,
+  "spread": 5.5,
+  "away_ml": 181,
+  "home_ml": -218,
   "book": "DraftKings"
  }
 ]
