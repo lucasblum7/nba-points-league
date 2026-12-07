@@ -6,8 +6,8 @@
    "time": "5:00 PM",
    "away": "Brooklyn Nets",
    "home": "Chicago Bulls",
-   "away_ml": 130,
-   "home_ml": -155
+   "away_ml": 136,
+   "home_ml": -161
   },
   {
    "date": "2026-12-07",
@@ -48,8 +48,8 @@
    "away": "San Antonio Spurs",
    "home": "Memphis Grizzlies",
    "cup": true,
-   "away_ml": -287,
-   "home_ml": 234
+   "away_ml": -310,
+   "home_ml": 251
   },
   {
    "date": "2026-12-10",
