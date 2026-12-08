@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.0,
-   "top6": 74.3,
+   "top6": 74.2,
    "playin": 25.3,
    "proj_w": 47.5,
    "proj_l": 34.5,
@@ -38,8 +38,8 @@
   },
   "Boston Celtics": {
    "playoffs": 99.9,
-   "top6": 99.5,
-   "playin": 0.5,
+   "top6": 99.6,
+   "playin": 0.4,
    "proj_w": 57.0,
    "proj_l": 25.0,
    "seed": 1.7,
@@ -129,9 +129,9 @@
    "prev": 1.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 59.1,
-   "top6": 20.5,
-   "playin": 73.3,
+   "playoffs": 59.4,
+   "top6": 20.7,
+   "playin": 73.2,
    "proj_w": 40.6,
    "proj_l": 41.4,
    "seed": 8.0,
@@ -156,7 +156,7 @@
    "prev": 58.9
   },
   "Dallas Mavericks": {
-   "playoffs": 40.1,
+   "playoffs": 40.2,
    "top6": 12.0,
    "playin": 70.6,
    "proj_w": 41.3,
@@ -184,8 +184,8 @@
   },
   "Denver Nuggets": {
    "playoffs": 91.8,
-   "top6": 72.4,
-   "playin": 27.2,
+   "top6": 72.5,
+   "playin": 27.1,
    "proj_w": 49.8,
    "proj_l": 32.2,
    "seed": 5.4,
@@ -221,9 +221,9 @@
    "prev": 98.4
   },
   "Golden State Warriors": {
-   "playoffs": 22.5,
+   "playoffs": 22.6,
    "top6": 4.5,
-   "playin": 58.3,
+   "playin": 58.4,
    "proj_w": 38.5,
    "proj_l": 43.5,
    "seed": 9.7,
@@ -281,7 +281,7 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 27.3,
+   "playoffs": 27.2,
    "top6": 4.4,
    "playin": 69.0,
    "proj_w": 36.2,
@@ -361,11 +361,11 @@
    "prev": 98.1
   },
   "Memphis Grizzlies": {
-   "playoffs": 62.4,
-   "top6": 28.2,
-   "playin": 65.6,
-   "proj_w": 44.4,
-   "proj_l": 37.6,
+   "playoffs": 62.1,
+   "top6": 27.7,
+   "playin": 66.0,
+   "proj_w": 44.3,
+   "proj_l": 37.7,
    "seed": 7.6,
    "conf": "West",
    "rating": 0.5,
@@ -387,6 +387,13 @@
      "games": 19,
      "impact": 0.21,
      "comment": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
+    },
+    {
+     "name": "Ty Jerome",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.94,
+     "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
     }
    ],
    "injury_wins": -0.6,
@@ -441,9 +448,9 @@
    "prev": 0.3
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.0,
-   "top6": 82.6,
-   "playin": 17.3,
+   "playoffs": 95.1,
+   "top6": 82.8,
+   "playin": 17.1,
    "proj_w": 51.4,
    "proj_l": 30.6,
    "seed": 4.7,
@@ -495,8 +502,8 @@
   },
   "New York Knicks": {
    "playoffs": 94.4,
-   "top6": 78.0,
-   "playin": 21.7,
+   "top6": 77.9,
+   "playin": 21.8,
    "proj_w": 47.9,
    "proj_l": 34.1,
    "seed": 4.9,
@@ -554,9 +561,9 @@
    "prev": 76.2
   },
   "Orlando Magic": {
-   "playoffs": 75.9,
-   "top6": 41.8,
-   "playin": 55.5,
+   "playoffs": 75.8,
+   "top6": 41.7,
+   "playin": 55.6,
    "proj_w": 43.5,
    "proj_l": 38.5,
    "seed": 6.8,
@@ -581,9 +588,9 @@
    "prev": 75.3
   },
   "Philadelphia 76ers": {
-   "playoffs": 98.0,
-   "top6": 92.7,
-   "playin": 7.3,
+   "playoffs": 97.9,
+   "top6": 92.6,
+   "playin": 7.4,
    "proj_w": 51.2,
    "proj_l": 30.8,
    "seed": 3.5,
@@ -601,8 +608,8 @@
   },
   "Phoenix Suns": {
    "playoffs": 22.8,
-   "top6": 4.1,
-   "playin": 58.2,
+   "top6": 4.2,
+   "playin": 58.3,
    "proj_w": 38.5,
    "proj_l": 43.5,
    "seed": 9.8,
@@ -628,8 +635,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 89.9,
-   "top6": 67.7,
-   "playin": 31.4,
+   "top6": 67.8,
+   "playin": 31.3,
    "proj_w": 49.1,
    "proj_l": 32.9,
    "seed": 5.7,
@@ -684,8 +691,8 @@
    "playoffs": 100.0,
    "top6": 99.9,
    "playin": 0.1,
-   "proj_w": 62.2,
-   "proj_l": 19.8,
+   "proj_w": 62.3,
+   "proj_l": 19.7,
    "seed": 1.5,
    "conf": "West",
    "rating": 8.8,
@@ -708,7 +715,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 53.2,
+   "playoffs": 53.1,
    "top6": 17.1,
    "playin": 74.0,
    "proj_w": 39.9,
@@ -737,9 +744,9 @@
   "Utah Jazz": {
    "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 1.1,
-   "proj_w": 26.6,
-   "proj_l": 55.4,
+   "playin": 1.0,
+   "proj_w": 26.5,
+   "proj_l": 55.5,
    "seed": 13.0,
    "conf": "West",
    "rating": -4.6,
@@ -753,17 +760,17 @@
      "status": "Out",
      "games": 12,
      "impact": 3.23,
-     "comment": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of"
+     "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake Ci"
     },
     {
      "name": "Jaren Jackson Jr.",
      "status": "Out",
-     "games": 2,
+     "games": 6,
      "impact": 2.63,
-     "comment": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN."
+     "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City."
     }
    ],
-   "injury_wins": -0.8,
+   "injury_wins": -0.9,
    "sos_rank": 18,
    "games_left": 58,
    "prev": 0.3

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T09",
+ "as_of": "2026-12-08T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -349,7 +349,7 @@
    "id": "3936299",
    "name": "Jamal Murray",
    "status": "Day-To-Day",
-   "comment": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+   "comment": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -791,7 +791,7 @@
    "id": "3934719",
    "name": "OG Anunoby",
    "status": "Day-To-Day",
-   "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "comment": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -903,7 +903,7 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
+   "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -937,7 +937,7 @@
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
+   "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -1114,6 +1114,23 @@
   },
   {
    "team": "San Antonio Spurs",
+   "id": "3064560",
+   "name": "Luke Kornet",
+   "status": "Out",
+   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 24.0,
+    "min": 15.041667,
+    "pts": 3.9166667,
+    "reb": 3.7916667,
+    "ast": 1.25,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
@@ -1222,8 +1239,8 @@
    "id": "4277961",
    "name": "Jaren Jackson Jr.",
    "status": "Out",
-   "comment": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-   "return": "2026-12-14",
+   "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+   "return": "2026-12-23",
    "fantasy": "OUT",
    "stats": {
     "gp": 4.0,
@@ -1239,7 +1256,7 @@
    "id": "4066336",
    "name": "Lauri Markkanen",
    "status": "Out",
-   "comment": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+   "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
    "return": "2027-01-04",
    "fantasy": "OUT",
    "stats": {
@@ -1476,10 +1493,10 @@
    "team": "Memphis Grizzlies",
    "id": "4065733",
    "name": "Ty Jerome",
-   "status": "Day-To-Day",
-   "comment": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "return": "2026-12-08",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "return": "2026-12-11",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 29.157894,
