@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T18",
+ "as_of": "2026-12-07T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -521,7 +521,7 @@
    "status": "Out",
    "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 35.0,
     "min": 18.37143,
@@ -620,10 +620,10 @@
    "team": "Miami Heat",
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 32.4,
@@ -637,10 +637,10 @@
    "team": "Miami Heat",
    "id": "6475",
    "name": "Klay Thompson",
-   "status": "Out",
-   "comment": "",
-   "return": "",
-   "fantasy": "",
+   "status": "Day-To-Day",
+   "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 25.0,
@@ -1360,7 +1360,7 @@
    "status": "Out",
    "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 34.07143,
