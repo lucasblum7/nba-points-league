@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T00",
+ "as_of": "2026-12-08T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -83,10 +83,10 @@
    "team": "New Orleans Pelicans",
    "id": "4683634",
    "name": "Bennedict Mathurin",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -100,10 +100,10 @@
    "team": "New Orleans Pelicans",
    "id": "4997538",
    "name": "Karlo Matkovic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
@@ -154,7 +154,7 @@
    "status": "Out",
    "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 29.461538,
@@ -484,10 +484,10 @@
    "team": "Golden State Warriors",
    "id": "3134903",
    "name": "Gary Payton II",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 14.052631,
@@ -642,11 +642,11 @@
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
-    "gp": 20.0,
-    "min": 25.0,
-    "pts": 14.9,
-    "reb": 1.85,
-    "ast": 2.15,
+    "gp": 21.0,
+    "min": 24.714285,
+    "pts": 14.476191,
+    "reb": 1.8095238,
+    "ast": 2.2380953,
     "this_season": true
    }
   },
@@ -776,7 +776,7 @@
    "status": "Out",
    "comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 17.058823,
