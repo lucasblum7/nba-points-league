@@ -26,11 +26,11 @@
   {
    "id": "401937105",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "51.9 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Brooklyn Nets",
    "home": "Chicago Bulls",
-   "away_score": 116,
+   "away_score": 118,
    "home_score": 91,
    "cup": false
   },
@@ -38,11 +38,11 @@
    "id": "401937106",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "9:27 - 4th",
+   "detail": "3:51 - 4th",
    "away": "Golden State Warriors",
    "home": "New Orleans Pelicans",
-   "away_score": 96,
-   "home_score": 95,
+   "away_score": 110,
+   "home_score": 114,
    "cup": false
   }
  ]
