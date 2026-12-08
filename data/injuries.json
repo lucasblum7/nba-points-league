@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T15",
+ "as_of": "2026-12-07T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -127,6 +127,23 @@
     "pts": 1.0,
     "reb": 1.0,
     "ast": 0.16666667,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Chicago Bulls",
+   "id": "4871145",
+   "name": "Josh Giddey",
+   "status": "Out",
+   "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 20.0,
+    "min": 28.55,
+    "pts": 10.3,
+    "reb": 6.3,
+    "ast": 9.15,
     "this_season": true
    }
   },
@@ -448,23 +465,6 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "3975",
-   "name": "Stephen Curry",
-   "status": "Out",
-   "comment": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 10.0,
-    "min": 26.3,
-    "pts": 27.8,
-    "reb": 3.7,
-    "ast": 3.9,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "4432171",
    "name": "Moses Moody",
    "status": "Out",
@@ -620,16 +620,33 @@
    "team": "Miami Heat",
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
-   "status": "Day-To-Day",
-   "comment": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 32.4,
     "pts": 28.45,
     "reb": 12.85,
     "ast": 5.05,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Miami Heat",
+   "id": "6475",
+   "name": "Klay Thompson",
+   "status": "Out",
+   "comment": "",
+   "return": "",
+   "fantasy": "",
+   "stats": {
+    "gp": 20.0,
+    "min": 25.0,
+    "pts": 14.9,
+    "reb": 1.85,
+    "ast": 2.15,
     "this_season": true
    }
   },
@@ -1083,7 +1100,7 @@
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
-   "comment": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
+   "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
@@ -1341,9 +1358,9 @@
    "id": "4395625",
    "name": "RJ Barrett",
    "status": "Out",
-   "comment": "Barrett is listed as doubtful for Monday's game against the Hornets.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
+   "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "return": "2026-12-10",
+   "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
     "min": 34.07143,
@@ -1406,12 +1423,29 @@
   },
   {
    "team": "Memphis Grizzlies",
+   "id": "4903027",
+   "name": "Cedric Coward",
+   "status": "Day-To-Day",
+   "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 23.0,
+    "min": 28.913044,
+    "pts": 15.565217,
+    "reb": 8.0,
+    "ast": 3.2173913,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Memphis Grizzlies",
    "id": "2991070",
    "name": "Jerami Grant",
    "status": "Out",
-   "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "comment": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 22.266666,
@@ -1440,12 +1474,29 @@
   },
   {
    "team": "Memphis Grizzlies",
+   "id": "4065733",
+   "name": "Ty Jerome",
+   "status": "Day-To-Day",
+   "comment": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 29.157894,
+    "pts": 21.894737,
+    "reb": 3.4210527,
+    "ast": 4.8421054,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Memphis Grizzlies",
    "id": "4431785",
    "name": "Scotty Pippen Jr.",
    "status": "Out",
-   "comment": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
+   "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
    "stats": {
     "gp": 5.0,
     "min": 16.0,
@@ -1479,23 +1530,6 @@
     "pts": 3.0,
     "reb": 0,
     "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Charlotte Hornets",
-   "id": "4395651",
-   "name": "Coby White",
-   "status": "Day-To-Day",
-   "comment": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "return": "2026-12-07",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 23.615385,
-    "pts": 17.384615,
-    "reb": 2.6153846,
-    "ast": 3.8461537,
     "this_season": true
    }
   }
