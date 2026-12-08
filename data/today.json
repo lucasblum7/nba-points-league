@@ -4,11 +4,11 @@
   {
    "id": "401937103",
    "time": "4:00 PM",
-   "state": "in",
-   "detail": "1:11 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Miami Heat",
    "home": "Indiana Pacers",
-   "away_score": 106,
+   "away_score": 110,
    "home_score": 138,
    "cup": false
   },
@@ -16,33 +16,33 @@
    "id": "401937104",
    "time": "4:30 PM",
    "state": "in",
-   "detail": "End of 3rd",
+   "detail": "7:28 - 4th",
    "away": "Charlotte Hornets",
    "home": "Toronto Raptors",
-   "away_score": 83,
-   "home_score": 83,
+   "away_score": 91,
+   "home_score": 95,
    "cup": false
   },
   {
    "id": "401937105",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "9:36 - 3rd",
+   "detail": "2:00 - 3rd",
    "away": "Brooklyn Nets",
    "home": "Chicago Bulls",
-   "away_score": 74,
-   "home_score": 55,
+   "away_score": 94,
+   "home_score": 61,
    "cup": false
   },
   {
    "id": "401937106",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "8:05 - 3rd",
    "away": "Golden State Warriors",
    "home": "New Orleans Pelicans",
-   "away_score": 56,
-   "home_score": 54,
+   "away_score": 65,
+   "home_score": 59,
    "cup": false
   }
  ]

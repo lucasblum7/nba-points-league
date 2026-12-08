@@ -2964,10 +2964,10 @@
   "away": "Boston Celtics",
   "home": "Atlanta Hawks",
   "fav": "Boston Celtics",
-  "spread": 4.5,
+  "spread": 5.5,
   "away_ml": -192,
   "home_ml": 160,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-08",
@@ -2977,6 +2977,6 @@
   "spread": 8.5,
   "away_ml": -354,
   "home_ml": 283,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
