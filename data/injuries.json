@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T21",
+ "as_of": "2026-12-08T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -134,10 +134,10 @@
    "team": "Chicago Bulls",
    "id": "4871145",
    "name": "Josh Giddey",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
    "return": "2026-12-10",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 28.55,

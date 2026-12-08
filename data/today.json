@@ -1,49 +1,27 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "games": [
   {
-   "id": "401937103",
+   "id": "401937079",
    "time": "4:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Miami Heat",
-   "home": "Indiana Pacers",
-   "away_score": 110,
-   "home_score": 138,
-   "cup": false
+   "state": "pre",
+   "detail": "12/8 - 7:00 PM EST",
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
+   "away_score": null,
+   "home_score": null,
+   "cup": true
   },
   {
-   "id": "401937104",
-   "time": "4:30 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Charlotte Hornets",
-   "home": "Toronto Raptors",
-   "away_score": 111,
-   "home_score": 117,
-   "cup": false
-  },
-  {
-   "id": "401937105",
-   "time": "5:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Brooklyn Nets",
-   "home": "Chicago Bulls",
-   "away_score": 118,
-   "home_score": 91,
-   "cup": false
-  },
-  {
-   "id": "401937106",
-   "time": "5:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Golden State Warriors",
-   "home": "New Orleans Pelicans",
-   "away_score": 120,
-   "home_score": 119,
-   "cup": false
+   "id": "401937080",
+   "time": "6:30 PM",
+   "state": "pre",
+   "detail": "12/8 - 9:30 PM EST",
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "away_score": null,
+   "home_score": null,
+   "cup": true
   }
  ]
 }
