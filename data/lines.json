@@ -2994,9 +2994,9 @@
   "away": "New York Knicks",
   "home": "Charlotte Hornets",
   "fav": "New York Knicks",
-  "spread": 5.5,
-  "away_ml": -217,
-  "home_ml": 180,
+  "spread": 4.5,
+  "away_ml": -184,
+  "home_ml": 154,
   "book": "DraftKings"
  },
  {
