@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T21",
+ "as_of": "2026-12-09T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -860,7 +860,7 @@
    "name": "Dalton Knecht",
    "status": "Day-To-Day",
    "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-   "return": "2026-12-08",
+   "return": "2026-12-11",
    "fantasy": "GTD",
    "stats": {
     "gp": 4.0,
@@ -1153,7 +1153,7 @@
    "status": "Out",
    "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
    "return": "2026-12-11",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 63.0,
     "min": 27.698412,
@@ -1168,8 +1168,8 @@
    "id": "4395723",
    "name": "Keldon Johnson",
    "status": "Day-To-Day",
-   "comment": "Johnson finished Monday's 132-125 loss to the Bucks with 16 points (5-11 FG, 2-3 3Pt, 4-4 FT), four rebounds and two assists over 21 minutes.",
-   "return": "2026-12-08",
+   "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+   "return": "2026-12-11",
    "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
@@ -1184,10 +1184,10 @@
    "team": "San Antonio Spurs",
    "id": "3064560",
    "name": "Luke Kornet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
    "return": "2026-12-11",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 15.041667,
@@ -1512,8 +1512,8 @@
    "name": "Jerami Grant",
    "status": "Out",
    "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
-   "return": "2026-12-11",
-   "fantasy": "OUT",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 22.266666,
@@ -1544,10 +1544,10 @@
    "team": "Memphis Grizzlies",
    "id": "4065733",
    "name": "Ty Jerome",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "return": "2026-12-11",
-   "fantasy": "OUT",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 29.157894,

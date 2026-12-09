@@ -1,27 +1,4 @@
 {
- "date": "2026-12-08",
- "games": [
-  {
-   "id": "401937079",
-   "time": "4:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Boston Celtics",
-   "home": "Atlanta Hawks",
-   "away_score": 111,
-   "home_score": 97,
-   "cup": true
-  },
-  {
-   "id": "401937080",
-   "time": "6:30 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "San Antonio Spurs",
-   "home": "Memphis Grizzlies",
-   "away_score": 109,
-   "home_score": 91,
-   "cup": true
-  }
- ]
+ "date": "2026-12-09",
+ "games": []
 }
