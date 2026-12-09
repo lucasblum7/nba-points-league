@@ -1,4 +1,4 @@
-2026-12-09T08:45:16+00:00 ok
-checked 2026-12-06 through 2026-12-10
-fetched 26 events
-changed: nothing
+2026-12-09T09:06:22+00:00 ok
+checked 2026-11-25 through 2026-12-10
+fetched 94 events
+changed: lines
