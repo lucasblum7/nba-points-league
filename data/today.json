@@ -15,12 +15,12 @@
   {
    "id": "401937080",
    "time": "6:30 PM",
-   "state": "pre",
-   "detail": "12/8 - 9:30 PM EST",
+   "state": "in",
+   "detail": "6:39 - 1st",
    "away": "San Antonio Spurs",
    "home": "Memphis Grizzlies",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 16,
+   "home_score": 4,
    "cup": true
   }
  ]
