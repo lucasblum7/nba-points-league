@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T18",
+ "as_of": "2026-12-08T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -1131,11 +1131,28 @@
   },
   {
    "team": "San Antonio Spurs",
+   "id": "5037871",
+   "name": "Dylan Harper",
+   "status": "Day-To-Day",
+   "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "return": "2026-12-11",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 31.210526,
+    "pts": 19.631578,
+    "reb": 5.105263,
+    "ast": 4.4736843,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
    "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-   "return": "2026-12-13",
+   "return": "2026-12-11",
    "fantasy": "OUT",
    "stats": {
     "gp": 63.0,
@@ -1148,11 +1165,28 @@
   },
   {
    "team": "San Antonio Spurs",
+   "id": "4395723",
+   "name": "Keldon Johnson",
+   "status": "Day-To-Day",
+   "comment": "Johnson finished Monday's 132-125 loss to the Bucks with 16 points (5-11 FG, 2-3 3Pt, 4-4 FT), four rebounds and two assists over 21 minutes.",
+   "return": "2026-12-08",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 23.583334,
+    "pts": 8.416667,
+    "reb": 5.2916665,
+    "ast": 2.25,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
    "id": "3064560",
    "name": "Luke Kornet",
    "status": "Out",
    "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "return": "2026-12-13",
+   "return": "2026-12-11",
    "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
@@ -1474,23 +1508,6 @@
   },
   {
    "team": "Memphis Grizzlies",
-   "id": "4903027",
-   "name": "Cedric Coward",
-   "status": "Day-To-Day",
-   "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "return": "",
-   "fantasy": "",
-   "stats": {
-    "gp": 23.0,
-    "min": 28.913044,
-    "pts": 15.565217,
-    "reb": 8.0,
-    "ast": 3.2173913,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Memphis Grizzlies",
    "id": "2991070",
    "name": "Jerami Grant",
    "status": "Out",
@@ -1537,23 +1554,6 @@
     "pts": 21.894737,
     "reb": 3.4210527,
     "ast": 4.8421054,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Memphis Grizzlies",
-   "id": "4431785",
-   "name": "Scotty Pippen Jr.",
-   "status": "Out",
-   "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "return": "",
-   "fantasy": "",
-   "stats": {
-    "gp": 5.0,
-    "min": 16.0,
-    "pts": 6.4,
-    "reb": 2.2,
-    "ast": 2.2,
     "this_season": true
    }
   },

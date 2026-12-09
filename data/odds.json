@@ -156,8 +156,8 @@
    "prev": 58.9
   },
   "Dallas Mavericks": {
-   "playoffs": 38.4,
-   "top6": 10.8,
+   "playoffs": 38.3,
+   "top6": 10.7,
    "playin": 71.4,
    "proj_w": 41.2,
    "proj_l": 40.8,
@@ -183,12 +183,12 @@
    "prev": 38.0
   },
   "Denver Nuggets": {
-   "playoffs": 91.9,
-   "top6": 73.0,
-   "playin": 26.4,
+   "playoffs": 91.7,
+   "top6": 72.8,
+   "playin": 26.6,
    "proj_w": 49.8,
    "proj_l": 32.2,
-   "seed": 5.3,
+   "seed": 5.4,
    "conf": "West",
    "rating": 3.5,
    "rating_wins": 50.4,
@@ -221,8 +221,8 @@
    "prev": 98.4
   },
   "Golden State Warriors": {
-   "playoffs": 22.6,
-   "top6": 4.4,
+   "playoffs": 22.5,
+   "top6": 4.3,
    "playin": 57.9,
    "proj_w": 38.5,
    "proj_l": 43.5,
@@ -344,7 +344,7 @@
   "Los Angeles Lakers": {
    "playoffs": 98.3,
    "top6": 93.4,
-   "playin": 6.5,
+   "playin": 6.6,
    "proj_w": 54.2,
    "proj_l": 27.8,
    "seed": 3.7,
@@ -361,11 +361,11 @@
    "prev": 98.1
   },
   "Memphis Grizzlies": {
-   "playoffs": 62.5,
-   "top6": 26.7,
-   "playin": 67.3,
-   "proj_w": 44.3,
-   "proj_l": 37.7,
+   "playoffs": 63.2,
+   "top6": 27.5,
+   "playin": 66.8,
+   "proj_w": 44.5,
+   "proj_l": 37.5,
    "seed": 7.6,
    "conf": "West",
    "rating": 0.5,
@@ -396,21 +396,21 @@
      "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
     },
     {
-     "name": "Cedric Coward",
-     "status": "Day-To-Day",
+     "name": "Jerami Grant",
+     "status": "Out",
      "games": 1,
-     "impact": 3.08,
-     "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs."
+     "impact": 0.96,
+     "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -0.6,
    "sos_rank": 1,
    "games_left": 58,
    "prev": 64.3
   },
   "Miami Heat": {
    "playoffs": 94.2,
-   "top6": 81.2,
+   "top6": 81.1,
    "playin": 18.8,
    "proj_w": 48.4,
    "proj_l": 33.6,
@@ -430,7 +430,7 @@
   "Milwaukee Bucks": {
    "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 1.6,
+   "playin": 1.5,
    "proj_w": 23.8,
    "proj_l": 58.2,
    "seed": 13.9,
@@ -455,9 +455,9 @@
    "prev": 0.3
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.8,
-   "top6": 83.6,
-   "playin": 16.2,
+   "playoffs": 95.7,
+   "top6": 83.5,
+   "playin": 16.4,
    "proj_w": 51.5,
    "proj_l": 30.5,
    "seed": 4.7,
@@ -527,9 +527,9 @@
    "prev": 95.3
   },
   "Oklahoma City Thunder": {
-   "playoffs": 76.6,
-   "top6": 36.5,
-   "playin": 59.6,
+   "playoffs": 76.4,
+   "top6": 36.3,
+   "playin": 59.7,
    "proj_w": 45.4,
    "proj_l": 36.6,
    "seed": 7.2,
@@ -614,7 +614,7 @@
    "prev": 98.2
   },
   "Phoenix Suns": {
-   "playoffs": 23.5,
+   "playoffs": 23.4,
    "top6": 4.4,
    "playin": 58.0,
    "proj_w": 38.5,
@@ -642,8 +642,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 90.0,
-   "top6": 68.4,
-   "playin": 30.9,
+   "top6": 68.2,
+   "playin": 31.1,
    "proj_w": 49.2,
    "proj_l": 32.8,
    "seed": 5.6,
@@ -698,8 +698,8 @@
    "playoffs": 100.0,
    "top6": 99.9,
    "playin": 0.1,
-   "proj_w": 62.3,
-   "proj_l": 19.7,
+   "proj_w": 62.2,
+   "proj_l": 19.8,
    "seed": 1.5,
    "conf": "West",
    "rating": 8.8,
@@ -709,6 +709,13 @@
    "season_margin": 10.4,
    "injuries": [
     {
+     "name": "Dylan Harper",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 3.67,
+     "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2"
+    },
+    {
      "name": "Tobias Harris",
      "status": "Out",
      "games": 1,
@@ -716,14 +723,14 @@
      "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports."
     }
    ],
-   "injury_wins": -0.0,
+   "injury_wins": -0.1,
    "sos_rank": 9,
    "games_left": 58,
    "prev": 100.0
   },
   "Toronto Raptors": {
    "playoffs": 55.5,
-   "top6": 18.1,
+   "top6": 18.2,
    "playin": 72.8,
    "proj_w": 40.0,
    "proj_l": 42.0,
