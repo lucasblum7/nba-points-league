@@ -3011,6 +3011,16 @@
  },
  {
   "date": "2026-12-10",
+  "away": "Cleveland Cavaliers",
+  "home": "Miami Heat",
+  "fav": "Miami Heat",
+  "spread": 1.5,
+  "away_ml": -105,
+  "home_ml": -113,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-10",
   "away": "Toronto Raptors",
   "home": "Milwaukee Bucks",
   "fav": "Toronto Raptors",
