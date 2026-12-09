@@ -2995,8 +2995,8 @@
   "home": "Charlotte Hornets",
   "fav": "New York Knicks",
   "spread": 4.5,
-  "away_ml": -184,
-  "home_ml": 154,
+  "away_ml": -192,
+  "home_ml": 160,
   "book": "DraftKings"
  },
  {
@@ -3064,7 +3064,7 @@
   "away": "Oklahoma City Thunder",
   "home": "Phoenix Suns",
   "fav": "Oklahoma City Thunder",
-  "spread": 2.5,
+  "spread": 3.5,
   "away_ml": -161,
   "home_ml": 135,
   "book": "DraftKings"
