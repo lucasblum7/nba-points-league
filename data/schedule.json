@@ -3,15 +3,6 @@
  "games": [
   {
    "date": "2026-12-08",
-   "time": "4:00 PM",
-   "away": "Boston Celtics",
-   "home": "Atlanta Hawks",
-   "cup": true,
-   "away_ml": -205,
-   "home_ml": 171
-  },
-  {
-   "date": "2026-12-08",
    "time": "6:30 PM",
    "away": "San Antonio Spurs",
    "home": "Memphis Grizzlies",
