@@ -3035,8 +3035,8 @@
   "home": "Phoenix Suns",
   "fav": "Oklahoma City Thunder",
   "spread": 2.5,
-  "away_ml": -145,
-  "home_ml": 122,
+  "away_ml": -161,
+  "home_ml": 135,
   "book": "DraftKings"
  },
  {
@@ -3044,7 +3044,7 @@
   "away": "Indiana Pacers",
   "home": "Washington Wizards",
   "fav": "Indiana Pacers",
-  "spread": 4.5,
+  "spread": 6.5,
   "away_ml": -197,
   "home_ml": 165,
   "book": "DraftKings"
