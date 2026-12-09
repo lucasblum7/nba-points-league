@@ -3031,6 +3031,16 @@
  },
  {
   "date": "2026-12-10",
+  "away": "Detroit Pistons",
+  "home": "Philadelphia 76ers",
+  "fav": "Philadelphia 76ers",
+  "spread": 5.5,
+  "away_ml": 151,
+  "home_ml": -180,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-10",
   "away": "Oklahoma City Thunder",
   "home": "Phoenix Suns",
   "fav": "Oklahoma City Thunder",
