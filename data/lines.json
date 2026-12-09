@@ -3011,6 +3011,16 @@
  },
  {
   "date": "2026-12-10",
+  "away": "Chicago Bulls",
+  "home": "Orlando Magic",
+  "fav": "Orlando Magic",
+  "spread": 8.5,
+  "away_ml": 281,
+  "home_ml": -351,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-10",
   "away": "Oklahoma City Thunder",
   "home": "Phoenix Suns",
   "fav": "Oklahoma City Thunder",
