@@ -2782,5 +2782,14 @@
   "home": "Toronto Raptors",
   "away_score": 111,
   "home_score": 117
+ },
+ {
+  "id": "401937079",
+  "date": "2026-12-08",
+  "away": "Boston Celtics",
+  "home": "Atlanta Hawks",
+  "away_score": 111,
+  "home_score": 97,
+  "cup": true
  }
 ]
