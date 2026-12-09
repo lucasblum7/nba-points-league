@@ -3001,6 +3001,16 @@
  },
  {
   "date": "2026-12-10",
+  "away": "Portland Trail Blazers",
+  "home": "Dallas Mavericks",
+  "fav": "Dallas Mavericks",
+  "spread": 1.5,
+  "away_ml": 106,
+  "home_ml": -126,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-10",
   "away": "Houston Rockets",
   "home": "LA Clippers",
   "fav": "Houston Rockets",
