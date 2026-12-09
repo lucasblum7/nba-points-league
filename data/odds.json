@@ -156,12 +156,12 @@
    "prev": 58.9
   },
   "Dallas Mavericks": {
-   "playoffs": 40.2,
-   "top6": 12.0,
-   "playin": 70.6,
+   "playoffs": 40.3,
+   "top6": 12.1,
+   "playin": 70.5,
    "proj_w": 41.3,
    "proj_l": 40.7,
-   "seed": 8.8,
+   "seed": 8.7,
    "conf": "West",
    "rating": -0.8,
    "rating_wins": 38.9,
@@ -183,9 +183,9 @@
    "prev": 38.0
   },
   "Denver Nuggets": {
-   "playoffs": 91.8,
-   "top6": 72.5,
-   "playin": 27.1,
+   "playoffs": 91.9,
+   "top6": 72.6,
+   "playin": 27.0,
    "proj_w": 49.8,
    "proj_l": 32.2,
    "seed": 5.4,
@@ -224,8 +224,8 @@
    "playoffs": 22.6,
    "top6": 4.5,
    "playin": 58.4,
-   "proj_w": 38.5,
-   "proj_l": 43.5,
+   "proj_w": 38.6,
+   "proj_l": 43.4,
    "seed": 9.7,
    "conf": "West",
    "rating": -1.4,
@@ -310,7 +310,7 @@
   "LA Clippers": {
    "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 2.1,
+   "playin": 2.2,
    "proj_w": 27.4,
    "proj_l": 54.6,
    "seed": 12.8,
@@ -361,12 +361,12 @@
    "prev": 98.1
   },
   "Memphis Grizzlies": {
-   "playoffs": 62.1,
-   "top6": 27.7,
-   "playin": 66.0,
+   "playoffs": 61.7,
+   "top6": 26.9,
+   "playin": 66.6,
    "proj_w": 44.3,
    "proj_l": 37.7,
-   "seed": 7.6,
+   "seed": 7.7,
    "conf": "West",
    "rating": 0.5,
    "rating_wins": 42.5,
@@ -394,9 +394,16 @@
      "games": 1,
      "impact": 3.94,
      "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
+    },
+    {
+     "name": "Cedric Coward",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 3.08,
+     "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs."
     }
    ],
-   "injury_wins": -0.6,
+   "injury_wins": -0.7,
    "sos_rank": 1,
    "games_left": 58,
    "prev": 64.3
@@ -449,8 +456,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.1,
-   "top6": 82.8,
-   "playin": 17.1,
+   "top6": 83.0,
+   "playin": 16.9,
    "proj_w": 51.4,
    "proj_l": 30.6,
    "seed": 4.7,
@@ -520,9 +527,9 @@
    "prev": 95.3
   },
   "Oklahoma City Thunder": {
-   "playoffs": 76.6,
-   "top6": 35.8,
-   "playin": 59.9,
+   "playoffs": 76.7,
+   "top6": 35.9,
+   "playin": 59.8,
    "proj_w": 45.3,
    "proj_l": 36.7,
    "seed": 7.2,
@@ -607,7 +614,7 @@
    "prev": 98.2
   },
   "Phoenix Suns": {
-   "playoffs": 22.8,
+   "playoffs": 23.0,
    "top6": 4.2,
    "playin": 58.3,
    "proj_w": 38.5,
@@ -635,11 +642,11 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 89.9,
-   "top6": 67.8,
-   "playin": 31.3,
+   "top6": 67.9,
+   "playin": 31.2,
    "proj_w": 49.1,
    "proj_l": 32.9,
-   "seed": 5.7,
+   "seed": 5.6,
    "conf": "West",
    "rating": 3.2,
    "rating_wins": 49.7,
@@ -691,8 +698,8 @@
    "playoffs": 100.0,
    "top6": 99.9,
    "playin": 0.1,
-   "proj_w": 62.3,
-   "proj_l": 19.7,
+   "proj_w": 62.4,
+   "proj_l": 19.6,
    "seed": 1.5,
    "conf": "West",
    "rating": 8.8,
