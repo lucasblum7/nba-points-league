@@ -34,8 +34,8 @@
    "time": "7:30 PM",
    "away": "Houston Rockets",
    "home": "LA Clippers",
-   "away_ml": -378,
-   "home_ml": 300
+   "away_ml": -395,
+   "home_ml": 312
   },
   {
    "date": "2026-12-10",
@@ -62,8 +62,8 @@
    "time": "4:00 PM",
    "away": "Chicago Bulls",
    "home": "Orlando Magic",
-   "away_ml": 281,
-   "home_ml": -351
+   "away_ml": 264,
+   "home_ml": -327
   },
   {
    "date": "2026-12-10",

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T09",
+ "as_of": "2026-12-09T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -135,7 +135,7 @@
    "id": "4871145",
    "name": "Josh Giddey",
    "status": "Day-To-Day",
-   "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -144,23 +144,6 @@
     "pts": 10.3,
     "reb": 6.3,
     "ast": 9.15,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
-   "id": "2595516",
-   "name": "Norman Powell",
-   "status": "Out",
-   "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 29.461538,
-    "pts": 20.846153,
-    "reb": 2.8461537,
-    "ast": 2.3846154,
     "this_season": true
    }
   },
@@ -537,7 +520,7 @@
    "name": "Quenton Jackson",
    "status": "Out",
    "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-   "return": "2027-02-26",
+   "return": "2027-03-02",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
@@ -655,7 +638,7 @@
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
    "status": "Day-To-Day",
-   "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -672,7 +655,7 @@
    "id": "6475",
    "name": "Klay Thompson",
    "status": "Day-To-Day",
-   "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -825,7 +808,7 @@
    "id": "3934719",
    "name": "OG Anunoby",
    "status": "Day-To-Day",
-   "comment": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+   "comment": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -842,7 +825,7 @@
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Out",
-   "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "comment": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -937,7 +920,7 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -971,7 +954,7 @@
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "comment": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -1443,7 +1426,7 @@
    "id": "4395625",
    "name": "RJ Barrett",
    "status": "Out",
-   "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "comment": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -1477,7 +1460,7 @@
    "id": "6450",
    "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
