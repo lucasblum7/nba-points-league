@@ -2791,5 +2791,14 @@
   "away_score": 111,
   "home_score": 97,
   "cup": true
+ },
+ {
+  "id": "401937080",
+  "date": "2026-12-08",
+  "away": "San Antonio Spurs",
+  "home": "Memphis Grizzlies",
+  "away_score": 109,
+  "home_score": 91,
+  "cup": true
  }
 ]
