@@ -4,12 +4,12 @@
   {
    "id": "401937079",
    "time": "4:00 PM",
-   "state": "pre",
-   "detail": "12/8 - 7:00 PM EST",
+   "state": "in",
+   "detail": "10:22 - 1st",
    "away": "Boston Celtics",
    "home": "Atlanta Hawks",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 5,
+   "home_score": 2,
    "cup": true
   },
   {
