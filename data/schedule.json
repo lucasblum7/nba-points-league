@@ -6,8 +6,8 @@
    "time": "4:30 PM",
    "away": "New Orleans Pelicans",
    "home": "Brooklyn Nets",
-   "away_ml": -102,
-   "home_ml": -116
+   "away_ml": -107,
+   "home_ml": -111
   },
   {
    "date": "2026-12-10",
@@ -30,24 +30,24 @@
    "time": "7:00 PM",
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
-   "away_ml": -115,
-   "home_ml": -103
+   "away_ml": -111,
+   "home_ml": -107
   },
   {
    "date": "2026-12-10",
    "time": "7:30 PM",
    "away": "Houston Rockets",
    "home": "LA Clippers",
-   "away_ml": -410,
-   "home_ml": 322
+   "away_ml": -405,
+   "home_ml": 319
   },
   {
    "date": "2026-12-10",
    "time": "7:00 PM",
    "away": "Utah Jazz",
    "home": "Los Angeles Lakers",
-   "away_ml": 198,
-   "home_ml": -239
+   "away_ml": 205,
+   "home_ml": -248
   },
   {
    "date": "2026-12-10",
@@ -62,40 +62,40 @@
    "time": "5:00 PM",
    "away": "Toronto Raptors",
    "home": "Milwaukee Bucks",
-   "away_ml": -277,
-   "home_ml": 227
+   "away_ml": -267,
+   "home_ml": 219
   },
   {
    "date": "2026-12-10",
    "time": "4:00 PM",
    "away": "Chicago Bulls",
    "home": "Orlando Magic",
-   "away_ml": 276,
-   "home_ml": -344
+   "away_ml": 261,
+   "home_ml": -324
   },
   {
    "date": "2026-12-10",
    "time": "4:00 PM",
    "away": "Detroit Pistons",
    "home": "Philadelphia 76ers",
-   "away_ml": 171,
-   "home_ml": -205
+   "away_ml": 164,
+   "home_ml": -197
   },
   {
    "date": "2026-12-10",
    "time": "6:00 PM",
    "away": "Oklahoma City Thunder",
    "home": "Phoenix Suns",
-   "away_ml": -169,
-   "home_ml": 141
+   "away_ml": -161,
+   "home_ml": 136
   },
   {
    "date": "2026-12-10",
    "time": "7:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",
-   "away_ml": -424,
-   "home_ml": 331
+   "away_ml": -408,
+   "home_ml": 320
   },
   {
    "date": "2026-12-10",
@@ -110,8 +110,8 @@
    "time": "5:00 PM",
    "away": "San Antonio Spurs",
    "home": "Boston Celtics",
-   "away_ml": -148,
-   "home_ml": 124
+   "away_ml": -155,
+   "home_ml": 130
   },
   {
    "date": "2026-12-12",

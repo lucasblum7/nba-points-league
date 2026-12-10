@@ -5,7 +5,7 @@
   "Atlanta Hawks": {
    "playoffs": 90.0,
    "top6": 69.7,
-   "playin": 30.0,
+   "playin": 29.9,
    "proj_w": 46.7,
    "proj_l": 35.3,
    "seed": 5.3,
@@ -136,8 +136,8 @@
    "prev": 1.7
   },
   "Cleveland Cavaliers": {
-   "playoffs": 60.4,
-   "top6": 22.3,
+   "playoffs": 60.5,
+   "top6": 22.2,
    "playin": 71.9,
    "proj_w": 40.8,
    "proj_l": 41.2,
@@ -163,7 +163,7 @@
    "prev": 59.8
   },
   "Dallas Mavericks": {
-   "playoffs": 43.0,
+   "playoffs": 42.9,
    "top6": 15.1,
    "playin": 69.1,
    "proj_w": 41.9,
@@ -191,10 +191,10 @@
   },
   "Denver Nuggets": {
    "playoffs": 91.3,
-   "top6": 73.4,
+   "top6": 73.5,
    "playin": 25.8,
-   "proj_w": 49.6,
-   "proj_l": 32.4,
+   "proj_w": 49.7,
+   "proj_l": 32.3,
    "seed": 5.4,
    "conf": "West",
    "rating": 3.4,
@@ -210,8 +210,8 @@
   },
   "Detroit Pistons": {
    "playoffs": 97.5,
-   "top6": 91.2,
-   "playin": 8.8,
+   "top6": 91.1,
+   "playin": 8.9,
    "proj_w": 50.8,
    "proj_l": 31.2,
    "seed": 3.7,
@@ -299,14 +299,14 @@
   },
   "Houston Rockets": {
    "playoffs": 99.9,
-   "top6": 99.1,
-   "playin": 0.9,
-   "proj_w": 58.7,
-   "proj_l": 23.3,
+   "top6": 99.2,
+   "playin": 0.8,
+   "proj_w": 58.8,
+   "proj_l": 23.2,
    "seed": 2.3,
    "conf": "West",
    "rating": 6.2,
-   "rating_wins": 57.7,
+   "rating_wins": 57.8,
    "prior_wins": 48.5,
    "last5_margin": 14.2,
    "season_margin": 9.3,
@@ -319,7 +319,7 @@
   "Indiana Pacers": {
    "playoffs": 29.6,
    "top6": 5.0,
-   "playin": 71.0,
+   "playin": 70.9,
    "proj_w": 36.6,
    "proj_l": 45.4,
    "seed": 9.5,
@@ -336,13 +336,6 @@
      "games": 38,
      "impact": 0.93,
      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
-    },
-    {
-     "name": "Johnny Furphy",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.08,
-     "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards."
     }
    ],
    "injury_wins": -0.7,
@@ -354,12 +347,12 @@
    "playoffs": 0.5,
    "top6": 0.0,
    "playin": 2.2,
-   "proj_w": 27.4,
-   "proj_l": 54.6,
-   "seed": 12.8,
+   "proj_w": 27.3,
+   "proj_l": 54.7,
+   "seed": 12.9,
    "conf": "West",
    "rating": -3.9,
-   "rating_wins": 30.5,
+   "rating_wins": 30.4,
    "prior_wins": 30.5,
    "last5_margin": 0.8,
    "season_margin": -5.6,
@@ -386,7 +379,7 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.7,
-   "top6": 91.8,
+   "top6": 91.9,
    "playin": 8.1,
    "proj_w": 53.7,
    "proj_l": 28.3,
@@ -412,8 +405,8 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 59.1,
-   "top6": 23.3,
+   "playoffs": 59.0,
+   "top6": 23.2,
    "playin": 69.0,
    "proj_w": 43.8,
    "proj_l": 38.2,
@@ -446,7 +439,7 @@
    "prev": 59.3
   },
   "Miami Heat": {
-   "playoffs": 93.8,
+   "playoffs": 93.9,
    "top6": 80.1,
    "playin": 19.7,
    "proj_w": 48.2,
@@ -494,7 +487,7 @@
   "Minnesota Timberwolves": {
    "playoffs": 95.4,
    "top6": 83.9,
-   "playin": 15.8,
+   "playin": 15.9,
    "proj_w": 51.3,
    "proj_l": 30.7,
    "seed": 4.7,
@@ -572,7 +565,7 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 76.6,
-   "top6": 37.5,
+   "top6": 37.4,
    "playin": 58.5,
    "proj_w": 45.4,
    "proj_l": 36.6,
@@ -613,8 +606,8 @@
   },
   "Orlando Magic": {
    "playoffs": 75.5,
-   "top6": 42.9,
-   "playin": 54.7,
+   "top6": 43.0,
+   "playin": 54.6,
    "proj_w": 43.5,
    "proj_l": 38.5,
    "seed": 6.7,
@@ -816,7 +809,7 @@
   "Utah Jazz": {
    "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 2.2,
+   "playin": 2.1,
    "proj_w": 27.7,
    "proj_l": 54.3,
    "seed": 12.8,
