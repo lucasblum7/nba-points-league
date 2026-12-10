@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T06",
+ "as_of": "2026-12-10T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -169,8 +169,8 @@
    "id": "5095151",
    "name": "Caleb Wilson",
    "status": "Out",
-   "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-   "return": "2026-12-13",
+   "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+   "return": "2026-12-21",
    "fantasy": "OUT",
    "stats": {
     "gp": 10.0,
@@ -511,6 +511,23 @@
     "pts": 16.65625,
     "reb": 5.21875,
     "ast": 2.53125,
+    "this_season": false
+   }
+  },
+  {
+   "team": "Indiana Pacers",
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "status": "Out",
+   "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 35.0,
+    "min": 18.37143,
+    "pts": 5.142857,
+    "reb": 4.3714285,
+    "ast": 1.1714286,
     "this_season": false
    }
   },
@@ -1150,10 +1167,10 @@
    "team": "San Antonio Spurs",
    "id": "4395723",
    "name": "Keldon Johnson",
-   "status": "Day-To-Day",
-   "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-   "return": "2026-12-11",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 23.28,
