@@ -3025,8 +3025,8 @@
   "home": "LA Clippers",
   "fav": "Houston Rockets",
   "spread": 8.5,
-  "away_ml": -410,
-  "home_ml": 322,
+  "away_ml": -405,
+  "home_ml": 319,
   "book": "DraftKings"
  },
  {
@@ -3035,8 +3035,8 @@
   "home": "Los Angeles Lakers",
   "fav": "Los Angeles Lakers",
   "spread": 6.5,
-  "away_ml": 198,
-  "home_ml": -239,
+  "away_ml": 205,
+  "home_ml": -248,
   "book": "DraftKings"
  },
  {
@@ -3064,7 +3064,7 @@
   "away": "Chicago Bulls",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 7.5,
+  "spread": 8.5,
   "away_ml": 276,
   "home_ml": -344,
   "book": "DraftKings"
@@ -3074,9 +3074,9 @@
   "away": "Detroit Pistons",
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
-  "spread": 5.5,
-  "away_ml": 171,
-  "home_ml": -205,
+  "spread": 4.5,
+  "away_ml": 164,
+  "home_ml": -197,
   "book": "DraftKings"
  },
  {
@@ -3085,8 +3085,8 @@
   "home": "Phoenix Suns",
   "fav": "Oklahoma City Thunder",
   "spread": 3.5,
-  "away_ml": -169,
-  "home_ml": 141,
+  "away_ml": -161,
+  "home_ml": 136,
   "book": "DraftKings"
  },
  {
@@ -3104,7 +3104,7 @@
   "away": "Indiana Pacers",
   "home": "Washington Wizards",
   "fav": "Indiana Pacers",
-  "spread": 5.5,
+  "spread": 4.5,
   "away_ml": -197,
   "home_ml": 164,
   "book": "DraftKings"
