@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-10T04:45:15+00:00",
+ "updated": "2026-12-10T05:00:20+00:00",
  "changed": [
-  "lines"
+  "lines",
+  "injuries",
+  "odds"
  ]
 }

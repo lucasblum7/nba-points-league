@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T18",
+ "as_of": "2026-12-09T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -989,8 +989,8 @@
    "name": "Dean Wade",
    "status": "Out",
    "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 26.6,
@@ -1324,7 +1324,7 @@
    "id": "4066336",
    "name": "Lauri Markkanen",
    "status": "Out",
-   "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+   "comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {

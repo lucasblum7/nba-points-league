@@ -658,6 +658,13 @@
      "games": 1,
      "impact": 4.0,
      "comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports."
+    },
+    {
+     "name": "Dean Wade",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.18,
+     "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons."
     }
    ],
    "injury_wins": -0.1,
@@ -781,7 +788,7 @@
   },
   "Toronto Raptors": {
    "playoffs": 51.9,
-   "top6": 17.0,
+   "top6": 16.9,
    "playin": 73.9,
    "proj_w": 39.8,
    "proj_l": 42.2,
