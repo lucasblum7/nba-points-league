@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T12",
+ "as_of": "2026-12-10T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -349,8 +349,8 @@
    "id": "4432166",
    "name": "Cade Cunningham",
    "status": "Out",
-   "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-   "return": "2026-12-13",
+   "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+   "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
@@ -401,7 +401,7 @@
    "name": "Taurean Prince",
    "status": "Out",
    "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-   "return": "2026-12-26",
+   "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
     "gp": 3.0,
@@ -635,6 +635,23 @@
   },
   {
    "team": "Milwaukee Bucks",
+   "id": "4277843",
+   "name": "Gary Trent Jr.",
+   "status": "Out",
+   "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 10.0,
+    "min": 11.7,
+    "pts": 4.1,
+    "reb": 0.8,
+    "ast": 0.3,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
    "id": "3133628",
    "name": "Myles Turner",
    "status": "Out",
@@ -671,10 +688,10 @@
    "team": "Minnesota Timberwolves",
    "id": "5279133",
    "name": "Joan Beringer",
-   "status": "Day-To-Day",
-   "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 17.875,
@@ -736,23 +753,6 @@
    }
   },
   {
-   "team": "Minnesota Timberwolves",
-   "id": "4432847",
-   "name": "Terrence Shannon Jr.",
-   "status": "Day-To-Day",
-   "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-   "return": "",
-   "fantasy": "",
-   "stats": {
-    "gp": 21.0,
-    "min": 24.809525,
-    "pts": 13.666667,
-    "reb": 3.1904762,
-    "ast": 3.047619,
-    "this_season": true
-   }
-  },
-  {
    "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
@@ -790,10 +790,10 @@
    "team": "New York Knicks",
    "id": "3934719",
    "name": "OG Anunoby",
-   "status": "Day-To-Day",
-   "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 34.11111,
@@ -900,23 +900,6 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "5105637",
-   "name": "Adem Bona",
-   "status": "Day-To-Day",
-   "comment": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 14.8125,
-    "pts": 2.8125,
-    "reb": 4.625,
-    "ast": 0.75,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
@@ -954,7 +937,7 @@
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
+   "comment": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
    "return": "2026-12-12",
    "fantasy": "OUT",
    "stats": {
@@ -963,6 +946,23 @@
     "pts": 4.6666665,
     "reb": 4.4,
     "ast": 1.6666666,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Phoenix Suns",
+   "id": "3913174",
+   "name": "Luke Kennard",
+   "status": "Day-To-Day",
+   "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 17.238094,
+    "pts": 7.285714,
+    "reb": 1.7142857,
+    "ast": 1.4761904,
     "this_season": true
    }
   },
@@ -1538,8 +1538,8 @@
    "id": "5061575",
    "name": "Kon Knueppel",
    "status": "Out",
-   "comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
-   "return": "2026-12-16",
+   "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+   "return": "2026-12-18",
    "fantasy": "OUT",
    "stats": {
     "gp": 1.0,
