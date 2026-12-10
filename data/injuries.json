@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T15",
+ "as_of": "2026-12-09T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -345,23 +345,6 @@
    }
   },
   {
-   "team": "Denver Nuggets",
-   "id": "3936299",
-   "name": "Jamal Murray",
-   "status": "Day-To-Day",
-   "comment": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 36.35,
-    "pts": 26.05,
-    "reb": 4.55,
-    "ast": 5.25,
-    "this_season": true
-   }
-  },
-  {
    "team": "Detroit Pistons",
    "id": "4432166",
    "name": "Cade Cunningham",
@@ -604,7 +587,7 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "status": "Out",
-   "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -620,10 +603,10 @@
    "team": "Los Angeles Lakers",
    "id": "3945274",
    "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 36.47619,
@@ -635,18 +618,18 @@
   },
   {
    "team": "Los Angeles Lakers",
-   "id": "4066457",
-   "name": "Austin Reaves",
+   "id": "5060631",
+   "name": "Adou Thiero",
    "status": "Day-To-Day",
-   "comment": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
+   "comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
-    "gp": 17.0,
-    "min": 36.058823,
-    "pts": 23.941177,
-    "reb": 3.8235295,
-    "ast": 4.529412,
+    "gp": 8.0,
+    "min": 7.5,
+    "pts": 1.25,
+    "reb": 1.5,
+    "ast": 0.75,
     "this_season": true
    }
   },
@@ -706,9 +689,9 @@
    "id": "4432816",
    "name": "LaMelo Ball",
    "status": "Out",
-   "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 28.368422,
@@ -720,12 +703,29 @@
   },
   {
    "team": "Minnesota Timberwolves",
+   "id": "5279133",
+   "name": "Joan Beringer",
+   "status": "Day-To-Day",
+   "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 17.875,
+    "pts": 5.5,
+    "reb": 6.375,
+    "ast": 0.625,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
    "id": "4432247",
    "name": "Jaylen Clark",
    "status": "Out",
-   "comment": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "comment": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
     "min": 13.583333,
@@ -771,18 +771,18 @@
   },
   {
    "team": "Minnesota Timberwolves",
-   "id": "4431671",
-   "name": "Jaden McDaniels",
+   "id": "4432847",
+   "name": "Terrence Shannon Jr.",
    "status": "Day-To-Day",
-   "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
-    "gp": 23.0,
-    "min": 33.608696,
-    "pts": 17.869566,
-    "reb": 6.5652175,
-    "ast": 3.6956522,
+    "gp": 21.0,
+    "min": 24.809525,
+    "pts": 13.666667,
+    "reb": 3.1904762,
+    "ast": 3.047619,
     "this_season": true
    }
   },
@@ -1023,7 +1023,7 @@
    "name": "Yang Hansen",
    "status": "Out",
    "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "return": "2026-12-10",
+   "return": "2026-12-11",
    "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
@@ -1038,10 +1038,10 @@
    "team": "Portland Trail Blazers",
    "id": "3995",
    "name": "Jrue Holiday",
-   "status": "Day-To-Day",
-   "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 28.045454,
@@ -1073,9 +1073,9 @@
    "id": "6606",
    "name": "Damian Lillard",
    "status": "Out",
-   "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1273,9 +1273,9 @@
    "id": "4432823",
    "name": "Jaylin Williams",
    "status": "Out",
-   "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "comment": "Williams (back) has been ruled out for Thursday's game against the Suns.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 9.0,
     "min": 17.11111,
@@ -1325,8 +1325,8 @@
    "name": "Lauri Markkanen",
    "status": "Out",
    "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
-   "return": "2027-01-04",
-   "fantasy": "OUT",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 30.875,
@@ -1341,9 +1341,9 @@
    "id": "3133602",
    "name": "Svi Mykhailiuk",
    "status": "Out",
-   "comment": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 20.05,

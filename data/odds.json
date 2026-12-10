@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 90.3,
-   "top6": 70.1,
-   "playin": 29.5,
+   "playoffs": 90.4,
+   "top6": 70.4,
+   "playin": 29.2,
    "proj_w": 46.8,
    "proj_l": 35.2,
    "seed": 5.3,
@@ -38,8 +38,8 @@
   },
   "Boston Celtics": {
    "playoffs": 100.0,
-   "top6": 99.8,
-   "playin": 0.2,
+   "top6": 99.7,
+   "playin": 0.3,
    "proj_w": 58.2,
    "proj_l": 23.8,
    "seed": 1.5,
@@ -58,7 +58,7 @@
   "Brooklyn Nets": {
    "playoffs": 0.8,
    "top6": 0.0,
-   "playin": 5.3,
+   "playin": 5.5,
    "proj_w": 26.4,
    "proj_l": 55.6,
    "seed": 13.1,
@@ -90,9 +90,9 @@
    "prev": 0.8
   },
   "Charlotte Hornets": {
-   "playoffs": 2.6,
+   "playoffs": 2.7,
    "top6": 0.2,
-   "playin": 11.9,
+   "playin": 12.1,
    "proj_w": 28.5,
    "proj_l": 53.5,
    "seed": 12.3,
@@ -112,8 +112,8 @@
    "playoffs": 1.7,
    "top6": 0.1,
    "playin": 10.3,
-   "proj_w": 28.1,
-   "proj_l": 53.9,
+   "proj_w": 28.0,
+   "proj_l": 54.0,
    "seed": 12.5,
    "conf": "East",
    "rating": -5.9,
@@ -136,9 +136,9 @@
    "prev": 1.6
   },
   "Cleveland Cavaliers": {
-   "playoffs": 60.0,
-   "top6": 22.1,
-   "playin": 72.1,
+   "playoffs": 59.9,
+   "top6": 21.8,
+   "playin": 72.2,
    "proj_w": 40.7,
    "proj_l": 41.3,
    "seed": 7.9,
@@ -163,11 +163,11 @@
    "prev": 59.1
   },
   "Dallas Mavericks": {
-   "playoffs": 42.0,
-   "top6": 13.5,
-   "playin": 70.0,
-   "proj_w": 41.7,
-   "proj_l": 40.3,
+   "playoffs": 42.8,
+   "top6": 14.2,
+   "playin": 69.7,
+   "proj_w": 41.8,
+   "proj_l": 40.2,
    "seed": 8.6,
    "conf": "West",
    "rating": -0.5,
@@ -190,11 +190,11 @@
    "prev": 40.4
   },
   "Denver Nuggets": {
-   "playoffs": 92.2,
-   "top6": 73.4,
-   "playin": 25.9,
-   "proj_w": 49.8,
-   "proj_l": 32.2,
+   "playoffs": 92.0,
+   "top6": 73.3,
+   "playin": 26.0,
+   "proj_w": 49.7,
+   "proj_l": 32.3,
    "seed": 5.3,
    "conf": "West",
    "rating": 3.5,
@@ -257,9 +257,9 @@
    "prev": 97.9
   },
   "Golden State Warriors": {
-   "playoffs": 24.5,
-   "top6": 5.5,
-   "playin": 60.6,
+   "playoffs": 24.7,
+   "top6": 5.6,
+   "playin": 60.2,
    "proj_w": 39.0,
    "proj_l": 43.0,
    "seed": 9.6,
@@ -298,7 +298,7 @@
    "prev": 23.4
   },
   "Houston Rockets": {
-   "playoffs": 99.9,
+   "playoffs": 100.0,
    "top6": 99.3,
    "playin": 0.7,
    "proj_w": 58.9,
@@ -317,11 +317,11 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 29.0,
-   "top6": 5.7,
-   "playin": 71.4,
-   "proj_w": 36.7,
-   "proj_l": 45.3,
+   "playoffs": 28.6,
+   "top6": 5.5,
+   "playin": 71.1,
+   "proj_w": 36.6,
+   "proj_l": 45.4,
    "seed": 9.5,
    "conf": "East",
    "rating": -1.3,
@@ -356,7 +356,7 @@
    "playin": 1.7,
    "proj_w": 27.1,
    "proj_l": 54.9,
-   "seed": 12.8,
+   "seed": 12.9,
    "conf": "West",
    "rating": -3.9,
    "rating_wins": 30.4,
@@ -385,11 +385,11 @@
    "prev": 0.4
   },
   "Los Angeles Lakers": {
-   "playoffs": 98.5,
-   "top6": 93.1,
-   "playin": 6.9,
-   "proj_w": 53.9,
-   "proj_l": 28.1,
+   "playoffs": 98.4,
+   "top6": 92.7,
+   "playin": 7.2,
+   "proj_w": 53.8,
+   "proj_l": 28.2,
    "seed": 3.8,
    "conf": "West",
    "rating": 3.7,
@@ -397,16 +397,24 @@
    "prior_wins": 46.5,
    "last5_margin": 2.0,
    "season_margin": 5.7,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Luka Doncic",
+     "status": "Out",
+     "games": 1,
+     "impact": 7.62,
+     "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 4,
    "games_left": 59,
    "prev": 97.8
   },
   "Memphis Grizzlies": {
-   "playoffs": 59.4,
-   "top6": 24.2,
-   "playin": 68.8,
+   "playoffs": 59.5,
+   "top6": 24.6,
+   "playin": 68.3,
    "proj_w": 43.9,
    "proj_l": 38.1,
    "seed": 7.8,
@@ -438,9 +446,9 @@
    "prev": 59.4
   },
   "Miami Heat": {
-   "playoffs": 93.7,
-   "top6": 79.0,
-   "playin": 20.8,
+   "playoffs": 93.8,
+   "top6": 79.2,
+   "playin": 20.6,
    "proj_w": 48.2,
    "proj_l": 33.8,
    "seed": 4.7,
@@ -484,11 +492,11 @@
    "prev": 0.2
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.8,
-   "top6": 84.0,
-   "playin": 15.8,
-   "proj_w": 51.5,
-   "proj_l": 30.5,
+   "playoffs": 95.6,
+   "top6": 83.4,
+   "playin": 16.4,
+   "proj_w": 51.4,
+   "proj_l": 30.6,
    "seed": 4.7,
    "conf": "West",
    "rating": 3.3,
@@ -510,9 +518,16 @@
      "games": 12,
      "impact": 0.97,
      "comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+    },
+    {
+     "name": "LaMelo Ball",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.28,
+     "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento."
     }
    ],
-   "injury_wins": -0.9,
+   "injury_wins": -1.0,
    "sos_rank": 3,
    "games_left": 58,
    "prev": 95.2
@@ -520,10 +535,10 @@
   "New Orleans Pelicans": {
    "playoffs": 0.1,
    "top6": 0.0,
-   "playin": 1.0,
+   "playin": 0.9,
    "proj_w": 26.1,
    "proj_l": 55.9,
-   "seed": 13.1,
+   "seed": 13.2,
    "conf": "West",
    "rating": -5.4,
    "rating_wins": 26.5,
@@ -537,11 +552,11 @@
    "prev": 0.2
   },
   "New York Knicks": {
-   "playoffs": 94.7,
-   "top6": 78.4,
-   "playin": 21.4,
-   "proj_w": 47.8,
-   "proj_l": 34.2,
+   "playoffs": 94.6,
+   "top6": 78.0,
+   "playin": 21.8,
+   "proj_w": 47.7,
+   "proj_l": 34.3,
    "seed": 4.9,
    "conf": "East",
    "rating": 3.4,
@@ -556,9 +571,9 @@
    "prev": 94.5
   },
   "Oklahoma City Thunder": {
-   "playoffs": 77.9,
-   "top6": 37.2,
-   "playin": 58.4,
+   "playoffs": 77.4,
+   "top6": 37.3,
+   "playin": 58.1,
    "proj_w": 45.5,
    "proj_l": 36.5,
    "seed": 7.1,
@@ -597,9 +612,9 @@
    "prev": 76.0
   },
   "Orlando Magic": {
-   "playoffs": 76.3,
-   "top6": 42.6,
-   "playin": 55.2,
+   "playoffs": 76.4,
+   "top6": 42.8,
+   "playin": 55.0,
    "proj_w": 43.6,
    "proj_l": 38.4,
    "seed": 6.7,
@@ -626,10 +641,10 @@
   "Philadelphia 76ers": {
    "playoffs": 98.5,
    "top6": 94.2,
-   "playin": 5.8,
+   "playin": 5.7,
    "proj_w": 51.6,
    "proj_l": 30.4,
-   "seed": 3.4,
+   "seed": 3.3,
    "conf": "East",
    "rating": 2.2,
    "rating_wins": 47.0,
@@ -652,8 +667,8 @@
   },
   "Phoenix Suns": {
    "playoffs": 20.7,
-   "top6": 3.5,
-   "playin": 56.0,
+   "top6": 3.6,
+   "playin": 55.3,
    "proj_w": 38.2,
    "proj_l": 43.8,
    "seed": 9.9,
@@ -678,11 +693,11 @@
    "prev": 24.1
   },
   "Portland Trail Blazers": {
-   "playoffs": 88.5,
-   "top6": 66.4,
-   "playin": 32.7,
-   "proj_w": 48.8,
-   "proj_l": 33.2,
+   "playoffs": 88.3,
+   "top6": 65.9,
+   "playin": 33.0,
+   "proj_w": 48.7,
+   "proj_l": 33.3,
    "seed": 5.8,
    "conf": "West",
    "rating": 3.1,
@@ -697,9 +712,23 @@
      "games": 38,
      "impact": 1.77,
      "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Damian Lillard",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.61,
+     "comment": "Lillard (calf) is out for Thursday's game against Dallas."
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.33,
+     "comment": "Holiday (shoulder) is out for Thursday's game in Dallas."
     }
    ],
-   "injury_wins": -1.4,
+   "injury_wins": -1.6,
    "sos_rank": 11,
    "games_left": 59,
    "prev": 90.5
@@ -751,8 +780,8 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 52.0,
-   "top6": 16.8,
+   "playoffs": 52.1,
+   "top6": 17.0,
    "playin": 73.9,
    "proj_w": 39.8,
    "proj_l": 42.2,
@@ -778,12 +807,12 @@
    "prev": 54.5
   },
   "Utah Jazz": {
-   "playoffs": 0.2,
+   "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 1.5,
-   "proj_w": 26.6,
-   "proj_l": 55.4,
-   "seed": 13.0,
+   "playin": 2.3,
+   "proj_w": 27.4,
+   "proj_l": 54.6,
+   "seed": 12.8,
    "conf": "West",
    "rating": -4.6,
    "rating_wins": 28.6,
@@ -792,29 +821,29 @@
    "season_margin": -5.3,
    "injuries": [
     {
-     "name": "Lauri Markkanen",
-     "status": "Out",
-     "games": 12,
-     "impact": 3.23,
-     "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake Ci"
-    },
-    {
      "name": "Jaren Jackson Jr.",
      "status": "Out",
      "games": 6,
      "impact": 2.63,
      "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City."
+    },
+    {
+     "name": "Svi Mykhailiuk",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.36,
+     "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers."
     }
    ],
-   "injury_wins": -0.9,
+   "injury_wins": -0.3,
    "sos_rank": 17,
    "games_left": 58,
    "prev": 0.3
   },
   "Washington Wizards": {
-   "playoffs": 2.2,
+   "playoffs": 2.3,
    "top6": 0.0,
-   "playin": 11.7,
+   "playin": 11.9,
    "proj_w": 28.6,
    "proj_l": 53.4,
    "seed": 12.3,
