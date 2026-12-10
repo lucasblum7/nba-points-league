@@ -3064,9 +3064,9 @@
   "away": "Chicago Bulls",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 8.5,
-  "away_ml": 270,
-  "home_ml": -335,
+  "spread": 9.5,
+  "away_ml": 281,
+  "home_ml": -351,
   "book": "DraftKings"
  },
  {
@@ -3105,8 +3105,8 @@
   "home": "Washington Wizards",
   "fav": "Indiana Pacers",
   "spread": 5.5,
-  "away_ml": -197,
-  "home_ml": 164,
+  "away_ml": -204,
+  "home_ml": 170,
   "book": "DraftKings"
  },
  {
@@ -3114,9 +3114,9 @@
   "away": "San Antonio Spurs",
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
-  "spread": 2.5,
-  "away_ml": -155,
-  "home_ml": 130,
+  "spread": 1.5,
+  "away_ml": -118,
+  "home_ml": 100,
   "book": "DraftKings"
  }
 ]
