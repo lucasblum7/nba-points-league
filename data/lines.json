@@ -2985,8 +2985,8 @@
   "home": "Brooklyn Nets",
   "fav": "Brooklyn Nets",
   "spread": 1.5,
-  "away_ml": -102,
-  "home_ml": -116,
+  "away_ml": -107,
+  "home_ml": -111,
   "book": "DraftKings"
  },
  {
@@ -3115,8 +3115,8 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 2.5,
-  "away_ml": -148,
-  "home_ml": 124,
+  "away_ml": -155,
+  "home_ml": 130,
   "book": "DraftKings"
  }
 ]
