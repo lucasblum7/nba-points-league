@@ -2983,10 +2983,10 @@
   "date": "2026-12-10",
   "away": "New Orleans Pelicans",
   "home": "Brooklyn Nets",
-  "fav": "Brooklyn Nets",
+  "fav": "New Orleans Pelicans",
   "spread": 1.5,
-  "away_ml": -107,
-  "home_ml": -111,
+  "away_ml": -111,
+  "home_ml": -107,
   "book": "DraftKings"
  },
  {
@@ -3066,7 +3066,7 @@
   "fav": "Orlando Magic",
   "spread": 8.5,
   "away_ml": 281,
-  "home_ml": -351,
+  "home_ml": -352,
   "book": "DraftKings"
  },
  {
