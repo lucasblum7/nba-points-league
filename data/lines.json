@@ -3011,6 +3011,16 @@
  },
  {
   "date": "2026-12-10",
+  "away": "Denver Nuggets",
+  "home": "Golden State Warriors",
+  "fav": "Denver Nuggets",
+  "spread": 1.5,
+  "away_ml": -115,
+  "home_ml": -103,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-10",
   "away": "Houston Rockets",
   "home": "LA Clippers",
   "fav": "Houston Rockets",
@@ -3025,8 +3035,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 1.5,
-  "away_ml": -105,
-  "home_ml": -113,
+  "away_ml": 105,
+  "home_ml": -125,
   "book": "DraftKings"
  },
  {
