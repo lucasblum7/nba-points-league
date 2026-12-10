@@ -30,8 +30,8 @@
    "time": "7:00 PM",
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
-   "away_ml": -117,
-   "home_ml": -102
+   "away_ml": -121,
+   "home_ml": 103
   },
   {
    "date": "2026-12-10",
@@ -110,8 +110,8 @@
    "time": "5:00 PM",
    "away": "San Antonio Spurs",
    "home": "Boston Celtics",
-   "away_ml": -119,
-   "home_ml": 100
+   "away_ml": -130,
+   "home_ml": 110
   },
   {
    "date": "2026-12-12",

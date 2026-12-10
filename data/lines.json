@@ -3115,8 +3115,8 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 1.5,
-  "away_ml": -119,
-  "home_ml": 100,
+  "away_ml": -130,
+  "home_ml": 110,
   "book": "DraftKings"
  }
 ]

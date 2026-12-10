@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T09",
+ "as_of": "2026-12-10T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -149,23 +149,6 @@
   },
   {
    "team": "Chicago Bulls",
-   "id": "4871145",
-   "name": "Josh Giddey",
-   "status": "Day-To-Day",
-   "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 28.55,
-    "pts": 10.3,
-    "reb": 6.3,
-    "ast": 9.15,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
    "id": "5095151",
    "name": "Caleb Wilson",
    "status": "Out",
@@ -237,7 +220,7 @@
    "id": "5041951",
    "name": "Meleek Thomas",
    "status": "Day-To-Day",
-   "comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
+   "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
    "return": "2026-12-10",
    "fantasy": "GTD",
    "stats": {
@@ -634,23 +617,6 @@
    }
   },
   {
-   "team": "Los Angeles Lakers",
-   "id": "5060631",
-   "name": "Adou Thiero",
-   "status": "Day-To-Day",
-   "comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 8.0,
-    "min": 7.5,
-    "pts": 1.25,
-    "reb": 1.5,
-    "ast": 0.75,
-    "this_season": true
-   }
-  },
-  {
    "team": "Miami Heat",
    "id": "3032977",
    "name": "Giannis Antetokounmpo",
@@ -664,23 +630,6 @@
     "pts": 28.45,
     "reb": 12.85,
     "ast": 5.05,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "6475",
-   "name": "Klay Thompson",
-   "status": "Day-To-Day",
-   "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 24.714285,
-    "pts": 14.476191,
-    "reb": 1.8095238,
-    "ast": 2.2380953,
     "this_season": true
    }
   },
@@ -792,8 +741,8 @@
    "name": "Terrence Shannon Jr.",
    "status": "Day-To-Day",
    "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "return": "",
+   "fantasy": "",
    "stats": {
     "gp": 21.0,
     "min": 24.809525,
@@ -1134,7 +1083,7 @@
    "id": "5037871",
    "name": "Dylan Harper",
    "status": "Day-To-Day",
-   "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
    "return": "2026-12-11",
    "fantasy": "GTD",
    "stats": {
@@ -1151,9 +1100,9 @@
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
-   "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-   "return": "2026-12-11",
-   "fantasy": "GTD",
+   "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 63.0,
     "min": 27.698412,
@@ -1184,10 +1133,10 @@
    "team": "San Antonio Spurs",
    "id": "3064560",
    "name": "Luke Kornet",
-   "status": "Day-To-Day",
-   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "return": "2026-12-11",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 15.041667,
@@ -1206,6 +1155,23 @@
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "5104157",
+   "name": "Victor Wembanyama",
+   "status": "Day-To-Day",
+   "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+   "return": "2026-12-11",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 23.0,
+    "min": 31.347826,
+    "pts": 31.565218,
+    "reb": 12.26087,
+    "ast": 3.0434783,
+    "this_season": true
+   }
   },
   {
    "team": "Oklahoma City Thunder",
@@ -1372,6 +1338,23 @@
   },
   {
    "team": "Washington Wizards",
+   "id": "5142718",
+   "name": "AJ Dybantsa",
+   "status": "Day-To-Day",
+   "comment": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+   "return": "2026-12-10",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 34.473682,
+    "pts": 17.421053,
+    "reb": 7.4736843,
+    "ast": 3.0526316,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
    "id": "5105841",
    "name": "Felix Okpara",
    "status": "Suspension",
@@ -1527,10 +1510,10 @@
    "team": "Memphis Grizzlies",
    "id": "4065733",
    "name": "Ty Jerome",
-   "status": "Day-To-Day",
-   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 29.157894,
