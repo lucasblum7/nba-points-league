@@ -3025,7 +3025,7 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 1.5,
-  "away_ml": -105,
+  "away_ml": -104,
   "home_ml": -113,
   "book": "DraftKings"
  },
@@ -3055,8 +3055,8 @@
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
   "spread": 5.5,
-  "away_ml": 151,
-  "home_ml": -180,
+  "away_ml": 155,
+  "home_ml": -185,
   "book": "DraftKings"
  },
  {
