@@ -1,4 +1,148 @@
 {
- "date": "2026-12-09",
- "games": []
+ "date": "2026-12-10",
+ "games": [
+  {
+   "id": "401937107",
+   "time": "4:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 7:00 PM EST",
+   "away": "New York Knicks",
+   "home": "Charlotte Hornets",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937108",
+   "time": "4:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 7:00 PM EST",
+   "away": "Chicago Bulls",
+   "home": "Orlando Magic",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937109",
+   "time": "4:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 7:00 PM EST",
+   "away": "Indiana Pacers",
+   "home": "Washington Wizards",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401938680",
+   "time": "4:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 7:00 PM EST",
+   "away": "Detroit Pistons",
+   "home": "Philadelphia 76ers",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937110",
+   "time": "4:30 PM",
+   "state": "pre",
+   "detail": "12/10 - 7:30 PM EST",
+   "away": "New Orleans Pelicans",
+   "home": "Brooklyn Nets",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937111",
+   "time": "4:30 PM",
+   "state": "pre",
+   "detail": "12/10 - 7:30 PM EST",
+   "away": "Cleveland Cavaliers",
+   "home": "Miami Heat",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937112",
+   "time": "5:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 8:00 PM EST",
+   "away": "Toronto Raptors",
+   "home": "Milwaukee Bucks",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401938765",
+   "time": "5:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 8:00 PM EST",
+   "away": "Portland Trail Blazers",
+   "home": "Dallas Mavericks",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937113",
+   "time": "6:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 9:00 PM EST",
+   "away": "Oklahoma City Thunder",
+   "home": "Phoenix Suns",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937114",
+   "time": "7:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 10:00 PM EST",
+   "away": "Denver Nuggets",
+   "home": "Golden State Warriors",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937115",
+   "time": "7:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 10:00 PM EST",
+   "away": "Utah Jazz",
+   "home": "Los Angeles Lakers",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937116",
+   "time": "7:00 PM",
+   "state": "pre",
+   "detail": "12/10 - 10:00 PM EST",
+   "away": "Minnesota Timberwolves",
+   "home": "Sacramento Kings",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401937117",
+   "time": "7:30 PM",
+   "state": "pre",
+   "detail": "12/10 - 10:30 PM EST",
+   "away": "Houston Rockets",
+   "home": "LA Clippers",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  }
+ ]
 }
