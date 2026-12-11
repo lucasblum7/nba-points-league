@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T09",
+ "as_of": "2026-12-11T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -169,7 +169,7 @@
    "id": "4701233",
    "name": "Craig Porter Jr.",
    "status": "Day-To-Day",
-   "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+   "comment": "Porter (illness) is questionable for Saturday's game against the Warriors.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -186,7 +186,7 @@
    "id": "5041951",
    "name": "Meleek Thomas",
    "status": "Day-To-Day",
-   "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "comment": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -363,6 +363,23 @@
   },
   {
    "team": "Golden State Warriors",
+   "id": "4397886",
+   "name": "Charles Bassey",
+   "status": "Day-To-Day",
+   "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 17.238094,
+    "pts": 9.714286,
+    "reb": 6.7619047,
+    "ast": 0.85714287,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
    "id": "6430",
    "name": "Jimmy Butler III",
    "status": "Out",
@@ -383,7 +400,7 @@
    "id": "6589",
    "name": "Draymond Green",
    "status": "Day-To-Day",
-   "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
+   "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -400,7 +417,7 @@
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Day-To-Day",
-   "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
+   "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -1015,7 +1032,7 @@
    "id": "5037871",
    "name": "Dylan Harper",
    "status": "Day-To-Day",
-   "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
+   "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
    "return": "2026-12-11",
    "fantasy": "GTD",
    "stats": {
@@ -1093,7 +1110,7 @@
    "id": "5104157",
    "name": "Victor Wembanyama",
    "status": "Day-To-Day",
-   "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+   "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
    "return": "2026-12-11",
    "fantasy": "GTD",
    "stats": {
