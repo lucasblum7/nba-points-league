@@ -1,147 +1,15 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "games": [
   {
-   "id": "401937107",
-   "time": "4:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "New York Knicks",
-   "home": "Charlotte Hornets",
-   "away_score": 114,
-   "home_score": 103,
-   "cup": false
-  },
-  {
-   "id": "401937108",
-   "time": "4:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Chicago Bulls",
-   "home": "Orlando Magic",
-   "away_score": 106,
-   "home_score": 101,
-   "cup": false
-  },
-  {
-   "id": "401937109",
-   "time": "4:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Indiana Pacers",
-   "home": "Washington Wizards",
-   "away_score": 105,
-   "home_score": 106,
-   "cup": false
-  },
-  {
-   "id": "401938680",
-   "time": "4:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Detroit Pistons",
-   "home": "Philadelphia 76ers",
-   "away_score": 110,
-   "home_score": 93,
-   "cup": false
-  },
-  {
-   "id": "401937110",
-   "time": "4:30 PM",
-   "state": "post",
-   "detail": "Final/OT",
-   "away": "New Orleans Pelicans",
-   "home": "Brooklyn Nets",
-   "away_score": 116,
-   "home_score": 121,
-   "cup": false
-  },
-  {
-   "id": "401937111",
-   "time": "4:30 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Cleveland Cavaliers",
-   "home": "Miami Heat",
-   "away_score": 89,
-   "home_score": 139,
-   "cup": false
-  },
-  {
-   "id": "401937112",
+   "id": "401909456",
    "time": "5:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Toronto Raptors",
-   "home": "Milwaukee Bucks",
-   "away_score": 130,
-   "home_score": 119,
-   "cup": false
-  },
-  {
-   "id": "401938765",
-   "time": "5:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Portland Trail Blazers",
-   "home": "Dallas Mavericks",
-   "away_score": 95,
-   "home_score": 129,
-   "cup": false
-  },
-  {
-   "id": "401937113",
-   "time": "6:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Oklahoma City Thunder",
-   "home": "Phoenix Suns",
-   "away_score": 123,
-   "home_score": 104,
-   "cup": false
-  },
-  {
-   "id": "401937114",
-   "time": "7:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Denver Nuggets",
-   "home": "Golden State Warriors",
-   "away_score": 117,
-   "home_score": 142,
-   "cup": false
-  },
-  {
-   "id": "401937115",
-   "time": "7:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Utah Jazz",
-   "home": "Los Angeles Lakers",
-   "away_score": 120,
-   "home_score": 119,
-   "cup": false
-  },
-  {
-   "id": "401937116",
-   "time": "7:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Minnesota Timberwolves",
-   "home": "Sacramento Kings",
-   "away_score": 106,
-   "home_score": 109,
-   "cup": false
-  },
-  {
-   "id": "401937117",
-   "time": "7:30 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "Houston Rockets",
-   "home": "LA Clippers",
-   "away_score": 127,
-   "home_score": 113,
+   "state": "pre",
+   "detail": "12/11 - 8:00 PM EST",
+   "away": "San Antonio Spurs",
+   "home": "Boston Celtics",
+   "away_score": null,
+   "home_score": null,
    "cup": false
   }
  ]
