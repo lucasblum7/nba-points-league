@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 91.5,
-   "top6": 72.0,
+   "top6": 71.9,
    "playin": 27.7,
    "proj_w": 47.0,
    "proj_l": 35.0,
@@ -45,7 +45,7 @@
    "seed": 1.5,
    "conf": "East",
    "rating": 6.7,
-   "rating_wins": 59.2,
+   "rating_wins": 59.1,
    "prior_wins": 51.5,
    "last5_margin": 7.4,
    "season_margin": 8.6,
@@ -61,7 +61,7 @@
    "playin": 6.2,
    "proj_w": 27.0,
    "proj_l": 55.0,
-   "seed": 12.9,
+   "seed": 13.0,
    "conf": "East",
    "rating": -5.8,
    "rating_wins": 25.3,
@@ -111,7 +111,7 @@
   "Chicago Bulls": {
    "playoffs": 2.2,
    "top6": 0.1,
-   "playin": 12.8,
+   "playin": 12.9,
    "proj_w": 29.0,
    "proj_l": 53.0,
    "seed": 12.3,
@@ -138,7 +138,7 @@
   "Cleveland Cavaliers": {
    "playoffs": 56.1,
    "top6": 16.9,
-   "playin": 75.3,
+   "playin": 75.2,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 8.2,
@@ -149,6 +149,13 @@
    "last5_margin": -14.6,
    "season_margin": -2.8,
    "injuries": [
+    {
+     "name": "Norchad Omier",
+     "status": "Out",
+     "games": 16,
+     "impact": 0.03,
+     "comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports."
+    },
     {
      "name": "Nae'Qwan Tomlin",
      "status": "Out",
@@ -163,9 +170,9 @@
    "prev": 55.5
   },
   "Dallas Mavericks": {
-   "playoffs": 51.2,
+   "playoffs": 51.1,
    "top6": 21.7,
-   "playin": 67.1,
+   "playin": 67.0,
    "proj_w": 42.9,
    "proj_l": 39.1,
    "seed": 8.1,
@@ -190,8 +197,8 @@
    "prev": 49.2
   },
   "Denver Nuggets": {
-   "playoffs": 87.6,
-   "top6": 65.6,
+   "playoffs": 87.5,
+   "top6": 65.5,
    "playin": 33.2,
    "proj_w": 48.3,
    "proj_l": 33.7,
@@ -243,9 +250,9 @@
    "prev": 98.1
   },
   "Golden State Warriors": {
-   "playoffs": 30.9,
+   "playoffs": 30.8,
    "top6": 9.0,
-   "playin": 63.9,
+   "playin": 63.8,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 9.3,
@@ -471,7 +478,7 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 94.4,
-   "top6": 80.7,
+   "top6": 80.8,
    "playin": 18.7,
    "proj_w": 50.5,
    "proj_l": 31.5,
@@ -583,9 +590,9 @@
    "prev": 81.9
   },
   "Orlando Magic": {
-   "playoffs": 70.0,
-   "top6": 33.0,
-   "playin": 63.7,
+   "playoffs": 70.1,
+   "top6": 33.1,
+   "playin": 63.6,
    "proj_w": 42.4,
    "proj_l": 39.6,
    "seed": 7.2,
@@ -610,8 +617,8 @@
    "prev": 70.5
   },
   "Philadelphia 76ers": {
-   "playoffs": 97.8,
-   "top6": 90.9,
+   "playoffs": 97.7,
+   "top6": 90.8,
    "playin": 9.1,
    "proj_w": 50.3,
    "proj_l": 31.7,
@@ -717,8 +724,8 @@
    "proj_l": 18.7,
    "seed": 1.4,
    "conf": "West",
-   "rating": 9.0,
-   "rating_wins": 65.4,
+   "rating": 9.1,
+   "rating_wins": 65.5,
    "prior_wins": 60.5,
    "last5_margin": 10.0,
    "season_margin": 10.7,
@@ -744,8 +751,8 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 58.6,
-   "top6": 20.6,
+   "playoffs": 58.7,
+   "top6": 20.5,
    "playin": 72.5,
    "proj_w": 40.5,
    "proj_l": 41.5,
@@ -773,12 +780,12 @@
   "Utah Jazz": {
    "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 2.7,
+   "playin": 2.8,
    "proj_w": 28.7,
    "proj_l": 53.3,
    "seed": 12.6,
    "conf": "West",
-   "rating": -4.3,
+   "rating": -4.2,
    "rating_wins": 29.5,
    "prior_wins": 38.5,
    "last5_margin": 6.0,
@@ -800,7 +807,7 @@
   "Washington Wizards": {
    "playoffs": 2.7,
    "top6": 0.1,
-   "playin": 14.7,
+   "playin": 14.6,
    "proj_w": 29.4,
    "proj_l": 52.6,
    "seed": 12.1,
