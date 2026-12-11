@@ -3115,8 +3115,8 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 2.5,
-  "away_ml": -142,
-  "home_ml": 120,
+  "away_ml": -135,
+  "home_ml": 114,
   "book": "DraftKings"
  },
  {
@@ -3127,6 +3127,16 @@
   "spread": 8.5,
   "away_ml": 268,
   "home_ml": -333,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-12",
+  "away": "New York Knicks",
+  "home": "Miami Heat",
+  "fav": "Miami Heat",
+  "spread": 2.5,
+  "away_ml": 112,
+  "home_ml": -133,
   "book": "DraftKings"
  }
 ]
