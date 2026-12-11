@@ -2818,12 +2818,28 @@
   "home_score": 103
  },
  {
+  "id": "401938765",
+  "date": "2026-12-10",
+  "away": "Portland Trail Blazers",
+  "home": "Dallas Mavericks",
+  "away_score": 95,
+  "home_score": 129
+ },
+ {
   "id": "401937111",
   "date": "2026-12-10",
   "away": "Cleveland Cavaliers",
   "home": "Miami Heat",
   "away_score": 89,
   "home_score": 139
+ },
+ {
+  "id": "401937112",
+  "date": "2026-12-10",
+  "away": "Toronto Raptors",
+  "home": "Milwaukee Bucks",
+  "away_score": 130,
+  "home_score": 119
  },
  {
   "id": "401937108",
