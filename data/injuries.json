@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T06",
+ "as_of": "2026-12-11T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -232,7 +232,7 @@
    "status": "Out",
    "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 4.0,
     "min": 11.5,
