@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T15",
+ "as_of": "2026-12-10T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -81,29 +81,12 @@
   },
   {
    "team": "New Orleans Pelicans",
-   "id": "3442",
-   "name": "DeAndre Jordan",
-   "status": "Day-To-Day",
-   "comment": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 7.0,
-    "min": 13.857142,
-    "pts": 4.142857,
-    "reb": 5.285714,
-    "ast": 0.71428573,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New Orleans Pelicans",
    "id": "4683634",
    "name": "Bennedict Mathurin",
-   "status": "Day-To-Day",
-   "comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Mathurin (foot) is out for Thursday's game against the Nets.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -117,10 +100,10 @@
    "team": "New Orleans Pelicans",
    "id": "4997538",
    "name": "Karlo Matkovic",
-   "status": "Day-To-Day",
-   "comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
@@ -166,23 +149,6 @@
   },
   {
    "team": "Cleveland Cavaliers",
-   "id": "4432158",
-   "name": "Evan Mobley",
-   "status": "Out",
-   "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 12.0,
-    "min": 32.0,
-    "pts": 16.916666,
-    "reb": 7.3333335,
-    "ast": 3.5833333,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Cleveland Cavaliers",
    "id": "4702134",
    "name": "Norchad Omier",
    "status": "Out",
@@ -219,10 +185,10 @@
    "team": "Cleveland Cavaliers",
    "id": "5041951",
    "name": "Meleek Thomas",
-   "status": "Day-To-Day",
-   "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 22.842106,
@@ -261,23 +227,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "4896372",
-   "name": "Walter Clayton Jr.",
-   "status": "Day-To-Day",
-   "comment": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 17.238094,
-    "pts": 6.8095236,
-    "reb": 2.4761906,
-    "ast": 3.047619,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "5279129",
    "name": "Sergio de Larrea",
    "status": "Out",
@@ -308,23 +257,6 @@
     "reb": 5.285714,
     "ast": 1.8571428,
     "this_season": false
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
-   "id": "4278078",
-   "name": "P.J. Washington",
-   "status": "Day-To-Day",
-   "comment": "Washington (illness) is questionable for Thursday's game against Portland.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 30.75,
-    "pts": 13.95,
-    "reb": 6.75,
-    "ast": 1.25,
-    "this_season": true
    }
   },
   {
@@ -434,8 +366,8 @@
    "id": "6430",
    "name": "Jimmy Butler III",
    "status": "Out",
-   "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-   "return": "2027-01-02",
+   "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+   "return": "2027-01-15",
    "fantasy": "OUT",
    "stats": {
     "gp": 38.0,
@@ -451,8 +383,8 @@
    "id": "4432171",
    "name": "Moses Moody",
    "status": "Out",
-   "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-   "return": "2026-12-30",
+   "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+   "return": "2027-01-15",
    "fantasy": "OUT",
    "stats": {
     "gp": 60.0,
@@ -461,23 +393,6 @@
     "reb": 3.3333333,
     "ast": 1.6333333,
     "this_season": false
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "3134903",
-   "name": "Gary Payton II",
-   "status": "Day-To-Day",
-   "comment": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 14.052631,
-    "pts": 5.0526314,
-    "reb": 1.9473684,
-    "ast": 0.57894737,
-    "this_season": true
    }
   },
   {
@@ -588,8 +503,8 @@
    "name": "Yanic Konan Niederhauser",
    "status": "Out",
    "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
@@ -613,23 +528,6 @@
     "pts": 35.857143,
     "reb": 6.7619047,
     "ast": 7.857143,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "3032977",
-   "name": "Giannis Antetokounmpo",
-   "status": "Day-To-Day",
-   "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 32.4,
-    "pts": 28.45,
-    "reb": 12.85,
-    "ast": 5.05,
     "this_season": true
    }
   },
@@ -953,10 +851,10 @@
    "team": "Phoenix Suns",
    "id": "3913174",
    "name": "Luke Kennard",
-   "status": "Day-To-Day",
-   "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 17.238094,
@@ -1287,23 +1185,6 @@
   },
   {
    "team": "Utah Jazz",
-   "id": "4066336",
-   "name": "Lauri Markkanen",
-   "status": "Out",
-   "comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 8.0,
-    "min": 30.875,
-    "pts": 18.0,
-    "reb": 6.75,
-    "ast": 2.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Utah Jazz",
    "id": "3133602",
    "name": "Svi Mykhailiuk",
    "status": "Out",
@@ -1333,23 +1214,6 @@
     "pts": 7.25,
     "reb": 7.5,
     "ast": 1.25,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
-   "id": "5142718",
-   "name": "AJ Dybantsa",
-   "status": "Day-To-Day",
-   "comment": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 34.473682,
-    "pts": 17.421053,
-    "reb": 7.4736843,
-    "ast": 3.0526316,
     "this_season": true
    }
   },
@@ -1402,23 +1266,6 @@
     "reb": 3.88,
     "ast": 1.34,
     "this_season": false
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "4395625",
-   "name": "RJ Barrett",
-   "status": "Out",
-   "comment": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
-   "return": "2026-12-10",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 34.07143,
-    "pts": 20.857143,
-    "reb": 6.428571,
-    "ast": 4.285714,
-    "this_season": true
    }
   },
   {
