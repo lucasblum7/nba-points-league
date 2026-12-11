@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T12",
+ "as_of": "2026-12-11T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -23,8 +23,8 @@
    "id": "4712863",
    "name": "Mouhamed Gueye",
    "status": "Out",
-   "comment": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-   "return": "2026-12-19",
+   "comment": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 77.0,
@@ -298,9 +298,9 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
-   "return": "2026-12-16",
-   "fantasy": "OUT",
+   "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
+   "return": "2026-12-13",
+   "fantasy": "GTD",
    "stats": {
     "gp": 2.0,
     "min": 19.0,
@@ -566,11 +566,45 @@
    }
   },
   {
+   "team": "Miami Heat",
+   "id": "4601025",
+   "name": "Pelle Larsson",
+   "status": "Day-To-Day",
+   "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 27.75,
+    "pts": 10.9,
+    "reb": 3.05,
+    "ast": 3.15,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "id": "3134907",
+   "name": "Kyle Kuzma",
+   "status": "Out",
+   "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 23.0,
+    "min": 27.391304,
+    "pts": 12.73913,
+    "reb": 4.9565215,
+    "ast": 2.3043478,
+    "this_season": true
+   }
+  },
+  {
    "team": "Milwaukee Bucks",
    "id": "4277843",
    "name": "Gary Trent Jr.",
    "status": "Day-To-Day",
-   "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+   "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -740,7 +774,7 @@
    "id": "3934719",
    "name": "OG Anunoby",
    "status": "Day-To-Day",
-   "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+   "comment": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -757,9 +791,9 @@
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Out",
-   "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -771,18 +805,18 @@
   },
   {
    "team": "New York Knicks",
-   "id": "4897943",
-   "name": "Dalton Knecht",
-   "status": "Day-To-Day",
-   "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-   "return": "2026-12-11",
-   "fantasy": "GTD",
+   "id": "4431823",
+   "name": "Miles McBride",
+   "status": "Out",
+   "comment": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 5.0,
-    "min": 7.0,
-    "pts": 2.6,
-    "reb": 1.4,
-    "ast": 0.2,
+    "gp": 21.0,
+    "min": 18.0,
+    "pts": 6.6666665,
+    "reb": 1.7619047,
+    "ast": 1.0,
     "this_season": true
    }
   },
@@ -822,6 +856,23 @@
   },
   {
    "team": "Orlando Magic",
+   "id": "4593034",
+   "name": "Alex Morales",
+   "status": "Day-To-Day",
+   "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 11.0,
+    "min": 10.0,
+    "pts": 1.5454545,
+    "reb": 1.8181819,
+    "ast": 0.6363636,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Orlando Magic",
    "id": "5107251",
    "name": "Izaiyah Nelson",
    "status": "Out",
@@ -852,9 +903,9 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 33.1875,
@@ -886,9 +937,9 @@
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 26.6,

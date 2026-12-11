@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.0,
-   "top6": 73.5,
-   "playin": 26.2,
+   "top6": 73.4,
+   "playin": 26.3,
    "proj_w": 47.2,
    "proj_l": 34.8,
    "seed": 5.2,
@@ -58,9 +58,9 @@
   "Brooklyn Nets": {
    "playoffs": 0.9,
    "top6": 0.0,
-   "playin": 6.1,
-   "proj_w": 27.0,
-   "proj_l": 55.0,
+   "playin": 6.0,
+   "proj_w": 26.9,
+   "proj_l": 55.1,
    "seed": 13.0,
    "conf": "East",
    "rating": -5.8,
@@ -111,7 +111,7 @@
   "Chicago Bulls": {
    "playoffs": 2.1,
    "top6": 0.1,
-   "playin": 12.9,
+   "playin": 13.0,
    "proj_w": 29.0,
    "proj_l": 53.0,
    "seed": 12.3,
@@ -217,10 +217,10 @@
   },
   "Detroit Pistons": {
    "playoffs": 98.3,
-   "top6": 92.3,
-   "playin": 7.7,
-   "proj_w": 51.1,
-   "proj_l": 30.9,
+   "top6": 92.4,
+   "playin": 7.6,
+   "proj_w": 51.2,
+   "proj_l": 30.8,
    "seed": 3.6,
    "conf": "East",
    "rating": 3.5,
@@ -235,13 +235,6 @@
      "games": 8,
      "impact": 5.12,
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
-    },
-    {
-     "name": "Jalen Duren",
-     "status": "Out",
-     "games": 2,
-     "impact": 1.94,
-     "comment": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports."
     }
    ],
    "injury_wins": -0.9,
@@ -250,7 +243,7 @@
    "prev": 98.1
   },
   "Golden State Warriors": {
-   "playoffs": 30.9,
+   "playoffs": 30.8,
    "top6": 8.8,
    "playin": 64.6,
    "proj_w": 40.0,
@@ -310,12 +303,12 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 26.9,
-   "top6": 4.3,
+   "playoffs": 26.8,
+   "top6": 4.2,
    "playin": 68.4,
-   "proj_w": 36.2,
-   "proj_l": 45.8,
-   "seed": 9.6,
+   "proj_w": 36.1,
+   "proj_l": 45.9,
+   "seed": 9.7,
    "conf": "East",
    "rating": -1.3,
    "rating_wins": 37.5,
@@ -337,7 +330,7 @@
    "prev": 25.9
   },
   "LA Clippers": {
-   "playoffs": 0.5,
+   "playoffs": 0.4,
    "top6": 0.0,
    "playin": 1.8,
    "proj_w": 27.1,
@@ -373,7 +366,7 @@
   "Los Angeles Lakers": {
    "playoffs": 97.4,
    "top6": 90.5,
-   "playin": 9.3,
+   "playin": 9.4,
    "proj_w": 52.9,
    "proj_l": 29.1,
    "seed": 4.0,
@@ -390,12 +383,12 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 52.8,
-   "top6": 20.9,
+   "playoffs": 52.9,
+   "top6": 21.0,
    "playin": 68.1,
-   "proj_w": 42.8,
-   "proj_l": 39.2,
-   "seed": 8.2,
+   "proj_w": 42.9,
+   "proj_l": 39.1,
+   "seed": 8.1,
    "conf": "West",
    "rating": 0.3,
    "rating_wins": 41.7,
@@ -431,9 +424,9 @@
    "prev": 53.0
   },
   "Miami Heat": {
-   "playoffs": 96.7,
+   "playoffs": 96.6,
    "top6": 88.0,
-   "playin": 11.9,
+   "playin": 12.0,
    "proj_w": 49.6,
    "proj_l": 32.4,
    "seed": 4.2,
@@ -469,15 +462,22 @@
      "games": 15,
      "impact": 1.23,
      "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
+    },
+    {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.96,
+     "comment": "Kuzma (adductor) is out for Saturday's game at Memphis."
     }
    ],
-   "injury_wins": -0.3,
+   "injury_wins": -0.4,
    "sos_rank": 30,
    "games_left": 57,
    "prev": 0.2
   },
   "Minnesota Timberwolves": {
-   "playoffs": 94.6,
+   "playoffs": 94.5,
    "top6": 81.2,
    "playin": 18.2,
    "proj_w": 50.5,
@@ -530,27 +530,35 @@
    "prev": 0.1
   },
   "New York Knicks": {
-   "playoffs": 96.1,
-   "top6": 81.8,
-   "playin": 18.1,
+   "playoffs": 96.0,
+   "top6": 81.7,
+   "playin": 18.2,
    "proj_w": 48.3,
    "proj_l": 33.7,
-   "seed": 4.6,
+   "seed": 4.7,
    "conf": "East",
    "rating": 3.4,
    "rating_wins": 50.3,
    "prior_wins": 52.5,
    "last5_margin": -6.6,
    "season_margin": 3.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Miles McBride",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.1,
+     "comment": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 15,
    "games_left": 58,
    "prev": 95.7
   },
   "Oklahoma City Thunder": {
-   "playoffs": 82.2,
-   "top6": 49.3,
+   "playoffs": 82.3,
+   "top6": 49.2,
    "playin": 48.1,
    "proj_w": 46.5,
    "proj_l": 35.5,
@@ -590,11 +598,11 @@
    "prev": 81.9
   },
   "Orlando Magic": {
-   "playoffs": 70.1,
-   "top6": 32.7,
-   "playin": 64.0,
-   "proj_w": 42.4,
-   "proj_l": 39.6,
+   "playoffs": 70.5,
+   "top6": 33.3,
+   "playin": 63.5,
+   "proj_w": 42.5,
+   "proj_l": 39.5,
    "seed": 7.2,
    "conf": "East",
    "rating": 0.4,
@@ -617,11 +625,11 @@
    "prev": 70.5
   },
   "Philadelphia 76ers": {
-   "playoffs": 97.8,
-   "top6": 90.8,
-   "playin": 9.2,
-   "proj_w": 50.3,
-   "proj_l": 31.7,
+   "playoffs": 97.6,
+   "top6": 90.5,
+   "playin": 9.5,
+   "proj_w": 50.2,
+   "proj_l": 31.8,
    "seed": 3.9,
    "conf": "East",
    "rating": 1.9,
@@ -629,8 +637,23 @@
    "prior_wins": 50.5,
    "last5_margin": -8.4,
    "season_margin": 0.9,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jaylen Brown",
+     "status": "Out",
+     "games": 1,
+     "impact": 4.0,
+     "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports."
+    },
+    {
+     "name": "Dean Wade",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.18,
+     "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 25,
    "games_left": 57,
    "prev": 97.5
@@ -638,7 +661,7 @@
   "Phoenix Suns": {
    "playoffs": 17.0,
    "top6": 2.8,
-   "playin": 47.3,
+   "playin": 47.2,
    "proj_w": 37.5,
    "proj_l": 44.5,
    "seed": 10.1,
@@ -663,7 +686,7 @@
    "prev": 18.7
   },
   "Portland Trail Blazers": {
-   "playoffs": 84.7,
+   "playoffs": 84.8,
    "top6": 58.3,
    "playin": 40.1,
    "proj_w": 47.4,
@@ -751,7 +774,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 58.3,
+   "playoffs": 58.4,
    "top6": 20.1,
    "playin": 73.0,
    "proj_w": 40.5,
