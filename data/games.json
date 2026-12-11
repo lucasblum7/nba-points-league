@@ -2802,6 +2802,14 @@
   "cup": true
  },
  {
+  "id": "401937110",
+  "date": "2026-12-10",
+  "away": "New Orleans Pelicans",
+  "home": "Brooklyn Nets",
+  "away_score": 116,
+  "home_score": 121
+ },
+ {
   "id": "401937107",
   "date": "2026-12-10",
   "away": "New York Knicks",
