@@ -3014,9 +3014,9 @@
   "away": "Denver Nuggets",
   "home": "Golden State Warriors",
   "fav": "Denver Nuggets",
-  "spread": 1.5,
-  "away_ml": -121,
-  "home_ml": 103,
+  "spread": 2.5,
+  "away_ml": -130,
+  "home_ml": 110,
   "book": "DraftKings"
  },
  {
