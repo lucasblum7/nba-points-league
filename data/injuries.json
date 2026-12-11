@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T18",
+ "as_of": "2026-12-10T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -86,7 +86,7 @@
    "status": "Out",
    "comment": "Mathurin (foot) is out for Thursday's game against the Nets.",
    "return": "2026-12-13",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -103,7 +103,7 @@
    "status": "Out",
    "comment": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
    "return": "2026-12-13",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
@@ -168,10 +168,10 @@
    "team": "Cleveland Cavaliers",
    "id": "4701233",
    "name": "Craig Porter Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 10.3125,
@@ -185,10 +185,10 @@
    "team": "Cleveland Cavaliers",
    "id": "5041951",
    "name": "Meleek Thomas",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 22.842106,
@@ -314,10 +314,10 @@
    "team": "Detroit Pistons",
    "id": "2596112",
    "name": "Javonte Green",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
    "return": "2026-12-13",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 18.363636,
@@ -348,10 +348,10 @@
    "team": "Detroit Pistons",
    "id": "4278562",
    "name": "Paul Reed",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
    "return": "2026-12-13",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 25.190475,
@@ -376,6 +376,40 @@
     "reb": 5.5526314,
     "ast": 4.868421,
     "this_season": false
+   }
+  },
+  {
+   "team": "Golden State Warriors",
+   "id": "6589",
+   "name": "Draymond Green",
+   "status": "Out",
+   "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 19.0,
+    "min": 25.68421,
+    "pts": 4.0526314,
+    "reb": 4.7894735,
+    "ast": 5.9473686,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
+   "id": "4066436",
+   "name": "De'Anthony Melton",
+   "status": "Out",
+   "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
+   "return": "2026-12-12",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 22.0,
+    "min": 23.181818,
+    "pts": 9.590909,
+    "reb": 3.909091,
+    "ast": 3.2272727,
+    "this_season": true
    }
   },
   {
@@ -409,23 +443,6 @@
     "pts": 16.65625,
     "reb": 5.21875,
     "ast": 2.53125,
-    "this_season": false
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "status": "Out",
-   "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-   "return": "2026-12-13",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 35.0,
-    "min": 18.37143,
-    "pts": 5.142857,
-    "reb": 4.3714285,
-    "ast": 1.1714286,
     "this_season": false
    }
   },
@@ -502,7 +519,7 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "status": "Out",
-   "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
+   "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
    "return": "2026-12-13",
    "fantasy": "OUT",
    "stats": {
@@ -535,10 +552,10 @@
    "team": "Milwaukee Bucks",
    "id": "4277843",
    "name": "Gary Trent Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 10.0,
     "min": 11.7,
@@ -652,6 +669,23 @@
   },
   {
    "team": "Brooklyn Nets",
+   "id": "4702670",
+   "name": "Grant Nelson",
+   "status": "Day-To-Day",
+   "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
+   "return": "2026-12-13",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 7.0,
+    "min": 15.142858,
+    "pts": 2.4285715,
+    "reb": 3.5714285,
+    "ast": 1.8571428,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
    "status": "Out",
@@ -708,7 +742,7 @@
    "status": "Out",
    "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -774,8 +808,8 @@
    "id": "5107251",
    "name": "Izaiyah Nelson",
    "status": "Out",
-   "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
-   "return": "2026-12-14",
+   "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
+   "return": "2027-01-01",
    "fantasy": "OUT",
    "stats": null
   },
@@ -803,7 +837,7 @@
    "status": "Out",
    "comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 33.1875,
@@ -837,7 +871,7 @@
    "status": "Out",
    "comment": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 26.6,
@@ -885,10 +919,10 @@
    "team": "Portland Trail Blazers",
    "id": "3995",
    "name": "Jrue Holiday",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 28.045454,
@@ -922,7 +956,7 @@
    "status": "Out",
    "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
    "return": "2026-12-12",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,
@@ -1290,7 +1324,7 @@
    "id": "6450",
    "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
    "return": "2026-12-22",
    "fantasy": "OUT",
    "stats": {

@@ -164,8 +164,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 51.2,
-   "top6": 18.5,
-   "playin": 71.5,
+   "top6": 18.4,
+   "playin": 71.6,
    "proj_w": 42.7,
    "proj_l": 39.3,
    "seed": 8.2,
@@ -190,11 +190,11 @@
    "prev": 43.2
   },
   "Denver Nuggets": {
-   "playoffs": 92.1,
-   "top6": 73.7,
-   "playin": 25.6,
-   "proj_w": 49.7,
-   "proj_l": 32.3,
+   "playoffs": 92.2,
+   "top6": 73.9,
+   "playin": 25.5,
+   "proj_w": 49.8,
+   "proj_l": 32.2,
    "seed": 5.3,
    "conf": "West",
    "rating": 3.5,
@@ -243,11 +243,11 @@
    "prev": 98.0
   },
   "Golden State Warriors": {
-   "playoffs": 22.9,
-   "top6": 5.2,
-   "playin": 59.5,
-   "proj_w": 38.7,
-   "proj_l": 43.3,
+   "playoffs": 22.7,
+   "top6": 5.1,
+   "playin": 59.3,
+   "proj_w": 38.6,
+   "proj_l": 43.4,
    "seed": 9.7,
    "conf": "West",
    "rating": -1.2,
@@ -276,9 +276,16 @@
      "games": 18,
      "impact": 0.76,
      "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
+    },
+    {
+     "name": "De'Anthony Melton",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.28,
+     "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports."
     }
    ],
-   "injury_wins": -1.4,
+   "injury_wins": -1.5,
    "sos_rank": 11,
    "games_left": 60,
    "prev": 24.8
@@ -391,9 +398,9 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 53.9,
-   "top6": 20.0,
-   "playin": 70.2,
+   "playoffs": 54.0,
+   "top6": 19.9,
+   "playin": 70.3,
    "proj_w": 43.0,
    "proj_l": 39.0,
    "seed": 8.1,
@@ -565,7 +572,7 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 82.0,
-   "top6": 46.4,
+   "top6": 46.3,
    "playin": 51.2,
    "proj_w": 46.4,
    "proj_l": 35.6,
@@ -653,7 +660,7 @@
   "Phoenix Suns": {
    "playoffs": 18.9,
    "top6": 2.5,
-   "playin": 51.4,
+   "playin": 51.5,
    "proj_w": 37.5,
    "proj_l": 44.5,
    "seed": 10.1,
@@ -784,7 +791,7 @@
      "status": "Out",
      "games": 5,
      "impact": 3.56,
-     "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports."
+     "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports."
     }
    ],
    "injury_wins": -0.4,
