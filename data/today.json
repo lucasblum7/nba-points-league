@@ -115,33 +115,33 @@
    "id": "401937115",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "3:29 - 4th",
+   "detail": "4.3 - 4th",
    "away": "Utah Jazz",
    "home": "Los Angeles Lakers",
-   "away_score": 111,
-   "home_score": 113,
+   "away_score": 117,
+   "home_score": 119,
    "cup": false
   },
   {
    "id": "401937116",
    "time": "7:00 PM",
-   "state": "in",
-   "detail": "18.7 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",
-   "away_score": 104,
-   "home_score": 107,
+   "away_score": 106,
+   "home_score": 109,
    "cup": false
   },
   {
    "id": "401937117",
    "time": "7:30 PM",
    "state": "in",
-   "detail": "10:40 - 4th",
+   "detail": "6:01 - 4th",
    "away": "Houston Rockets",
    "home": "LA Clippers",
-   "away_score": 95,
-   "home_score": 85,
+   "away_score": 111,
+   "home_score": 96,
    "cup": false
   }
  ]
