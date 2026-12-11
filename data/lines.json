@@ -3115,8 +3115,18 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 2.5,
-  "away_ml": -135,
-  "home_ml": 114,
+  "away_ml": -142,
+  "home_ml": 120,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-12",
+  "away": "Milwaukee Bucks",
+  "home": "Memphis Grizzlies",
+  "fav": "Memphis Grizzlies",
+  "spread": 8.5,
+  "away_ml": 268,
+  "home_ml": -333,
   "book": "DraftKings"
  }
 ]
