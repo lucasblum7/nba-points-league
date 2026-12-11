@@ -2802,6 +2802,22 @@
   "cup": true
  },
  {
+  "id": "401937107",
+  "date": "2026-12-10",
+  "away": "New York Knicks",
+  "home": "Charlotte Hornets",
+  "away_score": 114,
+  "home_score": 103
+ },
+ {
+  "id": "401937108",
+  "date": "2026-12-10",
+  "away": "Chicago Bulls",
+  "home": "Orlando Magic",
+  "away_score": 106,
+  "home_score": 101
+ },
+ {
   "id": "401938680",
   "date": "2026-12-10",
   "away": "Detroit Pistons",
