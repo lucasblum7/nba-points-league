@@ -40,8 +40,8 @@
    "playoffs": 100.0,
    "top6": 99.8,
    "playin": 0.2,
-   "proj_w": 58.0,
-   "proj_l": 24.0,
+   "proj_w": 58.1,
+   "proj_l": 23.9,
    "seed": 1.5,
    "conf": "East",
    "rating": 6.7,
@@ -775,6 +775,13 @@
      "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
     },
     {
+     "name": "De'Aaron Fox",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.32,
+     "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports."
+    },
+    {
      "name": "Tobias Harris",
      "status": "Out",
      "games": 1,
@@ -782,7 +789,7 @@
      "comment": "Harris (calf) has been ruled out for Friday's game against Boston."
     }
    ],
-   "injury_wins": -0.2,
+   "injury_wins": -0.3,
    "sos_rank": 7,
    "games_left": 57,
    "prev": 100.0

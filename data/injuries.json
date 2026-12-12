@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T18",
+ "as_of": "2026-12-11T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -1077,6 +1077,23 @@
    "return": "2027-10-01",
    "fantasy": "OFS",
    "stats": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "4066259",
+   "name": "De'Aaron Fox",
+   "status": "Out",
+   "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+   "return": "2026-12-13",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 22.0,
+    "min": 29.636364,
+    "pts": 12.727273,
+    "reb": 4.0454545,
+    "ast": 5.7727275,
+    "this_season": true
+   }
   },
   {
    "team": "San Antonio Spurs",
