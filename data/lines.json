@@ -3115,8 +3115,8 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 2.5,
-  "away_ml": -135,
-  "home_ml": 114,
+  "away_ml": -142,
+  "home_ml": 120,
   "book": "Draft Kings"
  },
  {
@@ -3165,8 +3165,8 @@
   "home": "Phoenix Suns",
   "fav": "Minnesota Timberwolves",
   "spread": 2.5,
-  "away_ml": -139,
-  "home_ml": 117,
+  "away_ml": -140,
+  "home_ml": 118,
   "book": "Draft Kings"
  },
  {
