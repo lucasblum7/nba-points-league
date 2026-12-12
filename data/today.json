@@ -4,12 +4,12 @@
   {
    "id": "401909456",
    "time": "5:00 PM",
-   "state": "pre",
-   "detail": "12/11 - 8:00 PM EST",
+   "state": "in",
+   "detail": "11:56 - 1st",
    "away": "San Antonio Spurs",
    "home": "Boston Celtics",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 0,
+   "home_score": 0,
    "cup": false
   }
  ]
