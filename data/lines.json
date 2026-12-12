@@ -3115,9 +3115,9 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 2.5,
-  "away_ml": -130,
-  "home_ml": 110,
-  "book": "DraftKings"
+  "away_ml": -135,
+  "home_ml": 114,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3127,7 +3127,7 @@
   "spread": 3.5,
   "away_ml": 124,
   "home_ml": -147,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3137,7 +3137,7 @@
   "spread": 8.5,
   "away_ml": 296,
   "home_ml": -373,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3147,7 +3147,7 @@
   "spread": 2.5,
   "away_ml": 115,
   "home_ml": -136,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3157,7 +3157,7 @@
   "spread": 3.5,
   "away_ml": 125,
   "home_ml": -148,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3167,7 +3167,7 @@
   "spread": 2.5,
   "away_ml": -139,
   "home_ml": 117,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3177,7 +3177,7 @@
   "spread": 1.5,
   "away_ml": 108,
   "home_ml": -128,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3187,7 +3187,7 @@
   "spread": 6.5,
   "away_ml": -212,
   "home_ml": 177,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-12",
@@ -3197,6 +3197,6 @@
   "spread": 1.5,
   "away_ml": -109,
   "home_ml": -109,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
