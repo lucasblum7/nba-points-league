@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 92.0,
-   "top6": 73.4,
-   "playin": 26.3,
+   "playoffs": 92.1,
+   "top6": 73.6,
+   "playin": 26.1,
    "proj_w": 47.2,
    "proj_l": 34.8,
    "seed": 5.2,
@@ -138,7 +138,7 @@
   "Cleveland Cavaliers": {
    "playoffs": 55.9,
    "top6": 16.5,
-   "playin": 75.7,
+   "playin": 75.8,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 8.2,
@@ -171,8 +171,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 51.3,
-   "top6": 21.7,
-   "playin": 67.1,
+   "top6": 21.8,
+   "playin": 66.8,
    "proj_w": 42.9,
    "proj_l": 39.1,
    "seed": 8.1,
@@ -243,12 +243,12 @@
    "prev": 98.1
   },
   "Golden State Warriors": {
-   "playoffs": 30.8,
+   "playoffs": 30.7,
    "top6": 8.8,
-   "playin": 64.6,
+   "playin": 64.3,
    "proj_w": 40.0,
    "proj_l": 42.0,
-   "seed": 9.2,
+   "seed": 9.3,
    "conf": "West",
    "rating": -0.8,
    "rating_wins": 38.8,
@@ -365,8 +365,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.4,
-   "top6": 90.5,
-   "playin": 9.4,
+   "top6": 90.6,
+   "playin": 9.3,
    "proj_w": 52.9,
    "proj_l": 29.1,
    "seed": 4.0,
@@ -383,9 +383,9 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 52.9,
-   "top6": 21.0,
-   "playin": 68.1,
+   "playoffs": 53.0,
+   "top6": 21.1,
+   "playin": 68.0,
    "proj_w": 42.9,
    "proj_l": 39.1,
    "seed": 8.1,
@@ -425,7 +425,7 @@
   },
   "Miami Heat": {
    "playoffs": 96.6,
-   "top6": 88.0,
+   "top6": 87.9,
    "playin": 12.0,
    "proj_w": 49.6,
    "proj_l": 32.4,
@@ -477,12 +477,12 @@
    "prev": 0.2
   },
   "Minnesota Timberwolves": {
-   "playoffs": 94.5,
-   "top6": 81.2,
-   "playin": 18.2,
-   "proj_w": 50.5,
-   "proj_l": 31.5,
-   "seed": 4.8,
+   "playoffs": 94.3,
+   "top6": 80.9,
+   "playin": 18.6,
+   "proj_w": 50.4,
+   "proj_l": 31.6,
+   "seed": 4.9,
    "conf": "West",
    "rating": 3.2,
    "rating_wins": 49.7,
@@ -503,9 +503,16 @@
      "games": 11,
      "impact": 0.97,
      "comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+    },
+    {
+     "name": "LaMelo Ball",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.28,
+     "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The"
     }
    ],
-   "injury_wins": -0.8,
+   "injury_wins": -0.9,
    "sos_rank": 3,
    "games_left": 57,
    "prev": 93.1
@@ -531,8 +538,8 @@
   },
   "New York Knicks": {
    "playoffs": 96.0,
-   "top6": 81.7,
-   "playin": 18.2,
+   "top6": 81.6,
+   "playin": 18.3,
    "proj_w": 48.3,
    "proj_l": 33.7,
    "seed": 4.7,
@@ -558,8 +565,8 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 82.3,
-   "top6": 49.2,
-   "playin": 48.1,
+   "top6": 49.4,
+   "playin": 47.9,
    "proj_w": 46.5,
    "proj_l": 35.5,
    "seed": 6.6,
@@ -599,8 +606,8 @@
   },
   "Orlando Magic": {
    "playoffs": 70.5,
-   "top6": 33.3,
-   "playin": 63.5,
+   "top6": 33.2,
+   "playin": 63.6,
    "proj_w": 42.5,
    "proj_l": 39.5,
    "seed": 7.2,
@@ -659,11 +666,11 @@
    "prev": 97.5
   },
   "Phoenix Suns": {
-   "playoffs": 17.0,
-   "top6": 2.8,
-   "playin": 47.2,
-   "proj_w": 37.5,
-   "proj_l": 44.5,
+   "playoffs": 17.4,
+   "top6": 2.9,
+   "playin": 47.7,
+   "proj_w": 37.6,
+   "proj_l": 44.4,
    "seed": 10.1,
    "conf": "West",
    "rating": -1.0,
@@ -686,12 +693,12 @@
    "prev": 18.7
   },
   "Portland Trail Blazers": {
-   "playoffs": 84.8,
-   "top6": 58.3,
-   "playin": 40.1,
-   "proj_w": 47.4,
-   "proj_l": 34.6,
-   "seed": 6.1,
+   "playoffs": 84.6,
+   "top6": 58.0,
+   "playin": 40.3,
+   "proj_w": 47.3,
+   "proj_l": 34.7,
+   "seed": 6.2,
    "conf": "West",
    "rating": 2.6,
    "rating_wins": 48.1,
@@ -705,6 +712,13 @@
      "games": 37,
      "impact": 1.77,
      "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.33,
+     "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
     }
    ],
    "injury_wins": -1.4,
@@ -774,9 +788,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 58.4,
-   "top6": 20.1,
-   "playin": 73.0,
+   "playoffs": 58.3,
+   "top6": 20.0,
+   "playin": 73.1,
    "proj_w": 40.5,
    "proj_l": 41.5,
    "seed": 8.0,
@@ -803,7 +817,7 @@
   "Utah Jazz": {
    "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 2.5,
+   "playin": 2.4,
    "proj_w": 28.5,
    "proj_l": 53.5,
    "seed": 12.6,
