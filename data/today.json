@@ -4,12 +4,12 @@
   {
    "id": "401910090",
    "time": "2:00 PM",
-   "state": "pre",
-   "detail": "12/12 - 5:00 PM EST",
+   "state": "in",
+   "detail": "9:05 - 1st",
    "away": "Milwaukee Bucks",
    "home": "Memphis Grizzlies",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 8,
+   "home_score": 10,
    "cup": false
   },
   {
