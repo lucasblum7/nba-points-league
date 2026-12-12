@@ -1,15 +1,92 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "games": [
   {
-   "id": "401909456",
+   "id": "401910090",
+   "time": "2:00 PM",
+   "state": "pre",
+   "detail": "12/12 - 5:00 PM EST",
+   "away": "Milwaukee Bucks",
+   "home": "Memphis Grizzlies",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910091",
+   "time": "4:00 PM",
+   "state": "pre",
+   "detail": "12/12 - 7:00 PM EST",
+   "away": "Charlotte Hornets",
+   "home": "Washington Wizards",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910092",
+   "time": "4:30 PM",
+   "state": "pre",
+   "detail": "12/12 - 7:30 PM EST",
+   "away": "Orlando Magic",
+   "home": "Philadelphia 76ers",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910093",
    "time": "5:00 PM",
-   "state": "post",
-   "detail": "Final",
-   "away": "San Antonio Spurs",
-   "home": "Boston Celtics",
-   "away_score": 84,
-   "home_score": 94,
+   "state": "pre",
+   "detail": "12/12 - 8:00 PM EST",
+   "away": "Golden State Warriors",
+   "home": "Cleveland Cavaliers",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910094",
+   "time": "5:30 PM",
+   "state": "pre",
+   "detail": "12/12 - 8:30 PM EST",
+   "away": "New York Knicks",
+   "home": "Miami Heat",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910095",
+   "time": "6:00 PM",
+   "state": "pre",
+   "detail": "12/12 - 9:00 PM EST",
+   "away": "Minnesota Timberwolves",
+   "home": "Phoenix Suns",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910096",
+   "time": "6:30 PM",
+   "state": "pre",
+   "detail": "12/12 - 9:30 PM EST",
+   "away": "Denver Nuggets",
+   "home": "Utah Jazz",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401910097",
+   "time": "7:00 PM",
+   "state": "pre",
+   "detail": "12/12 - 10:00 PM EST",
+   "away": "Atlanta Hawks",
+   "home": "Portland Trail Blazers",
+   "away_score": null,
+   "home_score": null,
    "cup": false
   }
  ]
