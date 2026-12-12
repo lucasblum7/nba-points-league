@@ -111,7 +111,7 @@
   "Chicago Bulls": {
    "playoffs": 2.0,
    "top6": 0.2,
-   "playin": 12.7,
+   "playin": 12.5,
    "proj_w": 28.9,
    "proj_l": 53.1,
    "seed": 12.3,
@@ -128,6 +128,13 @@
      "games": 5,
      "impact": 3.31,
      "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or pract"
+    },
+    {
+     "name": "Norman Powell",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.18,
+     "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets."
     }
    ],
    "injury_wins": -0.3,
@@ -138,7 +145,7 @@
   "Cleveland Cavaliers": {
    "playoffs": 55.2,
    "top6": 17.0,
-   "playin": 74.4,
+   "playin": 74.3,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 8.2,
@@ -217,10 +224,10 @@
   },
   "Detroit Pistons": {
    "playoffs": 97.9,
-   "top6": 93.0,
-   "playin": 7.0,
-   "proj_w": 51.2,
-   "proj_l": 30.8,
+   "top6": 92.9,
+   "playin": 7.1,
+   "proj_w": 51.1,
+   "proj_l": 30.9,
    "seed": 3.5,
    "conf": "East",
    "rating": 3.5,
@@ -235,6 +242,20 @@
      "games": 8,
      "impact": 5.12,
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Paul Reed",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.91,
+     "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
+    },
+    {
+     "name": "Javonte Green",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.21,
+     "comment": "Green (groin) is out for Sunday's game in Indiana."
     }
    ],
    "injury_wins": -0.9,
@@ -310,9 +331,9 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 27.2,
-   "top6": 4.2,
-   "playin": 68.9,
+   "playoffs": 27.3,
+   "top6": 4.3,
+   "playin": 69.3,
    "proj_w": 36.2,
    "proj_l": 45.8,
    "seed": 9.6,
@@ -391,8 +412,8 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 51.2,
-   "top6": 20.1,
-   "playin": 67.9,
+   "top6": 20.0,
+   "playin": 68.0,
    "proj_w": 42.7,
    "proj_l": 39.3,
    "seed": 8.2,
@@ -620,7 +641,7 @@
    "prev": 82.2
   },
   "Orlando Magic": {
-   "playoffs": 72.8,
+   "playoffs": 72.7,
    "top6": 35.9,
    "playin": 60.9,
    "proj_w": 42.7,
@@ -647,7 +668,7 @@
    "prev": 70.7
   },
   "Philadelphia 76ers": {
-   "playoffs": 97.2,
+   "playoffs": 97.1,
    "top6": 90.3,
    "playin": 9.7,
    "proj_w": 50.2,
@@ -852,7 +873,7 @@
   "Washington Wizards": {
    "playoffs": 2.3,
    "top6": 0.1,
-   "playin": 14.2,
+   "playin": 14.1,
    "proj_w": 29.2,
    "proj_l": 52.8,
    "seed": 12.2,
