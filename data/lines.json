@@ -3115,8 +3115,8 @@
   "home": "Boston Celtics",
   "fav": "San Antonio Spurs",
   "spread": 2.5,
-  "away_ml": -142,
-  "home_ml": 120,
+  "away_ml": -148,
+  "home_ml": 124,
   "book": "Draft Kings"
  },
  {
@@ -3156,7 +3156,7 @@
   "fav": "Philadelphia 76ers",
   "spread": 3.5,
   "away_ml": 125,
-  "home_ml": -148,
+  "home_ml": -149,
   "book": "Draft Kings"
  },
  {
@@ -3193,7 +3193,7 @@
   "date": "2026-12-12",
   "away": "Charlotte Hornets",
   "home": "Washington Wizards",
-  "fav": "Washington Wizards",
+  "fav": "Charlotte Hornets",
   "spread": 1.5,
   "away_ml": -109,
   "home_ml": -109,
