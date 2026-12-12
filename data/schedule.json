@@ -46,8 +46,8 @@
    "time": "7:00 PM",
    "away": "Atlanta Hawks",
    "home": "Portland Trail Blazers",
-   "away_ml": -101,
-   "home_ml": -117
+   "away_ml": 103,
+   "home_ml": -121
   },
   {
    "date": "2026-12-12",
