@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12T09",
+ "as_of": "2026-12-12T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -114,23 +114,6 @@
    }
   },
   {
-   "team": "New Orleans Pelicans",
-   "id": "4683742",
-   "name": "Julian Reese",
-   "status": "Day-To-Day",
-   "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-   "return": "2026-12-11",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 6.0,
-    "min": 5.3333335,
-    "pts": 1.0,
-    "reb": 1.0,
-    "ast": 0.16666667,
-    "this_season": true
-   }
-  },
-  {
    "team": "Chicago Bulls",
    "id": "5095151",
    "name": "Caleb Wilson",
@@ -239,6 +222,23 @@
     "pts": 5.25,
     "reb": 2.0,
     "ast": 1.25,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
+   "id": "6442",
+   "name": "Kyrie Irving",
+   "status": "Day-To-Day",
+   "comment": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 31.368422,
+    "pts": 20.157894,
+    "reb": 3.7368422,
+    "ast": 5.0,
     "this_season": true
    }
   },
@@ -399,10 +399,10 @@
    "team": "Golden State Warriors",
    "id": "6589",
    "name": "Draymond Green",
-   "status": "Day-To-Day",
-   "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 25.68421,
@@ -417,7 +417,7 @@
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Day-To-Day",
-   "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+   "comment": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
    "return": "2026-12-12",
    "fantasy": "GTD",
    "stats": {
@@ -569,10 +569,10 @@
    "team": "Miami Heat",
    "id": "4601025",
    "name": "Pelle Larsson",
-   "status": "Day-To-Day",
-   "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 27.75,
@@ -715,6 +715,23 @@
     "pts": 33.25,
     "reb": 4.75,
     "ast": 3.5,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "id": "4432847",
+   "name": "Terrence Shannon Jr.",
+   "status": "Day-To-Day",
+   "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 22.0,
+    "min": 24.772728,
+    "pts": 13.636364,
+    "reb": 3.0454545,
+    "ast": 3.0,
     "this_season": true
    }
   },
@@ -1304,6 +1321,23 @@
   },
   {
    "team": "Washington Wizards",
+   "id": "4278129",
+   "name": "Deandre Ayton",
+   "status": "Day-To-Day",
+   "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+   "return": "2026-12-12",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 22.0,
+    "min": 12.409091,
+    "pts": 3.5,
+    "reb": 3.8636363,
+    "ast": 0.6363636,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
    "id": "4432907",
    "name": "Justin Champagnie",
    "status": "Out",
@@ -1316,23 +1350,6 @@
     "pts": 7.25,
     "reb": 7.5,
     "ast": 1.25,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
-   "id": "5105841",
-   "name": "Felix Okpara",
-   "status": "Suspension",
-   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-   "return": "2026-12-12",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 3.0,
-    "min": 1.6666666,
-    "pts": 1.0,
-    "reb": 0.6666667,
-    "ast": 0,
     "this_season": true
    }
   },
@@ -1392,7 +1409,7 @@
    "id": "6450",
    "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
+   "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
    "return": "2026-12-22",
    "fantasy": "OUT",
    "stats": {

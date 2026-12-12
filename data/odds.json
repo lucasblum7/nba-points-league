@@ -5,7 +5,7 @@
   "Atlanta Hawks": {
    "playoffs": 91.4,
    "top6": 72.3,
-   "playin": 27.4,
+   "playin": 27.3,
    "proj_w": 47.1,
    "proj_l": 34.9,
    "seed": 5.2,
@@ -136,9 +136,9 @@
    "prev": 2.1
   },
   "Cleveland Cavaliers": {
-   "playoffs": 55.2,
-   "top6": 16.9,
-   "playin": 74.5,
+   "playoffs": 55.3,
+   "top6": 17.0,
+   "playin": 74.4,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 8.2,
@@ -198,7 +198,7 @@
   },
   "Denver Nuggets": {
    "playoffs": 88.6,
-   "top6": 67.2,
+   "top6": 67.3,
    "playin": 31.6,
    "proj_w": 48.6,
    "proj_l": 33.4,
@@ -243,9 +243,9 @@
    "prev": 98.3
   },
   "Golden State Warriors": {
-   "playoffs": 31.2,
+   "playoffs": 31.1,
    "top6": 9.2,
-   "playin": 63.8,
+   "playin": 63.7,
    "proj_w": 40.1,
    "proj_l": 41.9,
    "seed": 9.2,
@@ -276,6 +276,13 @@
      "games": 17,
      "impact": 0.76,
      "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
+    },
+    {
+     "name": "Draymond Green",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.71,
+     "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland."
     }
    ],
    "injury_wins": -1.3,
@@ -304,7 +311,7 @@
   },
   "Indiana Pacers": {
    "playoffs": 27.3,
-   "top6": 4.3,
+   "top6": 4.2,
    "playin": 69.0,
    "proj_w": 36.2,
    "proj_l": 45.8,
@@ -332,7 +339,7 @@
   "LA Clippers": {
    "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 2.1,
+   "playin": 2.2,
    "proj_w": 27.1,
    "proj_l": 54.9,
    "seed": 13.0,
@@ -424,11 +431,11 @@
    "prev": 53.2
   },
   "Miami Heat": {
-   "playoffs": 96.2,
-   "top6": 86.3,
-   "playin": 13.6,
-   "proj_w": 49.5,
-   "proj_l": 32.5,
+   "playoffs": 96.1,
+   "top6": 86.2,
+   "playin": 13.7,
+   "proj_w": 49.4,
+   "proj_l": 32.6,
    "seed": 4.2,
    "conf": "East",
    "rating": 2.1,
@@ -436,8 +443,16 @@
    "prior_wins": 46.5,
    "last5_margin": 7.2,
    "season_margin": 2.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Pelle Larsson",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.45,
+     "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 28,
    "games_left": 59,
    "prev": 96.6
@@ -538,8 +553,8 @@
   },
   "New York Knicks": {
    "playoffs": 95.4,
-   "top6": 80.1,
-   "playin": 19.8,
+   "top6": 80.2,
+   "playin": 19.7,
    "proj_w": 48.1,
    "proj_l": 33.9,
    "seed": 4.8,
@@ -781,7 +796,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 58.9,
+   "playoffs": 59.0,
    "top6": 20.8,
    "playin": 72.6,
    "proj_w": 40.5,
@@ -799,7 +814,7 @@
      "status": "Out",
      "games": 5,
      "impact": 3.56,
-     "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports."
+     "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports."
     }
    ],
    "injury_wins": -0.4,
