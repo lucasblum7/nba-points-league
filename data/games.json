@@ -2968,5 +2968,13 @@
   "home": "Washington Wizards",
   "away_score": 96,
   "home_score": 90
+ },
+ {
+  "id": "401910098",
+  "date": "2026-12-13",
+  "away": "Boston Celtics",
+  "home": "Brooklyn Nets",
+  "away_score": 115,
+  "home_score": 105
  }
 ]
