@@ -6,16 +6,8 @@
    "time": "3:00 PM",
    "away": "Houston Rockets",
    "home": "Chicago Bulls",
-   "away_ml": -421,
-   "home_ml": 330
-  },
-  {
-   "date": "2026-12-13",
-   "time": "2:00 PM",
-   "away": "Detroit Pistons",
-   "home": "Indiana Pacers",
-   "away_ml": -115,
-   "home_ml": -103
+   "away_ml": -420,
+   "home_ml": 329
   },
   {
    "date": "2026-12-13",

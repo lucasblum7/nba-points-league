@@ -3,11 +3,11 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 93.1,
-   "top6": 77.1,
-   "playin": 22.7,
-   "proj_w": 48.0,
-   "proj_l": 34.0,
+   "playoffs": 93.7,
+   "top6": 78.6,
+   "playin": 21.2,
+   "proj_w": 48.1,
+   "proj_l": 33.9,
    "seed": 4.8,
    "conf": "East",
    "rating": 1.6,
@@ -56,12 +56,12 @@
    "prev": 100.0
   },
   "Brooklyn Nets": {
-   "playoffs": 1.0,
+   "playoffs": 1.1,
    "top6": 0.0,
-   "playin": 6.2,
-   "proj_w": 26.8,
-   "proj_l": 55.2,
-   "seed": 13.0,
+   "playin": 6.3,
+   "proj_w": 27.0,
+   "proj_l": 55.0,
+   "seed": 12.9,
    "conf": "East",
    "rating": -5.7,
    "rating_wins": 25.5,
@@ -92,9 +92,9 @@
   "Charlotte Hornets": {
    "playoffs": 3.2,
    "top6": 0.2,
-   "playin": 13.9,
-   "proj_w": 29.0,
-   "proj_l": 53.0,
+   "playin": 14.4,
+   "proj_w": 29.1,
+   "proj_l": 52.9,
    "seed": 12.2,
    "conf": "East",
    "rating": -3.4,
@@ -110,8 +110,8 @@
   },
   "Chicago Bulls": {
    "playoffs": 2.3,
-   "top6": 0.1,
-   "playin": 12.8,
+   "top6": 0.2,
+   "playin": 12.9,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 12.3,
@@ -143,11 +143,11 @@
    "prev": 2.0
   },
   "Cleveland Cavaliers": {
-   "playoffs": 46.2,
-   "top6": 11.4,
-   "playin": 77.0,
-   "proj_w": 38.8,
-   "proj_l": 43.2,
+   "playoffs": 47.5,
+   "top6": 12.5,
+   "playin": 76.5,
+   "proj_w": 38.9,
+   "proj_l": 43.1,
    "seed": 8.6,
    "conf": "East",
    "rating": 0.0,
@@ -216,12 +216,12 @@
    "prev": 89.8
   },
   "Detroit Pistons": {
-   "playoffs": 98.4,
-   "top6": 92.9,
-   "playin": 7.1,
-   "proj_w": 51.2,
-   "proj_l": 30.8,
-   "seed": 3.5,
+   "playoffs": 98.5,
+   "top6": 93.3,
+   "playin": 6.6,
+   "proj_w": 51.3,
+   "proj_l": 30.7,
+   "seed": 3.4,
    "conf": "East",
    "rating": 3.5,
    "rating_wins": 50.4,
@@ -324,11 +324,11 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 27.1,
+   "playoffs": 27.2,
    "top6": 4.0,
-   "playin": 70.9,
-   "proj_w": 36.3,
-   "proj_l": 45.7,
+   "playin": 70.0,
+   "proj_w": 36.2,
+   "proj_l": 45.8,
    "seed": 9.6,
    "conf": "East",
    "rating": -1.2,
@@ -345,6 +345,13 @@
      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
     },
     {
+     "name": "Tyrese Haliburton",
+     "status": "Out",
+     "games": 1,
+     "impact": 4.19,
+     "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports."
+    },
+    {
      "name": "Johnny Furphy",
      "status": "Out",
      "games": 1,
@@ -352,7 +359,7 @@
      "comment": "Furphy (knee) is out for Sunday's game against the Pistons."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -0.8,
    "sos_rank": 21,
    "games_left": 58,
    "prev": 27.1
@@ -452,9 +459,9 @@
    "prev": 54.9
   },
   "Miami Heat": {
-   "playoffs": 96.8,
-   "top6": 88.2,
-   "playin": 11.7,
+   "playoffs": 96.9,
+   "top6": 88.5,
+   "playin": 11.4,
    "proj_w": 49.9,
    "proj_l": 32.1,
    "seed": 4.0,
@@ -535,9 +542,9 @@
    "playoffs": 0.1,
    "top6": 0.0,
    "playin": 0.8,
-   "proj_w": 26.0,
-   "proj_l": 56.0,
-   "seed": 13.3,
+   "proj_w": 26.1,
+   "proj_l": 55.9,
+   "seed": 13.2,
    "conf": "West",
    "rating": -5.1,
    "rating_wins": 27.2,
@@ -551,9 +558,9 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 94.4,
-   "top6": 77.0,
-   "playin": 22.8,
+   "playoffs": 94.3,
+   "top6": 77.6,
+   "playin": 22.1,
    "proj_w": 47.5,
    "proj_l": 34.5,
    "seed": 5.0,
@@ -618,39 +625,62 @@
    "prev": 80.6
   },
   "Orlando Magic": {
-   "playoffs": 78.2,
-   "top6": 44.0,
-   "playin": 53.8,
-   "proj_w": 43.8,
-   "proj_l": 38.2,
-   "seed": 6.6,
+   "playoffs": 74.3,
+   "top6": 38.1,
+   "playin": 59.1,
+   "proj_w": 43.0,
+   "proj_l": 39.0,
+   "seed": 6.9,
    "conf": "East",
    "rating": 0.8,
    "rating_wins": 43.1,
    "prior_wins": 44.5,
    "last5_margin": 8.2,
    "season_margin": -0.8,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Franz Wagner",
+     "status": "Out",
+     "games": 8,
+     "impact": 5.36,
+     "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+    }
+   ],
+   "injury_wins": -0.9,
    "sos_rank": 17,
    "games_left": 59,
    "prev": 76.2
   },
   "Philadelphia 76ers": {
-   "playoffs": 95.8,
-   "top6": 83.9,
-   "playin": 16.0,
+   "playoffs": 95.9,
+   "top6": 84.4,
+   "playin": 15.5,
    "proj_w": 48.8,
    "proj_l": 33.2,
-   "seed": 4.5,
+   "seed": 4.4,
    "conf": "East",
    "rating": 1.4,
    "rating_wins": 44.9,
    "prior_wins": 50.5,
    "last5_margin": -4.4,
    "season_margin": 0.2,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jaylen Brown",
+     "status": "Out",
+     "games": 1,
+     "impact": 4.0,
+     "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando."
+    },
+    {
+     "name": "Dean Wade",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.18,
+     "comment": "Wade (hamstring) won't play in Monday's game against Orlando."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 25,
    "games_left": 56,
    "prev": 95.8
@@ -722,8 +752,16 @@
    "prior_wins": 20.5,
    "last5_margin": -10.2,
    "season_margin": -12.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Keegan Murray",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.6,
+     "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 13,
    "games_left": 59,
    "prev": 0.0
@@ -763,12 +801,12 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 61.7,
-   "top6": 21.4,
-   "playin": 72.8,
-   "proj_w": 40.8,
-   "proj_l": 41.2,
-   "seed": 7.9,
+   "playoffs": 63.0,
+   "top6": 22.8,
+   "playin": 71.5,
+   "proj_w": 40.9,
+   "proj_l": 41.1,
+   "seed": 7.8,
    "conf": "East",
    "rating": 0.5,
    "rating_wins": 42.2,
@@ -826,7 +864,7 @@
   "Washington Wizards": {
    "playoffs": 1.9,
    "top6": 0.1,
-   "playin": 11.3,
+   "playin": 11.4,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 12.3,

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T12",
+ "as_of": "2026-12-13T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -169,7 +169,7 @@
    "id": "4997538",
    "name": "Karlo Matkovic",
    "status": "Out",
-   "comment": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
+   "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
    "return": "2026-12-13",
    "fantasy": "GTD",
    "stats": {
@@ -467,10 +467,10 @@
    "team": "Golden State Warriors",
    "id": "6589",
    "name": "Draymond Green",
-   "status": "Out",
-   "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+   "status": "Day-To-Day",
+   "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 25.68421,
@@ -495,6 +495,23 @@
     "reb": 3.3333333,
     "ast": 1.6333333,
     "this_season": false
+   }
+  },
+  {
+   "team": "Golden State Warriors",
+   "id": "3134903",
+   "name": "Gary Payton II",
+   "status": "Day-To-Day",
+   "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 13.857142,
+    "pts": 4.571429,
+    "reb": 2.0952382,
+    "ast": 0.6666667,
+    "this_season": true
    }
   },
   {
@@ -535,10 +552,10 @@
    "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
-   "status": "Day-To-Day",
-   "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 7.0,
     "min": 27.857143,
@@ -654,10 +671,10 @@
    "team": "Miami Heat",
    "id": "4601025",
    "name": "Pelle Larsson",
-   "status": "Out",
-   "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+   "status": "Day-To-Day",
+   "comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 27.75,
@@ -941,23 +958,6 @@
   },
   {
    "team": "Orlando Magic",
-   "id": "4593034",
-   "name": "Alex Morales",
-   "status": "Out",
-   "comment": "Morales (thumb) is out for Saturday's game against the 76ers.",
-   "return": "2026-12-14",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 11.0,
-    "min": 10.0,
-    "pts": 1.5454545,
-    "reb": 1.8181819,
-    "ast": 0.6363636,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Orlando Magic",
    "id": "5107251",
    "name": "Izaiyah Nelson",
    "status": "Out",
@@ -987,10 +987,10 @@
    "team": "Orlando Magic",
    "id": "4566434",
    "name": "Franz Wagner",
-   "status": "Day-To-Day",
-   "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 35.565216,
@@ -1002,11 +1002,28 @@
   },
   {
    "team": "Philadelphia 76ers",
+   "id": "4870562",
+   "name": "Dominick Barlow",
+   "status": "Day-To-Day",
+   "comment": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 8.0,
+    "min": 19.25,
+    "pts": 10.125,
+    "reb": 5.375,
+    "ast": 0.75,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
-   "return": "2026-12-14",
+   "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
+   "return": "2026-12-17",
    "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
@@ -1039,8 +1056,8 @@
    "id": "3912848",
    "name": "Dean Wade",
    "status": "Out",
-   "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
-   "return": "2026-12-14",
+   "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
+   "return": "2026-12-17",
    "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
@@ -1157,10 +1174,10 @@
    "team": "Sacramento Kings",
    "id": "4594327",
    "name": "Keegan Murray",
-   "status": "Day-To-Day",
-   "comment": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 31.8125,
@@ -1401,6 +1418,23 @@
     "pts": 7.25,
     "reb": 7.5,
     "ast": 1.25,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "5174563",
+   "name": "Kyshawn George",
+   "status": "Day-To-Day",
+   "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 33.84,
+    "pts": 17.84,
+    "reb": 4.8,
+    "ast": 4.48,
     "this_season": true
    }
   },
