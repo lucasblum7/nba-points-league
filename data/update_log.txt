@@ -1,4 +1,6 @@
-2026-12-13T07:45:19+00:00 ok
-checked 2026-12-09 through 2026-12-13
-fetched 28 events
-changed: nothing
+2026-12-13T08:00:27+00:00 ok
+checked 2026-12-10 through 2026-12-14
+fetched 39 events
+odds: schedule 867 games left (0 team requests failed)
+odds: 91 injured players, 91 in ESPN's report
+changed: today, schedule, injuries, odds

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "games": [
   {
    "date": "2026-12-13",
@@ -626,6 +626,78 @@
    "time": "10:00 AM",
    "away": "Portland Trail Blazers",
    "home": "Washington Wizards"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "3:00 PM",
+   "away": "Washington Wizards",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "5:00 PM",
+   "away": "Indiana Pacers",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "4:00 PM",
+   "away": "Portland Trail Blazers",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "5:30 PM",
+   "away": "Minnesota Timberwolves",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "12:30 PM",
+   "away": "Oklahoma City Thunder",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "6:00 PM",
+   "away": "Philadelphia 76ers",
+   "home": "LA Clippers"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "6:00 PM",
+   "away": "Memphis Grizzlies",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "3:00 PM",
+   "away": "Charlotte Hornets",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "3:00 PM",
+   "away": "Brooklyn Nets",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "3:00 PM",
+   "away": "Milwaukee Bucks",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "3:00 PM",
+   "away": "Utah Jazz",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "4:00 PM",
+   "away": "Atlanta Hawks",
+   "home": "San Antonio Spurs"
   }
  ]
 }
