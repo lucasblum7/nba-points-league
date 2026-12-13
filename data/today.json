@@ -27,22 +27,22 @@
    "id": "401910100",
    "time": "2:00 PM",
    "state": "in",
-   "detail": "7:47 - 3rd",
+   "detail": "2:10 - 3rd",
    "away": "Detroit Pistons",
    "home": "Indiana Pacers",
-   "away_score": 63,
-   "home_score": 76,
+   "away_score": 77,
+   "home_score": 89,
    "cup": false
   },
   {
    "id": "401910101",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "2:36 - 1st",
+   "detail": "9:02 - 2nd",
    "away": "Houston Rockets",
    "home": "Chicago Bulls",
-   "away_score": 24,
-   "home_score": 18,
+   "away_score": 31,
+   "home_score": 37,
    "cup": false
   },
   {
