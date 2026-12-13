@@ -4,23 +4,23 @@
   {
    "id": "401910090",
    "time": "2:00 PM",
-   "state": "in",
-   "detail": "2:31 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Milwaukee Bucks",
    "home": "Memphis Grizzlies",
-   "away_score": 95,
-   "home_score": 129,
+   "away_score": 103,
+   "home_score": 136,
    "cup": false
   },
   {
    "id": "401910091",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "10:46 - 1st",
+   "detail": "5:11 - 1st",
    "away": "Charlotte Hornets",
    "home": "Washington Wizards",
-   "away_score": 5,
-   "home_score": 2,
+   "away_score": 10,
+   "home_score": 22,
    "cup": false
   },
   {
