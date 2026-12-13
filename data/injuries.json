@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T03",
+ "as_of": "2026-12-13T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -39,10 +39,10 @@
    "team": "Atlanta Hawks",
    "id": "4701230",
    "name": "Jalen Johnson",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 33.04762,
@@ -110,6 +110,23 @@
     "pts": 18.6,
     "reb": 5.25,
     "ast": 3.9,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Boston Celtics",
+   "id": "4066354",
+   "name": "Payton Pritchard",
+   "status": "Out",
+   "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 24.0,
+    "min": 28.291666,
+    "pts": 13.708333,
+    "reb": 2.875,
+    "ast": 4.2083335,
     "this_season": true
    }
   },
@@ -350,7 +367,7 @@
    "name": "Jalen Duren",
    "status": "Out",
    "comment": "Duren (ankle) won't play Sunday against the Pacers.",
-   "return": "2026-12-13",
+   "return": "2026-12-14",
    "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
@@ -936,10 +953,10 @@
    "team": "Orlando Magic",
    "id": "4566434",
    "name": "Franz Wagner",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 35.565216,
