@@ -3205,8 +3205,8 @@
   "home": "Brooklyn Nets",
   "fav": "Boston Celtics",
   "spread": 8.5,
-  "away_ml": -337,
-  "home_ml": 271,
+  "away_ml": -324,
+  "home_ml": 261,
   "book": "DraftKings"
  },
  {
@@ -3235,8 +3235,8 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 4.5,
-  "away_ml": 163,
-  "home_ml": -195,
+  "away_ml": 154,
+  "home_ml": -184,
   "book": "DraftKings"
  },
  {
@@ -3244,7 +3244,7 @@
   "away": "New Orleans Pelicans",
   "home": "Sacramento Kings",
   "fav": "New Orleans Pelicans",
-  "spread": 3.5,
+  "spread": 4.5,
   "away_ml": -166,
   "home_ml": 140,
   "book": "DraftKings"
