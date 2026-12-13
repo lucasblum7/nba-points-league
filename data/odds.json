@@ -351,6 +351,13 @@
      "games": 37,
      "impact": 0.93,
      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
+    },
+    {
+     "name": "Johnny Furphy",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.08,
+     "comment": "Furphy (knee) is out for Sunday's game against the Pistons."
     }
    ],
    "injury_wins": -0.7,
