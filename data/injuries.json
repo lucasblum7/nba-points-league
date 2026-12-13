@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12T18",
+ "as_of": "2026-12-12T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -33,6 +33,23 @@
     "reb": 3.5714285,
     "ast": 0.8961039,
     "this_season": false
+   }
+  },
+  {
+   "team": "Atlanta Hawks",
+   "id": "4701230",
+   "name": "Jalen Johnson",
+   "status": "Out",
+   "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 20.0,
+    "min": 34.25,
+    "pts": 20.5,
+    "reb": 9.25,
+    "ast": 6.4,
+    "this_season": true
    }
   },
   {
@@ -754,23 +771,6 @@
   },
   {
    "team": "Brooklyn Nets",
-   "id": "4397688",
-   "name": "Trey Murphy III",
-   "status": "Day-To-Day",
-   "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 32.875,
-    "pts": 17.25,
-    "reb": 4.75,
-    "ast": 2.8125,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Brooklyn Nets",
    "id": "4702670",
    "name": "Grant Nelson",
    "status": "Out",
@@ -783,23 +783,6 @@
     "pts": 2.375,
     "reb": 3.5,
     "ast": 2.25,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Brooklyn Nets",
-   "id": "4277956",
-   "name": "Jordan Poole",
-   "status": "Day-To-Day",
-   "comment": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 21.894737,
-    "pts": 12.631579,
-    "reb": 1.7368422,
-    "ast": 2.8421052,
     "this_season": true
    }
   },
@@ -950,6 +933,23 @@
    }
   },
   {
+   "team": "Orlando Magic",
+   "id": "4566434",
+   "name": "Franz Wagner",
+   "status": "Out",
+   "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 22.0,
+    "min": 36.363636,
+    "pts": 25.0,
+    "reb": 6.9545455,
+    "ast": 7.7727275,
+    "this_season": true
+   }
+  },
+  {
    "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
@@ -1073,9 +1073,9 @@
    "id": "6606",
    "name": "Damian Lillard",
    "status": "Out",
-   "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
-   "return": "2026-12-12",
-   "fantasy": "GTD",
+   "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
+   "return": "2026-12-15",
+   "fantasy": "OUT",
    "stats": {
     "gp": 18.0,
     "min": 29.88889,

@@ -70,23 +70,23 @@
   {
    "id": "401910096",
    "time": "6:30 PM",
-   "state": "in",
-   "detail": "6:34 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Denver Nuggets",
    "home": "Utah Jazz",
-   "away_score": 123,
-   "home_score": 103,
+   "away_score": 137,
+   "home_score": 123,
    "cup": false
   },
   {
    "id": "401910097",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "5:10 - 3rd",
+   "detail": "10:23 - 4th",
    "away": "Atlanta Hawks",
    "home": "Portland Trail Blazers",
-   "away_score": 84,
-   "home_score": 76,
+   "away_score": 100,
+   "home_score": 88,
    "cup": false
   }
  ]
