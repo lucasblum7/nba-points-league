@@ -22,16 +22,16 @@
    "time": "6:00 PM",
    "away": "New Orleans Pelicans",
    "home": "Sacramento Kings",
-   "away_ml": -179,
-   "home_ml": 150
+   "away_ml": -185,
+   "home_ml": 155
   },
   {
    "date": "2026-12-13",
    "time": "4:00 PM",
    "away": "LA Clippers",
    "home": "San Antonio Spurs",
-   "away_ml": 228,
-   "home_ml": -279
+   "away_ml": 200,
+   "home_ml": -243
   },
   {
    "date": "2026-12-14",
