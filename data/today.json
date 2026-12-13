@@ -5,22 +5,22 @@
    "id": "401910098",
    "time": "12:00 PM",
    "state": "in",
-   "detail": "10:00 - 2nd",
+   "detail": "3:04 - 2nd",
    "away": "Boston Celtics",
    "home": "Brooklyn Nets",
-   "away_score": 28,
-   "home_score": 31,
+   "away_score": 39,
+   "home_score": 49,
    "cup": false
   },
   {
    "id": "401910099",
    "time": "12:30 PM",
    "state": "in",
-   "detail": "10:24 - 1st",
+   "detail": "3:19 - 1st",
    "away": "Toronto Raptors",
    "home": "Oklahoma City Thunder",
-   "away_score": 7,
-   "home_score": 5,
+   "away_score": 20,
+   "home_score": 22,
    "cup": false
   },
   {
