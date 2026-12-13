@@ -6,8 +6,8 @@
    "time": "12:00 PM",
    "away": "Boston Celtics",
    "home": "Brooklyn Nets",
-   "away_ml": -324,
-   "home_ml": 261
+   "away_ml": -284,
+   "home_ml": 231
   },
   {
    "date": "2026-12-13",
@@ -22,16 +22,16 @@
    "time": "2:00 PM",
    "away": "Detroit Pistons",
    "home": "Indiana Pacers",
-   "away_ml": 103,
-   "home_ml": -121
+   "away_ml": 114,
+   "home_ml": -135
   },
   {
    "date": "2026-12-13",
    "time": "12:30 PM",
    "away": "Toronto Raptors",
    "home": "Oklahoma City Thunder",
-   "away_ml": 164,
-   "home_ml": -197
+   "away_ml": 145,
+   "home_ml": -173
   },
   {
    "date": "2026-12-13",
