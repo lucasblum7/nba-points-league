@@ -3204,9 +3204,9 @@
   "away": "Boston Celtics",
   "home": "Brooklyn Nets",
   "fav": "Boston Celtics",
-  "spread": 8.5,
-  "away_ml": -299,
-  "home_ml": 243,
+  "spread": 7.5,
+  "away_ml": -297,
+  "home_ml": 242,
   "book": "Draft Kings"
  },
  {
@@ -3234,9 +3234,9 @@
   "away": "Toronto Raptors",
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
-  "spread": 4.5,
-  "away_ml": 151,
-  "home_ml": -180,
+  "spread": 3.5,
+  "away_ml": 136,
+  "home_ml": -162,
   "book": "Draft Kings"
  },
  {
