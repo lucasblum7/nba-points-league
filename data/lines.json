@@ -3217,17 +3217,17 @@
   "spread": 10.5,
   "away_ml": -421,
   "home_ml": 330,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-13",
   "away": "Detroit Pistons",
   "home": "Indiana Pacers",
-  "fav": "Indiana Pacers",
-  "spread": 2.5,
-  "away_ml": 114,
-  "home_ml": -135,
-  "book": "DraftKings"
+  "fav": "Detroit Pistons",
+  "spread": 1.5,
+  "away_ml": -115,
+  "home_ml": -103,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-13",
@@ -3247,7 +3247,7 @@
   "spread": 4.5,
   "away_ml": -179,
   "home_ml": 150,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-13",
@@ -3257,6 +3257,6 @@
   "spread": 7.5,
   "away_ml": 228,
   "home_ml": -279,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
