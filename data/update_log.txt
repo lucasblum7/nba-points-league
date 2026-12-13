@@ -1,4 +1,5 @@
-2026-12-13T01:15:13+00:00 ok
+2026-12-13T01:30:17+00:00 ok
 checked 2026-12-09 through 2026-12-13
 fetched 28 events
+push: sent 2 notification(s)
 changed: lines, today
