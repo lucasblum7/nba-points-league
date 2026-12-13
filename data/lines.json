@@ -3185,8 +3185,8 @@
   "home": "Utah Jazz",
   "fav": "Denver Nuggets",
   "spread": 5.5,
-  "away_ml": -229,
-  "home_ml": 190,
+  "away_ml": -217,
+  "home_ml": 180,
   "book": "DraftKings"
  },
  {
@@ -3234,7 +3234,7 @@
   "away": "Toronto Raptors",
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
-  "spread": 5.5,
+  "spread": 4.5,
   "away_ml": 163,
   "home_ml": -195,
   "book": "DraftKings"
@@ -3254,9 +3254,9 @@
   "away": "LA Clippers",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 7.5,
-  "away_ml": 190,
-  "home_ml": -229,
+  "spread": 6.5,
+  "away_ml": 196,
+  "home_ml": -237,
   "book": "DraftKings"
  }
 ]
