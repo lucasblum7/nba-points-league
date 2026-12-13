@@ -2912,5 +2912,13 @@
   "home": "Memphis Grizzlies",
   "away_score": 103,
   "home_score": 136
+ },
+ {
+  "id": "401910091",
+  "date": "2026-12-12",
+  "away": "Charlotte Hornets",
+  "home": "Washington Wizards",
+  "away_score": 96,
+  "home_score": 90
  }
 ]
