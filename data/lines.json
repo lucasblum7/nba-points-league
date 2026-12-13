@@ -3247,16 +3247,26 @@
   "spread": 4.5,
   "away_ml": -185,
   "home_ml": 155,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-13",
   "away": "LA Clippers",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 6.5,
-  "away_ml": 200,
-  "home_ml": -243,
-  "book": "Draft Kings"
+  "spread": 9.5,
+  "away_ml": 329,
+  "home_ml": -420,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-14",
+  "away": "Philadelphia 76ers",
+  "home": "Orlando Magic",
+  "fav": "Philadelphia 76ers",
+  "spread": 2.5,
+  "away_ml": -147,
+  "home_ml": 124,
+  "book": "DraftKings"
  }
 ]
