@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 93.4,
-   "top6": 79.1,
+   "top6": 79.2,
    "playin": 20.7,
    "proj_w": 47.8,
    "proj_l": 34.2,
@@ -56,7 +56,7 @@
    "prev": 100.0
   },
   "Brooklyn Nets": {
-   "playoffs": 0.9,
+   "playoffs": 1.0,
    "top6": 0.0,
    "playin": 5.4,
    "proj_w": 27.1,
@@ -109,9 +109,9 @@
    "prev": 3.1
   },
   "Chicago Bulls": {
-   "playoffs": 2.6,
+   "playoffs": 2.7,
    "top6": 0.1,
-   "playin": 15.9,
+   "playin": 16.0,
    "proj_w": 30.0,
    "proj_l": 52.0,
    "seed": 12.0,
@@ -136,9 +136,9 @@
    "prev": 2.0
   },
   "Cleveland Cavaliers": {
-   "playoffs": 48.5,
+   "playoffs": 48.4,
    "top6": 13.1,
-   "playin": 74.3,
+   "playin": 74.2,
    "proj_w": 39.2,
    "proj_l": 42.8,
    "seed": 8.6,
@@ -158,14 +158,14 @@
     }
    ],
    "injury_wins": -0.0,
-   "sos_rank": 19,
+   "sos_rank": 18,
    "games_left": 57,
    "prev": 49.5
   },
   "Dallas Mavericks": {
-   "playoffs": 49.2,
+   "playoffs": 49.3,
    "top6": 20.5,
-   "playin": 66.9,
+   "playin": 66.8,
    "proj_w": 42.7,
    "proj_l": 39.3,
    "seed": 8.2,
@@ -185,14 +185,14 @@
     }
    ],
    "injury_wins": -0.0,
-   "sos_rank": 18,
+   "sos_rank": 19,
    "games_left": 59,
    "prev": 50.7
   },
   "Denver Nuggets": {
-   "playoffs": 89.1,
-   "top6": 69.0,
-   "playin": 30.1,
+   "playoffs": 89.2,
+   "top6": 69.2,
+   "playin": 29.8,
    "proj_w": 48.9,
    "proj_l": 33.1,
    "seed": 5.5,
@@ -237,8 +237,8 @@
   },
   "Golden State Warriors": {
    "playoffs": 40.1,
-   "top6": 14.0,
-   "playin": 68.0,
+   "top6": 13.9,
+   "playin": 68.1,
    "proj_w": 41.4,
    "proj_l": 40.6,
    "seed": 8.8,
@@ -357,9 +357,9 @@
    "prev": 0.4
   },
   "Los Angeles Lakers": {
-   "playoffs": 96.7,
-   "top6": 89.0,
-   "playin": 10.8,
+   "playoffs": 96.8,
+   "top6": 89.1,
+   "playin": 10.7,
    "proj_w": 52.4,
    "proj_l": 29.6,
    "seed": 4.1,
@@ -384,9 +384,9 @@
    "prev": 97.1
   },
   "Memphis Grizzlies": {
-   "playoffs": 52.8,
+   "playoffs": 52.7,
    "top6": 22.0,
-   "playin": 67.4,
+   "playin": 67.3,
    "proj_w": 43.1,
    "proj_l": 38.9,
    "seed": 8.1,
@@ -426,7 +426,7 @@
   },
   "Miami Heat": {
    "playoffs": 97.2,
-   "top6": 89.3,
+   "top6": 89.2,
    "playin": 10.7,
    "proj_w": 50.2,
    "proj_l": 31.8,
@@ -471,15 +471,15 @@
    "prev": 0.1
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.6,
-   "top6": 85.2,
-   "playin": 14.5,
-   "proj_w": 51.3,
-   "proj_l": 30.7,
+   "playoffs": 95.4,
+   "top6": 84.9,
+   "playin": 14.9,
+   "proj_w": 51.2,
+   "proj_l": 30.8,
    "seed": 4.5,
    "conf": "West",
-   "rating": 3.4,
-   "rating_wins": 50.1,
+   "rating": 3.3,
+   "rating_wins": 50.0,
    "prior_wins": 48.5,
    "last5_margin": 4.2,
    "season_margin": 8.9,
@@ -525,7 +525,7 @@
   },
   "New York Knicks": {
    "playoffs": 94.7,
-   "top6": 78.8,
+   "top6": 78.7,
    "playin": 21.1,
    "proj_w": 47.7,
    "proj_l": 34.3,
@@ -543,7 +543,7 @@
    "prev": 94.8
   },
   "Oklahoma City Thunder": {
-   "playoffs": 82.2,
+   "playoffs": 82.1,
    "top6": 50.4,
    "playin": 47.2,
    "proj_w": 46.6,
@@ -612,7 +612,7 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 96.6,
-   "top6": 86.8,
+   "top6": 86.9,
    "playin": 13.1,
    "proj_w": 49.2,
    "proj_l": 32.8,
@@ -674,7 +674,7 @@
     }
    ],
    "injury_wins": -0.5,
-   "sos_rank": 10,
+   "sos_rank": 11,
    "games_left": 58,
    "prev": 13.9
   },
@@ -754,7 +754,7 @@
   "Toronto Raptors": {
    "playoffs": 59.7,
    "top6": 20.7,
-   "playin": 71.8,
+   "playin": 71.7,
    "proj_w": 40.7,
    "proj_l": 41.3,
    "seed": 7.9,
@@ -773,13 +773,13 @@
   "Utah Jazz": {
    "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 1.9,
-   "proj_w": 28.2,
-   "proj_l": 53.8,
+   "playin": 2.0,
+   "proj_w": 28.3,
+   "proj_l": 53.7,
    "seed": 12.8,
    "conf": "West",
    "rating": -4.3,
-   "rating_wins": 29.3,
+   "rating_wins": 29.4,
    "prior_wins": 38.5,
    "last5_margin": 1.8,
    "season_margin": -5.4,
@@ -827,7 +827,7 @@
     }
    ],
    "injury_wins": -0.9,
-   "sos_rank": 11,
+   "sos_rank": 10,
    "games_left": 57,
    "prev": 2.1
   }
