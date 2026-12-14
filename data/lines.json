@@ -3273,10 +3273,10 @@
   "date": "2026-12-14",
   "away": "Toronto Raptors",
   "home": "Charlotte Hornets",
-  "fav": "Charlotte Hornets",
+  "fav": "Toronto Raptors",
   "spread": 1.5,
-  "away_ml": -105,
-  "home_ml": -113,
+  "away_ml": -110,
+  "home_ml": -108,
   "book": "DraftKings"
  },
  {
@@ -3314,9 +3314,9 @@
   "away": "New York Knicks",
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
-  "spread": 4.5,
-  "away_ml": 145,
-  "home_ml": -173,
+  "spread": 3.5,
+  "away_ml": 130,
+  "home_ml": -154,
   "book": "DraftKings"
  },
  {
@@ -3333,7 +3333,7 @@
   "date": "2026-12-14",
   "away": "Golden State Warriors",
   "home": "Memphis Grizzlies",
-  "fav": "Golden State Warriors",
+  "fav": "Memphis Grizzlies",
   "spread": 1.5,
   "away_ml": -111,
   "home_ml": -107,
