@@ -3333,7 +3333,7 @@
   "date": "2026-12-14",
   "away": "Golden State Warriors",
   "home": "Memphis Grizzlies",
-  "fav": "Memphis Grizzlies",
+  "fav": "Golden State Warriors",
   "spread": 1.5,
   "away_ml": -107,
   "home_ml": -110,
@@ -3365,8 +3365,8 @@
   "home": "Utah Jazz",
   "fav": "Minnesota Timberwolves",
   "spread": 4.5,
-  "away_ml": -178,
-  "home_ml": 149,
+  "away_ml": -191,
+  "home_ml": 159,
   "book": "DraftKings"
  }
 ]
