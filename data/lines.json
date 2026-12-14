@@ -3285,8 +3285,8 @@
   "home": "Chicago Bulls",
   "fav": "Miami Heat",
   "spread": 8.5,
-  "away_ml": -322,
-  "home_ml": 260,
+  "away_ml": -333,
+  "home_ml": 268,
   "book": "DraftKings"
  },
  {
@@ -3294,9 +3294,9 @@
   "away": "Milwaukee Bucks",
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
-  "spread": 6.5,
-  "away_ml": 228,
-  "home_ml": -279,
+  "spread": 7.5,
+  "away_ml": 239,
+  "home_ml": -294,
   "book": "DraftKings"
  },
  {
