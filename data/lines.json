@@ -3275,8 +3275,8 @@
   "home": "Charlotte Hornets",
   "fav": "Toronto Raptors",
   "spread": 1.5,
-  "away_ml": -121,
-  "home_ml": 102,
+  "away_ml": -120,
+  "home_ml": 101,
   "book": "DraftKings"
  },
  {
@@ -3294,7 +3294,7 @@
   "away": "Milwaukee Bucks",
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
-  "spread": 7.5,
+  "spread": 6.5,
   "away_ml": 220,
   "home_ml": -269,
   "book": "DraftKings"
