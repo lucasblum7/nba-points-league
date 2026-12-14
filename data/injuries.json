@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T18",
+ "as_of": "2026-12-13T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -550,23 +550,6 @@
   },
   {
    "team": "Indiana Pacers",
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "status": "Out",
-   "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
-   "return": "2026-12-16",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 35.0,
-    "min": 18.37143,
-    "pts": 5.142857,
-    "reb": 4.3714285,
-    "ast": 1.1714286,
-    "this_season": false
-   }
-  },
-  {
-   "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "status": "Out",
@@ -902,6 +885,23 @@
     "pts": 9.470589,
     "reb": 3.1176472,
     "ast": 1.4705882,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "3934672",
+   "name": "Jalen Brunson",
+   "status": "Day-To-Day",
+   "comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 35.04,
+    "pts": 25.6,
+    "reb": 3.0,
+    "ast": 6.0,
     "this_season": true
    }
   },
