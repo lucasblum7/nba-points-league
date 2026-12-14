@@ -5,7 +5,9 @@
    "date": "2026-12-14",
    "time": "4:30 PM",
    "away": "Washington Wizards",
-   "home": "Boston Celtics"
+   "home": "Boston Celtics",
+   "away_ml": 382,
+   "home_ml": -499
   },
   {
    "date": "2026-12-14",
@@ -19,13 +21,17 @@
    "date": "2026-12-14",
    "time": "5:00 PM",
    "away": "Miami Heat",
-   "home": "Chicago Bulls"
+   "home": "Chicago Bulls",
+   "away_ml": -298,
+   "home_ml": 242
   },
   {
    "date": "2026-12-14",
    "time": "5:00 PM",
    "away": "Milwaukee Bucks",
-   "home": "Dallas Mavericks"
+   "home": "Dallas Mavericks",
+   "away_ml": 208,
+   "home_ml": -253
   },
   {
    "date": "2026-12-14",
@@ -65,7 +71,9 @@
    "date": "2026-12-14",
    "time": "6:00 PM",
    "away": "Atlanta Hawks",
-   "home": "Phoenix Suns"
+   "home": "Phoenix Suns",
+   "away_ml": 113,
+   "home_ml": -134
   },
   {
    "date": "2026-12-14",
