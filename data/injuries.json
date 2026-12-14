@@ -1,14 +1,14 @@
 {
- "as_of": "2026-12-13T15",
+ "as_of": "2026-12-13T18",
  "players": [
   {
    "team": "Atlanta Hawks",
    "id": "4397020",
    "name": "Luguentz Dort",
    "status": "Out",
-   "comment": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
-   "return": "2026-12-17",
-   "fantasy": "OUT",
+   "comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 24.454546,
@@ -39,10 +39,10 @@
    "team": "Atlanta Hawks",
    "id": "4701230",
    "name": "Jalen Johnson",
-   "status": "Day-To-Day",
-   "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Johnson (ankle) won't play in Monday's game against the Suns.",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 33.04762,
@@ -152,9 +152,9 @@
    "id": "4683634",
    "name": "Bennedict Mathurin",
    "status": "Out",
-   "comment": "Mathurin (foot) is questionable for Sunday's game in Sacramento.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
+   "comment": "Mathurin (foot) is out for Sunday's game against the Kings.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -169,9 +169,9 @@
    "id": "4997538",
    "name": "Karlo Matkovic",
    "status": "Out",
-   "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
+   "comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+   "return": "2026-12-14",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
@@ -278,12 +278,29 @@
   },
   {
    "team": "Dallas Mavericks",
+   "id": "4701208",
+   "name": "Moussa Cisse",
+   "status": "Day-To-Day",
+   "comment": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 3.4615386,
+    "pts": 1.0,
+    "reb": 0.6923077,
+    "ast": 0.07692308,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
    "id": "5279129",
    "name": "Sergio de Larrea",
    "status": "Out",
-   "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "comment": "De Larrea (knee) has been ruled out for Monday's game against the Bucks.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 4.0,
     "min": 11.5,
@@ -315,7 +332,7 @@
    "id": "6442",
    "name": "Kyrie Irving",
    "status": "Day-To-Day",
-   "comment": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
+   "comment": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
    "return": "2026-12-14",
    "fantasy": "GTD",
    "stats": {
@@ -654,10 +671,10 @@
    "team": "Los Angeles Lakers",
    "id": "3945274",
    "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 36.47619,
@@ -688,10 +705,10 @@
    "team": "Milwaukee Bucks",
    "id": "3134907",
    "name": "Kyle Kuzma",
-   "status": "Out",
-   "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+   "status": "Day-To-Day",
+   "comment": "Kuzma (groin) is listed as questionable for Monday's game against the Mavericks.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 27.391304,
@@ -705,10 +722,10 @@
    "team": "Milwaukee Bucks",
    "id": "4277843",
    "name": "Gary Trent Jr.",
-   "status": "Out",
-   "comment": "Trent (groin) won't play Saturday against the Grizzlies.",
+   "status": "Day-To-Day",
+   "comment": "Trent (groin) is listed as probable for Monday's game against the Mavericks.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 10.0,
     "min": 11.7,
@@ -740,9 +757,9 @@
    "id": "4432816",
    "name": "LaMelo Ball",
    "status": "Out",
-   "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "comment": "Ball (ankle) is questionable for Monday's game against the Jazz.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 28.368422,
@@ -756,10 +773,10 @@
    "team": "Minnesota Timberwolves",
    "id": "5279133",
    "name": "Joan Beringer",
-   "status": "Out",
-   "comment": "Beringer (knee) won't play in Saturday's game against the Suns.",
+   "status": "Day-To-Day",
+   "comment": "Beringer (knee) is questionable for Monday's game against the Jazz.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 17.875,
@@ -774,9 +791,9 @@
    "id": "4432247",
    "name": "Jaylen Clark",
    "status": "Out",
-   "comment": "Clark (hamstring) has been ruled out for Saturday's game against the Suns.",
+   "comment": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 13.583333,
@@ -824,10 +841,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
-   "status": "Out",
-   "comment": "Shannon (wrist) won't play Saturday against the Suns.",
+   "status": "Day-To-Day",
+   "comment": "Shannon (wrist) is listed as questionable for Monday's game against the Jazz.",
    "return": "2026-12-14",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 24.772728,
@@ -1073,8 +1090,8 @@
    "id": "3913174",
    "name": "Luke Kennard",
    "status": "Out",
-   "comment": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "return": "2026-12-14",
+   "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+   "return": "2026-12-16",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
@@ -1082,6 +1099,23 @@
     "pts": 7.285714,
     "reb": 1.7142857,
     "ast": 1.4761904,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Phoenix Suns",
+   "id": "5203685",
+   "name": "Khaman Maluach",
+   "status": "Day-To-Day",
+   "comment": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 19.333334,
+    "pts": 7.4166665,
+    "reb": 6.1666665,
+    "ast": 0.7916667,
     "this_season": true
    }
   },
@@ -1218,10 +1252,10 @@
    "team": "San Antonio Spurs",
    "id": "5037871",
    "name": "Dylan Harper",
-   "status": "Day-To-Day",
-   "comment": "Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
+   "return": "2026-12-15",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 30.0,
@@ -1229,23 +1263,6 @@
     "reb": 4.9,
     "ast": 4.25,
     "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "6440",
-   "name": "Tobias Harris",
-   "status": "Out",
-   "comment": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 63.0,
-    "min": 27.698412,
-    "pts": 13.269841,
-    "reb": 5.126984,
-    "ast": 2.4920635,
-    "this_season": false
    }
   },
   {
@@ -1274,23 +1291,6 @@
    "return": "2026-12-15",
    "fantasy": "OUT",
    "stats": null
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "5104157",
-   "name": "Victor Wembanyama",
-   "status": "Day-To-Day",
-   "comment": "Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",
-   "return": "2026-12-13",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 23.0,
-    "min": 31.347826,
-    "pts": 31.565218,
-    "reb": 12.26087,
-    "ast": 3.0434783,
-    "this_season": true
-   }
   },
   {
    "team": "Oklahoma City Thunder",
@@ -1392,7 +1392,7 @@
    "id": "4277961",
    "name": "Jaren Jackson Jr.",
    "status": "Out",
-   "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+   "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
    "return": "2026-12-23",
    "fantasy": "OUT",
    "stats": {
@@ -1486,23 +1486,6 @@
     "pts": 3.2666667,
     "reb": 2.9333334,
     "ast": 0.53333336,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "6450",
-   "name": "Kawhi Leonard",
-   "status": "Out",
-   "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-12-22",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 2.0,
-    "min": 26.0,
-    "pts": 19.5,
-    "reb": 7.5,
-    "ast": 1.5,
     "this_season": true
    }
   },
