@@ -3284,7 +3284,7 @@
   "away": "Miami Heat",
   "home": "Chicago Bulls",
   "fav": "Miami Heat",
-  "spread": 7.5,
+  "spread": 8.5,
   "away_ml": -300,
   "home_ml": 243,
   "book": "Draft Kings"
@@ -3344,9 +3344,9 @@
   "away": "Philadelphia 76ers",
   "home": "Orlando Magic",
   "fav": "Philadelphia 76ers",
-  "spread": 2.5,
-  "away_ml": -128,
-  "home_ml": 108,
+  "spread": 1.5,
+  "away_ml": -134,
+  "home_ml": 113,
   "book": "Draft Kings"
  },
  {
