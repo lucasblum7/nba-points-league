@@ -37,23 +37,23 @@
   {
    "id": "401910101",
    "time": "3:00 PM",
-   "state": "in",
-   "detail": "26.5 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Houston Rockets",
    "home": "Chicago Bulls",
-   "away_score": 104,
-   "home_score": 110,
+   "away_score": 107,
+   "home_score": 115,
    "cup": false
   },
   {
    "id": "401910102",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "9:32 - 3rd",
    "away": "LA Clippers",
    "home": "San Antonio Spurs",
-   "away_score": 62,
-   "home_score": 44,
+   "away_score": 64,
+   "home_score": 50,
    "cup": false
   },
   {
