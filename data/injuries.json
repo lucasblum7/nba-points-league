@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14T12",
+ "as_of": "2026-12-14T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -152,9 +152,9 @@
    "id": "4683634",
    "name": "Bennedict Mathurin",
    "status": "Out",
-   "comment": "Mathurin (foot) is out for Sunday's game against the Kings.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -169,9 +169,9 @@
    "id": "4997538",
    "name": "Karlo Matkovic",
    "status": "Out",
-   "comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
@@ -185,10 +185,10 @@
    "team": "Chicago Bulls",
    "id": "5044385",
    "name": "Leonard Miller",
-   "status": "Day-To-Day",
-   "comment": "Miller (illness) is doubtful for Monday's game against the Heat.",
+   "status": "Out",
+   "comment": "Miller (illness) has been ruled out for Monday's game against the Heat.",
    "return": "2026-12-16",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
     "min": 13.5,
@@ -220,9 +220,9 @@
    "id": "5106268",
    "name": "Nae'Qwan Tomlin",
    "status": "Out",
-   "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
-   "return": "2026-12-15",
-   "fantasy": "GTD",
+   "comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+   "return": "2027-01-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 64.0,
     "min": 15.6875,
@@ -247,7 +247,7 @@
    "id": "4701208",
    "name": "Moussa Cisse",
    "status": "Day-To-Day",
-   "comment": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks.",
+   "comment": "Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.",
    "return": "2026-12-14",
    "fantasy": "GTD",
    "stats": {
@@ -366,9 +366,9 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
+   "comment": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
    "return": "2026-12-16",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
     "min": 19.0,
@@ -647,6 +647,23 @@
     "pts": 35.857143,
     "reb": 6.7619047,
     "ast": 7.857143,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "id": "4683774",
+   "name": "Bronny James",
+   "status": "Out",
+   "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 7.0,
+    "min": 2.7142856,
+    "pts": 1.1428572,
+    "reb": 0,
+    "ast": 0,
     "this_season": true
    }
   },
@@ -1022,7 +1039,7 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
+   "comment": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
    "return": "2026-12-17",
    "fantasy": "OUT",
    "stats": {
@@ -1253,7 +1270,7 @@
    "id": "5037871",
    "name": "Dylan Harper",
    "status": "Day-To-Day",
-   "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
+   "comment": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
    "return": "2026-12-15",
    "fantasy": "GTD",
    "stats": {
@@ -1284,12 +1301,29 @@
   },
   {
    "team": "San Antonio Spurs",
+   "id": "3064560",
+   "name": "Luke Kornet",
+   "status": "Out",
+   "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 25.0,
+    "min": 14.92,
+    "pts": 3.76,
+    "reb": 3.64,
+    "ast": 1.24,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
-   "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
-   "return": "2026-12-15",
-   "fantasy": "GTD",
+   "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": null
   },
   {
@@ -1510,10 +1544,10 @@
    "team": "Toronto Raptors",
    "id": "5093267",
    "name": "Collin Murray-Boyles",
-   "status": "Day-To-Day",
-   "comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 23.45,
