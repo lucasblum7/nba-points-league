@@ -49,22 +49,22 @@
    "id": "401910102",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "2:14 - 4th",
+   "detail": "3.6 - 4th",
    "away": "LA Clippers",
    "home": "San Antonio Spurs",
-   "away_score": 94,
-   "home_score": 92,
+   "away_score": 97,
+   "home_score": 97,
    "cup": false
   },
   {
    "id": "401910103",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "9:46 - 1st",
+   "detail": "2:35 - 1st",
    "away": "New Orleans Pelicans",
    "home": "Sacramento Kings",
-   "away_score": 0,
-   "home_score": 10,
+   "away_score": 20,
+   "home_score": 20,
    "cup": false
   }
  ]
