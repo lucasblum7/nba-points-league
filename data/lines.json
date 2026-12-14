@@ -3261,6 +3261,16 @@
  },
  {
   "date": "2026-12-14",
+  "away": "Toronto Raptors",
+  "home": "Charlotte Hornets",
+  "fav": "Toronto Raptors",
+  "spread": 1.5,
+  "away_ml": -121,
+  "home_ml": 102,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-14",
   "away": "Golden State Warriors",
   "home": "Memphis Grizzlies",
   "fav": "Golden State Warriors",

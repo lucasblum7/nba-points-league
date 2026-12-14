@@ -3000,5 +3000,13 @@
   "home": "Oklahoma City Thunder",
   "away_score": 110,
   "home_score": 116
+ },
+ {
+  "id": "401910102",
+  "date": "2026-12-13",
+  "away": "LA Clippers",
+  "home": "San Antonio Spurs",
+  "away_score": 106,
+  "home_score": 111
  }
 ]
