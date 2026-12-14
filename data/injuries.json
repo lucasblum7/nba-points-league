@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14T06",
+ "as_of": "2026-12-14T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -187,7 +187,7 @@
    "name": "Leonard Miller",
    "status": "Day-To-Day",
    "comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-   "return": "2026-12-14",
+   "return": "2026-12-16",
    "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
@@ -195,23 +195,6 @@
     "pts": 5.071429,
     "reb": 3.142857,
     "ast": 1.0714285,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
-   "id": "2595516",
-   "name": "Norman Powell",
-   "status": "Day-To-Day",
-   "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 29.285715,
-    "pts": 20.357143,
-    "reb": 2.7142856,
-    "ast": 2.357143,
     "this_season": true
    }
   },
@@ -256,7 +239,7 @@
    "status": "Out",
    "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "return": "2026-12-15",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 64.0,
     "min": 15.6875,
@@ -841,10 +824,10 @@
    "team": "Brooklyn Nets",
    "id": "4702670",
    "name": "Grant Nelson",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-   "return": "2026-12-16",
-   "fantasy": "OUT",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 15.25,
@@ -919,6 +902,23 @@
     "pts": 4.923077,
     "reb": 1.5384616,
     "ast": 0.3846154,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "6585",
+   "name": "Andre Drummond",
+   "status": "Day-To-Day",
+   "comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+   "return": "2026-12-14",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 13.380953,
+    "pts": 3.5714285,
+    "reb": 6.904762,
+    "ast": 0.85714287,
     "this_season": true
    }
   },
@@ -1444,7 +1444,7 @@
    "name": "Tristan Vukcevic",
    "status": "Out",
    "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
-   "return": "2026-12-14",
+   "return": "2026-12-16",
    "fantasy": "OUT",
    "stats": {
     "gp": 49.0,
@@ -1554,6 +1554,23 @@
     "pts": 21.894737,
     "reb": 3.4210527,
     "ast": 4.8421054,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "id": "5231919",
+   "name": "Karim Lopez",
+   "status": "Out",
+   "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 7.0,
+    "min": 3.0,
+    "pts": 1.2857143,
+    "reb": 0.85714287,
+    "ast": 0,
     "this_season": true
    }
   },
