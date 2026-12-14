@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 93.4,
-   "top6": 79.2,
+   "top6": 79.1,
    "playin": 20.7,
    "proj_w": 47.8,
    "proj_l": 34.2,
@@ -111,7 +111,7 @@
   "Chicago Bulls": {
    "playoffs": 2.6,
    "top6": 0.1,
-   "playin": 16.0,
+   "playin": 15.9,
    "proj_w": 30.0,
    "proj_l": 52.0,
    "seed": 12.0,
@@ -138,7 +138,7 @@
   "Cleveland Cavaliers": {
    "playoffs": 48.5,
    "top6": 13.1,
-   "playin": 74.2,
+   "playin": 74.3,
    "proj_w": 39.2,
    "proj_l": 42.8,
    "seed": 8.6,
@@ -165,7 +165,7 @@
   "Dallas Mavericks": {
    "playoffs": 49.2,
    "top6": 20.5,
-   "playin": 66.8,
+   "playin": 66.9,
    "proj_w": 42.7,
    "proj_l": 39.3,
    "seed": 8.2,
@@ -191,8 +191,8 @@
   },
   "Denver Nuggets": {
    "playoffs": 89.1,
-   "top6": 69.1,
-   "playin": 30.0,
+   "top6": 69.0,
+   "playin": 30.1,
    "proj_w": 48.9,
    "proj_l": 33.1,
    "seed": 5.5,
@@ -236,9 +236,9 @@
    "prev": 98.1
   },
   "Golden State Warriors": {
-   "playoffs": 40.2,
+   "playoffs": 40.1,
    "top6": 14.0,
-   "playin": 67.9,
+   "playin": 68.0,
    "proj_w": 41.4,
    "proj_l": 40.6,
    "seed": 8.8,
@@ -358,7 +358,7 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 96.7,
-   "top6": 89.1,
+   "top6": 89.0,
    "playin": 10.8,
    "proj_w": 52.4,
    "proj_l": 29.6,
@@ -386,7 +386,7 @@
   "Memphis Grizzlies": {
    "playoffs": 52.8,
    "top6": 22.0,
-   "playin": 67.3,
+   "playin": 67.4,
    "proj_w": 43.1,
    "proj_l": 38.9,
    "seed": 8.1,
@@ -426,8 +426,8 @@
   },
   "Miami Heat": {
    "playoffs": 97.2,
-   "top6": 89.2,
-   "playin": 10.8,
+   "top6": 89.3,
+   "playin": 10.7,
    "proj_w": 50.2,
    "proj_l": 31.8,
    "seed": 3.8,
@@ -471,9 +471,9 @@
    "prev": 0.1
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.4,
-   "top6": 85.0,
-   "playin": 14.8,
+   "playoffs": 95.6,
+   "top6": 85.2,
+   "playin": 14.5,
    "proj_w": 51.3,
    "proj_l": 30.7,
    "seed": 4.5,
@@ -543,7 +543,7 @@
    "prev": 94.8
   },
   "Oklahoma City Thunder": {
-   "playoffs": 82.1,
+   "playoffs": 82.2,
    "top6": 50.4,
    "playin": 47.2,
    "proj_w": 46.6,
@@ -647,7 +647,7 @@
   "Phoenix Suns": {
    "playoffs": 14.3,
    "top6": 2.4,
-   "playin": 39.9,
+   "playin": 39.8,
    "proj_w": 37.0,
    "proj_l": 45.0,
    "seed": 10.4,
@@ -773,7 +773,7 @@
   "Utah Jazz": {
    "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 2.0,
+   "playin": 1.9,
    "proj_w": 28.2,
    "proj_l": 53.8,
    "seed": 12.8,
