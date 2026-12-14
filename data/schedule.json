@@ -30,8 +30,8 @@
    "time": "5:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Dallas Mavericks",
-   "away_ml": 231,
-   "home_ml": -283
+   "away_ml": 220,
+   "home_ml": -269
   },
   {
    "date": "2026-12-14",
@@ -78,8 +78,8 @@
    "time": "6:00 PM",
    "away": "Atlanta Hawks",
    "home": "Phoenix Suns",
-   "away_ml": 120,
-   "home_ml": -142
+   "away_ml": 114,
+   "home_ml": -135
   },
   {
    "date": "2026-12-14",
