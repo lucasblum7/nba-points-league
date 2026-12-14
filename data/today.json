@@ -59,12 +59,12 @@
   {
    "id": "401910103",
    "time": "6:00 PM",
-   "state": "in",
-   "detail": "27.5 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "New Orleans Pelicans",
    "home": "Sacramento Kings",
    "away_score": 122,
-   "home_score": 108,
+   "home_score": 110,
    "cup": false
   }
  ]

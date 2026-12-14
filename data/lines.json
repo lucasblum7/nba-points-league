@@ -3295,8 +3295,18 @@
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
   "spread": 7.5,
-  "away_ml": 220,
-  "home_ml": -269,
+  "away_ml": 231,
+  "home_ml": -283,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-14",
+  "away": "New York Knicks",
+  "home": "Houston Rockets",
+  "fav": "Houston Rockets",
+  "spread": 3.5,
+  "away_ml": 137,
+  "home_ml": -163,
   "book": "DraftKings"
  },
  {
@@ -3305,8 +3315,8 @@
   "home": "Memphis Grizzlies",
   "fav": "Golden State Warriors",
   "spread": 1.5,
-  "away_ml": -113,
-  "home_ml": -105,
+  "away_ml": -119,
+  "home_ml": 101,
   "book": "DraftKings"
  },
  {
@@ -3315,8 +3325,8 @@
   "home": "Orlando Magic",
   "fav": "Philadelphia 76ers",
   "spread": 2.5,
-  "away_ml": -147,
-  "home_ml": 124,
+  "away_ml": -135,
+  "home_ml": 114,
   "book": "DraftKings"
  },
  {
