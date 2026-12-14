@@ -3265,8 +3265,8 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 7.5,
-  "away_ml": 214,
-  "home_ml": -261,
+  "away_ml": 229,
+  "home_ml": -280,
   "book": "Draft Kings"
  },
  {
@@ -3275,8 +3275,8 @@
   "home": "Charlotte Hornets",
   "fav": "Toronto Raptors",
   "spread": 1.5,
-  "away_ml": -119,
-  "home_ml": 100,
+  "away_ml": -111,
+  "home_ml": -107,
   "book": "Draft Kings"
  },
  {
