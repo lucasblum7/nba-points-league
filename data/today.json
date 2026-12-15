@@ -114,8 +114,8 @@
   {
    "id": "401910114",
    "time": "7:00 PM",
-   "state": "in",
-   "detail": "End of 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "New Orleans Pelicans",
    "home": "Los Angeles Lakers",
    "away_score": 103,
