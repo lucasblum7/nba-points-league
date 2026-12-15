@@ -3375,9 +3375,9 @@
   "home": "Cleveland Cavaliers",
   "fav": "San Antonio Spurs",
   "spread": 5.5,
-  "away_ml": -210,
-  "home_ml": 175,
-  "book": "DraftKings"
+  "away_ml": -220,
+  "home_ml": 183,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-15",
@@ -3387,6 +3387,6 @@
   "spread": 2.5,
   "away_ml": -129,
   "home_ml": 109,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
