@@ -444,7 +444,10 @@
   "hot|401910111|3147657|30": "2026-12-14",
   "hot|401910112|3136193|30": "2026-12-14",
   "final|401910111|Rahul": "2026-12-14",
-  "final|401910111|Parker": "2026-12-14"
+  "final|401910111|Parker": "2026-12-14",
+  "final|401910112|OJ": "2026-12-14",
+  "final|401910112|Parker": "2026-12-14",
+  "final|401910113|Darin": "2026-12-14"
  },
  "state": {
   "leads": {
@@ -461,15 +464,15 @@
    "8|Parker|OJ": "OJ",
    "8|Rahul|Dom": "Rahul",
    "9|Lucas|Dom": "Dom",
-   "9|Parker|Darin": "Parker",
-   "9|Rahul|OJ": null
+   "9|Parker|Darin": "Darin",
+   "9|Rahul|OJ": "OJ"
   },
   "places": {
    "Darin": 4,
    "Dom": 6,
    "Lucas": 3,
    "OJ": 1,
-   "Parker": 4,
+   "Parker": 5,
    "Rahul": 2
   },
   "odds": {
