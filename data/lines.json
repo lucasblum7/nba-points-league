@@ -3388,5 +3388,15 @@
   "away_ml": -129,
   "home_ml": 109,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-16",
+  "away": "Washington Wizards",
+  "home": "Boston Celtics",
+  "fav": "Boston Celtics",
+  "spread": 11.5,
+  "away_ml": 429,
+  "home_ml": -574,
+  "book": "DraftKings"
  }
 ]
