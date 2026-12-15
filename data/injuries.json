@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14T18",
+ "as_of": "2026-12-14T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -83,10 +83,10 @@
    "team": "Boston Celtics",
    "id": "4066354",
    "name": "Payton Pritchard",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 28.291666,
@@ -100,10 +100,10 @@
    "team": "Boston Celtics",
    "id": "4351852",
    "name": "Mitchell Robinson",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 18.68421,
@@ -117,10 +117,10 @@
    "team": "Boston Celtics",
    "id": "4065648",
    "name": "Jayson Tatum",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 34.95652,
@@ -171,7 +171,7 @@
    "status": "Out",
    "comment": "Miller (illness) has been ruled out for Monday's game against the Heat.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 13.5,
@@ -263,10 +263,10 @@
    "team": "Dallas Mavericks",
    "id": "6442",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 31.368422,
@@ -291,6 +291,23 @@
     "reb": 5.285714,
     "ast": 1.8571428,
     "this_season": false
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
+   "id": "4278078",
+   "name": "P.J. Washington",
+   "status": "Day-To-Day",
+   "comment": "Washington was ejected from Monday's game against Milwaukee after being assessed a double technical foul, Mike Curtis of The Dallas Morning News reports. He'll finish with 14 points (5-9 FG, 2-5 3Pt, 2-2 FT), seven rebounds, one assist, two steals and one block in 27 minutes.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 30.666666,
+    "pts": 14.0,
+    "reb": 6.6666665,
+    "ast": 1.1904762,
+    "this_season": true
    }
   },
   {
@@ -450,10 +467,10 @@
    "team": "Houston Rockets",
    "id": "4871144",
    "name": "Alperen Sengun",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 33.347828,
@@ -467,10 +484,10 @@
    "team": "Houston Rockets",
    "id": "2991230",
    "name": "Fred VanVleet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 29.761906,
@@ -603,10 +620,10 @@
    "team": "Milwaukee Bucks",
    "id": "4432848",
    "name": "Jaime Jaquez Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 27.666666,
@@ -620,10 +637,10 @@
    "team": "Milwaukee Bucks",
    "id": "3134907",
    "name": "Kyle Kuzma",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 27.391304,
@@ -652,12 +669,29 @@
   },
   {
    "team": "Minnesota Timberwolves",
+   "id": "5279133",
+   "name": "Joan Beringer",
+   "status": "Day-To-Day",
+   "comment": "Beringer won't return to Monday's game against Utah due to a left knee sprain. He totaled three rebounds and one steal in eight minutes prior to exiting.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 17.875,
+    "pts": 5.5,
+    "reb": 6.375,
+    "ast": 0.625,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
    "id": "4432247",
    "name": "Jaylen Clark",
    "status": "Out",
    "comment": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 13.583333,
@@ -705,10 +739,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 24.772728,
@@ -722,10 +756,10 @@
    "team": "Brooklyn Nets",
    "id": "4397688",
    "name": "Trey Murphy III",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 32.941177,
@@ -788,12 +822,29 @@
   },
   {
    "team": "New York Knicks",
+   "id": "5289900",
+   "name": "Mohamed Diawara",
+   "status": "Day-To-Day",
+   "comment": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 15.0,
+    "min": 11.4,
+    "pts": 3.3333333,
+    "reb": 1.9333333,
+    "ast": 1.2,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
    "id": "4431823",
    "name": "Miles McBride",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -888,7 +939,7 @@
    "status": "Out",
    "comment": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 33.1875,
@@ -934,12 +985,29 @@
   },
   {
    "team": "Phoenix Suns",
+   "id": "4278585",
+   "name": "Collin Gillespie",
+   "status": "Day-To-Day",
+   "comment": "Gillespie was helped to the locker room during Monday's game against Atlanta after appearing to suffer an ankle injury, Kellan Olson of ArizonaSports.com reports.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 25.375,
+    "pts": 9.833333,
+    "reb": 3.25,
+    "ast": 3.9166667,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Phoenix Suns",
    "id": "3913174",
    "name": "Luke Kennard",
    "status": "Out",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 17.238094,
@@ -953,10 +1021,10 @@
    "team": "Phoenix Suns",
    "id": "5041953",
    "name": "Koa Peat",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 4.428571,
@@ -1269,6 +1337,23 @@
    }
   },
   {
+   "team": "Utah Jazz",
+   "id": "5041955",
+   "name": "Darryn Peterson",
+   "status": "Day-To-Day",
+   "comment": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 26.0,
+    "min": 31.346153,
+    "pts": 16.192308,
+    "reb": 4.1153846,
+    "ast": 3.9615386,
+    "this_season": true
+   }
+  },
+  {
    "team": "Washington Wizards",
    "id": "4432907",
    "name": "Justin Champagnie",
@@ -1323,10 +1408,10 @@
    "team": "Toronto Raptors",
    "id": "4395625",
    "name": "RJ Barrett",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 33.125,
@@ -1357,10 +1442,10 @@
    "team": "Toronto Raptors",
    "id": "5093267",
    "name": "Collin Murray-Boyles",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 23.45,
@@ -1425,10 +1510,10 @@
    "team": "Memphis Grizzlies",
    "id": "5231919",
    "name": "Karim Lopez",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
     "min": 3.0,
