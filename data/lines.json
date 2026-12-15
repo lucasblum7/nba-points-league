@@ -3395,8 +3395,18 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 11.5,
-  "away_ml": 429,
-  "home_ml": -574,
+  "away_ml": 434,
+  "home_ml": -583,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-16",
+  "away": "LA Clippers",
+  "home": "Charlotte Hornets",
+  "fav": "Charlotte Hornets",
+  "spread": 2.5,
+  "away_ml": 119,
+  "home_ml": -141,
   "book": "DraftKings"
  }
 ]
