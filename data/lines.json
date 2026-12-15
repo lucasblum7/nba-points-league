@@ -3315,8 +3315,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 2.5,
-  "away_ml": 113,
-  "home_ml": -133,
+  "away_ml": 114,
+  "home_ml": -135,
   "book": "Draft Kings"
  },
  {
@@ -3333,10 +3333,10 @@
   "date": "2026-12-14",
   "away": "Golden State Warriors",
   "home": "Memphis Grizzlies",
-  "fav": "Memphis Grizzlies",
+  "fav": "Golden State Warriors",
   "spread": 1.5,
-  "away_ml": -107,
-  "home_ml": -110,
+  "away_ml": -111,
+  "home_ml": -106,
   "book": "Draft Kings"
  },
  {
