@@ -3016,5 +3016,13 @@
   "home": "San Antonio Spurs",
   "away_score": 106,
   "home_score": 111
+ },
+ {
+  "id": "401910106",
+  "date": "2026-12-14",
+  "away": "Philadelphia 76ers",
+  "home": "Orlando Magic",
+  "away_score": 101,
+  "home_score": 133
  }
 ]

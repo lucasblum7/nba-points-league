@@ -411,7 +411,12 @@
   "soon|401910112|OJ": "2026-12-14",
   "soon|401910113|Darin": "2026-12-14",
   "inj|4871144|Out": "2026-12-14",
-  "close|401910105|OJ": "2026-12-14"
+  "close|401910105|OJ": "2026-12-14",
+  "final|401910106|Darin": "2026-12-14",
+  "soon|401910114|Parker": "2026-12-14",
+  "soon|401910114|Lucas": "2026-12-14",
+  "lead|9|Parker|Darin|Darin|2026-12-14": "2026-12-14",
+  "move|Parker|5|2026-12-14": "2026-12-14"
  },
  "state": {
   "leads": {
@@ -428,7 +433,7 @@
    "8|Parker|OJ": "OJ",
    "8|Rahul|Dom": "Rahul",
    "9|Lucas|Dom": null,
-   "9|Parker|Darin": null,
+   "9|Parker|Darin": "Darin",
    "9|Rahul|OJ": null
   },
   "places": {
@@ -436,7 +441,7 @@
    "Dom": 6,
    "Lucas": 3,
    "OJ": 1,
-   "Parker": 4,
+   "Parker": 5,
    "Rahul": 2
   },
   "odds": {
