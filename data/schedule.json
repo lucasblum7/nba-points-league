@@ -21,7 +21,9 @@
    "date": "2026-12-16",
    "time": "4:00 PM",
    "away": "Washington Wizards",
-   "home": "Boston Celtics"
+   "home": "Boston Celtics",
+   "away_ml": 429,
+   "home_ml": -575
   },
   {
    "date": "2026-12-16",
