@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "games": [
   {
    "date": "2026-12-15",
@@ -612,6 +612,60 @@
    "time": "4:30 PM",
    "away": "New Orleans Pelicans",
    "home": "Toronto Raptors"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "4:00 PM",
+   "away": "Chicago Bulls",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "4:00 PM",
+   "away": "Orlando Magic",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "5:00 PM",
+   "away": "Miami Heat",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "4:00 PM",
+   "away": "LA Clippers",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "7:30 PM",
+   "away": "Houston Rockets",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "5:00 PM",
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "5:00 PM",
+   "away": "Milwaukee Bucks",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "7:00 PM",
+   "away": "Brooklyn Nets",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "7:00 PM",
+   "away": "Philadelphia 76ers",
+   "home": "Sacramento Kings"
   }
  ]
 }
