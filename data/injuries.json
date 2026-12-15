@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T03",
+ "as_of": "2026-12-15T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -351,7 +351,7 @@
    "status": "Out",
    "comment": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 2.0,
     "min": 19.0,
@@ -368,7 +368,7 @@
    "status": "Out",
    "comment": "Green (adductor) has been ruled out for Monday's game against the Nets.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 18.363636,
@@ -402,7 +402,7 @@
    "status": "Out",
    "comment": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 25.190475,
@@ -810,7 +810,7 @@
    "status": "Out",
    "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -861,7 +861,7 @@
    "status": "Out",
    "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 2.0,
     "min": 34.0,
@@ -878,7 +878,7 @@
    "status": "Out",
    "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 52.0,
     "min": 10.019231,
@@ -905,7 +905,7 @@
    "status": "Out",
    "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 59.0,
     "min": 12.830508,
@@ -973,7 +973,7 @@
    "status": "Out",
    "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 26.6,
@@ -1065,6 +1065,23 @@
     "pts": 12.8,
     "reb": 4.28,
     "ast": 1.56,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "id": "5217746",
+   "name": "Yang Hansen",
+   "status": "Out",
+   "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 11.0,
+    "min": 8.363636,
+    "pts": 2.909091,
+    "reb": 2.2727273,
+    "ast": 0.8181818,
     "this_season": true
    }
   },
@@ -1326,7 +1343,7 @@
    "status": "Out",
    "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 19.9,
@@ -1377,7 +1394,7 @@
    "status": "Out",
    "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 49.0,
     "min": 13.693877,
@@ -1435,6 +1452,23 @@
     "pts": 3.2666667,
     "reb": 2.9333334,
     "ast": 0.53333336,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "6450",
+   "name": "Kawhi Leonard",
+   "status": "Out",
+   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
+   "return": "2026-12-22",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 2.0,
+    "min": 26.0,
+    "pts": 19.5,
+    "reb": 7.5,
+    "ast": 1.5,
     "this_season": true
    }
   },
@@ -1520,6 +1554,23 @@
     "pts": 1.2857143,
     "reb": 0.85714287,
     "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "id": "4596528",
+   "name": "Lawson Lovering",
+   "status": "Day-To-Day",
+   "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
+   "return": "2026-12-15",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 7.0,
+    "min": 7.857143,
+    "pts": 1.0,
+    "reb": 1.4285715,
+    "ast": 0.2857143,
     "this_season": true
    }
   },
