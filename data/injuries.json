@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T09",
+ "as_of": "2026-12-15T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -40,8 +40,8 @@
    "id": "2490149",
    "name": "CJ McCollum",
    "status": "Out",
-   "comment": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
-   "return": "2026-12-19",
+   "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
+   "return": "2026-12-26",
    "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
@@ -195,6 +195,23 @@
     "pts": 18.9,
     "reb": 6.2,
     "ast": 1.9,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "id": "4432158",
+   "name": "Evan Mobley",
+   "status": "Day-To-Day",
+   "comment": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.",
+   "return": "2026-12-15",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 14.0,
+    "min": 31.714285,
+    "pts": 16.428572,
+    "reb": 7.428571,
+    "ast": 3.4285715,
     "this_season": true
    }
   },
@@ -1357,10 +1374,10 @@
    "team": "Utah Jazz",
    "id": "5041955",
    "name": "Darryn Peterson",
-   "status": "Day-To-Day",
-   "comment": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 30.592592,
