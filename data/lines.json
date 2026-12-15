@@ -3327,7 +3327,7 @@
   "spread": 7.5,
   "away_ml": 234,
   "home_ml": -288,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-14",
@@ -3355,9 +3355,9 @@
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
   "spread": 1.5,
-  "away_ml": 101,
-  "home_ml": -120,
-  "book": "DraftKings"
+  "away_ml": -104,
+  "home_ml": -114,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-14",
@@ -3365,8 +3365,8 @@
   "home": "Utah Jazz",
   "fav": "Minnesota Timberwolves",
   "spread": 5.5,
-  "away_ml": -214,
-  "home_ml": 178,
-  "book": "DraftKings"
+  "away_ml": -204,
+  "home_ml": 170,
+  "book": "Draft Kings"
  }
 ]

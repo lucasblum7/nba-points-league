@@ -1,23 +1,6 @@
 {
- "as_of": "2026-12-14T15",
+ "as_of": "2026-12-14T18",
  "players": [
-  {
-   "team": "Atlanta Hawks",
-   "id": "4397020",
-   "name": "Luguentz Dort",
-   "status": "Out",
-   "comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 24.454546,
-    "pts": 9.818182,
-    "reb": 3.0454545,
-    "ast": 1.2727273,
-    "this_season": true
-   }
-  },
   {
    "team": "Atlanta Hawks",
    "id": "4712863",
@@ -40,8 +23,8 @@
    "id": "4701230",
    "name": "Jalen Johnson",
    "status": "Out",
-   "comment": "Johnson (ankle) won't play in Monday's game against the Suns.",
-   "return": "2026-12-17",
+   "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+   "return": "2026-12-26",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
@@ -244,23 +227,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "4701208",
-   "name": "Moussa Cisse",
-   "status": "Day-To-Day",
-   "comment": "Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 13.0,
-    "min": 3.4615386,
-    "pts": 1.0,
-    "reb": 0.6923077,
-    "ast": 0.07692308,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "5279129",
    "name": "Sergio de Larrea",
    "status": "Out",
@@ -297,10 +263,10 @@
    "team": "Dallas Mavericks",
    "id": "6442",
    "name": "Kyrie Irving",
-   "status": "Day-To-Day",
-   "comment": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 31.368422,
@@ -448,23 +414,6 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "6589",
-   "name": "Draymond Green",
-   "status": "Day-To-Day",
-   "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 25.68421,
-    "pts": 4.0526314,
-    "reb": 4.7894735,
-    "ast": 5.9473686,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "4432171",
    "name": "Moses Moody",
    "status": "Out",
@@ -478,23 +427,6 @@
     "reb": 3.3333333,
     "ast": 1.6333333,
     "this_season": false
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "3134903",
-   "name": "Gary Payton II",
-   "status": "Day-To-Day",
-   "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 13.857142,
-    "pts": 4.571429,
-    "reb": 2.0952382,
-    "ast": 0.6666667,
-    "this_season": true
    }
   },
   {
@@ -518,10 +450,10 @@
    "team": "Houston Rockets",
    "id": "4871144",
    "name": "Alperen Sengun",
-   "status": "Day-To-Day",
-   "comment": "Sengun (illness) is listed as questionable for Monday's game against New York.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 33.347828,
@@ -638,7 +570,7 @@
    "id": "3945274",
    "name": "Luka Doncic",
    "status": "Out",
-   "comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+   "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
    "return": "2026-12-16",
    "fantasy": "OUT",
    "stats": {
@@ -715,40 +647,6 @@
     "pts": 7.894737,
     "reb": 6.4210525,
     "ast": 2.5263157,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Minnesota Timberwolves",
-   "id": "4432816",
-   "name": "LaMelo Ball",
-   "status": "Out",
-   "comment": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 28.368422,
-    "pts": 17.31579,
-    "reb": 4.368421,
-    "ast": 5.736842,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Minnesota Timberwolves",
-   "id": "5279133",
-   "name": "Joan Beringer",
-   "status": "Day-To-Day",
-   "comment": "Beringer (knee) is questionable for Monday's game against the Jazz.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 17.875,
-    "pts": 5.5,
-    "reb": 6.375,
-    "ast": 0.625,
     "this_season": true
    }
   },
@@ -873,23 +771,6 @@
   },
   {
    "team": "New York Knicks",
-   "id": "3934672",
-   "name": "Jalen Brunson",
-   "status": "Day-To-Day",
-   "comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 35.04,
-    "pts": 25.6,
-    "reb": 3.0,
-    "ast": 6.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Out",
@@ -902,23 +783,6 @@
     "pts": 4.923077,
     "reb": 1.5384616,
     "ast": 0.3846154,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
-   "id": "6585",
-   "name": "Andre Drummond",
-   "status": "Day-To-Day",
-   "comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 13.380953,
-    "pts": 3.5714285,
-    "reb": 6.904762,
-    "ast": 0.85714287,
     "this_season": true
    }
   },
@@ -1019,23 +883,6 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "4870562",
-   "name": "Dominick Barlow",
-   "status": "Day-To-Day",
-   "comment": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 8.0,
-    "min": 19.25,
-    "pts": 10.125,
-    "reb": 5.375,
-    "ast": 0.75,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
@@ -1048,23 +895,6 @@
     "pts": 21.375,
     "reb": 6.0,
     "ast": 3.4375,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "status": "Day-To-Day",
-   "comment": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 32.05263,
-    "pts": 19.263159,
-    "reb": 9.105263,
-    "ast": 4.5263157,
     "this_season": true
    }
   },
@@ -1121,18 +951,18 @@
   },
   {
    "team": "Phoenix Suns",
-   "id": "5203685",
-   "name": "Khaman Maluach",
-   "status": "Day-To-Day",
-   "comment": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
+   "id": "5041953",
+   "name": "Koa Peat",
+   "status": "Out",
+   "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
+   "return": "2026-12-16",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 24.0,
-    "min": 19.333334,
-    "pts": 7.4166665,
-    "reb": 6.1666665,
-    "ast": 0.7916667,
+    "gp": 14.0,
+    "min": 4.428571,
+    "pts": 2.642857,
+    "reb": 0.71428573,
+    "ast": 0.14285715,
     "this_season": true
    }
   },
@@ -1155,12 +985,29 @@
   },
   {
    "team": "Portland Trail Blazers",
+   "id": "4431736",
+   "name": "Toumani Camara",
+   "status": "Day-To-Day",
+   "comment": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
+   "return": "2026-12-15",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 31.24,
+    "pts": 12.8,
+    "reb": 4.28,
+    "ast": 1.56,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
    "id": "3995",
    "name": "Jrue Holiday",
    "status": "Out",
-   "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
-   "return": "2026-12-15",
-   "fantasy": "GTD",
+   "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 28.045454,
@@ -1192,7 +1039,7 @@
    "id": "6606",
    "name": "Damian Lillard",
    "status": "Out",
-   "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
+   "comment": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
    "return": "2026-12-15",
    "fantasy": "GTD",
    "stats": {
@@ -1422,23 +1269,6 @@
    }
   },
   {
-   "team": "Utah Jazz",
-   "id": "4277961",
-   "name": "Jaren Jackson Jr.",
-   "status": "Out",
-   "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 4.0,
-    "min": 26.0,
-    "pts": 16.25,
-    "reb": 5.0,
-    "ast": 2.0,
-    "this_season": true
-   }
-  },
-  {
    "team": "Washington Wizards",
    "id": "4432907",
    "name": "Justin Champagnie",
@@ -1452,23 +1282,6 @@
     "pts": 7.25,
     "reb": 7.5,
     "ast": 1.25,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
-   "id": "5174563",
-   "name": "Kyshawn George",
-   "status": "Day-To-Day",
-   "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
-   "return": "2026-12-14",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 33.84,
-    "pts": 17.84,
-    "reb": 4.8,
-    "ast": 4.48,
     "this_season": true
    }
   },
