@@ -3464,9 +3464,9 @@
   "away": "Miami Heat",
   "home": "Memphis Grizzlies",
   "fav": "Miami Heat",
-  "spread": 2.5,
-  "away_ml": -130,
-  "home_ml": 110,
+  "spread": 1.5,
+  "away_ml": -125,
+  "home_ml": 105,
   "book": "DraftKings"
  },
  {
