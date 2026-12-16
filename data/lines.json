@@ -3435,8 +3435,8 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 5.5,
-  "away_ml": 160,
-  "home_ml": -191,
+  "away_ml": 170,
+  "home_ml": -203,
   "book": "DraftKings"
  },
  {
@@ -3475,8 +3475,8 @@
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
   "spread": 2.5,
-  "away_ml": 108,
-  "home_ml": -128,
+  "away_ml": 115,
+  "home_ml": -137,
   "book": "DraftKings"
  },
  {
