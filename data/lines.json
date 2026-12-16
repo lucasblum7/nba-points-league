@@ -3498,5 +3498,15 @@
   "away_ml": 578,
   "home_ml": -840,
   "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-16",
+  "away": "San Antonio Spurs",
+  "home": "Toronto Raptors",
+  "fav": "San Antonio Spurs",
+  "spread": 1.5,
+  "away_ml": -123,
+  "home_ml": 104,
+  "book": "Draft Kings"
  }
 ]
