@@ -3423,10 +3423,10 @@
   "date": "2026-12-16",
   "away": "Utah Jazz",
   "home": "Chicago Bulls",
-  "fav": "Chicago Bulls",
+  "fav": "Utah Jazz",
   "spread": 1.5,
-  "away_ml": -106,
-  "home_ml": -112,
+  "away_ml": -110,
+  "home_ml": -108,
   "book": "DraftKings"
  },
  {
@@ -3515,8 +3515,8 @@
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
   "spread": 1.5,
-  "away_ml": -104,
-  "home_ml": -114,
+  "away_ml": 102,
+  "home_ml": -121,
   "book": "DraftKings"
  }
 ]
