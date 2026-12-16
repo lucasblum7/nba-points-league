@@ -3384,7 +3384,7 @@
   "away": "Denver Nuggets",
   "home": "Portland Trail Blazers",
   "fav": "Denver Nuggets",
-  "spread": 2.5,
+  "spread": 3.5,
   "away_ml": -142,
   "home_ml": 120,
   "book": "DraftKings"
@@ -3395,8 +3395,18 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 11.5,
-  "away_ml": 435,
-  "home_ml": -585,
+  "away_ml": 464,
+  "home_ml": -630,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-16",
+  "away": "Dallas Mavericks",
+  "home": "Brooklyn Nets",
+  "fav": "Dallas Mavericks",
+  "spread": 3.5,
+  "away_ml": -152,
+  "home_ml": 128,
   "book": "DraftKings"
  },
  {
@@ -3454,9 +3464,9 @@
   "away": "Miami Heat",
   "home": "Memphis Grizzlies",
   "fav": "Miami Heat",
-  "spread": 1.5,
-  "away_ml": -126,
-  "home_ml": 107,
+  "spread": 2.5,
+  "away_ml": -133,
+  "home_ml": 113,
   "book": "DraftKings"
  },
  {
