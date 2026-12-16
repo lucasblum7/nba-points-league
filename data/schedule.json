@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "games": [
   {
    "date": "2026-12-16",
@@ -30,8 +30,8 @@
    "time": "5:00 PM",
    "away": "Utah Jazz",
    "home": "Chicago Bulls",
-   "away_ml": 110,
-   "home_ml": -130
+   "away_ml": 105,
+   "home_ml": -124
   },
   {
    "date": "2026-12-16",
@@ -62,8 +62,8 @@
    "time": "5:00 PM",
    "away": "Miami Heat",
    "home": "Memphis Grizzlies",
-   "away_ml": -140,
-   "home_ml": 118
+   "away_ml": -134,
+   "home_ml": 113
   },
   {
    "date": "2026-12-16",
@@ -86,8 +86,8 @@
    "time": "5:00 PM",
    "away": "Sacramento Kings",
    "home": "Oklahoma City Thunder",
-   "away_ml": 553,
-   "home_ml": -790
+   "away_ml": 527,
+   "home_ml": -740
   },
   {
    "date": "2026-12-16",
@@ -676,6 +676,42 @@
    "time": "7:00 PM",
    "away": "Philadelphia 76ers",
    "home": "Sacramento Kings"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "5:00 PM",
+   "away": "Boston Celtics",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "4:00 PM",
+   "away": "New Orleans Pelicans",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "7:00 PM",
+   "away": "Houston Rockets",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "6:00 PM",
+   "away": "Philadelphia 76ers",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "4:30 PM",
+   "away": "Washington Wizards",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "6:00 PM",
+   "away": "New York Knicks",
+   "home": "Utah Jazz"
   }
  ]
 }

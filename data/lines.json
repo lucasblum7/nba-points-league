@@ -3424,9 +3424,9 @@
   "away": "Utah Jazz",
   "home": "Chicago Bulls",
   "fav": "Chicago Bulls",
-  "spread": 2.5,
-  "away_ml": 110,
-  "home_ml": -130,
+  "spread": 1.5,
+  "away_ml": 105,
+  "home_ml": -124,
   "book": "DraftKings"
  },
  {
