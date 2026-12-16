@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T09",
+ "as_of": "2026-12-16T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -81,35 +81,35 @@
   },
   {
    "team": "Boston Celtics",
-   "id": "4066354",
-   "name": "Payton Pritchard",
-   "status": "Day-To-Day",
-   "comment": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 28.291666,
-    "pts": 13.708333,
-    "reb": 2.875,
-    "ast": 4.2083335,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Boston Celtics",
    "id": "3078576",
    "name": "Derrick White",
-   "status": "Day-To-Day",
-   "comment": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 30.32,
     "pts": 13.6,
     "reb": 3.08,
     "ast": 5.12,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "id": "5170947",
+   "name": "AJ Johnson",
+   "status": "Day-To-Day",
+   "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 7.0,
+    "min": 6.142857,
+    "pts": 1.0,
+    "reb": 0.42857143,
+    "ast": 0.5714286,
     "this_season": true
    }
   },
@@ -149,27 +149,10 @@
   },
   {
    "team": "Chicago Bulls",
-   "id": "5044385",
-   "name": "Leonard Miller",
-   "status": "Out",
-   "comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 13.5,
-    "pts": 5.071429,
-    "reb": 3.142857,
-    "ast": 1.0714285,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
    "id": "5095151",
    "name": "Caleb Wilson",
    "status": "Out",
-   "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+   "comment": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
    "return": "2026-12-21",
    "fantasy": "OUT",
    "stats": {
@@ -213,9 +196,9 @@
    "id": "5279129",
    "name": "Sergio de Larrea",
    "status": "Out",
-   "comment": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
    "stats": {
     "gp": 4.0,
     "min": 11.5,
@@ -229,33 +212,16 @@
    "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
     "pts": 1.875,
     "reb": 0.125,
     "ast": 0.125,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
-   "id": "6442",
-   "name": "Kyrie Irving",
-   "status": "Day-To-Day",
-   "comment": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 31.368422,
-    "pts": 20.157894,
-    "reb": 3.7368422,
-    "ast": 5.0,
     "this_season": true
    }
   },
@@ -280,10 +246,10 @@
    "team": "Dallas Mavericks",
    "id": "4278078",
    "name": "P.J. Washington",
-   "status": "Day-To-Day",
-   "comment": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+   "return": "2026-12-17",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 30.454546,
@@ -299,7 +265,7 @@
    "name": "Spencer Jones",
    "status": "Out",
    "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
-   "return": "2026-12-17",
+   "return": "2026-12-21",
    "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
@@ -358,6 +324,23 @@
     "pts": 6.9545455,
     "reb": 2.909091,
     "ast": 0.4090909,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Detroit Pistons",
+   "id": "4395702",
+   "name": "Isaiah Joe",
+   "status": "Day-To-Day",
+   "comment": "Joe (illness) is probable for Wednesday's game against the Suns.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 15.0,
+    "min": 25.933332,
+    "pts": 14.2,
+    "reb": 2.5333333,
+    "ast": 3.0,
     "this_season": true
    }
   },
@@ -654,10 +637,10 @@
    "team": "Milwaukee Bucks",
    "id": "5164559",
    "name": "Nate Ament",
-   "status": "Day-To-Day",
-   "comment": "Ament (back) is listed as questionable for Wednesday's game against the Rockets.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 19.08,
@@ -706,7 +689,7 @@
    "id": "3134907",
    "name": "Kyle Kuzma",
    "status": "Day-To-Day",
-   "comment": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
+   "comment": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.",
    "return": "2026-12-16",
    "fantasy": "GTD",
    "stats": {
@@ -739,10 +722,10 @@
    "team": "Minnesota Timberwolves",
    "id": "5279133",
    "name": "Joan Beringer",
-   "status": "Day-To-Day",
-   "comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+   "return": "2026-12-25",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 17.48,
@@ -805,35 +788,35 @@
   },
   {
    "team": "Minnesota Timberwolves",
-   "id": "4432847",
-   "name": "Terrence Shannon Jr.",
+   "id": "4592492",
+   "name": "Bones Hyland",
    "status": "Day-To-Day",
-   "comment": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
+   "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
    "return": "2026-12-16",
    "fantasy": "GTD",
+   "stats": {
+    "gp": 27.0,
+    "min": 17.851852,
+    "pts": 12.925926,
+    "reb": 2.2592592,
+    "ast": 3.3703704,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "id": "4432847",
+   "name": "Terrence Shannon Jr.",
+   "status": "Out",
+   "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 24.772728,
     "pts": 13.636364,
     "reb": 3.0454545,
     "ast": 3.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Brooklyn Nets",
-   "id": "4432194",
-   "name": "Day'Ron Sharpe",
-   "status": "Day-To-Day",
-   "comment": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 25.36,
-    "pts": 9.0,
-    "reb": 7.76,
-    "ast": 3.92,
     "this_season": true
    }
   },
@@ -1005,7 +988,7 @@
    "id": "3917376",
    "name": "Jaylen Brown",
    "status": "Out",
-   "comment": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
+   "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
    "return": "2026-12-17",
    "fantasy": "GTD",
    "stats": {
@@ -1036,18 +1019,18 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "3912848",
-   "name": "Dean Wade",
+   "id": "4873090",
+   "name": "Labaron Philon Jr.",
    "status": "Out",
-   "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
+   "comment": "Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
    "return": "2026-12-17",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 15.0,
-    "min": 26.6,
-    "pts": 4.6666665,
-    "reb": 4.4,
-    "ast": 1.6666666,
+    "gp": 20.0,
+    "min": 7.75,
+    "pts": 3.5,
+    "reb": 0.8,
+    "ast": 0.85,
     "this_season": true
    }
   },
@@ -1126,7 +1109,7 @@
    "status": "Out",
    "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 8.363636,
@@ -1143,7 +1126,7 @@
    "status": "Out",
    "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 28.045454,
@@ -1206,23 +1189,6 @@
   },
   {
    "team": "Sacramento Kings",
-   "id": "4594327",
-   "name": "Keegan Murray",
-   "status": "Day-To-Day",
-   "comment": "Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 31.8125,
-    "pts": 11.4375,
-    "reb": 4.875,
-    "ast": 1.625,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Sacramento Kings",
    "id": "3907387",
    "name": "Ben Simmons",
    "status": "Out",
@@ -1253,7 +1219,7 @@
    "id": "5037871",
    "name": "Dylan Harper",
    "status": "Day-To-Day",
-   "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "comment": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",
    "return": "2026-12-16",
    "fantasy": "GTD",
    "stats": {
@@ -1262,6 +1228,23 @@
     "pts": 18.9,
     "reb": 4.9,
     "ast": 4.25,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "6440",
+   "name": "Tobias Harris",
+   "status": "Out",
+   "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 2.0,
+    "min": 18.5,
+    "pts": 8.5,
+    "reb": 5.0,
+    "ast": 1.5,
     "this_season": true
    }
   },
@@ -1286,10 +1269,10 @@
    "team": "San Antonio Spurs",
    "id": "3064560",
    "name": "Luke Kornet",
-   "status": "Day-To-Day",
-   "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 14.92,
@@ -1308,6 +1291,23 @@
    "return": "2027-01-01",
    "fantasy": "OUT",
    "stats": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "5104157",
+   "name": "Victor Wembanyama",
+   "status": "Day-To-Day",
+   "comment": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 31.64,
+    "pts": 32.44,
+    "reb": 12.36,
+    "ast": 3.16,
+    "this_season": true
+   }
   },
   {
    "team": "Oklahoma City Thunder",
@@ -1440,23 +1440,6 @@
   },
   {
    "team": "Washington Wizards",
-   "id": "5160992",
-   "name": "Alex Sarr",
-   "status": "Day-To-Day",
-   "comment": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 26.4,
-    "pts": 10.32,
-    "reb": 6.04,
-    "ast": 1.64,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
    "id": "4997537",
    "name": "Tristan Vukcevic",
    "status": "Out",
@@ -1487,6 +1470,23 @@
     "reb": 3.88,
     "ast": 1.34,
     "this_season": false
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "4431893",
+   "name": "Jamison Battle",
+   "status": "Day-To-Day",
+   "comment": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 20.24,
+    "pts": 9.76,
+    "reb": 2.96,
+    "ast": 0.48,
+    "this_season": true
    }
   },
   {

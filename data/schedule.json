@@ -14,8 +14,8 @@
    "time": "4:30 PM",
    "away": "Dallas Mavericks",
    "home": "Brooklyn Nets",
-   "away_ml": -184,
-   "home_ml": 154
+   "away_ml": -191,
+   "home_ml": 159
   },
   {
    "date": "2026-12-16",
@@ -62,8 +62,8 @@
    "time": "5:00 PM",
    "away": "Miami Heat",
    "home": "Memphis Grizzlies",
-   "away_ml": -125,
-   "home_ml": 105
+   "away_ml": -116,
+   "home_ml": -102
   },
   {
    "date": "2026-12-16",

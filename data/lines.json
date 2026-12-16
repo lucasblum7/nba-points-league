@@ -3397,7 +3397,7 @@
   "spread": 11.5,
   "away_ml": 409,
   "home_ml": -543,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3405,9 +3405,9 @@
   "home": "Brooklyn Nets",
   "fav": "Dallas Mavericks",
   "spread": 4.5,
-  "away_ml": -184,
-  "home_ml": 154,
-  "book": "Draft Kings"
+  "away_ml": -191,
+  "home_ml": 159,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3417,7 +3417,7 @@
   "spread": 3.5,
   "away_ml": 135,
   "home_ml": -160,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3427,7 +3427,7 @@
   "spread": 1.5,
   "away_ml": -110,
   "home_ml": -108,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3437,7 +3437,7 @@
   "spread": 5.5,
   "away_ml": 168,
   "home_ml": -202,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3447,7 +3447,7 @@
   "spread": 15.5,
   "away_ml": 620,
   "home_ml": -920,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3457,7 +3457,7 @@
   "spread": 4.5,
   "away_ml": 149,
   "home_ml": -178,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3465,9 +3465,9 @@
   "home": "Memphis Grizzlies",
   "fav": "Miami Heat",
   "spread": 1.5,
-  "away_ml": -125,
-  "home_ml": 105,
-  "book": "Draft Kings"
+  "away_ml": -116,
+  "home_ml": -102,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3477,7 +3477,7 @@
   "spread": 3.5,
   "away_ml": 130,
   "home_ml": -154,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3487,7 +3487,7 @@
   "spread": 6.5,
   "away_ml": -242,
   "home_ml": 199,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3497,7 +3497,7 @@
   "spread": 13.5,
   "away_ml": 503,
   "home_ml": -700,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3507,7 +3507,7 @@
   "spread": 2.5,
   "away_ml": 120,
   "home_ml": -142,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3517,6 +3517,6 @@
   "spread": 3.5,
   "away_ml": 135,
   "home_ml": -160,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
