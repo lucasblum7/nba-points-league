@@ -3444,7 +3444,7 @@
   "away": "Milwaukee Bucks",
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
-  "spread": 14.5,
+  "spread": 15.5,
   "away_ml": 620,
   "home_ml": -920,
   "book": "DraftKings"
@@ -3504,9 +3504,9 @@
   "away": "Cleveland Cavaliers",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 4.5,
-  "away_ml": 139,
-  "home_ml": -166,
+  "spread": 3.5,
+  "away_ml": 124,
+  "home_ml": -147,
   "book": "DraftKings"
  },
  {
