@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-16T00",
+ "as_of": "2026-12-16T06",
  "players": [
   {
    "team": "Atlanta Hawks",
    "id": "4712863",
    "name": "Mouhamed Gueye",
    "status": "Out",
-   "comment": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
+   "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
    "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
@@ -414,6 +414,23 @@
   },
   {
    "team": "Golden State Warriors",
+   "id": "3975",
+   "name": "Stephen Curry",
+   "status": "Day-To-Day",
+   "comment": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+   "return": "2026-12-16",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 14.0,
+    "min": 27.357143,
+    "pts": 29.428572,
+    "reb": 3.4285715,
+    "ast": 3.7857144,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
    "id": "6589",
    "name": "Draymond Green",
    "status": "Day-To-Day",
@@ -664,6 +681,23 @@
     "pts": 7.04,
     "reb": 3.16,
     "ast": 0.6,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "id": "5214640",
+   "name": "Kasparas Jakucionis",
+   "status": "Out",
+   "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 19.0,
+    "min": 16.789474,
+    "pts": 8.263158,
+    "reb": 2.4210527,
+    "ast": 3.1052632,
     "this_season": true
    }
   },
@@ -1235,10 +1269,10 @@
    "team": "San Antonio Spurs",
    "id": "5037871",
    "name": "Dylan Harper",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 30.0,
@@ -1269,10 +1303,10 @@
    "team": "San Antonio Spurs",
    "id": "3064560",
    "name": "Luke Kornet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
    "return": "2026-12-16",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 14.92,
@@ -1597,7 +1631,7 @@
    "name": "Lawson Lovering",
    "status": "Day-To-Day",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "return": "2026-12-15",
+   "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
