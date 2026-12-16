@@ -3385,9 +3385,9 @@
   "home": "Portland Trail Blazers",
   "fav": "Denver Nuggets",
   "spread": 2.5,
-  "away_ml": -135,
-  "home_ml": 114,
-  "book": "Draft Kings"
+  "away_ml": -142,
+  "home_ml": 120,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3397,7 +3397,7 @@
   "spread": 11.5,
   "away_ml": 435,
   "home_ml": -585,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3407,7 +3407,17 @@
   "spread": 2.5,
   "away_ml": 119,
   "home_ml": -141,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-16",
+  "away": "Utah Jazz",
+  "home": "Chicago Bulls",
+  "fav": "Chicago Bulls",
+  "spread": 1.5,
+  "away_ml": -102,
+  "home_ml": -116,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3417,7 +3427,17 @@
   "spread": 4.5,
   "away_ml": 160,
   "home_ml": -191,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-16",
+  "away": "Milwaukee Bucks",
+  "home": "Houston Rockets",
+  "fav": "Houston Rockets",
+  "spread": 15.5,
+  "away_ml": 640,
+  "home_ml": -980,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3427,7 +3447,7 @@
   "spread": 1.5,
   "away_ml": -106,
   "home_ml": -112,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3437,7 +3457,7 @@
   "spread": 1.5,
   "away_ml": -126,
   "home_ml": 107,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3447,7 +3467,7 @@
   "spread": 2.5,
   "away_ml": 108,
   "home_ml": -127,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-16",
@@ -3457,6 +3477,6 @@
   "spread": 6.5,
   "away_ml": -241,
   "home_ml": 199,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
