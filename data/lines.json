@@ -3397,7 +3397,7 @@
   "spread": 11.5,
   "away_ml": 409,
   "home_ml": -543,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3407,7 +3407,7 @@
   "spread": 4.5,
   "away_ml": -191,
   "home_ml": 159,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3417,7 +3417,7 @@
   "spread": 4.5,
   "away_ml": 139,
   "home_ml": -166,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3427,7 +3427,7 @@
   "spread": 1.5,
   "away_ml": -109,
   "home_ml": -109,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3435,9 +3435,9 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 5.5,
-  "away_ml": 170,
-  "home_ml": -204,
-  "book": "DraftKings"
+  "away_ml": 164,
+  "home_ml": -197,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3447,7 +3447,7 @@
   "spread": 15.5,
   "away_ml": 620,
   "home_ml": -920,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3457,7 +3457,7 @@
   "spread": 6.5,
   "away_ml": 205,
   "home_ml": -249,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3465,9 +3465,9 @@
   "home": "Memphis Grizzlies",
   "fav": "Miami Heat",
   "spread": 1.5,
-  "away_ml": -116,
-  "home_ml": -102,
-  "book": "DraftKings"
+  "away_ml": -120,
+  "home_ml": 101,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3477,7 +3477,7 @@
   "spread": 3.5,
   "away_ml": 130,
   "home_ml": -154,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3487,7 +3487,7 @@
   "spread": 6.5,
   "away_ml": -254,
   "home_ml": 209,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3497,7 +3497,7 @@
   "spread": 15.5,
   "away_ml": 554,
   "home_ml": -790,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
@@ -3507,16 +3507,16 @@
   "spread": 2.5,
   "away_ml": 115,
   "home_ml": -136,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-16",
   "away": "San Antonio Spurs",
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
-  "spread": 4.5,
-  "away_ml": 145,
-  "home_ml": -173,
-  "book": "DraftKings"
+  "spread": 1.5,
+  "away_ml": -107,
+  "home_ml": -110,
+  "book": "Draft Kings"
  }
 ]
