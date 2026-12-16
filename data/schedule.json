@@ -54,8 +54,8 @@
    "time": "4:00 PM",
    "away": "Golden State Warriors",
    "home": "Indiana Pacers",
-   "away_ml": 149,
-   "home_ml": -178
+   "away_ml": 178,
+   "home_ml": -214
   },
   {
    "date": "2026-12-16",
@@ -102,8 +102,8 @@
    "time": "4:30 PM",
    "away": "San Antonio Spurs",
    "home": "Toronto Raptors",
-   "away_ml": 135,
-   "home_ml": -160
+   "away_ml": 145,
+   "home_ml": -173
   },
   {
    "date": "2026-12-17",
