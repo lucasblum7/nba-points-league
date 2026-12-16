@@ -3374,9 +3374,9 @@
   "away": "San Antonio Spurs",
   "home": "Cleveland Cavaliers",
   "fav": "San Antonio Spurs",
-  "spread": 4.5,
-  "away_ml": -181,
-  "home_ml": 152,
+  "spread": 3.5,
+  "away_ml": -165,
+  "home_ml": 139,
   "book": "DraftKings"
  },
  {
