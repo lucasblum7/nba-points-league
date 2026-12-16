@@ -3465,8 +3465,8 @@
   "home": "Memphis Grizzlies",
   "fav": "Miami Heat",
   "spread": 1.5,
-  "away_ml": -140,
-  "home_ml": 118,
+  "away_ml": -134,
+  "home_ml": 113,
   "book": "Draft Kings"
  },
  {
@@ -3495,8 +3495,8 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 14.5,
-  "away_ml": 553,
-  "home_ml": -790,
+  "away_ml": 527,
+  "home_ml": -740,
   "book": "Draft Kings"
  },
  {
