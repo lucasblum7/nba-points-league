@@ -3112,5 +3112,13 @@
   "home": "Cleveland Cavaliers",
   "away_score": 117,
   "home_score": 113
+ },
+ {
+  "id": "401910116",
+  "date": "2026-12-15",
+  "away": "Denver Nuggets",
+  "home": "Portland Trail Blazers",
+  "away_score": 120,
+  "home_score": 111
  }
 ]

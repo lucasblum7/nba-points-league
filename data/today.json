@@ -15,12 +15,12 @@
   {
    "id": "401910116",
    "time": "8:00 PM",
-   "state": "in",
-   "detail": "2:45 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Denver Nuggets",
    "home": "Portland Trail Blazers",
-   "away_score": 115,
-   "home_score": 103,
+   "away_score": 120,
+   "home_score": 111,
    "cup": false
   }
  ]
