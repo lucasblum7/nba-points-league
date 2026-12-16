@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T18",
+ "as_of": "2026-12-15T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -1100,23 +1100,6 @@
     "reb": 7.95,
     "ast": 0.96666664,
     "this_season": false
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "id": "4431736",
-   "name": "Toumani Camara",
-   "status": "Day-To-Day",
-   "comment": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
-   "return": "2026-12-15",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 31.24,
-    "pts": 12.8,
-    "reb": 4.28,
-    "ast": 1.56,
-    "this_season": true
    }
   },
   {
