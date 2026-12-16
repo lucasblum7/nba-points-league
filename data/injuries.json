@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T06",
+ "as_of": "2026-12-16T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -502,7 +502,7 @@
    "id": "5157066",
    "name": "Johnny Furphy",
    "status": "Out",
-   "comment": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
+   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
    "return": "2026-12-17",
    "fantasy": "OUT",
    "stats": {
@@ -604,7 +604,7 @@
    "id": "5108024",
    "name": "Yanic Konan Niederhauser",
    "status": "Out",
-   "comment": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
+   "comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
    "return": "2026-12-18",
    "fantasy": "OUT",
    "stats": {
@@ -647,23 +647,6 @@
     "pts": 1.1428572,
     "reb": 0,
     "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "4997528",
-   "name": "Nikola Jovic",
-   "status": "Day-To-Day",
-   "comment": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 13.75,
-    "pts": 5.0,
-    "reb": 2.75,
-    "ast": 2.0,
     "this_season": true
    }
   },
