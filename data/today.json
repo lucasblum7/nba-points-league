@@ -4,12 +4,12 @@
   {
    "id": "401910115",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "46.5 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "San Antonio Spurs",
    "home": "Cleveland Cavaliers",
-   "away_score": 116,
-   "home_score": 111,
+   "away_score": 117,
+   "home_score": 113,
    "cup": false
   },
   {
