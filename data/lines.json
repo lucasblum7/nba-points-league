@@ -3475,8 +3475,8 @@
   "home": "Minnesota Timberwolves",
   "fav": "Los Angeles Lakers",
   "spread": 1.5,
-  "away_ml": -115,
-  "home_ml": -103,
+  "away_ml": -119,
+  "home_ml": 101,
   "book": "DraftKings"
  },
  {
