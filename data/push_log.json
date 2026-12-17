@@ -477,7 +477,13 @@
   "close|401910122|OJ": "2026-12-16",
   "hot|401910117|6583|30": "2026-12-16",
   "hot|401910117|4065648|30": "2026-12-16",
-  "hot|401910122|5041939|30": "2026-12-16"
+  "hot|401910122|5041939|30": "2026-12-16",
+  "final|401910117|OJ": "2026-12-16",
+  "final|401910117|Dom": "2026-12-16",
+  "final|401910123|Lucas": "2026-12-16",
+  "lead|9|Lucas|Dom|Lucas|2026-12-16": "2026-12-16",
+  "close|401910126|Rahul": "2026-12-16",
+  "close|401910126|Parker": "2026-12-16"
  },
  "state": {
   "leads": {
@@ -493,7 +499,7 @@
    "8|Lucas|Darin": "Lucas",
    "8|Parker|OJ": "OJ",
    "8|Rahul|Dom": "Rahul",
-   "9|Lucas|Dom": null,
+   "9|Lucas|Dom": "Lucas",
    "9|Parker|Darin": "Parker",
    "9|Rahul|OJ": "OJ"
   },
@@ -509,7 +515,7 @@
    "Atlanta Hawks": "mid",
    "Boston Celtics": "lock",
    "Brooklyn Nets": "out",
-   "Charlotte Hornets": "out",
+   "Charlotte Hornets": "mid",
    "Chicago Bulls": "out",
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",

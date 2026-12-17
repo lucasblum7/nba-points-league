@@ -3524,9 +3524,9 @@
   "away": "Atlanta Hawks",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 7.5,
-  "away_ml": 200,
-  "home_ml": -242,
+  "spread": 6.5,
+  "away_ml": 192,
+  "home_ml": -232,
   "book": "DraftKings"
  },
  {
