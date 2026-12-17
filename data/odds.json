@@ -58,9 +58,9 @@
   "Brooklyn Nets": {
    "playoffs": 1.2,
    "top6": 0.0,
-   "playin": 6.8,
-   "proj_w": 28.0,
-   "proj_l": 54.0,
+   "playin": 7.1,
+   "proj_w": 28.1,
+   "proj_l": 53.9,
    "seed": 12.9,
    "conf": "East",
    "rating": -5.5,
@@ -75,24 +75,17 @@
      "games": 21,
      "impact": 1.49,
      "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-    },
-    {
-     "name": "Moritz Wagner",
-     "status": "Out",
-     "games": 3,
-     "impact": 0.72,
-     "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -0.6,
    "sos_rank": 7,
    "games_left": 56,
    "prev": 1.0
   },
   "Charlotte Hornets": {
-   "playoffs": 5.4,
+   "playoffs": 5.5,
    "top6": 0.3,
-   "playin": 21.3,
+   "playin": 21.6,
    "proj_w": 31.1,
    "proj_l": 50.9,
    "seed": 11.8,
@@ -111,7 +104,7 @@
   "Chicago Bulls": {
    "playoffs": 3.9,
    "top6": 0.3,
-   "playin": 18.2,
+   "playin": 18.4,
    "proj_w": 30.8,
    "proj_l": 51.2,
    "seed": 11.9,
@@ -136,8 +129,8 @@
    "prev": 3.0
   },
   "Cleveland Cavaliers": {
-   "playoffs": 58.7,
-   "top6": 19.9,
+   "playoffs": 58.8,
+   "top6": 20.0,
    "playin": 71.2,
    "proj_w": 40.4,
    "proj_l": 41.6,
@@ -163,9 +156,9 @@
    "prev": 52.7
   },
   "Dallas Mavericks": {
-   "playoffs": 52.3,
-   "top6": 23.1,
-   "playin": 65.6,
+   "playoffs": 52.2,
+   "top6": 23.0,
+   "playin": 65.5,
    "proj_w": 43.3,
    "proj_l": 38.7,
    "seed": 8.1,
@@ -245,7 +238,7 @@
    "prev": 93.5
   },
   "Detroit Pistons": {
-   "playoffs": 95.2,
+   "playoffs": 95.3,
    "top6": 83.0,
    "playin": 16.8,
    "proj_w": 48.3,
@@ -272,12 +265,12 @@
    "prev": 94.7
   },
   "Golden State Warriors": {
-   "playoffs": 27.3,
-   "top6": 7.0,
-   "playin": 60.4,
-   "proj_w": 39.7,
-   "proj_l": 42.3,
-   "seed": 9.5,
+   "playoffs": 28.1,
+   "top6": 7.5,
+   "playin": 60.8,
+   "proj_w": 39.8,
+   "proj_l": 42.2,
+   "seed": 9.4,
    "conf": "West",
    "rating": -1.0,
    "rating_wins": 38.3,
@@ -332,9 +325,9 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 43.4,
-   "top6": 11.0,
-   "playin": 72.2,
+   "playoffs": 44.0,
+   "top6": 11.1,
+   "playin": 72.3,
    "proj_w": 38.7,
    "proj_l": 43.3,
    "seed": 8.8,
@@ -360,6 +353,13 @@
      "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star."
     },
     {
+     "name": "T.J. McConnell",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 0.55,
+     "comment": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers."
+    },
+    {
      "name": "Johnny Furphy",
      "status": "Out",
      "games": 1,
@@ -373,9 +373,9 @@
    "prev": 41.7
   },
   "LA Clippers": {
-   "playoffs": 0.3,
+   "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 1.2,
+   "playin": 1.1,
    "proj_w": 26.3,
    "proj_l": 55.7,
    "seed": 13.1,
@@ -394,6 +394,13 @@
      "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
+     "name": "Aaron Gordon",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.42,
+     "comment": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com."
+    },
+    {
      "name": "Bradley Beal",
      "status": "Out",
      "games": 7,
@@ -408,8 +415,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 98.0,
-   "top6": 93.3,
-   "playin": 6.7,
+   "top6": 93.4,
+   "playin": 6.6,
    "proj_w": 53.7,
    "proj_l": 28.3,
    "seed": 3.7,
@@ -426,9 +433,9 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 62.6,
-   "top6": 30.4,
-   "playin": 63.3,
+   "playoffs": 62.5,
+   "top6": 30.5,
+   "playin": 63.1,
    "proj_w": 44.5,
    "proj_l": 37.5,
    "seed": 7.5,
@@ -467,12 +474,12 @@
    "prev": 61.6
   },
   "Miami Heat": {
-   "playoffs": 97.6,
-   "top6": 91.0,
-   "playin": 9.0,
-   "proj_w": 50.1,
-   "proj_l": 31.9,
-   "seed": 3.8,
+   "playoffs": 97.7,
+   "top6": 91.1,
+   "playin": 8.9,
+   "proj_w": 50.2,
+   "proj_l": 31.8,
+   "seed": 3.7,
    "conf": "East",
    "rating": 2.3,
    "rating_wins": 47.3,
@@ -486,7 +493,7 @@
    "prev": 97.2
   },
   "Milwaukee Bucks": {
-   "playoffs": 0.1,
+   "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.4,
    "proj_w": 22.0,
@@ -505,6 +512,13 @@
      "games": 12,
      "impact": 1.23,
      "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
+    },
+    {
+     "name": "Jaime Jaquez Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.47,
+     "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets."
     }
    ],
    "injury_wins": -0.3,
@@ -514,8 +528,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.3,
-   "top6": 83.3,
-   "playin": 16.3,
+   "top6": 83.4,
+   "playin": 16.2,
    "proj_w": 51.0,
    "proj_l": 31.0,
    "seed": 4.7,
@@ -556,9 +570,9 @@
   "New Orleans Pelicans": {
    "playoffs": 0.0,
    "top6": 0.0,
-   "playin": 0.8,
-   "proj_w": 26.6,
-   "proj_l": 55.4,
+   "playin": 0.7,
+   "proj_w": 26.7,
+   "proj_l": 55.3,
    "seed": 13.0,
    "conf": "West",
    "rating": -4.8,
@@ -566,8 +580,16 @@
    "prior_wins": 28.5,
    "last5_margin": -0.6,
    "season_margin": -5.5,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Karlo Matkovic",
+     "status": "Out",
+     "games": 4,
+     "impact": 0.08,
+     "comment": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 2,
    "games_left": 54,
    "prev": 0.1
@@ -592,9 +614,9 @@
    "prev": 97.1
   },
   "Oklahoma City Thunder": {
-   "playoffs": 82.7,
-   "top6": 50.7,
-   "playin": 46.8,
+   "playoffs": 82.6,
+   "top6": 50.4,
+   "playin": 47.0,
    "proj_w": 46.8,
    "proj_l": 35.2,
    "seed": 6.5,
@@ -625,6 +647,13 @@
      "games": 35,
      "impact": 0.17,
      "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season,"
+    },
+    {
+     "name": "Alex Caruso",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.98,
+     "comment": "Caruso (ankle) won't play in Friday's game against the Hornets."
     }
    ],
    "injury_wins": -2.2,
@@ -633,9 +662,9 @@
    "prev": 83.3
   },
   "Orlando Magic": {
-   "playoffs": 75.1,
+   "playoffs": 74.9,
    "top6": 39.0,
-   "playin": 57.6,
+   "playin": 57.7,
    "proj_w": 43.0,
    "proj_l": 39.0,
    "seed": 6.9,
@@ -667,9 +696,9 @@
    "prev": 73.3
   },
   "Philadelphia 76ers": {
-   "playoffs": 95.5,
-   "top6": 85.4,
-   "playin": 14.5,
+   "playoffs": 95.6,
+   "top6": 85.5,
+   "playin": 14.4,
    "proj_w": 48.7,
    "proj_l": 33.3,
    "seed": 4.3,
@@ -679,19 +708,27 @@
    "prior_wins": 50.5,
    "last5_margin": -12.0,
    "season_margin": -1.0,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jabari Walker",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.17,
+     "comment": "Walker (illness) is out Thursday against Dallas."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 23,
    "games_left": 55,
    "prev": 94.9
   },
   "Phoenix Suns": {
-   "playoffs": 21.9,
-   "top6": 4.6,
-   "playin": 52.7,
-   "proj_w": 38.7,
-   "proj_l": 43.3,
-   "seed": 9.9,
+   "playoffs": 22.0,
+   "top6": 4.8,
+   "playin": 52.4,
+   "proj_w": 38.8,
+   "proj_l": 43.2,
+   "seed": 9.8,
    "conf": "West",
    "rating": -0.6,
    "rating_wins": 39.4,
@@ -713,12 +750,12 @@
    "prev": 21.6
   },
   "Portland Trail Blazers": {
-   "playoffs": 67.4,
-   "top6": 32.4,
-   "playin": 61.2,
+   "playoffs": 66.9,
+   "top6": 31.9,
+   "playin": 61.4,
    "proj_w": 44.7,
    "proj_l": 37.3,
-   "seed": 7.4,
+   "seed": 7.5,
    "conf": "West",
    "rating": 2.0,
    "rating_wins": 46.4,
@@ -739,6 +776,13 @@
      "games": 7,
      "impact": 3.61,
      "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in"
+    },
+    {
+     "name": "Jrue Holiday",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.33,
+     "comment": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers."
     }
    ],
    "injury_wins": -1.9,
@@ -759,8 +803,16 @@
    "prior_wins": 20.5,
    "last5_margin": -9.6,
    "season_margin": -12.2,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Keegan Murray",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.41,
+     "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 11,
    "games_left": 57,
    "prev": 0.0
@@ -800,12 +852,12 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 32.5,
-   "top6": 6.0,
-   "playin": 65.3,
-   "proj_w": 36.7,
-   "proj_l": 45.3,
-   "seed": 9.5,
+   "playoffs": 31.7,
+   "top6": 5.7,
+   "playin": 64.6,
+   "proj_w": 36.6,
+   "proj_l": 45.4,
+   "seed": 9.6,
    "conf": "East",
    "rating": 0.2,
    "rating_wins": 41.7,
@@ -819,9 +871,16 @@
      "games": 33,
      "impact": 3.56,
      "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter M"
+    },
+    {
+     "name": "Scottie Barnes",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.74,
+     "comment": "Barnes (knee) is out for Friday's game against the Warriors."
     }
    ],
-   "injury_wins": -2.5,
+   "injury_wins": -2.7,
    "sos_rank": 26,
    "games_left": 56,
    "prev": 46.9
@@ -854,11 +913,11 @@
    "prev": 0.1
   },
   "Washington Wizards": {
-   "playoffs": 2.2,
+   "playoffs": 2.3,
    "top6": 0.1,
    "playin": 11.1,
-   "proj_w": 29.3,
-   "proj_l": 52.7,
+   "proj_w": 29.2,
+   "proj_l": 52.8,
    "seed": 12.5,
    "conf": "East",
    "rating": -4.4,
