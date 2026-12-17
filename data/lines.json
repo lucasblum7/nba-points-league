@@ -3527,7 +3527,17 @@
   "spread": 5.5,
   "away_ml": 165,
   "home_ml": -198,
-  "book": "DraftKings"
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-17",
+  "away": "Portland Trail Blazers",
+  "home": "Indiana Pacers",
+  "fav": "Portland Trail Blazers",
+  "spread": 1.5,
+  "away_ml": -112,
+  "home_ml": -106,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-17",
@@ -3537,6 +3547,6 @@
   "spread": 7.5,
   "away_ml": 229,
   "home_ml": -280,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
