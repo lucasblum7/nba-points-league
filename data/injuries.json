@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T09",
+ "as_of": "2026-12-17T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -186,7 +186,7 @@
    "id": "5242496",
    "name": "Noa Essengue",
    "status": "Day-To-Day",
-   "comment": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
+   "comment": "Essengue (neck) is probable to play Friday against the Spurs.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
@@ -247,7 +247,7 @@
    "id": "5279129",
    "name": "Sergio de Larrea",
    "status": "Out",
-   "comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+   "comment": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
    "return": "2026-12-17",
    "fantasy": "GTD",
    "stats": {
@@ -263,10 +263,10 @@
    "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
-   "status": "Day-To-Day",
-   "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+   "return": "2026-12-19",
+   "fantasy": "OUT",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -280,10 +280,10 @@
    "team": "Dallas Mavericks",
    "id": "6442",
    "name": "Kyrie Irving",
-   "status": "Day-To-Day",
-   "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+   "return": "2026-12-19",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 30.8,
@@ -298,7 +298,7 @@
    "id": "5106040",
    "name": "Tobi Lawal",
    "status": "Day-To-Day",
-   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+   "comment": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
    "return": "2026-12-17",
    "fantasy": "GTD",
    "stats": {
@@ -348,10 +348,10 @@
    "team": "Denver Nuggets",
    "id": "2991139",
    "name": "Kris Dunn",
-   "status": "Day-To-Day",
-   "comment": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "return": "2026-12-19",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 23.68,
@@ -365,10 +365,10 @@
    "team": "Denver Nuggets",
    "id": "4066648",
    "name": "Rui Hachimura",
-   "status": "Day-To-Day",
-   "comment": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "return": "2026-12-19",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 29.727272,
@@ -399,10 +399,10 @@
    "team": "Denver Nuggets",
    "id": "3936099",
    "name": "Derrick Jones Jr.",
-   "status": "Day-To-Day",
-   "comment": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "return": "2026-12-19",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 27.791666,
@@ -604,9 +604,9 @@
    "id": "5157066",
    "name": "Johnny Furphy",
    "status": "Out",
-   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
+   "return": "2026-12-20",
+   "fantasy": "OUT",
    "stats": {
     "gp": 35.0,
     "min": 18.37143,
@@ -620,10 +620,10 @@
    "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
-   "status": "Day-To-Day",
-   "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+   "return": "2026-12-20",
+   "fantasy": "OUT",
    "stats": {
     "gp": 8.0,
     "min": 26.625,
@@ -647,6 +647,23 @@
     "pts": 9.095238,
     "reb": 3.1904762,
     "ast": 2.6190476,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Indiana Pacers",
+   "id": "2530530",
+   "name": "T.J. McConnell",
+   "status": "Day-To-Day",
+   "comment": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
+   "return": "2026-12-17",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 14.923077,
+    "pts": 7.3846154,
+    "reb": 2.1538463,
+    "ast": 4.3846154,
     "this_season": true
    }
   },
@@ -962,8 +979,8 @@
    "name": "Moritz Wagner",
    "status": "Out",
    "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 17.058823,
@@ -1141,7 +1158,7 @@
    "id": "4873090",
    "name": "Labaron Philon Jr.",
    "status": "Day-To-Day",
-   "comment": "Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
+   "comment": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
    "return": "2026-12-17",
    "fantasy": "GTD",
    "stats": {
@@ -1167,6 +1184,23 @@
     "pts": 4.6666665,
     "reb": 4.4,
     "ast": 1.6666666,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "id": "4432446",
+   "name": "Jabari Walker",
+   "status": "Day-To-Day",
+   "comment": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
+   "return": "2026-12-17",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 23.0,
+    "min": 14.521739,
+    "pts": 5.695652,
+    "reb": 4.2608695,
+    "ast": 0.82608694,
     "this_season": true
    }
   },
@@ -1647,8 +1681,8 @@
    "id": "6450",
    "name": "Kawhi Leonard",
    "status": "Out",
-   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
-   "return": "2026-12-22",
+   "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+   "return": "2027-02-26",
    "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
