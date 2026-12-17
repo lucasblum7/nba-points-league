@@ -63,7 +63,7 @@
    "detail": "50.9 - 4th",
    "away": "Dallas Mavericks",
    "home": "Brooklyn Nets",
-   "away_score": 116,
+   "away_score": 117,
    "home_score": 108,
    "cup": false
   },
@@ -86,7 +86,7 @@
    "away": "Utah Jazz",
    "home": "Chicago Bulls",
    "away_score": 71,
-   "home_score": 101,
+   "home_score": 102,
    "cup": false
   },
   {
@@ -104,7 +104,7 @@
    "id": "401910126",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "11:51 - 4th",
+   "detail": "11:19 - 4th",
    "away": "New York Knicks",
    "home": "New Orleans Pelicans",
    "away_score": 88,
@@ -137,7 +137,7 @@
    "id": "401910129",
    "time": "6:47 PM",
    "state": "in",
-   "detail": "6:07 - 1st",
+   "detail": "5:53 - 1st",
    "away": "Los Angeles Lakers",
    "home": "Minnesota Timberwolves",
    "away_score": 25,
