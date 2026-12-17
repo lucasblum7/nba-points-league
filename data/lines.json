@@ -3535,8 +3535,8 @@
   "home": "Indiana Pacers",
   "fav": "Portland Trail Blazers",
   "spread": 1.5,
-  "away_ml": -129,
-  "home_ml": 109,
+  "away_ml": -124,
+  "home_ml": 105,
   "book": "Draft Kings"
  },
  {
@@ -3555,8 +3555,8 @@
   "home": "Charlotte Hornets",
   "fav": "Oklahoma City Thunder",
   "spread": 3.5,
-  "away_ml": -153,
-  "home_ml": 129,
+  "away_ml": -155,
+  "home_ml": 130,
   "book": "Draft Kings"
  },
  {
