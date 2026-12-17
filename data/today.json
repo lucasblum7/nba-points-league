@@ -136,12 +136,12 @@
   {
    "id": "401910129",
    "time": "6:47 PM",
-   "state": "in",
-   "detail": "2:57 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Los Angeles Lakers",
    "home": "Minnesota Timberwolves",
-   "away_score": 114,
-   "home_score": 113,
+   "away_score": 121,
+   "home_score": 118,
    "cup": false
   }
  ]

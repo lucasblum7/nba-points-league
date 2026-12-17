@@ -9,7 +9,8 @@
   "recap|2026-12-12",
   "recap|2026-12-13",
   "recap|2026-12-14",
-  "recap|2026-12-15"
+  "recap|2026-12-15",
+  "recap|2026-12-16"
  ],
  "sent": {
   "lineup|2026-12-06|Darin": "2026-12-06",
@@ -502,7 +503,15 @@
   "close|401910129|Lucas": "2026-12-16",
   "close|401910129|Darin": "2026-12-16",
   "hot|401910129|4066457|30": "2026-12-16",
-  "hot|401910129|3945274|40": "2026-12-16"
+  "hot|401910129|3945274|40": "2026-12-16",
+  "final|401910129|Lucas": "2026-12-16",
+  "final|401910129|Darin": "2026-12-16",
+  "recap|2026-12-16|Darin": "2026-12-16",
+  "recap|2026-12-16|Dom": "2026-12-16",
+  "recap|2026-12-16|Lucas": "2026-12-16",
+  "recap|2026-12-16|OJ": "2026-12-16",
+  "recap|2026-12-16|Parker": "2026-12-16",
+  "recap|2026-12-16|Rahul": "2026-12-16"
  },
  "state": {
   "leads": {
@@ -534,7 +543,7 @@
    "Atlanta Hawks": "mid",
    "Boston Celtics": "lock",
    "Brooklyn Nets": "out",
-   "Charlotte Hornets": "out",
+   "Charlotte Hornets": "mid",
    "Chicago Bulls": "out",
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
