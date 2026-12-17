@@ -3527,7 +3527,7 @@
   "spread": 4.5,
   "away_ml": 159,
   "home_ml": -191,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-17",
@@ -3537,7 +3537,7 @@
   "spread": 1.5,
   "away_ml": -124,
   "home_ml": 105,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-17",
@@ -3545,8 +3545,8 @@
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
   "spread": 7.5,
-  "away_ml": 250,
-  "home_ml": -309,
-  "book": "Draft Kings"
+  "away_ml": 243,
+  "home_ml": -299,
+  "book": "DraftKings"
  }
 ]

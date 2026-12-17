@@ -6,8 +6,8 @@
    "time": "6:00 PM",
    "away": "Atlanta Hawks",
    "home": "Denver Nuggets",
-   "away_ml": 165,
-   "home_ml": -198
+   "away_ml": 159,
+   "home_ml": -191
   },
   {
    "date": "2026-12-17",
@@ -22,8 +22,8 @@
    "time": "4:00 PM",
    "away": "Dallas Mavericks",
    "home": "Philadelphia 76ers",
-   "away_ml": 241,
-   "home_ml": -296
+   "away_ml": 243,
+   "home_ml": -299
   },
   {
    "date": "2026-12-18",
