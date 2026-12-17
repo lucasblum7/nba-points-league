@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T06",
+ "as_of": "2026-12-17T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -800,23 +800,6 @@
     "pts": 7.04,
     "reb": 3.16,
     "ast": 0.6,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "5214640",
-   "name": "Kasparas Jakucionis",
-   "status": "Day-To-Day",
-   "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Thursday.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 16.789474,
-    "pts": 8.263158,
-    "reb": 2.4210527,
-    "ast": 3.1052632,
     "this_season": true
    }
   },
@@ -1674,6 +1657,23 @@
     "reb": 7.5,
     "ast": 1.5,
     "this_season": true
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "4411057",
+   "name": "Kevin McCullar Jr.",
+   "status": "Day-To-Day",
+   "comment": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
+   "return": "2026-12-20",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 7.3809524,
+    "pts": 2.3809524,
+    "reb": 1.3333334,
+    "ast": 0.95238096,
+    "this_season": false
    }
   },
   {
