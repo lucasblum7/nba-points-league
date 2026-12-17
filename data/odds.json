@@ -5,7 +5,7 @@
   "Atlanta Hawks": {
    "playoffs": 91.5,
    "top6": 74.0,
-   "playin": 25.7,
+   "playin": 25.8,
    "proj_w": 47.1,
    "proj_l": 34.9,
    "seed": 5.1,
@@ -91,14 +91,14 @@
   },
   "Charlotte Hornets": {
    "playoffs": 5.3,
-   "top6": 0.3,
-   "playin": 21.0,
-   "proj_w": 31.0,
-   "proj_l": 51.0,
+   "top6": 0.2,
+   "playin": 21.2,
+   "proj_w": 31.1,
+   "proj_l": 50.9,
    "seed": 11.8,
    "conf": "East",
-   "rating": -2.9,
-   "rating_wins": 33.2,
+   "rating": -2.8,
+   "rating_wins": 33.3,
    "prior_wins": 38.5,
    "last5_margin": 4.6,
    "season_margin": -5.6,
@@ -109,7 +109,7 @@
    "prev": 5.1
   },
   "Chicago Bulls": {
-   "playoffs": 4.0,
+   "playoffs": 3.9,
    "top6": 0.3,
    "playin": 18.3,
    "proj_w": 30.7,
@@ -137,7 +137,7 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 58.4,
-   "top6": 19.8,
+   "top6": 19.7,
    "playin": 71.5,
    "proj_w": 40.4,
    "proj_l": 41.6,
@@ -163,9 +163,9 @@
    "prev": 52.7
   },
   "Dallas Mavericks": {
-   "playoffs": 51.5,
-   "top6": 22.5,
-   "playin": 65.9,
+   "playoffs": 51.7,
+   "top6": 22.6,
+   "playin": 65.8,
    "proj_w": 43.2,
    "proj_l": 38.8,
    "seed": 8.1,
@@ -204,12 +204,12 @@
    "prev": 54.2
   },
   "Denver Nuggets": {
-   "playoffs": 92.2,
-   "top6": 76.2,
-   "playin": 23.1,
+   "playoffs": 92.3,
+   "top6": 76.3,
+   "playin": 23.0,
    "proj_w": 49.9,
    "proj_l": 32.1,
-   "seed": 5.2,
+   "seed": 5.1,
    "conf": "West",
    "rating": 3.4,
    "rating_wins": 50.1,
@@ -246,7 +246,7 @@
   },
   "Detroit Pistons": {
    "playoffs": 95.1,
-   "top6": 82.7,
+   "top6": 82.8,
    "playin": 17.1,
    "proj_w": 48.3,
    "proj_l": 33.7,
@@ -272,9 +272,9 @@
    "prev": 94.7
   },
   "Golden State Warriors": {
-   "playoffs": 27.4,
+   "playoffs": 27.3,
    "top6": 6.9,
-   "playin": 60.3,
+   "playin": 60.4,
    "proj_w": 39.7,
    "proj_l": 42.3,
    "seed": 9.5,
@@ -332,9 +332,9 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 43.0,
+   "playoffs": 42.9,
    "top6": 10.7,
-   "playin": 72.3,
+   "playin": 72.2,
    "proj_w": 38.6,
    "proj_l": 43.4,
    "seed": 8.8,
@@ -426,9 +426,9 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 62.7,
-   "top6": 30.7,
-   "playin": 63.2,
+   "playoffs": 62.8,
+   "top6": 30.8,
+   "playin": 63.0,
    "proj_w": 44.6,
    "proj_l": 37.4,
    "seed": 7.5,
@@ -514,8 +514,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.3,
-   "top6": 83.4,
-   "playin": 16.2,
+   "top6": 83.5,
+   "playin": 16.1,
    "proj_w": 51.0,
    "proj_l": 31.0,
    "seed": 4.7,
@@ -574,8 +574,8 @@
   },
   "New York Knicks": {
    "playoffs": 97.7,
-   "top6": 89.8,
-   "playin": 10.0,
+   "top6": 89.9,
+   "playin": 9.9,
    "proj_w": 49.5,
    "proj_l": 32.5,
    "seed": 4.0,
@@ -592,15 +592,15 @@
    "prev": 97.1
   },
   "Oklahoma City Thunder": {
-   "playoffs": 82.8,
-   "top6": 51.0,
-   "playin": 46.4,
+   "playoffs": 82.6,
+   "top6": 50.5,
+   "playin": 47.0,
    "proj_w": 46.8,
    "proj_l": 35.2,
    "seed": 6.5,
    "conf": "West",
    "rating": 4.0,
-   "rating_wins": 51.8,
+   "rating_wins": 51.7,
    "prior_wins": 62.5,
    "last5_margin": 4.8,
    "season_margin": 2.8,
@@ -635,7 +635,7 @@
   "Orlando Magic": {
    "playoffs": 75.7,
    "top6": 39.9,
-   "playin": 56.8,
+   "playin": 56.7,
    "proj_w": 43.1,
    "proj_l": 38.9,
    "seed": 6.8,
@@ -686,7 +686,7 @@
    "prev": 94.9
   },
   "Phoenix Suns": {
-   "playoffs": 21.9,
+   "playoffs": 22.0,
    "top6": 4.5,
    "playin": 52.8,
    "proj_w": 38.7,
@@ -714,8 +714,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 67.9,
-   "top6": 32.7,
-   "playin": 61.1,
+   "top6": 32.8,
+   "playin": 61.0,
    "proj_w": 44.8,
    "proj_l": 37.2,
    "seed": 7.4,
@@ -802,13 +802,13 @@
   "Toronto Raptors": {
    "playoffs": 32.6,
    "top6": 6.0,
-   "playin": 65.5,
+   "playin": 65.4,
    "proj_w": 36.7,
    "proj_l": 45.3,
    "seed": 9.5,
    "conf": "East",
    "rating": 0.2,
-   "rating_wins": 41.6,
+   "rating_wins": 41.7,
    "prior_wins": 46.5,
    "last5_margin": -2.6,
    "season_margin": 0.2,
