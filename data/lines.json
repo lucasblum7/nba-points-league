@@ -3518,5 +3518,25 @@
   "away_ml": -142,
   "home_ml": 120,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-17",
+  "away": "Atlanta Hawks",
+  "home": "Denver Nuggets",
+  "fav": "Denver Nuggets",
+  "spread": 7.5,
+  "away_ml": 200,
+  "home_ml": -242,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-17",
+  "away": "Dallas Mavericks",
+  "home": "Philadelphia 76ers",
+  "fav": "Philadelphia 76ers",
+  "spread": 5.5,
+  "away_ml": 185,
+  "home_ml": -223,
+  "book": "Draft Kings"
  }
 ]
