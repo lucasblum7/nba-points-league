@@ -3544,9 +3544,9 @@
   "away": "Dallas Mavericks",
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
-  "spread": 8.5,
-  "away_ml": 270,
-  "home_ml": -336,
+  "spread": 9.5,
+  "away_ml": 282,
+  "home_ml": -353,
   "book": "DraftKings"
  }
 ]
