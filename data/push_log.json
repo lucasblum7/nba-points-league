@@ -483,7 +483,12 @@
   "final|401910123|Lucas": "2026-12-16",
   "lead|9|Lucas|Dom|Lucas|2026-12-16": "2026-12-16",
   "close|401910126|Rahul": "2026-12-16",
-  "close|401910126|Parker": "2026-12-16"
+  "close|401910126|Parker": "2026-12-16",
+  "final|401910122|OJ": "2026-12-16",
+  "odds|Charlotte Hornets|out": "2026-12-16",
+  "close|401910125|Rahul": "2026-12-16",
+  "hot|401910125|4066261|30": "2026-12-16",
+  "hot|401910129|3945274|30": "2026-12-16"
  },
  "state": {
   "leads": {
@@ -515,7 +520,7 @@
    "Atlanta Hawks": "mid",
    "Boston Celtics": "lock",
    "Brooklyn Nets": "out",
-   "Charlotte Hornets": "mid",
+   "Charlotte Hornets": "out",
    "Chicago Bulls": "out",
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
