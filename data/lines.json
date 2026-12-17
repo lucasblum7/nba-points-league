@@ -3527,7 +3527,7 @@
   "spread": 4.5,
   "away_ml": 149,
   "home_ml": -178,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-17",
@@ -3535,9 +3535,9 @@
   "home": "Indiana Pacers",
   "fav": "Portland Trail Blazers",
   "spread": 2.5,
-  "away_ml": -112,
-  "home_ml": -106,
-  "book": "Draft Kings"
+  "away_ml": -134,
+  "home_ml": 113,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-17",
@@ -3547,7 +3547,7 @@
   "spread": 8.5,
   "away_ml": 260,
   "home_ml": -323,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-18",
@@ -3557,7 +3557,7 @@
   "spread": 1.5,
   "away_ml": -108,
   "home_ml": -110,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-18",
@@ -3567,6 +3567,6 @@
   "spread": 7.5,
   "away_ml": -255,
   "home_ml": 210,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
