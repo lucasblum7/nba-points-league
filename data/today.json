@@ -125,23 +125,23 @@
   {
    "id": "401910128",
    "time": "5:30 PM",
-   "state": "in",
-   "detail": "30.8 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Milwaukee Bucks",
    "home": "Houston Rockets",
-   "away_score": 107,
-   "home_score": 120,
+   "away_score": 111,
+   "home_score": 122,
    "cup": false
   },
   {
    "id": "401910129",
    "time": "6:47 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "7:25 - 3rd",
    "away": "Los Angeles Lakers",
    "home": "Minnesota Timberwolves",
-   "away_score": 67,
-   "home_score": 57,
+   "away_score": 74,
+   "home_score": 73,
    "cup": false
   }
  ]
