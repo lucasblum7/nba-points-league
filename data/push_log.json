@@ -463,7 +463,18 @@
   "soon|401910129|Lucas": "2026-12-16",
   "soon|401910129|Darin": "2026-12-16",
   "hot|401910119|3136193|40": "2026-12-16",
-  "inj|4395702|Out": "2026-12-16"
+  "inj|4395702|Out": "2026-12-16",
+  "final|401910118|Parker": "2026-12-16",
+  "final|401910118|Lucas": "2026-12-16",
+  "final|401910119|OJ": "2026-12-16",
+  "final|401910120|Rahul": "2026-12-16",
+  "final|401910121|Dom": "2026-12-16",
+  "final|401910121|Darin": "2026-12-16",
+  "lead|9|Parker|Darin|Parker|2026-12-16": "2026-12-16",
+  "move|Parker|4|2026-12-16": "2026-12-16",
+  "close|401910117|Dom": "2026-12-16",
+  "close|401910117|OJ": "2026-12-16",
+  "close|401910122|OJ": "2026-12-16"
  },
  "state": {
   "leads": {
@@ -479,8 +490,8 @@
    "8|Lucas|Darin": "Lucas",
    "8|Parker|OJ": "OJ",
    "8|Rahul|Dom": "Rahul",
-   "9|Lucas|Dom": "Lucas",
-   "9|Parker|Darin": "Darin",
+   "9|Lucas|Dom": null,
+   "9|Parker|Darin": "Parker",
    "9|Rahul|OJ": "OJ"
   },
   "places": {
@@ -488,7 +499,7 @@
    "Dom": 6,
    "Lucas": 3,
    "OJ": 1,
-   "Parker": 5,
+   "Parker": 4,
    "Rahul": 2
   },
   "odds": {
