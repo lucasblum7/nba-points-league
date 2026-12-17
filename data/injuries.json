@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T15",
+ "as_of": "2026-12-16T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -78,6 +78,40 @@
    "return": "2027-07-01",
    "fantasy": "OFS",
    "stats": null
+  },
+  {
+   "team": "Boston Celtics",
+   "id": "4251",
+   "name": "Paul George",
+   "status": "Out",
+   "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 21.0,
+    "min": 30.238094,
+    "pts": 18.190475,
+    "reb": 5.142857,
+    "ast": 4.0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Boston Celtics",
+   "id": "4066354",
+   "name": "Payton Pritchard",
+   "status": "Out",
+   "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 24.0,
+    "min": 28.291666,
+    "pts": 13.708333,
+    "reb": 2.875,
+    "ast": 4.2083335,
+    "this_season": true
+   }
   },
   {
    "team": "Boston Celtics",
@@ -264,8 +298,8 @@
    "id": "4278078",
    "name": "P.J. Washington",
    "status": "Out",
-   "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
-   "return": "2026-12-17",
+   "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+   "return": "2026-12-26",
    "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
@@ -281,8 +315,8 @@
    "id": "4592427",
    "name": "Spencer Jones",
    "status": "Out",
-   "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
-   "return": "2026-12-21",
+   "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
+   "return": "2026-12-23",
    "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
@@ -312,23 +346,6 @@
   },
   {
    "team": "Detroit Pistons",
-   "id": "4433621",
-   "name": "Jalen Duren",
-   "status": "Out",
-   "comment": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 2.0,
-    "min": 19.0,
-    "pts": 13.0,
-    "reb": 7.5,
-    "ast": 2.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
    "id": "2596112",
    "name": "Javonte Green",
    "status": "Out",
@@ -348,10 +365,10 @@
    "team": "Detroit Pistons",
    "id": "4395702",
    "name": "Isaiah Joe",
-   "status": "Day-To-Day",
-   "comment": "Joe (illness) is questionable for Wednesday's game versus Phoenix.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 25.933332,
@@ -431,18 +448,18 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "6589",
-   "name": "Draymond Green",
-   "status": "Day-To-Day",
-   "comment": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "id": "4066436",
+   "name": "De'Anthony Melton",
+   "status": "Out",
+   "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 20.0,
-    "min": 25.95,
-    "pts": 4.35,
-    "reb": 4.75,
-    "ast": 6.0,
+    "gp": 24.0,
+    "min": 23.25,
+    "pts": 10.0,
+    "reb": 3.75,
+    "ast": 3.1666667,
     "this_season": true
    }
   },
@@ -481,23 +498,6 @@
    }
   },
   {
-   "team": "Houston Rockets",
-   "id": "4871144",
-   "name": "Alperen Sengun",
-   "status": "Day-To-Day",
-   "comment": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 23.0,
-    "min": 33.347828,
-    "pts": 22.391304,
-    "reb": 9.043478,
-    "ast": 7.521739,
-    "this_season": true
-   }
-  },
-  {
    "team": "Indiana Pacers",
    "id": "5157066",
    "name": "Johnny Furphy",
@@ -519,8 +519,8 @@
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "status": "Day-To-Day",
-   "comment": "Head coach Rick Carlisle said he expects Haliburton (calf) to play in Wednesday's game against the Warriors, Tony East of Forbes.com reports.",
-   "return": "2026-12-16",
+   "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
+   "return": "2026-12-17",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
@@ -618,18 +618,18 @@
   },
   {
    "team": "Los Angeles Lakers",
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "id": "5113969",
+   "name": "Cameron Carr",
+   "status": "Out",
+   "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 21.0,
-    "min": 36.47619,
-    "pts": 35.857143,
-    "reb": 6.7619047,
-    "ast": 7.857143,
+    "gp": 8.0,
+    "min": 6.0,
+    "pts": 2.625,
+    "reb": 0.75,
+    "ast": 0.125,
     "this_season": true
    }
   },
@@ -705,10 +705,10 @@
    "team": "Milwaukee Bucks",
    "id": "3134907",
    "name": "Kyle Kuzma",
-   "status": "Day-To-Day",
-   "comment": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 27.391304,
@@ -754,23 +754,6 @@
   },
   {
    "team": "Minnesota Timberwolves",
-   "id": "4432247",
-   "name": "Jaylen Clark",
-   "status": "Out",
-   "comment": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 12.0,
-    "min": 13.583333,
-    "pts": 4.5,
-    "reb": 2.0833333,
-    "ast": 0.75,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Minnesota Timberwolves",
    "id": "3934673",
    "name": "Donte DiVincenzo",
    "status": "Out",
@@ -807,10 +790,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4592492",
    "name": "Bones Hyland",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 17.851852,
@@ -859,7 +842,7 @@
    "id": "3150844",
    "name": "Moritz Wagner",
    "status": "Out",
-   "comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+   "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
    "return": "2026-12-18",
    "fantasy": "OUT",
    "stats": {
@@ -876,8 +859,8 @@
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Out",
-   "comment": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans.",
-   "return": "2026-12-21",
+   "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
+   "return": "2026-12-23",
    "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
@@ -1250,23 +1233,6 @@
   },
   {
    "team": "San Antonio Spurs",
-   "id": "5037871",
-   "name": "Dylan Harper",
-   "status": "Day-To-Day",
-   "comment": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 30.0,
-    "pts": 18.9,
-    "reb": 4.9,
-    "ast": 4.25,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
    "id": "6440",
    "name": "Tobias Harris",
    "status": "Out",
@@ -1327,30 +1293,13 @@
    "stats": null
   },
   {
-   "team": "San Antonio Spurs",
-   "id": "5104157",
-   "name": "Victor Wembanyama",
-   "status": "Day-To-Day",
-   "comment": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 31.64,
-    "pts": 32.44,
-    "reb": 12.36,
-    "ast": 3.16,
-    "this_season": true
-   }
-  },
-  {
    "team": "Oklahoma City Thunder",
    "id": "4222252",
    "name": "Isaiah Hartenstein",
-   "status": "Day-To-Day",
-   "comment": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 26.541666,
@@ -1510,10 +1459,10 @@
    "team": "Toronto Raptors",
    "id": "4431893",
    "name": "Jamison Battle",
-   "status": "Day-To-Day",
-   "comment": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 20.24,
@@ -1562,7 +1511,7 @@
    "id": "5093267",
    "name": "Collin Murray-Boyles",
    "status": "Out",
-   "comment": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
+   "comment": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
    "return": "2026-12-18",
    "fantasy": "OUT",
    "stats": {
@@ -1663,10 +1612,10 @@
    "team": "Memphis Grizzlies",
    "id": "4593016",
    "name": "Quinten Post",
-   "status": "Day-To-Day",
-   "comment": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat.",
-   "return": "2026-12-16",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+   "return": "2026-12-18",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 9.764706,

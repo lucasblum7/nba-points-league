@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 90.4,
+   "playoffs": 90.3,
    "top6": 70.0,
-   "playin": 29.3,
+   "playin": 29.2,
    "proj_w": 46.5,
    "proj_l": 35.5,
    "seed": 5.4,
@@ -40,8 +40,8 @@
    "playoffs": 99.9,
    "top6": 99.7,
    "playin": 0.3,
-   "proj_w": 57.3,
-   "proj_l": 24.7,
+   "proj_w": 57.2,
+   "proj_l": 24.8,
    "seed": 1.5,
    "conf": "East",
    "rating": 6.3,
@@ -51,14 +51,28 @@
    "season_margin": 9.5,
    "injuries": [
     {
+     "name": "Paul George",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.32,
+     "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports."
+    },
+    {
      "name": "Derrick White",
      "status": "Out",
      "games": 1,
      "impact": 2.27,
      "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports."
+    },
+    {
+     "name": "Payton Pritchard",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.13,
+     "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports."
     }
    ],
-   "injury_wins": -0.0,
+   "injury_wins": -0.1,
    "sos_rank": 18,
    "games_left": 56,
    "prev": 99.9
@@ -89,7 +103,7 @@
      "status": "Out",
      "games": 1,
      "impact": 0.72,
-     "comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans."
+     "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports."
     }
    ],
    "injury_wins": -0.7,
@@ -98,9 +112,9 @@
    "prev": 1.6
   },
   "Charlotte Hornets": {
-   "playoffs": 4.1,
+   "playoffs": 4.2,
    "top6": 0.3,
-   "playin": 15.8,
+   "playin": 15.9,
    "proj_w": 30.1,
    "proj_l": 51.9,
    "seed": 12.1,
@@ -119,9 +133,9 @@
   "Chicago Bulls": {
    "playoffs": 2.1,
    "top6": 0.1,
-   "playin": 12.2,
-   "proj_w": 29.4,
-   "proj_l": 52.6,
+   "playin": 12.4,
+   "proj_w": 29.5,
+   "proj_l": 52.5,
    "seed": 12.3,
    "conf": "East",
    "rating": -5.6,
@@ -144,9 +158,9 @@
    "prev": 2.8
   },
   "Cleveland Cavaliers": {
-   "playoffs": 47.2,
+   "playoffs": 47.3,
    "top6": 12.9,
-   "playin": 72.8,
+   "playin": 72.7,
    "proj_w": 39.0,
    "proj_l": 43.0,
    "seed": 8.6,
@@ -171,12 +185,12 @@
    "prev": 48.8
   },
   "Dallas Mavericks": {
-   "playoffs": 53.6,
-   "top6": 23.2,
-   "playin": 66.0,
-   "proj_w": 43.2,
-   "proj_l": 38.8,
-   "seed": 8.0,
+   "playoffs": 52.5,
+   "top6": 22.4,
+   "playin": 66.2,
+   "proj_w": 43.0,
+   "proj_l": 39.0,
+   "seed": 8.1,
    "conf": "West",
    "rating": -0.1,
    "rating_wins": 40.6,
@@ -187,9 +201,9 @@
     {
      "name": "P.J. Washington",
      "status": "Out",
-     "games": 1,
+     "games": 5,
      "impact": 2.3,
-     "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn."
+     "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
     },
     {
      "name": "Dereck Lively II",
@@ -199,15 +213,15 @@
      "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.3,
    "sos_rank": 17,
    "games_left": 58,
    "prev": 52.6
   },
   "Denver Nuggets": {
    "playoffs": 93.5,
-   "top6": 79.6,
-   "playin": 20.1,
+   "top6": 79.7,
+   "playin": 20.0,
    "proj_w": 50.1,
    "proj_l": 31.9,
    "seed": 5.0,
@@ -224,12 +238,12 @@
    "prev": 93.1
   },
   "Detroit Pistons": {
-   "playoffs": 96.4,
-   "top6": 86.4,
-   "playin": 13.6,
-   "proj_w": 49.3,
-   "proj_l": 32.7,
-   "seed": 4.1,
+   "playoffs": 96.3,
+   "top6": 86.2,
+   "playin": 13.7,
+   "proj_w": 49.2,
+   "proj_l": 32.8,
+   "seed": 4.2,
    "conf": "East",
    "rating": 2.9,
    "rating_wins": 48.9,
@@ -243,6 +257,13 @@
      "games": 6,
      "impact": 5.12,
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Isaiah Joe",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.01,
+     "comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns."
     },
     {
      "name": "Paul Reed",
@@ -259,17 +280,17 @@
      "comment": "Green (adductor) is out for Wednesday's game versus the Suns."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -0.8,
    "sos_rank": 29,
    "games_left": 57,
    "prev": 95.7
   },
   "Golden State Warriors": {
-   "playoffs": 31.7,
-   "top6": 9.2,
-   "playin": 65.1,
-   "proj_w": 40.3,
-   "proj_l": 41.7,
+   "playoffs": 32.2,
+   "top6": 9.5,
+   "playin": 65.2,
+   "proj_w": 40.4,
+   "proj_l": 41.6,
    "seed": 9.2,
    "conf": "West",
    "rating": -0.8,
@@ -332,9 +353,9 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 36.5,
-   "top6": 8.7,
-   "playin": 70.7,
+   "playoffs": 36.3,
+   "top6": 8.6,
+   "playin": 70.4,
    "proj_w": 37.9,
    "proj_l": 44.1,
    "seed": 9.1,
@@ -353,6 +374,13 @@
      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
     },
     {
+     "name": "Tyrese Haliburton",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 4.19,
+     "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports."
+    },
+    {
      "name": "Johnny Furphy",
      "status": "Out",
      "games": 1,
@@ -360,7 +388,7 @@
      "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -0.8,
    "sos_rank": 22,
    "games_left": 57,
    "prev": 33.4
@@ -401,8 +429,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 97.8,
-   "top6": 91.9,
-   "playin": 8.0,
+   "top6": 92.0,
+   "playin": 7.8,
    "proj_w": 53.2,
    "proj_l": 28.8,
    "seed": 3.8,
@@ -419,9 +447,9 @@
    "prev": 97.2
   },
   "Memphis Grizzlies": {
-   "playoffs": 58.4,
-   "top6": 26.0,
-   "playin": 66.3,
+   "playoffs": 58.6,
+   "top6": 26.1,
+   "playin": 66.1,
    "proj_w": 43.8,
    "proj_l": 38.2,
    "seed": 7.8,
@@ -465,7 +493,7 @@
    "playin": 8.1,
    "proj_w": 50.8,
    "proj_l": 31.2,
-   "seed": 3.6,
+   "seed": 3.5,
    "conf": "East",
    "rating": 2.3,
    "rating_wins": 47.3,
@@ -507,18 +535,18 @@
      "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets."
     },
     {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.96,
+     "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets."
+    },
+    {
      "name": "Kasparas Jakucionis",
      "status": "Out",
      "games": 1,
      "impact": 0.63,
      "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday."
-    },
-    {
-     "name": "Nate Ament",
-     "status": "Out",
-     "games": 1,
-     "impact": 0.28,
-     "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets."
     }
    ],
    "injury_wins": -0.3,
@@ -527,11 +555,11 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.9,
-   "top6": 87.2,
-   "playin": 12.6,
-   "proj_w": 51.7,
-   "proj_l": 30.3,
+   "playoffs": 95.8,
+   "top6": 87.1,
+   "playin": 12.7,
+   "proj_w": 51.6,
+   "proj_l": 30.4,
    "seed": 4.4,
    "conf": "West",
    "rating": 3.3,
@@ -562,11 +590,11 @@
      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers."
     },
     {
-     "name": "Joan Beringer",
+     "name": "Bones Hyland",
      "status": "Out",
-     "games": 4,
-     "impact": 0.32,
-     "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
+     "games": 1,
+     "impact": 1.41,
+     "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers."
     }
    ],
    "injury_wins": -0.6,
@@ -604,7 +632,7 @@
   "New York Knicks": {
    "playoffs": 96.5,
    "top6": 85.2,
-   "playin": 14.7,
+   "playin": 14.6,
    "proj_w": 48.8,
    "proj_l": 33.2,
    "seed": 4.3,
@@ -630,10 +658,10 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 81.7,
-   "top6": 49.3,
+   "top6": 49.2,
    "playin": 47.9,
-   "proj_w": 46.6,
-   "proj_l": 35.4,
+   "proj_w": 46.5,
+   "proj_l": 35.5,
    "seed": 6.6,
    "conf": "West",
    "rating": 4.0,
@@ -662,9 +690,16 @@
      "games": 36,
      "impact": 0.17,
      "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season,"
+    },
+    {
+     "name": "Isaiah Hartenstein",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.01,
+     "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento."
     }
    ],
-   "injury_wins": -2.2,
+   "injury_wins": -2.3,
    "sos_rank": 11,
    "games_left": 57,
    "prev": 81.1
@@ -704,11 +739,11 @@
    "prev": 79.5
   },
   "Philadelphia 76ers": {
-   "playoffs": 94.1,
-   "top6": 82.3,
-   "playin": 17.6,
-   "proj_w": 48.3,
-   "proj_l": 33.7,
+   "playoffs": 94.2,
+   "top6": 82.6,
+   "playin": 17.4,
+   "proj_w": 48.4,
+   "proj_l": 33.6,
    "seed": 4.5,
    "conf": "East",
    "rating": 1.4,
@@ -723,12 +758,12 @@
    "prev": 94.5
   },
   "Phoenix Suns": {
-   "playoffs": 17.7,
-   "top6": 2.7,
-   "playin": 46.7,
-   "proj_w": 37.6,
-   "proj_l": 44.4,
-   "seed": 10.2,
+   "playoffs": 18.1,
+   "top6": 2.8,
+   "playin": 47.0,
+   "proj_w": 37.7,
+   "proj_l": 44.3,
+   "seed": 10.1,
    "conf": "West",
    "rating": -0.8,
    "rating_wins": 38.9,
@@ -765,8 +800,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 69.5,
-   "top6": 32.4,
-   "playin": 61.8,
+   "top6": 32.5,
+   "playin": 61.7,
    "proj_w": 44.6,
    "proj_l": 37.4,
    "seed": 7.4,
@@ -801,8 +836,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 17.0,
-   "proj_l": 65.0,
+   "proj_w": 17.1,
+   "proj_l": 64.9,
    "seed": 14.9,
    "conf": "West",
    "rating": -9.2,
@@ -820,8 +855,8 @@
    "playoffs": 100.0,
    "top6": 99.9,
    "playin": 0.1,
-   "proj_w": 61.5,
-   "proj_l": 20.5,
+   "proj_w": 61.6,
+   "proj_l": 20.4,
    "seed": 1.4,
    "conf": "West",
    "rating": 8.2,
@@ -860,10 +895,10 @@
   "Toronto Raptors": {
    "playoffs": 52.4,
    "top6": 15.8,
-   "playin": 73.1,
-   "proj_w": 39.8,
-   "proj_l": 42.2,
-   "seed": 8.3,
+   "playin": 73.0,
+   "proj_w": 39.7,
+   "proj_l": 42.3,
+   "seed": 8.4,
    "conf": "East",
    "rating": 0.4,
    "rating_wins": 42.0,
@@ -883,7 +918,14 @@
      "status": "Out",
      "games": 1,
      "impact": 1.3,
-     "comment": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site."
+     "comment": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports."
+    },
+    {
+     "name": "Jamison Battle",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.73,
+     "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports."
     }
    ],
    "injury_wins": -0.3,
@@ -894,7 +936,7 @@
   "Utah Jazz": {
    "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 1.7,
+   "playin": 1.6,
    "proj_w": 28.2,
    "proj_l": 53.8,
    "seed": 12.8,
@@ -919,12 +961,12 @@
    "prev": 0.3
   },
   "Washington Wizards": {
-   "playoffs": 2.6,
+   "playoffs": 2.7,
    "top6": 0.1,
-   "playin": 11.7,
+   "playin": 12.0,
    "proj_w": 29.4,
    "proj_l": 52.6,
-   "seed": 12.4,
+   "seed": 12.3,
    "conf": "East",
    "rating": -4.5,
    "rating_wins": 28.8,
