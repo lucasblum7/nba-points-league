@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T03",
+ "as_of": "2026-12-17T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -83,10 +83,10 @@
    "team": "Boston Celtics",
    "id": "4251",
    "name": "Paul George",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 30.238094,
@@ -103,7 +103,7 @@
    "status": "Out",
    "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 28.291666,
@@ -117,10 +117,10 @@
    "team": "Boston Celtics",
    "id": "3078576",
    "name": "Derrick White",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 30.32,
@@ -154,7 +154,7 @@
    "status": "Out",
    "comment": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 14.538462,
@@ -171,13 +171,30 @@
    "status": "Out",
    "comment": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 16.0,
     "pts": 5.6,
     "reb": 3.45,
     "ast": 0.75,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Chicago Bulls",
+   "id": "5242496",
+   "name": "Noa Essengue",
+   "status": "Day-To-Day",
+   "comment": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 13.52,
+    "pts": 5.84,
+    "reb": 2.88,
+    "ast": 0.64,
     "this_season": true
    }
   },
@@ -232,7 +249,7 @@
    "status": "Out",
    "comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 4.0,
     "min": 11.5,
@@ -246,10 +263,10 @@
    "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -261,12 +278,29 @@
   },
   {
    "team": "Dallas Mavericks",
+   "id": "6442",
+   "name": "Kyrie Irving",
+   "status": "Day-To-Day",
+   "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+   "return": "2026-12-17",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 30.8,
+    "pts": 19.4,
+    "reb": 3.65,
+    "ast": 4.95,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
    "id": "5106040",
    "name": "Tobi Lawal",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 4.5,
@@ -312,6 +346,40 @@
   },
   {
    "team": "Denver Nuggets",
+   "id": "2991139",
+   "name": "Kris Dunn",
+   "status": "Day-To-Day",
+   "comment": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
+   "return": "2026-12-17",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 23.68,
+    "pts": 6.12,
+    "reb": 3.84,
+    "ast": 3.68,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Denver Nuggets",
+   "id": "4066648",
+   "name": "Rui Hachimura",
+   "status": "Day-To-Day",
+   "comment": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
+   "return": "2026-12-17",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 22.0,
+    "min": 29.727272,
+    "pts": 14.0,
+    "reb": 6.2272725,
+    "ast": 1.6363636,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Denver Nuggets",
    "id": "4592427",
    "name": "Spencer Jones",
    "status": "Out",
@@ -324,6 +392,23 @@
     "pts": 3.4545455,
     "reb": 2.2727273,
     "ast": 0.6363636,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Denver Nuggets",
+   "id": "3936099",
+   "name": "Derrick Jones Jr.",
+   "status": "Day-To-Day",
+   "comment": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
+   "return": "2026-12-17",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 27.791666,
+    "pts": 10.833333,
+    "reb": 4.4166665,
+    "ast": 1.125,
     "this_season": true
    }
   },
@@ -351,7 +436,7 @@
    "status": "Out",
    "comment": "Green (adductor) is out for Wednesday's game versus the Suns.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 18.363636,
@@ -365,10 +450,10 @@
    "team": "Detroit Pistons",
    "id": "4395702",
    "name": "Isaiah Joe",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 25.933332,
@@ -402,7 +487,7 @@
    "status": "Out",
    "comment": "Reed (ankle) won't play in Wednesday's game against the Suns.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 25.190475,
@@ -433,10 +518,10 @@
    "team": "Golden State Warriors",
    "id": "3975",
    "name": "Stephen Curry",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 27.357143,
@@ -450,10 +535,10 @@
    "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -498,13 +583,30 @@
    }
   },
   {
+   "team": "Houston Rockets",
+   "id": "2991235",
+   "name": "Steven Adams",
+   "status": "Day-To-Day",
+   "comment": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 11.0,
+    "min": 13.272727,
+    "pts": 4.0,
+    "reb": 5.2727275,
+    "ast": 1.0,
+    "this_season": true
+   }
+  },
+  {
    "team": "Indiana Pacers",
    "id": "5157066",
    "name": "Johnny Furphy",
    "status": "Out",
    "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
    "return": "2026-12-17",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 35.0,
     "min": 18.37143,
@@ -584,6 +686,23 @@
   },
   {
    "team": "LA Clippers",
+   "id": "3064290",
+   "name": "Aaron Gordon",
+   "status": "Day-To-Day",
+   "comment": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 23.0,
+    "min": 28.217392,
+    "pts": 10.0,
+    "reb": 4.9130435,
+    "ast": 2.3913043,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
    "id": "4396818",
    "name": "Jordan Miller",
    "status": "Out",
@@ -606,7 +725,7 @@
    "status": "Out",
    "comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 5.0,
     "min": 12.4,
@@ -617,13 +736,30 @@
    }
   },
   {
+   "team": "LA Clippers",
+   "id": "4431690",
+   "name": "Zeke Nnaji",
+   "status": "Day-To-Day",
+   "comment": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 7.0,
+    "min": 3.5714285,
+    "pts": 2.142857,
+    "reb": 0.42857143,
+    "ast": 0.14285715,
+    "this_season": true
+   }
+  },
+  {
    "team": "Los Angeles Lakers",
    "id": "5113969",
    "name": "Cameron Carr",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 6.0,
@@ -637,10 +773,10 @@
    "team": "Los Angeles Lakers",
    "id": "4683774",
    "name": "Bronny James",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "James (illness) is out for Wednesday's game in Minnesota.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
     "min": 2.7142856,
@@ -654,10 +790,10 @@
    "team": "Milwaukee Bucks",
    "id": "5164559",
    "name": "Nate Ament",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 19.08,
@@ -671,10 +807,10 @@
    "team": "Milwaukee Bucks",
    "id": "5214640",
    "name": "Kasparas Jakucionis",
-   "status": "Out",
-   "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "status": "Day-To-Day",
+   "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Thursday.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 16.789474,
@@ -688,10 +824,10 @@
    "team": "Milwaukee Bucks",
    "id": "4432848",
    "name": "Jaime Jaquez Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 27.666666,
@@ -708,7 +844,7 @@
    "status": "Out",
    "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 27.391304,
@@ -790,10 +926,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4592492",
    "name": "Bones Hyland",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 17.851852,
@@ -810,7 +946,7 @@
    "status": "Out",
    "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 24.772728,
@@ -844,7 +980,7 @@
    "status": "Out",
    "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 17.058823,
@@ -875,10 +1011,10 @@
    "team": "New York Knicks",
    "id": "5289900",
    "name": "Mohamed Diawara",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 11.1875,
@@ -895,7 +1031,7 @@
    "status": "Out",
    "comment": "McBride (groin) won't play Wednesday in New Orleans.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -1055,10 +1191,10 @@
    "team": "Phoenix Suns",
    "id": "4278585",
    "name": "Collin Gillespie",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 25.64,
@@ -1075,7 +1211,7 @@
    "status": "Out",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 17.238094,
@@ -1089,10 +1225,10 @@
    "team": "Phoenix Suns",
    "id": "5041953",
    "name": "Koa Peat",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 4.428571,
@@ -1235,10 +1371,10 @@
    "team": "San Antonio Spurs",
    "id": "6440",
    "name": "Tobias Harris",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 2.0,
     "min": 18.5,
@@ -1269,10 +1405,10 @@
    "team": "San Antonio Spurs",
    "id": "3064560",
    "name": "Luke Kornet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 14.92,
@@ -1298,7 +1434,7 @@
    "name": "Alex Caruso",
    "status": "Day-To-Day",
    "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
-   "return": "2026-12-16",
+   "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
@@ -1313,10 +1449,10 @@
    "team": "Oklahoma City Thunder",
    "id": "4222252",
    "name": "Isaiah Hartenstein",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 26.541666,
@@ -1474,12 +1610,29 @@
   },
   {
    "team": "Toronto Raptors",
+   "id": "4433134",
+   "name": "Scottie Barnes",
+   "status": "Day-To-Day",
+   "comment": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 34.95,
+    "pts": 28.05,
+    "reb": 6.8,
+    "ast": 5.55,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Toronto Raptors",
    "id": "4431893",
    "name": "Jamison Battle",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 20.24,
@@ -1530,7 +1683,7 @@
    "status": "Out",
    "comment": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 23.45,
@@ -1629,10 +1782,10 @@
    "team": "Memphis Grizzlies",
    "id": "4593016",
    "name": "Quinten Post",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
    "return": "2026-12-18",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 9.764706,
@@ -1658,7 +1811,7 @@
    "name": "Kon Knueppel",
    "status": "Out",
    "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
-   "return": "2026-12-18",
+   "return": "2026-12-21",
    "fantasy": "OUT",
    "stats": {
     "gp": 1.0,
