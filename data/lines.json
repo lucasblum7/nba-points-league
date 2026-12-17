@@ -3545,8 +3545,8 @@
   "home": "Philadelphia 76ers",
   "fav": "Philadelphia 76ers",
   "spread": 8.5,
-  "away_ml": 273,
-  "home_ml": -340,
+  "away_ml": 250,
+  "home_ml": -308,
   "book": "DraftKings"
  },
  {
@@ -3567,6 +3567,16 @@
   "spread": 3.5,
   "away_ml": -157,
   "home_ml": 132,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-18",
+  "away": "Cleveland Cavaliers",
+  "home": "Detroit Pistons",
+  "fav": "Detroit Pistons",
+  "spread": 1.5,
+  "away_ml": -103,
+  "home_ml": -115,
   "book": "DraftKings"
  },
  {
@@ -3594,9 +3604,9 @@
   "away": "Los Angeles Lakers",
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
-  "spread": 2.5,
-  "away_ml": 109,
-  "home_ml": -129,
+  "spread": 1.5,
+  "away_ml": 108,
+  "home_ml": -127,
   "book": "DraftKings"
  },
  {
