@@ -3534,9 +3534,9 @@
   "away": "Portland Trail Blazers",
   "home": "Indiana Pacers",
   "fav": "Portland Trail Blazers",
-  "spread": 1.5,
-  "away_ml": -129,
-  "home_ml": 109,
+  "spread": 2.5,
+  "away_ml": -133,
+  "home_ml": 112,
   "book": "DraftKings"
  },
  {
