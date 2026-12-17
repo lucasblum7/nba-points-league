@@ -3146,6 +3146,14 @@
   "home_score": 109
  },
  {
+  "id": "401910124",
+  "date": "2026-12-16",
+  "away": "Utah Jazz",
+  "home": "Chicago Bulls",
+  "away_score": 96,
+  "home_score": 131
+ },
+ {
   "id": "401910119",
   "date": "2026-12-16",
   "away": "Phoenix Suns",
@@ -3160,6 +3168,14 @@
   "home": "Indiana Pacers",
   "away_score": 106,
   "home_score": 129
+ },
+ {
+  "id": "401910127",
+  "date": "2026-12-16",
+  "away": "Sacramento Kings",
+  "home": "Oklahoma City Thunder",
+  "away_score": 102,
+  "home_score": 113
  },
  {
   "id": "401910121",

@@ -488,7 +488,12 @@
   "odds|Charlotte Hornets|out": "2026-12-16",
   "close|401910125|Rahul": "2026-12-16",
   "hot|401910125|4066261|30": "2026-12-16",
-  "hot|401910129|3945274|30": "2026-12-16"
+  "hot|401910129|3945274|30": "2026-12-16",
+  "final|401910124|Lucas": "2026-12-16",
+  "final|401910124|Darin": "2026-12-16",
+  "final|401910127|Parker": "2026-12-16",
+  "final|401910127|Dom": "2026-12-16",
+  "move|Darin|5|2026-12-16": "2026-12-16"
  },
  "state": {
   "leads": {
@@ -509,7 +514,7 @@
    "9|Rahul|OJ": "OJ"
   },
   "places": {
-   "Darin": 4,
+   "Darin": 5,
    "Dom": 6,
    "Lucas": 3,
    "OJ": 1,
@@ -520,7 +525,7 @@
    "Atlanta Hawks": "mid",
    "Boston Celtics": "lock",
    "Brooklyn Nets": "out",
-   "Charlotte Hornets": "out",
+   "Charlotte Hornets": "mid",
    "Chicago Bulls": "out",
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
