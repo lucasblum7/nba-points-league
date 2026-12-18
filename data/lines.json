@@ -3644,7 +3644,7 @@
   "away": "Chicago Bulls",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 13.5,
+  "spread": 12.5,
   "away_ml": 444,
   "home_ml": -599,
   "book": "Draft Kings"
@@ -3664,7 +3664,7 @@
   "away": "New York Knicks",
   "home": "Washington Wizards",
   "fav": "New York Knicks",
-  "spread": 6.5,
+  "spread": 7.5,
   "away_ml": -263,
   "home_ml": 216,
   "book": "Draft Kings"
