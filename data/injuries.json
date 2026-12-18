@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T15",
+ "as_of": "2026-12-17T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -604,7 +604,7 @@
    "id": "2991235",
    "name": "Steven Adams",
    "status": "Day-To-Day",
-   "comment": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+   "comment": "Adams (back) is questionable for Friday's game against Memphis.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
@@ -664,23 +664,6 @@
     "pts": 9.095238,
     "reb": 3.1904762,
     "ast": 2.6190476,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "comment": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
-   "return": "",
-   "fantasy": "",
-   "stats": {
-    "gp": 13.0,
-    "min": 14.923077,
-    "pts": 7.3846154,
-    "reb": 2.1538463,
-    "ast": 4.3846154,
     "this_season": true
    }
   },
@@ -771,18 +754,18 @@
   },
   {
    "team": "Los Angeles Lakers",
-   "id": "5113969",
-   "name": "Cameron Carr",
+   "id": "3945274",
+   "name": "Luka Doncic",
    "status": "Day-To-Day",
-   "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+   "comment": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
-    "gp": 8.0,
-    "min": 6.0,
-    "pts": 2.625,
-    "reb": 0.75,
-    "ast": 0.125,
+    "gp": 22.0,
+    "min": 36.409092,
+    "pts": 36.136364,
+    "reb": 6.6363635,
+    "ast": 7.681818,
     "this_season": true
    }
   },
@@ -790,10 +773,10 @@
    "team": "Los Angeles Lakers",
    "id": "4683774",
    "name": "Bronny James",
-   "status": "Day-To-Day",
-   "comment": "James (illness) is out for Wednesday's game in Minnesota.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "James (illness) is listed as out for Friday's game in Minnesota.",
+   "return": "2026-12-19",
+   "fantasy": "OUT",
    "stats": {
     "gp": 7.0,
     "min": 2.7142856,
@@ -808,7 +791,7 @@
    "id": "5164559",
    "name": "Nate Ament",
    "status": "Day-To-Day",
-   "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+   "comment": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
@@ -822,10 +805,27 @@
   },
   {
    "team": "Milwaukee Bucks",
+   "id": "4395725",
+   "name": "Tyler Herro",
+   "status": "Day-To-Day",
+   "comment": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 26.0,
+    "min": 31.576923,
+    "pts": 20.923077,
+    "reb": 4.0384617,
+    "ast": 4.576923,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
    "id": "4432848",
    "name": "Jaime Jaquez Jr.",
    "status": "Out",
-   "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+   "comment": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
    "return": "2026-12-20",
    "fantasy": "OUT",
    "stats": {
@@ -842,7 +842,7 @@
    "id": "3134907",
    "name": "Kyle Kuzma",
    "status": "Out",
-   "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+   "comment": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
@@ -927,7 +927,7 @@
    "id": "4592492",
    "name": "Bones Hyland",
    "status": "Day-To-Day",
-   "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "comment": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
@@ -941,10 +941,27 @@
   },
   {
    "team": "Minnesota Timberwolves",
+   "id": "4433247",
+   "name": "Jonathan Kuminga",
+   "status": "Day-To-Day",
+   "comment": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 27.0,
+    "min": 31.962963,
+    "pts": 14.185185,
+    "reb": 5.4444447,
+    "ast": 2.6296296,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "status": "Out",
-   "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+   "comment": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {
@@ -1121,23 +1138,6 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "3917376",
-   "name": "Jaylen Brown",
-   "status": "Out",
-   "comment": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 33.1875,
-    "pts": 21.375,
-    "reb": 6.0,
-    "ast": 3.4375,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
    "id": "4871141",
    "name": "Ariel Hukporti",
    "status": "Out",
@@ -1151,23 +1151,6 @@
     "reb": 2.9444444,
     "ast": 0.537037,
     "this_season": false
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
-   "id": "3912848",
-   "name": "Dean Wade",
-   "status": "Out",
-   "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "return": "2026-12-17",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 26.6,
-    "pts": 4.6666665,
-    "reb": 4.4,
-    "ast": 1.6666666,
-    "this_season": true
    }
   },
   {
@@ -1191,10 +1174,10 @@
    "team": "Phoenix Suns",
    "id": "4278585",
    "name": "Collin Gillespie",
-   "status": "Day-To-Day",
-   "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+   "return": "2026-12-20",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 25.64,
@@ -1209,9 +1192,9 @@
    "id": "3913174",
    "name": "Luke Kennard",
    "status": "Out",
-   "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
+   "return": "2026-12-20",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 17.238094,
@@ -1225,10 +1208,10 @@
    "team": "Phoenix Suns",
    "id": "5041953",
    "name": "Koa Peat",
-   "status": "Day-To-Day",
-   "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
+   "return": "2026-12-20",
+   "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
     "min": 4.428571,
@@ -1386,23 +1369,6 @@
   },
   {
    "team": "San Antonio Spurs",
-   "id": "6440",
-   "name": "Tobias Harris",
-   "status": "Day-To-Day",
-   "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 2.0,
-    "min": 18.5,
-    "pts": 8.5,
-    "reb": 5.0,
-    "ast": 1.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
    "id": "4395723",
    "name": "Keldon Johnson",
    "status": "Out",
@@ -1415,23 +1381,6 @@
     "pts": 8.32,
     "reb": 5.16,
     "ast": 2.2,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "3064560",
-   "name": "Luke Kornet",
-   "status": "Day-To-Day",
-   "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 14.92,
-    "pts": 3.76,
-    "reb": 3.64,
-    "ast": 1.24,
     "this_season": true
    }
   },
@@ -1800,7 +1749,7 @@
    "id": "4593016",
    "name": "Quinten Post",
    "status": "Day-To-Day",
-   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+   "comment": "Post (ankle) is doubtful for Friday's game against Houston.",
    "return": "2026-12-18",
    "fantasy": "GTD",
    "stats": {

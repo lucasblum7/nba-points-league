@@ -3524,9 +3524,9 @@
   "away": "Atlanta Hawks",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 4.5,
-  "away_ml": 149,
-  "home_ml": -178,
+  "spread": 3.5,
+  "away_ml": 145,
+  "home_ml": -172,
   "book": "Draft Kings"
  },
  {
@@ -3665,8 +3665,8 @@
   "home": "Washington Wizards",
   "fav": "New York Knicks",
   "spread": 7.5,
-  "away_ml": -252,
-  "home_ml": 208,
+  "away_ml": -257,
+  "home_ml": 211,
   "book": "Draft Kings"
  }
 ]
