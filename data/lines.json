@@ -3555,9 +3555,9 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 13.5,
-  "away_ml": 529,
+  "away_ml": 530,
   "home_ml": -750,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3567,7 +3567,7 @@
   "spread": 2.5,
   "away_ml": -143,
   "home_ml": 121,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3577,7 +3577,7 @@
   "spread": 4.5,
   "away_ml": -167,
   "home_ml": 140,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3587,7 +3587,7 @@
   "spread": 1.5,
   "away_ml": -103,
   "home_ml": -115,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3597,7 +3597,7 @@
   "spread": 3.5,
   "away_ml": -157,
   "home_ml": 132,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3607,7 +3607,7 @@
   "spread": 10.5,
   "away_ml": 374,
   "home_ml": -488,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3617,7 +3617,7 @@
   "spread": 6.5,
   "away_ml": -246,
   "home_ml": 203,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3627,7 +3627,7 @@
   "spread": 2.5,
   "away_ml": 110,
   "home_ml": -130,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3637,7 +3637,7 @@
   "spread": 8.5,
   "away_ml": 270,
   "home_ml": -335,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3647,7 +3647,7 @@
   "spread": 13.5,
   "away_ml": 492,
   "home_ml": -680,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3657,7 +3657,7 @@
   "spread": 1.5,
   "away_ml": -103,
   "home_ml": -115,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-18",
@@ -3667,6 +3667,6 @@
   "spread": 6.5,
   "away_ml": -251,
   "home_ml": 207,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
