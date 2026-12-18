@@ -5,33 +5,33 @@
    "id": "401910130",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "12:00 - 4th",
+   "detail": "6:29 - 4th",
    "away": "Portland Trail Blazers",
    "home": "Indiana Pacers",
-   "away_score": 83,
-   "home_score": 72,
+   "away_score": 93,
+   "home_score": 84,
    "cup": false
   },
   {
    "id": "401910131",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "7:56 - 4th",
+   "detail": "2:48 - 4th",
    "away": "Dallas Mavericks",
    "home": "Philadelphia 76ers",
-   "away_score": 94,
-   "home_score": 91,
+   "away_score": 100,
+   "home_score": 103,
    "cup": false
   },
   {
    "id": "401910132",
    "time": "6:00 PM",
-   "state": "pre",
-   "detail": "12/17 - 9:00 PM EST",
+   "state": "in",
+   "detail": "8:46 - 1st",
    "away": "Atlanta Hawks",
    "home": "Denver Nuggets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 5,
+   "home_score": 8,
    "cup": false
   }
  ]
