@@ -4,10 +4,10 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 93.4,
-   "top6": 77.5,
-   "playin": 22.3,
-   "proj_w": 47.7,
-   "proj_l": 34.3,
+   "top6": 77.3,
+   "playin": 22.4,
+   "proj_w": 47.6,
+   "proj_l": 34.4,
    "seed": 4.8,
    "conf": "East",
    "rating": 1.4,
@@ -29,6 +29,13 @@
      "games": 3,
      "impact": 2.27,
      "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 "
+    },
+    {
+     "name": "Aaron Wiggins",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.9,
+     "comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports."
     }
    ],
    "injury_wins": -0.5,
@@ -58,7 +65,7 @@
   "Brooklyn Nets": {
    "playoffs": 1.2,
    "top6": 0.0,
-   "playin": 7.9,
+   "playin": 7.8,
    "proj_w": 28.0,
    "proj_l": 54.0,
    "seed": 12.9,
@@ -75,6 +82,13 @@
      "games": 21,
      "impact": 1.49,
      "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+    },
+    {
+     "name": "Egor Demin",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.19,
+     "comment": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports."
     }
    ],
    "injury_wins": -0.6,
@@ -85,9 +99,9 @@
   "Charlotte Hornets": {
    "playoffs": 6.2,
    "top6": 0.4,
-   "playin": 22.3,
-   "proj_w": 31.1,
-   "proj_l": 50.9,
+   "playin": 22.2,
+   "proj_w": 31.0,
+   "proj_l": 51.0,
    "seed": 11.7,
    "conf": "East",
    "rating": -2.8,
@@ -101,7 +115,7 @@
      "status": "Out",
      "games": 1,
      "impact": 3.01,
-     "comment": "White (left calf) is out for Friday's game against the Thunder."
+     "comment": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Sat"
     }
    ],
    "injury_wins": -0.1,
@@ -110,11 +124,11 @@
    "prev": 5.3
   },
   "Chicago Bulls": {
-   "playoffs": 4.2,
+   "playoffs": 4.3,
    "top6": 0.3,
-   "playin": 22.2,
-   "proj_w": 31.0,
-   "proj_l": 51.0,
+   "playin": 22.6,
+   "proj_w": 31.1,
+   "proj_l": 50.9,
    "seed": 11.8,
    "conf": "East",
    "rating": -5.1,
@@ -138,13 +152,13 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 61.6,
-   "top6": 21.4,
-   "playin": 71.3,
+   "top6": 21.3,
+   "playin": 71.5,
    "proj_w": 40.7,
    "proj_l": 41.3,
    "seed": 7.9,
    "conf": "East",
-   "rating": 0.6,
+   "rating": 0.7,
    "rating_wins": 42.8,
    "prior_wins": 48.5,
    "last5_margin": -11.8,
@@ -164,12 +178,12 @@
    "prev": 61.5
   },
   "Dallas Mavericks": {
-   "playoffs": 50.6,
-   "top6": 22.2,
-   "playin": 65.1,
-   "proj_w": 43.2,
-   "proj_l": 38.8,
-   "seed": 8.1,
+   "playoffs": 50.3,
+   "top6": 22.0,
+   "playin": 65.0,
+   "proj_w": 43.1,
+   "proj_l": 38.9,
+   "seed": 8.2,
    "conf": "West",
    "rating": -0.2,
    "rating_wins": 40.5,
@@ -185,6 +199,13 @@
      "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
     },
     {
+     "name": "Kyrie Irving",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.48,
+     "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
+    },
+    {
      "name": "Dereck Lively II",
      "status": "Out",
      "games": 1,
@@ -192,14 +213,14 @@
      "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 14,
    "games_left": 56,
    "prev": 51.1
   },
   "Denver Nuggets": {
    "playoffs": 89.2,
-   "top6": 68.8,
+   "top6": 68.9,
    "playin": 29.9,
    "proj_w": 48.8,
    "proj_l": 33.2,
@@ -217,9 +238,9 @@
    "prev": 89.2
   },
   "Detroit Pistons": {
-   "playoffs": 95.0,
-   "top6": 80.3,
-   "playin": 19.4,
+   "playoffs": 94.9,
+   "top6": 80.2,
+   "playin": 19.5,
    "proj_w": 47.7,
    "proj_l": 34.3,
    "seed": 4.8,
@@ -258,9 +279,9 @@
    "prev": 95.0
   },
   "Golden State Warriors": {
-   "playoffs": 28.9,
+   "playoffs": 29.0,
    "top6": 7.8,
-   "playin": 61.5,
+   "playin": 61.4,
    "proj_w": 40.2,
    "proj_l": 41.8,
    "seed": 9.4,
@@ -293,11 +314,11 @@
      "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
     },
     {
-     "name": "Draymond Green",
+     "name": "De'Anthony Melton",
      "status": "Out",
      "games": 1,
-     "impact": 0.71,
-     "comment": "Green (abdomen) has been ruled out for Friday's game against the Raptors."
+     "impact": 1.33,
+     "comment": "Melton (knee) has been ruled out for Friday's game at Toronto."
     }
    ],
    "injury_wins": -1.1,
@@ -325,7 +346,7 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 39.0,
+   "playoffs": 38.9,
    "top6": 8.1,
    "playin": 71.3,
    "proj_w": 37.8,
@@ -350,7 +371,7 @@
      "status": "Out",
      "games": 7,
      "impact": 3.95,
-     "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star."
+     "comment": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN."
     }
    ],
    "injury_wins": -1.3,
@@ -384,7 +405,7 @@
      "status": "Out",
      "games": 1,
      "impact": 1.42,
-     "comment": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com."
+     "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly o"
     },
     {
      "name": "Bradley Beal",
@@ -419,7 +440,7 @@
    "prev": 98.1
   },
   "Memphis Grizzlies": {
-   "playoffs": 59.9,
+   "playoffs": 60.1,
    "top6": 29.5,
    "playin": 62.5,
    "proj_w": 44.4,
@@ -461,8 +482,8 @@
   },
   "Miami Heat": {
    "playoffs": 97.5,
-   "top6": 90.9,
-   "playin": 9.0,
+   "top6": 90.8,
+   "playin": 9.1,
    "proj_w": 50.3,
    "proj_l": 31.7,
    "seed": 3.7,
@@ -611,18 +632,25 @@
   },
   "New York Knicks": {
    "playoffs": 97.9,
-   "top6": 89.8,
-   "playin": 10.1,
-   "proj_w": 49.5,
-   "proj_l": 32.5,
+   "top6": 90.0,
+   "playin": 9.9,
+   "proj_w": 49.6,
+   "proj_l": 32.4,
    "seed": 4.0,
    "conf": "East",
-   "rating": 3.7,
-   "rating_wins": 51.1,
+   "rating": 3.8,
+   "rating_wins": 51.2,
    "prior_wins": 52.5,
    "last5_margin": 1.8,
    "season_margin": 3.0,
    "injuries": [
+    {
+     "name": "Landry Shamet",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.31,
+     "comment": "Shamet won't play Friday against the Wizards due to a right calf injury."
+    },
     {
      "name": "Miles McBride",
      "status": "Out",
@@ -638,8 +666,8 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 83.0,
-   "top6": 51.7,
-   "playin": 45.1,
+   "top6": 51.8,
+   "playin": 45.0,
    "proj_w": 47.0,
    "proj_l": 35.0,
    "seed": 6.5,
@@ -685,11 +713,11 @@
    "prev": 82.6
   },
   "Orlando Magic": {
-   "playoffs": 77.4,
-   "top6": 41.8,
-   "playin": 55.2,
-   "proj_w": 43.4,
-   "proj_l": 38.6,
+   "playoffs": 77.7,
+   "top6": 42.2,
+   "playin": 54.8,
+   "proj_w": 43.5,
+   "proj_l": 38.5,
    "seed": 6.7,
    "conf": "East",
    "rating": 0.8,
@@ -719,9 +747,9 @@
    "prev": 74.5
   },
   "Philadelphia 76ers": {
-   "playoffs": 95.5,
-   "top6": 85.3,
-   "playin": 14.6,
+   "playoffs": 95.4,
+   "top6": 85.1,
+   "playin": 14.7,
    "proj_w": 48.8,
    "proj_l": 33.2,
    "seed": 4.3,
@@ -740,7 +768,7 @@
   "Phoenix Suns": {
    "playoffs": 22.7,
    "top6": 4.6,
-   "playin": 53.7,
+   "playin": 53.8,
    "proj_w": 39.0,
    "proj_l": 43.0,
    "seed": 9.8,
@@ -772,7 +800,7 @@
    "prev": 21.5
   },
   "Portland Trail Blazers": {
-   "playoffs": 72.0,
+   "playoffs": 72.1,
    "top6": 38.3,
    "playin": 57.0,
    "proj_w": 45.5,
@@ -867,9 +895,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 28.8,
-   "top6": 4.4,
-   "playin": 62.3,
+   "playoffs": 28.7,
+   "top6": 4.5,
+   "playin": 62.2,
    "proj_w": 36.0,
    "proj_l": 46.0,
    "seed": 9.8,
@@ -893,6 +921,13 @@
      "games": 1,
      "impact": 5.74,
      "comment": "Barnes (knee) is out for Friday's game against the Warriors."
+    },
+    {
+     "name": "Jamison Battle",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.73,
+     "comment": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports."
     }
    ],
    "injury_wins": -2.7,
@@ -930,13 +965,13 @@
   "Washington Wizards": {
    "playoffs": 2.4,
    "top6": 0.0,
-   "playin": 11.6,
+   "playin": 11.2,
    "proj_w": 29.1,
    "proj_l": 52.9,
    "seed": 12.5,
    "conf": "East",
    "rating": -4.5,
-   "rating_wins": 28.8,
+   "rating_wins": 28.7,
    "prior_wins": 34.5,
    "last5_margin": -7.6,
    "season_margin": -6.9,
