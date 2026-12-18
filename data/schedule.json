@@ -62,8 +62,8 @@
    "time": "5:00 PM",
    "away": "Los Angeles Lakers",
    "home": "Minnesota Timberwolves",
-   "away_ml": 130,
-   "home_ml": -154
+   "away_ml": -108,
+   "home_ml": -110
   },
   {
    "date": "2026-12-18",
@@ -78,8 +78,8 @@
    "time": "5:00 PM",
    "away": "Chicago Bulls",
    "home": "San Antonio Spurs",
-   "away_ml": 443,
-   "home_ml": -597
+   "away_ml": 444,
+   "home_ml": -599
   },
   {
    "date": "2026-12-18",
