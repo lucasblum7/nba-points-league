@@ -3574,9 +3574,9 @@
   "away": "Oklahoma City Thunder",
   "home": "Charlotte Hornets",
   "fav": "Oklahoma City Thunder",
-  "spread": 3.5,
-  "away_ml": -163,
-  "home_ml": 137,
+  "spread": 4.5,
+  "away_ml": -167,
+  "home_ml": 140,
   "book": "DraftKings"
  },
  {
@@ -3605,8 +3605,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 10.5,
-  "away_ml": 390,
-  "home_ml": -513,
+  "away_ml": 374,
+  "home_ml": -487,
   "book": "DraftKings"
  },
  {
@@ -3635,8 +3635,8 @@
   "home": "New Orleans Pelicans",
   "fav": "New Orleans Pelicans",
   "spread": 8.5,
-  "away_ml": 286,
-  "home_ml": -358,
+  "away_ml": 270,
+  "home_ml": -336,
   "book": "DraftKings"
  },
  {
