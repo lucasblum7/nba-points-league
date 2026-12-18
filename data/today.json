@@ -5,22 +5,22 @@
    "id": "401910130",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "1:59 - 2nd",
+   "detail": "Halftime",
    "away": "Portland Trail Blazers",
    "home": "Indiana Pacers",
-   "away_score": 52,
-   "home_score": 43,
+   "away_score": 62,
+   "home_score": 47,
    "cup": false
   },
   {
    "id": "401910131",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "1:58 - 2nd",
+   "detail": "Halftime",
    "away": "Dallas Mavericks",
    "home": "Philadelphia 76ers",
-   "away_score": 50,
-   "home_score": 49,
+   "away_score": 55,
+   "home_score": 59,
    "cup": false
   },
   {
