@@ -58,7 +58,7 @@
   "Brooklyn Nets": {
    "playoffs": 1.2,
    "top6": 0.0,
-   "playin": 7.8,
+   "playin": 7.7,
    "proj_w": 27.9,
    "proj_l": 54.1,
    "seed": 12.9,
@@ -83,15 +83,15 @@
    "prev": 1.6
   },
   "Charlotte Hornets": {
-   "playoffs": 5.9,
+   "playoffs": 6.1,
    "top6": 0.4,
-   "playin": 21.8,
+   "playin": 22.3,
    "proj_w": 31.0,
    "proj_l": 51.0,
-   "seed": 11.8,
+   "seed": 11.7,
    "conf": "East",
-   "rating": -2.9,
-   "rating_wins": 33.3,
+   "rating": -2.8,
+   "rating_wins": 33.4,
    "prior_wins": 38.5,
    "last5_margin": 4.6,
    "season_margin": -5.6,
@@ -112,7 +112,7 @@
   "Chicago Bulls": {
    "playoffs": 4.2,
    "top6": 0.3,
-   "playin": 22.2,
+   "playin": 22.1,
    "proj_w": 31.0,
    "proj_l": 51.0,
    "seed": 11.8,
@@ -137,9 +137,9 @@
    "prev": 3.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 61.8,
+   "playoffs": 61.7,
    "top6": 21.3,
-   "playin": 71.5,
+   "playin": 71.4,
    "proj_w": 40.7,
    "proj_l": 41.3,
    "seed": 7.9,
@@ -164,7 +164,7 @@
    "prev": 61.5
   },
   "Dallas Mavericks": {
-   "playoffs": 50.4,
+   "playoffs": 50.5,
    "top6": 22.2,
    "playin": 65.0,
    "proj_w": 43.2,
@@ -198,7 +198,7 @@
    "prev": 51.1
   },
   "Denver Nuggets": {
-   "playoffs": 89.1,
+   "playoffs": 89.2,
    "top6": 69.0,
    "playin": 29.8,
    "proj_w": 48.8,
@@ -219,7 +219,7 @@
   "Detroit Pistons": {
    "playoffs": 94.9,
    "top6": 80.3,
-   "playin": 19.5,
+   "playin": 19.4,
    "proj_w": 47.8,
    "proj_l": 34.2,
    "seed": 4.8,
@@ -253,14 +253,14 @@
     }
    ],
    "injury_wins": -0.6,
-   "sos_rank": 25,
+   "sos_rank": 26,
    "games_left": 56,
    "prev": 95.0
   },
   "Golden State Warriors": {
-   "playoffs": 28.8,
-   "top6": 7.7,
-   "playin": 61.6,
+   "playoffs": 29.0,
+   "top6": 7.8,
+   "playin": 61.5,
    "proj_w": 40.2,
    "proj_l": 41.8,
    "seed": 9.4,
@@ -327,7 +327,7 @@
   "Indiana Pacers": {
    "playoffs": 38.8,
    "top6": 8.1,
-   "playin": 71.4,
+   "playin": 71.3,
    "proj_w": 37.8,
    "proj_l": 44.2,
    "seed": 9.1,
@@ -354,7 +354,7 @@
     }
    ],
    "injury_wins": -1.3,
-   "sos_rank": 26,
+   "sos_rank": 25,
    "games_left": 55,
    "prev": 39.1
   },
@@ -420,8 +420,8 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 59.9,
-   "top6": 29.3,
-   "playin": 62.6,
+   "top6": 29.4,
+   "playin": 62.5,
    "proj_w": 44.4,
    "proj_l": 37.6,
    "seed": 7.6,
@@ -529,8 +529,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.1,
-   "top6": 84.0,
-   "playin": 15.7,
+   "top6": 84.1,
+   "playin": 15.6,
    "proj_w": 51.2,
    "proj_l": 30.8,
    "seed": 4.6,
@@ -576,9 +576,9 @@
    "prev": 95.6
   },
   "New Orleans Pelicans": {
-   "playoffs": 0.1,
+   "playoffs": 0.0,
    "top6": 0.0,
-   "playin": 0.6,
+   "playin": 0.5,
    "proj_w": 26.7,
    "proj_l": 55.3,
    "seed": 13.0,
@@ -610,9 +610,9 @@
    "prev": 0.1
   },
   "New York Knicks": {
-   "playoffs": 97.9,
+   "playoffs": 97.8,
    "top6": 89.7,
-   "playin": 10.2,
+   "playin": 10.3,
    "proj_w": 49.5,
    "proj_l": 32.5,
    "seed": 4.0,
@@ -637,15 +637,15 @@
    "prev": 97.9
   },
   "Oklahoma City Thunder": {
-   "playoffs": 83.3,
-   "top6": 52.1,
-   "playin": 44.8,
+   "playoffs": 82.9,
+   "top6": 51.8,
+   "playin": 45.0,
    "proj_w": 47.0,
    "proj_l": 35.0,
    "seed": 6.5,
    "conf": "West",
    "rating": 4.1,
-   "rating_wins": 52.1,
+   "rating_wins": 52.0,
    "prior_wins": 62.5,
    "last5_margin": 4.8,
    "season_margin": 2.8,
@@ -739,8 +739,8 @@
   },
   "Phoenix Suns": {
    "playoffs": 22.7,
-   "top6": 4.5,
-   "playin": 53.7,
+   "top6": 4.6,
+   "playin": 53.8,
    "proj_w": 39.0,
    "proj_l": 43.0,
    "seed": 9.8,
@@ -867,9 +867,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 28.9,
+   "playoffs": 28.8,
    "top6": 4.4,
-   "playin": 62.5,
+   "playin": 62.4,
    "proj_w": 36.0,
    "proj_l": 46.0,
    "seed": 9.8,
@@ -930,7 +930,7 @@
   "Washington Wizards": {
    "playoffs": 2.4,
    "top6": 0.0,
-   "playin": 11.7,
+   "playin": 11.6,
    "proj_w": 29.1,
    "proj_l": 52.9,
    "seed": 12.5,
