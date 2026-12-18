@@ -3625,8 +3625,8 @@
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
   "spread": 1.5,
-  "away_ml": -108,
-  "home_ml": -110,
+  "away_ml": -104,
+  "home_ml": -114,
   "book": "DraftKings"
  },
  {
@@ -3655,8 +3655,8 @@
   "home": "Toronto Raptors",
   "fav": "Golden State Warriors",
   "spread": 2.5,
-  "away_ml": -140,
-  "home_ml": 118,
+  "away_ml": -147,
+  "home_ml": 124,
   "book": "DraftKings"
  },
  {
