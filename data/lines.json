@@ -3624,7 +3624,7 @@
   "away": "Los Angeles Lakers",
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
-  "spread": 1.5,
+  "spread": 2.5,
   "away_ml": 106,
   "home_ml": -125,
   "book": "Draft Kings"
@@ -3655,8 +3655,8 @@
   "home": "Toronto Raptors",
   "fav": "Golden State Warriors",
   "spread": 2.5,
-  "away_ml": -147,
-  "home_ml": 124,
+  "away_ml": -141,
+  "home_ml": 119,
   "book": "Draft Kings"
  },
  {
