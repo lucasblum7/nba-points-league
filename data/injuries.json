@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T00",
+ "as_of": "2026-12-18T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -88,11 +88,11 @@
    "return": "2026-12-19",
    "fantasy": "GTD",
    "stats": {
-    "gp": 25.0,
-    "min": 26.24,
-    "pts": 14.16,
-    "reb": 3.4,
-    "ast": 2.24,
+    "gp": 26.0,
+    "min": 25.653847,
+    "pts": 13.692307,
+    "reb": 3.2692308,
+    "ast": 2.1923077,
     "this_season": true
    }
   },
@@ -992,6 +992,23 @@
   },
   {
    "team": "Brooklyn Nets",
+   "id": "5175643",
+   "name": "Egor Demin",
+   "status": "Day-To-Day",
+   "comment": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 22.25,
+    "pts": 10.85,
+    "reb": 2.0,
+    "ast": 2.95,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Brooklyn Nets",
    "id": "5279130",
    "name": "Nolan Traore",
    "status": "Out",
@@ -1004,23 +1021,6 @@
     "pts": 12.857142,
     "reb": 1.6428572,
     "ast": 2.7142856,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Brooklyn Nets",
-   "id": "3150844",
-   "name": "Moritz Wagner",
-   "status": "Out",
-   "comment": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 17.058823,
-    "pts": 9.470589,
-    "reb": 3.1176472,
-    "ast": 1.4705882,
     "this_season": true
    }
   },
@@ -1045,10 +1045,10 @@
    "team": "New York Knicks",
    "id": "5289900",
    "name": "Mohamed Diawara",
-   "status": "Day-To-Day",
-   "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 11.1875,
@@ -1063,9 +1063,9 @@
    "id": "4431823",
    "name": "Miles McBride",
    "status": "Out",
-   "comment": "McBride (groin) won't play Wednesday in New Orleans.",
-   "return": "2026-12-18",
-   "fantasy": "GTD",
+   "comment": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -1210,8 +1210,8 @@
    "name": "Luke Kennard",
    "status": "Out",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
-   "return": "2026-12-20",
-   "fantasy": "OUT",
+   "return": "2026-12-18",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 17.238094,
