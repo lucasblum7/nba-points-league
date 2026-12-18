@@ -83,11 +83,11 @@
    "prev": 1.0
   },
   "Charlotte Hornets": {
-   "playoffs": 5.6,
-   "top6": 0.4,
-   "playin": 21.1,
-   "proj_w": 31.0,
-   "proj_l": 51.0,
+   "playoffs": 5.4,
+   "top6": 0.3,
+   "playin": 20.7,
+   "proj_w": 30.9,
+   "proj_l": 51.1,
    "seed": 11.8,
    "conf": "East",
    "rating": -2.9,
@@ -95,16 +95,24 @@
    "prior_wins": 38.5,
    "last5_margin": 4.6,
    "season_margin": -5.6,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Coby White",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.01,
+     "comment": "White (left calf) is out for Friday's game against the Thunder."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 5,
    "games_left": 57,
    "prev": 5.1
   },
   "Chicago Bulls": {
-   "playoffs": 3.6,
+   "playoffs": 3.5,
    "top6": 0.2,
-   "playin": 20.5,
+   "playin": 20.6,
    "proj_w": 30.9,
    "proj_l": 51.1,
    "seed": 11.8,
@@ -157,8 +165,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 51.0,
-   "top6": 21.9,
-   "playin": 64.9,
+   "top6": 21.8,
+   "playin": 65.0,
    "proj_w": 43.2,
    "proj_l": 38.8,
    "seed": 8.2,
@@ -191,8 +199,8 @@
   },
   "Denver Nuggets": {
    "playoffs": 89.1,
-   "top6": 69.2,
-   "playin": 29.7,
+   "top6": 69.1,
+   "playin": 29.8,
    "proj_w": 48.8,
    "proj_l": 33.2,
    "seed": 5.6,
@@ -236,7 +244,7 @@
    "prev": 94.7
   },
   "Golden State Warriors": {
-   "playoffs": 27.6,
+   "playoffs": 27.5,
    "top6": 7.4,
    "playin": 61.1,
    "proj_w": 40.0,
@@ -298,7 +306,7 @@
   "Indiana Pacers": {
    "playoffs": 39.2,
    "top6": 8.2,
-   "playin": 71.9,
+   "playin": 72.0,
    "proj_w": 38.0,
    "proj_l": 44.0,
    "seed": 9.1,
@@ -365,8 +373,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 98.1,
-   "top6": 93.5,
-   "playin": 6.4,
+   "top6": 93.4,
+   "playin": 6.5,
    "proj_w": 53.7,
    "proj_l": 28.3,
    "seed": 3.6,
@@ -383,9 +391,9 @@
    "prev": 98.0
   },
   "Memphis Grizzlies": {
-   "playoffs": 60.7,
-   "top6": 29.8,
-   "playin": 63.0,
+   "playoffs": 60.6,
+   "top6": 29.7,
+   "playin": 63.1,
    "proj_w": 44.4,
    "proj_l": 37.6,
    "seed": 7.6,
@@ -477,7 +485,7 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.6,
+   "playoffs": 95.7,
    "top6": 84.6,
    "playin": 15.1,
    "proj_w": 51.2,
@@ -564,11 +572,11 @@
    "prev": 97.1
   },
   "Oklahoma City Thunder": {
-   "playoffs": 82.4,
-   "top6": 50.4,
-   "playin": 46.9,
-   "proj_w": 46.8,
-   "proj_l": 35.2,
+   "playoffs": 82.6,
+   "top6": 50.9,
+   "playin": 46.4,
+   "proj_w": 46.9,
+   "proj_l": 35.1,
    "seed": 6.5,
    "conf": "West",
    "rating": 4.0,
@@ -706,9 +714,9 @@
    "prev": 21.6
   },
   "Portland Trail Blazers": {
-   "playoffs": 73.3,
-   "top6": 39.4,
-   "playin": 56.0,
+   "playoffs": 73.2,
+   "top6": 39.3,
+   "playin": 56.1,
    "proj_w": 45.5,
    "proj_l": 36.5,
    "seed": 7.1,
@@ -801,9 +809,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 30.9,
+   "playoffs": 31.0,
    "top6": 5.1,
-   "playin": 64.7,
+   "playin": 64.8,
    "proj_w": 36.5,
    "proj_l": 45.5,
    "seed": 9.6,
