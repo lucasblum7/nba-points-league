@@ -3614,9 +3614,9 @@
   "away": "Phoenix Suns",
   "home": "Milwaukee Bucks",
   "fav": "Phoenix Suns",
-  "spread": 7.5,
-  "away_ml": -256,
-  "home_ml": 211,
+  "spread": 6.5,
+  "away_ml": -248,
+  "home_ml": 204,
   "book": "Draft Kings"
  },
  {
