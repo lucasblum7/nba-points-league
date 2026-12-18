@@ -3555,8 +3555,8 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 13.5,
-  "away_ml": 544,
-  "home_ml": -780,
+  "away_ml": 529,
+  "home_ml": -750,
   "book": "DraftKings"
  },
  {
@@ -3585,8 +3585,8 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 1.5,
-  "away_ml": -103,
-  "home_ml": -115,
+  "away_ml": -101,
+  "home_ml": -117,
   "book": "DraftKings"
  },
  {
@@ -3607,6 +3607,16 @@
   "spread": 10.5,
   "away_ml": 390,
   "home_ml": -513,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-18",
+  "away": "Phoenix Suns",
+  "home": "Milwaukee Bucks",
+  "fav": "Phoenix Suns",
+  "spread": 6.5,
+  "away_ml": -241,
+  "home_ml": 199,
   "book": "DraftKings"
  },
  {
@@ -3635,7 +3645,7 @@
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
   "spread": 13.5,
-  "away_ml": 492,
+  "away_ml": 491,
   "home_ml": -680,
   "book": "DraftKings"
  },
