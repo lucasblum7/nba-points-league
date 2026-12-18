@@ -3554,9 +3554,9 @@
   "away": "Utah Jazz",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
-  "spread": 12.5,
-  "away_ml": 449,
-  "home_ml": -610,
+  "spread": 11.5,
+  "away_ml": 420,
+  "home_ml": -560,
   "book": "DraftKings"
  },
  {
@@ -3654,9 +3654,9 @@
   "away": "Golden State Warriors",
   "home": "Toronto Raptors",
   "fav": "Golden State Warriors",
-  "spread": 2.5,
-  "away_ml": -153,
-  "home_ml": 129,
+  "spread": 3.5,
+  "away_ml": -159,
+  "home_ml": 134,
   "book": "DraftKings"
  },
  {
@@ -3665,8 +3665,8 @@
   "home": "Washington Wizards",
   "fav": "New York Knicks",
   "spread": 9.5,
-  "away_ml": -375,
-  "home_ml": 298,
+  "away_ml": -358,
+  "home_ml": 286,
   "book": "DraftKings"
  }
 ]
