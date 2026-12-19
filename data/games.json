@@ -3258,12 +3258,28 @@
   "home_score": 144
  },
  {
+  "id": "401910137",
+  "date": "2026-12-18",
+  "away": "Orlando Magic",
+  "home": "Brooklyn Nets",
+  "away_score": 101,
+  "home_score": 97
+ },
+ {
   "id": "401910133",
   "date": "2026-12-18",
   "away": "Oklahoma City Thunder",
   "home": "Charlotte Hornets",
   "away_score": 109,
   "home_score": 121
+ },
+ {
+  "id": "401910138",
+  "date": "2026-12-18",
+  "away": "Cleveland Cavaliers",
+  "home": "Detroit Pistons",
+  "away_score": 109,
+  "home_score": 118
  },
  {
   "id": "401910139",
