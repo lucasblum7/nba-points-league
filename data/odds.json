@@ -3,19 +3,26 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 93.3,
-   "top6": 79.0,
-   "playin": 20.7,
-   "proj_w": 48.0,
-   "proj_l": 34.0,
-   "seed": 4.7,
+   "playoffs": 92.6,
+   "top6": 76.7,
+   "playin": 22.8,
+   "proj_w": 47.6,
+   "proj_l": 34.4,
+   "seed": 4.9,
    "conf": "East",
    "rating": 1.5,
-   "rating_wins": 45.1,
+   "rating_wins": 45.0,
    "prior_wins": 44.5,
    "last5_margin": -1.8,
    "season_margin": 2.2,
    "injuries": [
+    {
+     "name": "Aaron Wiggins",
+     "status": "Out",
+     "games": 11,
+     "impact": 1.9,
+     "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Netwo"
+    },
     {
      "name": "Jalen Johnson",
      "status": "Out",
@@ -29,16 +36,9 @@
      "games": 3,
      "impact": 2.27,
      "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 "
-    },
-    {
-     "name": "Aaron Wiggins",
-     "status": "Out",
-     "games": 1,
-     "impact": 1.9,
-     "comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports."
     }
    ],
-   "injury_wins": -0.5,
+   "injury_wins": -0.9,
    "sos_rank": 27,
    "games_left": 56,
    "prev": 93.9
@@ -90,9 +90,9 @@
    "prev": 0.9
   },
   "Charlotte Hornets": {
-   "playoffs": 7.3,
+   "playoffs": 7.5,
    "top6": 0.6,
-   "playin": 25.1,
+   "playin": 25.7,
    "proj_w": 32.0,
    "proj_l": 50.0,
    "seed": 11.6,
@@ -109,12 +109,12 @@
    "prev": 7.1
   },
   "Chicago Bulls": {
-   "playoffs": 6.6,
+   "playoffs": 6.8,
    "top6": 0.7,
-   "playin": 29.0,
+   "playin": 29.1,
    "proj_w": 32.6,
    "proj_l": 49.4,
-   "seed": 11.4,
+   "seed": 11.3,
    "conf": "East",
    "rating": -4.7,
    "rating_wins": 28.2,
@@ -136,9 +136,9 @@
    "prev": 6.6
   },
   "Cleveland Cavaliers": {
-   "playoffs": 57.9,
-   "top6": 17.1,
-   "playin": 72.1,
+   "playoffs": 58.0,
+   "top6": 17.3,
+   "playin": 72.0,
    "proj_w": 40.3,
    "proj_l": 41.7,
    "seed": 8.2,
@@ -163,11 +163,11 @@
    "prev": 57.5
   },
   "Dallas Mavericks": {
-   "playoffs": 55.4,
+   "playoffs": 55.6,
    "top6": 25.5,
    "playin": 63.0,
-   "proj_w": 43.2,
-   "proj_l": 38.8,
+   "proj_w": 43.3,
+   "proj_l": 38.7,
    "seed": 7.9,
    "conf": "West",
    "rating": -0.2,
@@ -204,12 +204,12 @@
    "prev": 51.7
   },
   "Denver Nuggets": {
-   "playoffs": 93.1,
-   "top6": 78.2,
-   "playin": 21.0,
-   "proj_w": 49.4,
-   "proj_l": 32.6,
-   "seed": 5.2,
+   "playoffs": 93.5,
+   "top6": 79.0,
+   "playin": 20.3,
+   "proj_w": 49.6,
+   "proj_l": 32.4,
+   "seed": 5.1,
    "conf": "West",
    "rating": 3.4,
    "rating_wins": 50.2,
@@ -232,11 +232,11 @@
   },
   "Detroit Pistons": {
    "playoffs": 95.5,
-   "top6": 82.5,
-   "playin": 17.3,
-   "proj_w": 48.3,
-   "proj_l": 33.7,
-   "seed": 4.6,
+   "top6": 82.8,
+   "playin": 17.0,
+   "proj_w": 48.4,
+   "proj_l": 33.6,
+   "seed": 4.5,
    "conf": "East",
    "rating": 2.4,
    "rating_wins": 47.5,
@@ -258,9 +258,9 @@
    "prev": 95.5
   },
   "Golden State Warriors": {
-   "playoffs": 30.5,
-   "top6": 9.2,
-   "playin": 59.7,
+   "playoffs": 30.6,
+   "top6": 9.3,
+   "playin": 59.9,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 9.3,
@@ -302,8 +302,8 @@
    "playoffs": 99.9,
    "top6": 99.6,
    "playin": 0.4,
-   "proj_w": 58.1,
-   "proj_l": 23.9,
+   "proj_w": 58.2,
+   "proj_l": 23.8,
    "seed": 2.2,
    "conf": "West",
    "rating": 6.1,
@@ -311,16 +311,24 @@
    "prior_wins": 48.5,
    "last5_margin": 7.6,
    "season_margin": 9.0,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Steven Adams",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.05,
+     "comment": "Adams (back) won't play Sunday in Toronto."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 21,
    "games_left": 54,
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 35.8,
+   "playoffs": 36.0,
    "top6": 6.9,
-   "playin": 67.2,
+   "playin": 67.4,
    "proj_w": 37.5,
    "proj_l": 44.5,
    "seed": 9.3,
@@ -386,28 +394,36 @@
    "prev": 0.1
   },
   "Los Angeles Lakers": {
-   "playoffs": 98.9,
-   "top6": 96.5,
-   "playin": 3.5,
-   "proj_w": 54.4,
-   "proj_l": 27.6,
-   "seed": 3.3,
+   "playoffs": 98.8,
+   "top6": 96.2,
+   "playin": 3.8,
+   "proj_w": 54.2,
+   "proj_l": 27.8,
+   "seed": 3.4,
    "conf": "West",
    "rating": 3.5,
    "rating_wins": 50.5,
    "prior_wins": 46.5,
    "last5_margin": 5.8,
    "season_margin": 5.7,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Luka Doncic",
+     "status": "Out",
+     "games": 1,
+     "impact": 7.71,
+     "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
+    }
+   ],
+   "injury_wins": -0.2,
    "sos_rank": 4,
    "games_left": 55,
    "prev": 98.6
   },
   "Memphis Grizzlies": {
    "playoffs": 59.1,
-   "top6": 28.4,
-   "playin": 63.4,
+   "top6": 28.2,
+   "playin": 63.6,
    "proj_w": 43.8,
    "proj_l": 38.2,
    "seed": 7.7,
@@ -447,10 +463,10 @@
   },
   "Miami Heat": {
    "playoffs": 97.9,
-   "top6": 91.1,
-   "playin": 8.8,
-   "proj_w": 50.3,
-   "proj_l": 31.7,
+   "top6": 91.3,
+   "playin": 8.6,
+   "proj_w": 50.4,
+   "proj_l": 31.6,
    "seed": 3.7,
    "conf": "East",
    "rating": 2.4,
@@ -468,8 +484,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.2,
-   "proj_w": 21.4,
-   "proj_l": 60.6,
+   "proj_w": 21.3,
+   "proj_l": 60.7,
    "seed": 14.7,
    "conf": "East",
    "rating": -7.2,
@@ -484,17 +500,24 @@
      "games": 11,
      "impact": 1.23,
      "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
+    },
+    {
+     "name": "Jaime Jaquez Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.47,
+     "comment": "Jaquez (ankle) won't play Sunday against the Warriors."
     }
    ],
-   "injury_wins": -0.2,
+   "injury_wins": -0.3,
    "sos_rank": 30,
    "games_left": 53,
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 95.6,
-   "top6": 85.4,
-   "playin": 14.3,
+   "playoffs": 95.5,
+   "top6": 85.2,
+   "playin": 14.4,
    "proj_w": 50.8,
    "proj_l": 31.2,
    "seed": 4.6,
@@ -544,7 +567,7 @@
      "status": "Out",
      "games": 3,
      "impact": 0.08,
-     "comment": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings."
+     "comment": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
     }
    ],
    "injury_wins": -0.0,
@@ -554,8 +577,8 @@
   },
   "New York Knicks": {
    "playoffs": 97.4,
-   "top6": 86.5,
-   "playin": 13.4,
+   "top6": 86.6,
+   "playin": 13.3,
    "proj_w": 49.0,
    "proj_l": 33.0,
    "seed": 4.2,
@@ -573,10 +596,10 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 60.8,
-   "top6": 22.4,
-   "playin": 64.1,
-   "proj_w": 42.6,
-   "proj_l": 39.4,
+   "top6": 22.3,
+   "playin": 64.2,
+   "proj_w": 42.7,
+   "proj_l": 39.3,
    "seed": 8.2,
    "conf": "West",
    "rating": 3.8,
@@ -620,15 +643,15 @@
    "prev": 79.9
   },
   "Orlando Magic": {
-   "playoffs": 79.5,
-   "top6": 45.2,
-   "playin": 52.2,
+   "playoffs": 80.2,
+   "top6": 46.1,
+   "playin": 51.2,
    "proj_w": 44.0,
    "proj_l": 38.0,
-   "seed": 6.6,
+   "seed": 6.5,
    "conf": "East",
    "rating": 0.8,
-   "rating_wins": 43.2,
+   "rating_wins": 43.3,
    "prior_wins": 44.5,
    "last5_margin": 6.2,
    "season_margin": 0.0,
@@ -654,11 +677,11 @@
    "prev": 79.2
   },
   "Philadelphia 76ers": {
-   "playoffs": 96.2,
-   "top6": 85.9,
-   "playin": 13.9,
-   "proj_w": 48.9,
-   "proj_l": 33.1,
+   "playoffs": 96.3,
+   "top6": 86.3,
+   "playin": 13.5,
+   "proj_w": 49.0,
+   "proj_l": 33.0,
    "seed": 4.3,
    "conf": "East",
    "rating": 1.5,
@@ -673,9 +696,9 @@
    "prev": 96.3
   },
   "Phoenix Suns": {
-   "playoffs": 29.7,
+   "playoffs": 29.3,
    "top6": 7.7,
-   "playin": 59.6,
+   "playin": 59.4,
    "proj_w": 39.7,
    "proj_l": 42.3,
    "seed": 9.4,
@@ -700,9 +723,9 @@
    "prev": 27.6
   },
   "Portland Trail Blazers": {
-   "playoffs": 76.7,
-   "top6": 47.3,
-   "playin": 48.4,
+   "playoffs": 76.6,
+   "top6": 47.0,
+   "playin": 48.6,
    "proj_w": 45.7,
    "proj_l": 36.3,
    "seed": 6.8,
@@ -746,8 +769,16 @@
    "prior_wins": 20.5,
    "last5_margin": -4.4,
    "season_margin": -11.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Keegan Murray",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.41,
+     "comment": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 9,
    "games_left": 56,
    "prev": 0.0
@@ -787,11 +818,11 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 29.2,
-   "top6": 4.6,
-   "playin": 61.1,
-   "proj_w": 36.5,
-   "proj_l": 45.5,
+   "playoffs": 28.2,
+   "top6": 4.5,
+   "playin": 60.2,
+   "proj_w": 36.4,
+   "proj_l": 45.6,
    "seed": 9.8,
    "conf": "East",
    "rating": -0.1,
@@ -806,9 +837,16 @@
      "games": 32,
      "impact": 3.56,
      "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter M"
+    },
+    {
+     "name": "Scottie Barnes",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.74,
+     "comment": "Barnes (knee) is out for Sunday's tilt with the Rockets."
     }
    ],
-   "injury_wins": -2.4,
+   "injury_wins": -2.6,
    "sos_rank": 22,
    "games_left": 55,
    "prev": 29.5
@@ -841,9 +879,9 @@
    "prev": 0.2
   },
   "Washington Wizards": {
-   "playoffs": 2.9,
+   "playoffs": 3.0,
    "top6": 0.2,
-   "playin": 14.1,
+   "playin": 14.2,
    "proj_w": 30.2,
    "proj_l": 51.8,
    "seed": 12.3,
