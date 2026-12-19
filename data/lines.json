@@ -3675,9 +3675,9 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 3.5,
-  "away_ml": 140,
-  "home_ml": -166,
-  "book": "DraftKings"
+  "away_ml": 135,
+  "home_ml": -160,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-19",
@@ -3694,10 +3694,10 @@
   "away": "Chicago Bulls",
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
-  "spread": 6.5,
-  "away_ml": 197,
-  "home_ml": -238,
-  "book": "DraftKings"
+  "spread": 5.5,
+  "away_ml": 180,
+  "home_ml": -216,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-19",
@@ -3707,6 +3707,6 @@
   "spread": 7.5,
   "away_ml": 217,
   "home_ml": -264,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
