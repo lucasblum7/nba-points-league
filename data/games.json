@@ -3248,5 +3248,13 @@
   "home": "Philadelphia 76ers",
   "away_score": 108,
   "home_score": 111
+ },
+ {
+  "id": "401910133",
+  "date": "2026-12-18",
+  "away": "Oklahoma City Thunder",
+  "home": "Charlotte Hornets",
+  "away_score": 109,
+  "home_score": 121
  }
 ]
