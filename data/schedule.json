@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "games": [
   {
    "date": "2026-12-19",
@@ -616,6 +616,66 @@
    "time": "2:00 PM",
    "away": "San Antonio Spurs",
    "home": "Washington Wizards"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "4:30 PM",
+   "away": "Dallas Mavericks",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "10:00 AM",
+   "away": "Cleveland Cavaliers",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "5:00 PM",
+   "away": "Los Angeles Lakers",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2:00 PM",
+   "away": "New York Knicks",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "5:30 PM",
+   "away": "Brooklyn Nets",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "4:00 PM",
+   "away": "Minnesota Timberwolves",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "4:00 PM",
+   "away": "Miami Heat",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "5:00 PM",
+   "away": "Utah Jazz",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "6:00 PM",
+   "away": "Sacramento Kings",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "7:00 PM",
+   "away": "Boston Celtics",
+   "home": "Portland Trail Blazers"
   }
  ]
 }
