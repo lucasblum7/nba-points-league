@@ -3684,9 +3684,9 @@
   "away": "Portland Trail Blazers",
   "home": "Charlotte Hornets",
   "fav": "Portland Trail Blazers",
-  "spread": 4.5,
-  "away_ml": -185,
-  "home_ml": 155,
+  "spread": 3.5,
+  "away_ml": -167,
+  "home_ml": 140,
   "book": "DraftKings"
  },
  {
@@ -3695,8 +3695,8 @@
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
   "spread": 6.5,
-  "away_ml": 196,
-  "home_ml": -237,
+  "away_ml": 190,
+  "home_ml": -229,
   "book": "DraftKings"
  },
  {
