@@ -3675,8 +3675,8 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 4.5,
-  "away_ml": 143,
-  "home_ml": -171,
+  "away_ml": 151,
+  "home_ml": -180,
   "book": "DraftKings"
  },
  {
@@ -3685,8 +3685,8 @@
   "home": "Charlotte Hornets",
   "fav": "Portland Trail Blazers",
   "spread": 4.5,
-  "away_ml": -171,
-  "home_ml": 144,
+  "away_ml": -179,
+  "home_ml": 150,
   "book": "DraftKings"
  },
  {
@@ -3704,9 +3704,9 @@
   "away": "Los Angeles Lakers",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 2.5,
-  "away_ml": 117,
-  "home_ml": -138,
+  "spread": 3.5,
+  "away_ml": 121,
+  "home_ml": -144,
   "book": "DraftKings"
  }
 ]
