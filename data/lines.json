@@ -3675,8 +3675,8 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 4.5,
-  "away_ml": 154,
-  "home_ml": -184,
+  "away_ml": 150,
+  "home_ml": -178,
   "book": "DraftKings"
  },
  {
@@ -3685,8 +3685,8 @@
   "home": "Charlotte Hornets",
   "fav": "Portland Trail Blazers",
   "spread": 3.5,
-  "away_ml": -167,
-  "home_ml": 140,
+  "away_ml": -162,
+  "home_ml": 136,
   "book": "DraftKings"
  },
  {
