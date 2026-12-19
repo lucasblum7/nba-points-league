@@ -3677,7 +3677,7 @@
   "spread": 4.5,
   "away_ml": 150,
   "home_ml": -179,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-19",
@@ -3687,7 +3687,7 @@
   "spread": 4.5,
   "away_ml": -179,
   "home_ml": 150,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-19",
@@ -3697,16 +3697,16 @@
   "spread": 6.5,
   "away_ml": 194,
   "home_ml": -235,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-19",
   "away": "Los Angeles Lakers",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 4.5,
+  "spread": 5.5,
   "away_ml": 159,
   "home_ml": -190,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
