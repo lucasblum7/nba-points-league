@@ -3668,5 +3668,15 @@
   "away_ml": -358,
   "home_ml": 286,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-19",
+  "away": "Chicago Bulls",
+  "home": "Dallas Mavericks",
+  "fav": "Dallas Mavericks",
+  "spread": 6.5,
+  "away_ml": 198,
+  "home_ml": -240,
+  "book": "Draft Kings"
  }
 ]
