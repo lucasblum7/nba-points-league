@@ -489,7 +489,9 @@
   "lineup|2026-12-19|Dom": "2026-12-19",
   "lineup|2026-12-19|Lucas": "2026-12-19",
   "lineup|2026-12-19|OJ": "2026-12-19",
-  "lineup|2026-12-19|Parker": "2026-12-19"
+  "lineup|2026-12-19|Parker": "2026-12-19",
+  "odds|Los Angeles Lakers|lock": "2026-12-19",
+  "inj|4900671|Out": "2026-12-19"
  },
  "state": {
   "leads": {
@@ -531,7 +533,7 @@
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
    "LA Clippers": "out",
-   "Los Angeles Lakers": "mid",
+   "Los Angeles Lakers": "lock",
    "Memphis Grizzlies": "mid",
    "Miami Heat": "mid",
    "Milwaukee Bucks": "out",
@@ -620,7 +622,8 @@
    "4395702": "Out",
    "4395651": "Out",
    "4278053": "Out",
-   "4277847": "Out"
+   "4277847": "Out",
+   "4900671": "Out"
   },
   "init": true
  }
