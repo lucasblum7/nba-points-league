@@ -70,11 +70,11 @@
   {
    "id": "401910134",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "0.4 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "LA Clippers",
    "home": "Miami Heat",
-   "away_score": 104,
+   "away_score": 106,
    "home_score": 117,
    "cup": false
   },
@@ -103,8 +103,8 @@
   {
    "id": "401910142",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "27.5 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Los Angeles Lakers",
    "home": "Minnesota Timberwolves",
    "away_score": 131,
@@ -114,8 +114,8 @@
   {
    "id": "401910143",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "4.9 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Sacramento Kings",
    "home": "New Orleans Pelicans",
    "away_score": 123,
@@ -125,11 +125,11 @@
   {
    "id": "401910144",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "9.0 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Chicago Bulls",
    "home": "San Antonio Spurs",
-   "away_score": 110,
+   "away_score": 111,
    "home_score": 107,
    "cup": false
   }
