@@ -3677,17 +3677,17 @@
   "spread": 4.5,
   "away_ml": 145,
   "home_ml": -172,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-19",
   "away": "Portland Trail Blazers",
   "home": "Charlotte Hornets",
   "fav": "Portland Trail Blazers",
-  "spread": 3.5,
-  "away_ml": -162,
-  "home_ml": 136,
-  "book": "Draft Kings"
+  "spread": 4.5,
+  "away_ml": -173,
+  "home_ml": 145,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-19",
@@ -3695,9 +3695,9 @@
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
   "spread": 6.5,
-  "away_ml": 190,
-  "home_ml": -230,
-  "book": "Draft Kings"
+  "away_ml": 197,
+  "home_ml": -238,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-19",
@@ -3707,6 +3707,6 @@
   "spread": 7.5,
   "away_ml": 217,
   "home_ml": -264,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
