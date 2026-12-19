@@ -3604,7 +3604,7 @@
   "away": "LA Clippers",
   "home": "Miami Heat",
   "fav": "Miami Heat",
-  "spread": 10.5,
+  "spread": 9.5,
   "away_ml": 319,
   "home_ml": -406,
   "book": "DraftKings"
@@ -3614,9 +3614,9 @@
   "away": "Phoenix Suns",
   "home": "Milwaukee Bucks",
   "fav": "Phoenix Suns",
-  "spread": 6.5,
-  "away_ml": -237,
-  "home_ml": 196,
+  "spread": 7.5,
+  "away_ml": -285,
+  "home_ml": 232,
   "book": "DraftKings"
  },
  {
@@ -3624,9 +3624,9 @@
   "away": "Los Angeles Lakers",
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
-  "spread": 2.5,
-  "away_ml": 110,
-  "home_ml": -130,
+  "spread": 1.5,
+  "away_ml": -107,
+  "home_ml": -110,
   "book": "DraftKings"
  },
  {
