@@ -3256,5 +3256,13 @@
   "home": "Charlotte Hornets",
   "away_score": 109,
   "home_score": 121
+ },
+ {
+  "id": "401910135",
+  "date": "2026-12-18",
+  "away": "New York Knicks",
+  "home": "Washington Wizards",
+  "away_score": 105,
+  "home_score": 108
  }
 ]
