@@ -6,8 +6,8 @@
    "time": "4:00 PM",
    "away": "Oklahoma City Thunder",
    "home": "Atlanta Hawks",
-   "away_ml": -122,
-   "home_ml": 103
+   "away_ml": -125,
+   "home_ml": 106
   },
   {
    "date": "2026-12-20",
@@ -22,8 +22,8 @@
    "time": "12:00 PM",
    "away": "Washington Wizards",
    "home": "Brooklyn Nets",
-   "away_ml": 129,
-   "home_ml": -154
+   "away_ml": 124,
+   "home_ml": -147
   },
   {
    "date": "2026-12-20",
@@ -62,8 +62,8 @@
    "time": "5:00 PM",
    "away": "Golden State Warriors",
    "home": "Milwaukee Bucks",
-   "away_ml": -198,
-   "home_ml": 165
+   "away_ml": -215,
+   "home_ml": 179
   },
   {
    "date": "2026-12-20",
