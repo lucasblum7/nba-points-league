@@ -3775,7 +3775,7 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 13.5,
-  "away_ml": 503,
+  "away_ml": 504,
   "home_ml": -700,
   "book": "Draft Kings"
  },
@@ -3784,9 +3784,9 @@
   "away": "Golden State Warriors",
   "home": "Milwaukee Bucks",
   "fav": "Golden State Warriors",
-  "spread": 4.5,
-  "away_ml": -179,
-  "home_ml": 150,
+  "spread": 3.5,
+  "away_ml": -161,
+  "home_ml": 136,
   "book": "Draft Kings"
  },
  {
