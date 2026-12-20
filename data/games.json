@@ -3376,5 +3376,13 @@
   "home": "Denver Nuggets",
   "away_score": 114,
   "home_score": 106
+ },
+ {
+  "id": "401910149",
+  "date": "2026-12-20",
+  "away": "Washington Wizards",
+  "home": "Brooklyn Nets",
+  "away_score": 102,
+  "home_score": 105
  }
 ]
