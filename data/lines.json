@@ -3711,6 +3711,16 @@
  },
  {
   "date": "2026-12-20",
+  "away": "Detroit Pistons",
+  "home": "Boston Celtics",
+  "fav": "Boston Celtics",
+  "spread": 6.5,
+  "away_ml": 207,
+  "home_ml": -251,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-20",
   "away": "Washington Wizards",
   "home": "Brooklyn Nets",
   "fav": "Brooklyn Nets",
@@ -3775,7 +3785,7 @@
   "home": "Toronto Raptors",
   "fav": "Houston Rockets",
   "spread": 7.5,
-  "away_ml": -308,
+  "away_ml": -307,
   "home_ml": 249,
   "book": "Draft Kings"
  }

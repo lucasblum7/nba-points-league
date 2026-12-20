@@ -3360,5 +3360,13 @@
   "home": "Charlotte Hornets",
   "away_score": 119,
   "home_score": 108
+ },
+ {
+  "id": "401910147",
+  "date": "2026-12-19",
+  "away": "Chicago Bulls",
+  "home": "Dallas Mavericks",
+  "away_score": 107,
+  "home_score": 128
  }
 ]
