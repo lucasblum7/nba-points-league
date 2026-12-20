@@ -27,22 +27,22 @@
    "id": "401910147",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "1:53 - 3rd",
+   "detail": "8:55 - 4th",
    "away": "Chicago Bulls",
    "home": "Dallas Mavericks",
-   "away_score": 72,
-   "home_score": 86,
+   "away_score": 85,
+   "home_score": 99,
    "cup": false
   },
   {
    "id": "401910148",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "8:58 - 2nd",
+   "detail": "3:38 - 2nd",
    "away": "Los Angeles Lakers",
    "home": "Denver Nuggets",
-   "away_score": 37,
-   "home_score": 38,
+   "away_score": 53,
+   "home_score": 46,
    "cup": false
   }
  ]
