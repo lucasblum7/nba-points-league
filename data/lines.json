@@ -3715,9 +3715,9 @@
   "home": "Brooklyn Nets",
   "fav": "Brooklyn Nets",
   "spread": 3.5,
-  "away_ml": 130,
-  "home_ml": -154,
-  "book": "Draft Kings"
+  "away_ml": 128,
+  "home_ml": -152,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3727,7 +3727,7 @@
   "spread": 8.5,
   "away_ml": 267,
   "home_ml": -332,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3735,9 +3735,9 @@
   "home": "Memphis Grizzlies",
   "fav": "Memphis Grizzlies",
   "spread": 4.5,
-  "away_ml": 149,
-  "home_ml": -178,
-  "book": "Draft Kings"
+  "away_ml": 150,
+  "home_ml": -179,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3747,7 +3747,7 @@
   "spread": 13.5,
   "away_ml": 480,
   "home_ml": -660,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3757,7 +3757,7 @@
   "spread": 10.5,
   "away_ml": -422,
   "home_ml": 330,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3767,6 +3767,6 @@
   "spread": 7.5,
   "away_ml": -307,
   "home_ml": 249,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
