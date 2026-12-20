@@ -5,22 +5,22 @@
    "id": "401910145",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "8:01 - 3rd",
    "away": "Portland Trail Blazers",
    "home": "Charlotte Hornets",
-   "away_score": 49,
-   "home_score": 56,
+   "away_score": 65,
+   "home_score": 71,
    "cup": false
   },
   {
    "id": "401910146",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "9:06 - 1st",
+   "detail": "2:41 - 1st",
    "away": "Orlando Magic",
    "home": "Atlanta Hawks",
-   "away_score": 1,
-   "home_score": 2,
+   "away_score": 17,
+   "home_score": 16,
    "cup": false
   },
   {
