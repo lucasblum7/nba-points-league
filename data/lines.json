@@ -3754,9 +3754,9 @@
   "away": "Indiana Pacers",
   "home": "LA Clippers",
   "fav": "Indiana Pacers",
-  "spread": 5.5,
-  "away_ml": -202,
-  "home_ml": 168,
+  "spread": 4.5,
+  "away_ml": -185,
+  "home_ml": 155,
   "book": "DraftKings"
  },
  {

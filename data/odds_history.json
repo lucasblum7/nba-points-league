@@ -1410,16 +1410,16 @@
  "2026-12-20": {
   "Atlanta Hawks": 94.1,
   "Boston Celtics": 100.0,
-  "Brooklyn Nets": 1.0,
+  "Brooklyn Nets": 0.9,
   "Charlotte Hornets": 5.8,
-  "Chicago Bulls": 5.7,
-  "Cleveland Cavaliers": 58.5,
-  "Dallas Mavericks": 58.4,
+  "Chicago Bulls": 5.8,
+  "Cleveland Cavaliers": 58.7,
+  "Dallas Mavericks": 58.3,
   "Denver Nuggets": 89.2,
   "Detroit Pistons": 95.6,
   "Golden State Warriors": 29.6,
   "Houston Rockets": 100.0,
-  "Indiana Pacers": 41.4,
+  "Indiana Pacers": 40.9,
   "LA Clippers": 0.1,
   "Los Angeles Lakers": 99.3,
   "Memphis Grizzlies": 60.0,
@@ -1431,12 +1431,12 @@
   "Oklahoma City Thunder": 60.6,
   "Orlando Magic": 77.6,
   "Philadelphia 76ers": 96.9,
-  "Phoenix Suns": 26.4,
+  "Phoenix Suns": 26.5,
   "Portland Trail Blazers": 80.7,
   "Sacramento Kings": 0.0,
   "San Antonio Spurs": 100.0,
-  "Toronto Raptors": 25.5,
+  "Toronto Raptors": 25.7,
   "Utah Jazz": 0.3,
-  "Washington Wizards": 3.3
+  "Washington Wizards": 3.4
  }
 }
