@@ -3784,9 +3784,9 @@
   "away": "Golden State Warriors",
   "home": "Milwaukee Bucks",
   "fav": "Golden State Warriors",
-  "spread": 3.5,
-  "away_ml": -161,
-  "home_ml": 135,
+  "spread": 5.5,
+  "away_ml": -192,
+  "home_ml": 161,
   "book": "DraftKings"
  },
  {
