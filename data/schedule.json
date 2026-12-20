@@ -6,24 +6,16 @@
    "time": "4:00 PM",
    "away": "Orlando Magic",
    "home": "Atlanta Hawks",
-   "away_ml": 140,
-   "home_ml": -166
-  },
-  {
-   "date": "2026-12-19",
-   "time": "3:00 PM",
-   "away": "Portland Trail Blazers",
-   "home": "Charlotte Hornets",
-   "away_ml": -169,
-   "home_ml": 142
+   "away_ml": 135,
+   "home_ml": -160
   },
   {
    "date": "2026-12-19",
    "time": "5:00 PM",
    "away": "Chicago Bulls",
    "home": "Dallas Mavericks",
-   "away_ml": 197,
-   "home_ml": -238
+   "away_ml": 171,
+   "home_ml": -205
   },
   {
    "date": "2026-12-19",
