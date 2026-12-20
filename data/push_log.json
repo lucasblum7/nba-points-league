@@ -9,7 +9,8 @@
   "recap|2026-12-15",
   "recap|2026-12-16",
   "recap|2026-12-17",
-  "recap|2026-12-18"
+  "recap|2026-12-18",
+  "recap|2026-12-19"
  ],
  "sent": {
   "inj|3945274|Out": "2026-12-09",
@@ -517,7 +518,14 @@
   "final|401910147|OJ": "2026-12-19",
   "final|401910147|Lucas": "2026-12-19",
   "close|401910148|Lucas": "2026-12-19",
-  "close|401910148|Dom": "2026-12-19"
+  "close|401910148|Dom": "2026-12-19",
+  "final|401910148|Lucas": "2026-12-19",
+  "final|401910148|Dom": "2026-12-19",
+  "recap|2026-12-19|Darin": "2026-12-19",
+  "recap|2026-12-19|Dom": "2026-12-19",
+  "recap|2026-12-19|Lucas": "2026-12-19",
+  "recap|2026-12-19|OJ": "2026-12-19",
+  "recap|2026-12-19|Parker": "2026-12-19"
  },
  "state": {
   "leads": {
@@ -559,7 +567,7 @@
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
    "LA Clippers": "out",
-   "Los Angeles Lakers": "mid",
+   "Los Angeles Lakers": "lock",
    "Memphis Grizzlies": "mid",
    "Miami Heat": "mid",
    "Milwaukee Bucks": "out",

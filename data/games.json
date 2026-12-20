@@ -3368,5 +3368,13 @@
   "home": "Dallas Mavericks",
   "away_score": 107,
   "home_score": 128
+ },
+ {
+  "id": "401910148",
+  "date": "2026-12-19",
+  "away": "Los Angeles Lakers",
+  "home": "Denver Nuggets",
+  "away_score": 114,
+  "home_score": 106
  }
 ]
