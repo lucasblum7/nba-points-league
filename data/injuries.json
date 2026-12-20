@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19T18",
+ "as_of": "2026-12-19T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -1123,6 +1123,23 @@
     "pts": 24.5,
     "reb": 6.5,
     "ast": 7.5,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Orlando Magic",
+   "id": "4348700",
+   "name": "Goga Bitadze",
+   "status": "Out",
+   "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 24.0,
+    "min": 18.708334,
+    "pts": 5.75,
+    "reb": 5.8333335,
+    "ast": 0.9166667,
     "this_season": true
    }
   },
