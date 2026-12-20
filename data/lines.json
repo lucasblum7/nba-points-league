@@ -3711,13 +3711,23 @@
  },
  {
   "date": "2026-12-20",
+  "away": "Oklahoma City Thunder",
+  "home": "Atlanta Hawks",
+  "fav": "Oklahoma City Thunder",
+  "spread": 1.5,
+  "away_ml": -122,
+  "home_ml": 103,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-20",
   "away": "Detroit Pistons",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 6.5,
   "away_ml": 207,
   "home_ml": -251,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3727,7 +3737,7 @@
   "spread": 3.5,
   "away_ml": 129,
   "home_ml": -154,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3737,7 +3747,7 @@
   "spread": 8.5,
   "away_ml": 267,
   "home_ml": -332,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3747,7 +3757,7 @@
   "spread": 3.5,
   "away_ml": -150,
   "home_ml": 127,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3755,9 +3765,9 @@
   "home": "Memphis Grizzlies",
   "fav": "Memphis Grizzlies",
   "spread": 4.5,
-  "away_ml": 150,
-  "home_ml": -179,
-  "book": "Draft Kings"
+  "away_ml": 142,
+  "home_ml": -169,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3767,7 +3777,7 @@
   "spread": 13.5,
   "away_ml": 480,
   "home_ml": -660,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3777,7 +3787,7 @@
   "spread": 10.5,
   "away_ml": -422,
   "home_ml": 330,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3785,8 +3795,8 @@
   "home": "Toronto Raptors",
   "fav": "Houston Rockets",
   "spread": 7.5,
-  "away_ml": -307,
+  "away_ml": -308,
   "home_ml": 249,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
