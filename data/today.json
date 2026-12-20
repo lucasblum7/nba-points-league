@@ -16,33 +16,33 @@
    "id": "401910146",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "10:29 - 4th",
+   "detail": "5:36 - 4th",
    "away": "Orlando Magic",
    "home": "Atlanta Hawks",
-   "away_score": 73,
-   "home_score": 80,
+   "away_score": 84,
+   "home_score": 89,
    "cup": false
   },
   {
    "id": "401910147",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "2:41 - 2nd",
+   "detail": "Halftime",
    "away": "Chicago Bulls",
    "home": "Dallas Mavericks",
-   "away_score": 41,
-   "home_score": 53,
+   "away_score": 45,
+   "home_score": 60,
    "cup": false
   },
   {
    "id": "401910148",
    "time": "6:00 PM",
-   "state": "pre",
-   "detail": "12/19 - 9:00 PM EST",
+   "state": "in",
+   "detail": "8:13 - 1st",
    "away": "Los Angeles Lakers",
    "home": "Denver Nuggets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 8,
+   "home_score": 9,
    "cup": false
   }
  ]

@@ -65,7 +65,7 @@
   "Brooklyn Nets": {
    "playoffs": 0.8,
    "top6": 0.0,
-   "playin": 4.4,
+   "playin": 4.3,
    "proj_w": 27.4,
    "proj_l": 54.6,
    "seed": 13.2,
@@ -178,7 +178,7 @@
   },
   "Dallas Mavericks": {
    "playoffs": 55.0,
-   "top6": 25.4,
+   "top6": 25.5,
    "playin": 63.8,
    "proj_w": 43.3,
    "proj_l": 38.7,
@@ -219,7 +219,7 @@
   },
   "Denver Nuggets": {
    "playoffs": 92.9,
-   "top6": 77.2,
+   "top6": 77.1,
    "playin": 22.2,
    "proj_w": 49.6,
    "proj_l": 32.4,
@@ -340,7 +340,7 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 36.1,
+   "playoffs": 36.0,
    "top6": 6.4,
    "playin": 68.6,
    "proj_w": 37.5,
@@ -450,8 +450,8 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 60.6,
-   "top6": 29.5,
-   "playin": 62.5,
+   "top6": 29.4,
+   "playin": 62.6,
    "proj_w": 44.0,
    "proj_l": 38.0,
    "seed": 7.6,
@@ -538,9 +538,9 @@
   "Minnesota Timberwolves": {
    "playoffs": 95.5,
    "top6": 84.4,
-   "playin": 15.3,
-   "proj_w": 50.8,
-   "proj_l": 31.2,
+   "playin": 15.4,
+   "proj_w": 50.7,
+   "proj_l": 31.3,
    "seed": 4.7,
    "conf": "West",
    "rating": 3.0,
@@ -617,7 +617,7 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 59.6,
-   "top6": 21.5,
+   "top6": 21.6,
    "playin": 65.0,
    "proj_w": 42.7,
    "proj_l": 39.3,
@@ -700,7 +700,7 @@
   "Philadelphia 76ers": {
    "playoffs": 96.3,
    "top6": 87.2,
-   "playin": 12.7,
+   "playin": 12.6,
    "proj_w": 49.1,
    "proj_l": 32.9,
    "seed": 4.2,
@@ -753,7 +753,7 @@
   "Portland Trail Blazers": {
    "playoffs": 79.7,
    "top6": 51.7,
-   "playin": 45.6,
+   "playin": 45.5,
    "proj_w": 46.4,
    "proj_l": 35.6,
    "seed": 6.6,
@@ -853,8 +853,8 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 27.8,
-   "top6": 3.6,
+   "playoffs": 27.9,
+   "top6": 3.5,
    "playin": 62.6,
    "proj_w": 36.2,
    "proj_l": 45.8,
@@ -916,7 +916,7 @@
   "Washington Wizards": {
    "playoffs": 3.0,
    "top6": 0.3,
-   "playin": 13.3,
+   "playin": 13.2,
    "proj_w": 30.0,
    "proj_l": 52.0,
    "seed": 12.3,

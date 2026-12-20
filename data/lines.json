@@ -3725,8 +3725,8 @@
   "home": "Memphis Grizzlies",
   "fav": "Memphis Grizzlies",
   "spread": 4.5,
-  "away_ml": 152,
-  "home_ml": -181,
+  "away_ml": 148,
+  "home_ml": -176,
   "book": "DraftKings"
  },
  {
@@ -3737,6 +3737,16 @@
   "spread": 13.5,
   "away_ml": 480,
   "home_ml": -660,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-20",
+  "away": "San Antonio Spurs",
+  "home": "New Orleans Pelicans",
+  "fav": "San Antonio Spurs",
+  "spread": 10.5,
+  "away_ml": -425,
+  "home_ml": 332,
   "book": "DraftKings"
  },
  {
