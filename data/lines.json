@@ -3725,8 +3725,8 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 9.5,
-  "away_ml": 291,
-  "home_ml": -366,
+  "away_ml": 293,
+  "home_ml": -369,
   "book": "DraftKings"
  },
  {
@@ -3785,8 +3785,8 @@
   "home": "Milwaukee Bucks",
   "fav": "Golden State Warriors",
   "spread": 3.5,
-  "away_ml": -155,
-  "home_ml": 131,
+  "away_ml": -161,
+  "home_ml": 135,
   "book": "DraftKings"
  },
  {

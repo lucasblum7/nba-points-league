@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20T09",
+ "as_of": "2026-12-20T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -399,10 +399,10 @@
    "team": "Detroit Pistons",
    "id": "4433621",
    "name": "Jalen Duren",
-   "status": "Day-To-Day",
-   "comment": "Duren (hamstring) is questionable for Sunday's game in Boston.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+   "return": "2026-12-22",
+   "fantasy": "OUT",
    "stats": {
     "gp": 3.0,
     "min": 18.666666,
@@ -501,10 +501,10 @@
    "team": "Golden State Warriors",
    "id": "6589",
    "name": "Draymond Green",
-   "status": "Day-To-Day",
-   "comment": "Green (abdomen) is questionable to face the Bucks on Sunday.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+   "return": "2026-12-22",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 25.904762,
@@ -570,7 +570,7 @@
    "id": "4997536",
    "name": "Gui Santos",
    "status": "Day-To-Day",
-   "comment": "Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee.",
+   "comment": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
    "return": "2026-12-20",
    "fantasy": "GTD",
    "stats": {
@@ -855,47 +855,13 @@
    }
   },
   {
-   "team": "Miami Heat",
-   "id": "4278053",
-   "name": "Davion Mitchell",
-   "status": "Day-To-Day",
-   "comment": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 35.423077,
-    "pts": 15.730769,
-    "reb": 2.5384614,
-    "ast": 8.884615,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "3059319",
-   "name": "Andrew Wiggins",
-   "status": "Day-To-Day",
-   "comment": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 24.076923,
-    "pts": 8.461538,
-    "reb": 2.7307692,
-    "ast": 1.4230769,
-    "this_season": true
-   }
-  },
-  {
    "team": "Milwaukee Bucks",
    "id": "5164559",
    "name": "Nate Ament",
-   "status": "Day-To-Day",
-   "comment": "Ament (back) is questionable for Sunday's game against Golden State.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Ament (back) has been ruled out for Sunday's game against Golden State.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 19.08,
@@ -926,10 +892,10 @@
    "team": "Milwaukee Bucks",
    "id": "2991043",
    "name": "Caris LeVert",
-   "status": "Day-To-Day",
-   "comment": "LeVert (knee) is questionable for Sunday's game versus the Warriors.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
     "min": 10.909091,
@@ -978,7 +944,7 @@
    "id": "3934673",
    "name": "Donte DiVincenzo",
    "status": "Out",
-   "comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
    "return": "2027-01-03",
    "fantasy": "OUT",
    "stats": {
@@ -1132,8 +1098,8 @@
    "name": "Goga Bitadze",
    "status": "Day-To-Day",
    "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "return": "2027-10-01",
+   "fantasy": "OFS",
    "stats": {
     "gp": 25.0,
     "min": 18.88,
@@ -1206,6 +1172,40 @@
   },
   {
    "team": "Philadelphia 76ers",
+   "id": "4870562",
+   "name": "Dominick Barlow",
+   "status": "Day-To-Day",
+   "comment": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 10.0,
+    "min": 18.6,
+    "pts": 8.9,
+    "reb": 4.9,
+    "ast": 0.6,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "id": "3059318",
+   "name": "Joel Embiid",
+   "status": "Day-To-Day",
+   "comment": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 31.857143,
+    "pts": 20.095238,
+    "reb": 8.809524,
+    "ast": 4.3333335,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
    "id": "4871141",
    "name": "Ariel Hukporti",
    "status": "Out",
@@ -1242,10 +1242,10 @@
    "team": "Phoenix Suns",
    "id": "3155526",
    "name": "Dillon Brooks",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 29.148148,
@@ -1503,7 +1503,7 @@
    "status": "Out",
    "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
    "return": "2027-10-01",
-   "fantasy": "OUT",
+   "fantasy": "OFS",
    "stats": {
     "gp": 25.0,
     "min": 28.92,
@@ -1627,29 +1627,12 @@
   },
   {
    "team": "Washington Wizards",
-   "id": "6583",
-   "name": "Anthony Davis",
-   "status": "Day-To-Day",
-   "comment": "Davis (back) is questionable for Sunday's game in Brooklyn.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 34.583332,
-    "pts": 24.75,
-    "reb": 11.208333,
-    "ast": 2.5416667,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
    "id": "5238230",
    "name": "Tre Johnson",
-   "status": "Day-To-Day",
-   "comment": "Johnson is questionable for Sunday's game against the Nets with a right knee contusion.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+   "return": "2026-12-22",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 18.807692,
@@ -1698,8 +1681,8 @@
    "id": "4433134",
    "name": "Scottie Barnes",
    "status": "Out",
-   "comment": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
-   "return": "2026-12-22",
+   "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
+   "return": "2026-12-28",
    "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
@@ -1707,23 +1690,6 @@
     "pts": 28.05,
     "reb": 6.8,
     "ast": 5.55,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "4431893",
-   "name": "Jamison Battle",
-   "status": "Day-To-Day",
-   "comment": "Battle (back) is questionable for Sunday's game versus the Rockets.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 20.24,
-    "pts": 9.76,
-    "reb": 2.96,
-    "ast": 0.48,
     "this_season": true
    }
   },
@@ -1766,9 +1732,9 @@
    "id": "4411057",
    "name": "Kevin McCullar Jr.",
    "status": "Day-To-Day",
-   "comment": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "comment": "",
+   "return": "",
+   "fantasy": "",
    "stats": {
     "gp": 21.0,
     "min": 7.3809524,
@@ -1782,33 +1748,16 @@
    "team": "Toronto Raptors",
    "id": "3134908",
    "name": "Jakob Poeltl",
-   "status": "Day-To-Day",
-   "comment": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+   "return": "2026-12-22",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 25.96,
     "pts": 10.56,
     "reb": 7.24,
     "ast": 1.72,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "4432241",
-   "name": "Jamal Shead",
-   "status": "Day-To-Day",
-   "comment": "Shead is questionable to play Saturday against the Rockets due to an illness.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 23.296297,
-    "pts": 7.6666665,
-    "reb": 1.7777778,
-    "ast": 6.037037,
     "this_season": true
    }
   },
@@ -1911,6 +1860,23 @@
     "pts": 3.4705882,
     "reb": 2.0588236,
     "ast": 0.29411766,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "id": "4595400",
+   "name": "Olivier-Maxence Prosper",
+   "status": "Day-To-Day",
+   "comment": "Prosper (head) has been downgraded to questionable for Sunday's game against Phoenix.",
+   "return": "2026-12-20",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 20.0,
+    "min": 11.4,
+    "pts": 5.3,
+    "reb": 2.05,
+    "ast": 0.45,
     "this_season": true
    }
   },
