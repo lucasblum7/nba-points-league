@@ -16,22 +16,22 @@
    "id": "401910146",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "1:56 - 3rd",
+   "detail": "10:29 - 4th",
    "away": "Orlando Magic",
    "home": "Atlanta Hawks",
-   "away_score": 67,
-   "home_score": 74,
+   "away_score": 73,
+   "home_score": 80,
    "cup": false
   },
   {
    "id": "401910147",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "8:13 - 2nd",
+   "detail": "2:41 - 2nd",
    "away": "Chicago Bulls",
    "home": "Dallas Mavericks",
-   "away_score": 28,
-   "home_score": 42,
+   "away_score": 41,
+   "home_score": 53,
    "cup": false
   },
   {
