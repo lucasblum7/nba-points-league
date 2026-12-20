@@ -3708,5 +3708,35 @@
   "away_ml": 217,
   "home_ml": -264,
   "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-20",
+  "away": "Phoenix Suns",
+  "home": "Memphis Grizzlies",
+  "fav": "Memphis Grizzlies",
+  "spread": 4.5,
+  "away_ml": 149,
+  "home_ml": -177,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-20",
+  "away": "Sacramento Kings",
+  "home": "Miami Heat",
+  "fav": "Miami Heat",
+  "spread": 13.5,
+  "away_ml": 415,
+  "home_ml": -551,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-20",
+  "away": "Houston Rockets",
+  "home": "Toronto Raptors",
+  "fav": "Houston Rockets",
+  "spread": 7.5,
+  "away_ml": -307,
+  "home_ml": 249,
+  "book": "Draft Kings"
  }
 ]
