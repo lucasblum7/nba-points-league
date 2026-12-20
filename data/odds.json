@@ -164,8 +164,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 58.6,
-   "top6": 30.1,
-   "playin": 60.7,
+   "top6": 30.0,
+   "playin": 60.6,
    "proj_w": 43.8,
    "proj_l": 38.2,
    "seed": 7.7,
@@ -190,9 +190,9 @@
    "prev": 57.6
   },
   "Denver Nuggets": {
-   "playoffs": 89.1,
-   "top6": 69.7,
-   "playin": 29.2,
+   "playoffs": 89.2,
+   "top6": 69.8,
+   "playin": 29.0,
    "proj_w": 48.5,
    "proj_l": 33.5,
    "seed": 5.6,
@@ -237,8 +237,8 @@
   },
   "Golden State Warriors": {
    "playoffs": 30.3,
-   "top6": 9.1,
-   "playin": 60.6,
+   "top6": 9.2,
+   "playin": 60.5,
    "proj_w": 40.2,
    "proj_l": 41.8,
    "seed": 9.3,
@@ -379,9 +379,9 @@
    "prev": 0.1
   },
   "Los Angeles Lakers": {
-   "playoffs": 99.3,
-   "top6": 97.2,
-   "playin": 2.8,
+   "playoffs": 99.4,
+   "top6": 97.3,
+   "playin": 2.7,
    "proj_w": 55.1,
    "proj_l": 26.9,
    "seed": 3.2,
@@ -398,11 +398,11 @@
    "prev": 99.4
   },
   "Memphis Grizzlies": {
-   "playoffs": 59.2,
-   "top6": 29.1,
-   "playin": 63.0,
-   "proj_w": 44.0,
-   "proj_l": 38.0,
+   "playoffs": 58.6,
+   "top6": 28.3,
+   "playin": 63.5,
+   "proj_w": 43.9,
+   "proj_l": 38.1,
    "seed": 7.7,
    "conf": "West",
    "rating": -0.1,
@@ -419,6 +419,13 @@
      "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
     {
+     "name": "Cameron Boozer",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.74,
+     "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns."
+    },
+    {
      "name": "GG Jackson",
      "status": "Out",
      "games": 14,
@@ -426,7 +433,7 @@
      "comment": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
     }
    ],
-   "injury_wins": -0.6,
+   "injury_wins": -0.7,
    "sos_rank": 2,
    "games_left": 53,
    "prev": 59.8
@@ -486,8 +493,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 95.6,
-   "top6": 84.8,
-   "playin": 14.9,
+   "top6": 85.0,
+   "playin": 14.7,
    "proj_w": 50.8,
    "proj_l": 31.2,
    "seed": 4.7,
@@ -567,7 +574,7 @@
   "Oklahoma City Thunder": {
    "playoffs": 60.6,
    "top6": 22.0,
-   "playin": 64.8,
+   "playin": 64.6,
    "proj_w": 42.8,
    "proj_l": 39.2,
    "seed": 8.2,
@@ -666,12 +673,12 @@
    "prev": 96.1
   },
   "Phoenix Suns": {
-   "playoffs": 26.1,
-   "top6": 6.8,
-   "playin": 55.7,
-   "proj_w": 39.4,
-   "proj_l": 42.6,
-   "seed": 9.6,
+   "playoffs": 26.6,
+   "top6": 7.1,
+   "playin": 56.0,
+   "proj_w": 39.5,
+   "proj_l": 42.5,
+   "seed": 9.5,
    "conf": "West",
    "rating": -0.5,
    "rating_wins": 39.8,
@@ -700,9 +707,9 @@
    "prev": 27.4
   },
   "Portland Trail Blazers": {
-   "playoffs": 80.9,
-   "top6": 51.7,
-   "playin": 45.4,
+   "playoffs": 80.8,
+   "top6": 51.8,
+   "playin": 45.3,
    "proj_w": 46.4,
    "proj_l": 35.6,
    "seed": 6.6,

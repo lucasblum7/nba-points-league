@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20T06",
+ "as_of": "2026-12-20T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -1817,9 +1817,9 @@
    "id": "5041935",
    "name": "Cameron Boozer",
    "status": "Out",
-   "comment": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 30.875,
