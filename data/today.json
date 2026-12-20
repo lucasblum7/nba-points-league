@@ -38,11 +38,11 @@
    "id": "401910148",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "3:54 - 3rd",
+   "detail": "End of 3rd",
    "away": "Los Angeles Lakers",
    "home": "Denver Nuggets",
-   "away_score": 80,
-   "home_score": 81,
+   "away_score": 84,
+   "home_score": 86,
    "cup": false
   }
  ]
