@@ -4,11 +4,11 @@
   {
    "id": "401910145",
    "time": "3:00 PM",
-   "state": "in",
-   "detail": "2:35 - OT",
+   "state": "post",
+   "detail": "Final/OT",
    "away": "Portland Trail Blazers",
    "home": "Charlotte Hornets",
-   "away_score": 111,
+   "away_score": 119,
    "home_score": 108,
    "cup": false
   },
@@ -16,22 +16,22 @@
    "id": "401910146",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "8:15 - 3rd",
+   "detail": "1:56 - 3rd",
    "away": "Orlando Magic",
    "home": "Atlanta Hawks",
-   "away_score": 54,
-   "home_score": 62,
+   "away_score": 67,
+   "home_score": 74,
    "cup": false
   },
   {
    "id": "401910147",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "1:36 - 1st",
+   "detail": "8:13 - 2nd",
    "away": "Chicago Bulls",
    "home": "Dallas Mavericks",
-   "away_score": 15,
-   "home_score": 29,
+   "away_score": 28,
+   "home_score": 42,
    "cup": false
   },
   {

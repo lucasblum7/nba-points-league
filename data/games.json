@@ -3344,5 +3344,13 @@
   "home": "Washington Wizards",
   "away_score": 105,
   "home_score": 108
+ },
+ {
+  "id": "401910145",
+  "date": "2026-12-19",
+  "away": "Portland Trail Blazers",
+  "home": "Charlotte Hornets",
+  "away_score": 119,
+  "home_score": 108
  }
 ]
