@@ -3715,8 +3715,8 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 1.5,
-  "away_ml": -110,
-  "home_ml": -107,
+  "away_ml": -107,
+  "home_ml": -111,
   "book": "DraftKings"
  },
  {
@@ -3724,9 +3724,9 @@
   "away": "Detroit Pistons",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
-  "spread": 9.5,
-  "away_ml": 293,
-  "home_ml": -369,
+  "spread": 8.5,
+  "away_ml": 281,
+  "home_ml": -351,
   "book": "DraftKings"
  },
  {
@@ -3785,8 +3785,8 @@
   "home": "Milwaukee Bucks",
   "fav": "Golden State Warriors",
   "spread": 5.5,
-  "away_ml": -192,
-  "home_ml": 161,
+  "away_ml": -204,
+  "home_ml": 170,
   "book": "DraftKings"
  },
  {

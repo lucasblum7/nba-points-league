@@ -38,22 +38,22 @@
    "id": "401910152",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "4:10 - 1st",
+   "detail": "11:09 - 2nd",
    "away": "Utah Jazz",
    "home": "Cleveland Cavaliers",
-   "away_score": 22,
-   "home_score": 17,
+   "away_score": 33,
+   "home_score": 25,
    "cup": false
   },
   {
    "id": "401910153",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "2:50 - 1st",
+   "detail": "8:01 - 2nd",
    "away": "Sacramento Kings",
    "home": "Miami Heat",
-   "away_score": 19,
-   "home_score": 30,
+   "away_score": 29,
+   "home_score": 45,
    "cup": false
   },
   {
