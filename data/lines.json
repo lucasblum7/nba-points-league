@@ -3724,7 +3724,7 @@
   "away": "Detroit Pistons",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
-  "spread": 6.5,
+  "spread": 7.5,
   "away_ml": 229,
   "home_ml": -280,
   "book": "DraftKings"
@@ -3765,8 +3765,8 @@
   "home": "Memphis Grizzlies",
   "fav": "Memphis Grizzlies",
   "spread": 4.5,
-  "away_ml": 154,
-  "home_ml": -184,
+  "away_ml": 149,
+  "home_ml": -178,
   "book": "DraftKings"
  },
  {
