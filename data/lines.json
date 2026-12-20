@@ -3734,9 +3734,9 @@
   "away": "Washington Wizards",
   "home": "Brooklyn Nets",
   "fav": "Brooklyn Nets",
-  "spread": 2.5,
-  "away_ml": 110,
-  "home_ml": -130,
+  "spread": 1.5,
+  "away_ml": 101,
+  "home_ml": -120,
   "book": "DraftKings"
  },
  {
@@ -3805,8 +3805,8 @@
   "home": "Toronto Raptors",
   "fav": "Houston Rockets",
   "spread": 8.5,
-  "away_ml": -303,
-  "home_ml": 246,
+  "away_ml": -325,
+  "home_ml": 262,
   "book": "DraftKings"
  }
 ]
