@@ -4,12 +4,12 @@
   {
    "id": "401910149",
    "time": "12:00 PM",
-   "state": "pre",
-   "detail": "12/20 - 3:00 PM EST",
+   "state": "in",
+   "detail": "8:43 - 1st",
    "away": "Washington Wizards",
    "home": "Brooklyn Nets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 9,
+   "home_score": 8,
    "cup": false
   },
   {
