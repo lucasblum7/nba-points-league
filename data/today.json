@@ -16,22 +16,22 @@
    "id": "401910150",
    "time": "12:30 PM",
    "state": "in",
-   "detail": "5:04 - 4th",
+   "detail": "3.8 - 4th",
    "away": "Houston Rockets",
    "home": "Toronto Raptors",
-   "away_score": 95,
-   "home_score": 89,
+   "away_score": 103,
+   "home_score": 106,
    "cup": false
   },
   {
    "id": "401910151",
    "time": "1:00 PM",
    "state": "in",
-   "detail": "42.1 - 3rd",
+   "detail": "7:32 - 4th",
    "away": "Phoenix Suns",
    "home": "Memphis Grizzlies",
-   "away_score": 82,
-   "home_score": 74,
+   "away_score": 91,
+   "home_score": 84,
    "cup": false
   },
   {
