@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20T00",
+ "as_of": "2026-12-20T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -202,10 +202,10 @@
    "team": "Chicago Bulls",
    "id": "5242496",
    "name": "Noa Essengue",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 13.52,
@@ -219,10 +219,10 @@
    "team": "Chicago Bulls",
    "id": "4397189",
    "name": "Jalen Smith",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 25.541666,
@@ -273,7 +273,7 @@
    "status": "Out",
    "comment": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
    "return": "2026-12-22",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": null
   },
   {
@@ -283,7 +283,7 @@
    "status": "Out",
    "comment": "De Larrea (knee) won't play Saturday versus the Bulls.",
    "return": "2026-12-22",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 4.0,
     "min": 11.5,
@@ -300,7 +300,7 @@
    "status": "Out",
    "comment": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
    "return": "2026-12-22",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -314,10 +314,10 @@
    "team": "Dallas Mavericks",
    "id": "6442",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
    "return": "2026-12-22",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 30.8,
@@ -334,7 +334,7 @@
    "status": "Out",
    "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
    "return": "2026-12-22",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
     "min": 16.428572,
@@ -365,10 +365,10 @@
    "team": "Denver Nuggets",
    "id": "4698719",
    "name": "Trevon Brazile",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 18.0,
@@ -790,10 +790,10 @@
    "team": "Los Angeles Lakers",
    "id": "3945274",
    "name": "Luka Doncic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 36.391304,
@@ -810,7 +810,7 @@
    "status": "Out",
    "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
     "min": 2.7142856,
@@ -824,10 +824,10 @@
    "team": "Los Angeles Lakers",
    "id": "5060631",
    "name": "Adou Thiero",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 8.916667,
@@ -841,10 +841,10 @@
    "team": "Los Angeles Lakers",
    "id": "3907498",
    "name": "Matisse Thybulle",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 23.555555,
@@ -1130,16 +1130,16 @@
    "team": "Orlando Magic",
    "id": "4348700",
    "name": "Goga Bitadze",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
-    "gp": 24.0,
-    "min": 18.708334,
-    "pts": 5.75,
-    "reb": 5.8333335,
-    "ast": 0.9166667,
+    "gp": 25.0,
+    "min": 18.88,
+    "pts": 5.68,
+    "reb": 6.08,
+    "ast": 0.92,
     "this_season": true
    }
   },
@@ -1886,7 +1886,7 @@
    "name": "Lawson Lovering",
    "status": "Day-To-Day",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "return": "2026-12-19",
+   "return": "2026-12-21",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
@@ -1931,7 +1931,7 @@
    "status": "Out",
    "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
    "return": "2026-12-21",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 1.0,
     "min": 6.0,
