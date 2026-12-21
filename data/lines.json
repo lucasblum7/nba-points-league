@@ -3811,13 +3811,23 @@
  },
  {
   "date": "2026-12-21",
+  "away": "Portland Trail Blazers",
+  "home": "Brooklyn Nets",
+  "fav": "Portland Trail Blazers",
+  "spread": 5.5,
+  "away_ml": -228,
+  "home_ml": 189,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-21",
   "away": "Philadelphia 76ers",
   "home": "Charlotte Hornets",
   "fav": "Philadelphia 76ers",
   "spread": 1.5,
   "away_ml": -109,
   "home_ml": -109,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3827,7 +3837,7 @@
   "spread": 2.5,
   "away_ml": 109,
   "home_ml": -128,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3837,7 +3847,7 @@
   "spread": 10.5,
   "away_ml": 312,
   "home_ml": -396,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3847,7 +3857,7 @@
   "spread": 8.5,
   "away_ml": 258,
   "home_ml": -320,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3857,6 +3867,6 @@
   "spread": 8.5,
   "away_ml": 254,
   "home_ml": -315,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
