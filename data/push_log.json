@@ -574,7 +574,8 @@
   "final|401910155|Parker": "2026-12-20",
   "soon|401910158|Rahul": "2026-12-20",
   "soon|401910158|Lucas": "2026-12-20",
-  "odds|Chicago Bulls|out": "2026-12-20"
+  "odds|Chicago Bulls|out": "2026-12-20",
+  "close|401910156|OJ": "2026-12-20"
  },
  "state": {
   "leads": {
@@ -607,7 +608,7 @@
    "Boston Celtics": "lock",
    "Brooklyn Nets": "out",
    "Charlotte Hornets": "mid",
-   "Chicago Bulls": "out",
+   "Chicago Bulls": "mid",
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
    "Denver Nuggets": "mid",

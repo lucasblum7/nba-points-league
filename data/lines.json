@@ -3754,10 +3754,10 @@
   "away": "Indiana Pacers",
   "home": "LA Clippers",
   "fav": "Indiana Pacers",
-  "spread": 4.5,
+  "spread": 5.5,
   "away_ml": -190,
   "home_ml": 159,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-20",
@@ -3815,9 +3815,9 @@
   "home": "Charlotte Hornets",
   "fav": "Philadelphia 76ers",
   "spread": 1.5,
-  "away_ml": -111,
-  "home_ml": -107,
-  "book": "DraftKings"
+  "away_ml": -109,
+  "home_ml": -109,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-21",
@@ -3827,7 +3827,7 @@
   "spread": 2.5,
   "away_ml": 120,
   "home_ml": -143,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-21",
@@ -3835,8 +3835,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 9.5,
-  "away_ml": 272,
-  "home_ml": -339,
-  "book": "DraftKings"
+  "away_ml": 268,
+  "home_ml": -333,
+  "book": "Draft Kings"
  }
 ]
