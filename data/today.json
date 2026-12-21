@@ -104,11 +104,11 @@
    "id": "401910158",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "3:25 - 2nd",
+   "detail": "Halftime",
    "away": "Indiana Pacers",
    "home": "LA Clippers",
-   "away_score": 58,
-   "home_score": 55,
+   "away_score": 67,
+   "home_score": 67,
    "cup": false
   }
  ]
