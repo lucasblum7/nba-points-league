@@ -103,12 +103,12 @@
   {
    "id": "401910158",
    "time": "7:00 PM",
-   "state": "in",
-   "detail": "56.7 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Indiana Pacers",
    "home": "LA Clippers",
-   "away_score": 128,
-   "home_score": 119,
+   "away_score": 132,
+   "home_score": 124,
    "cup": false
   }
  ]
