@@ -3754,10 +3754,10 @@
   "away": "Indiana Pacers",
   "home": "LA Clippers",
   "fav": "Indiana Pacers",
-  "spread": 5.5,
+  "spread": 4.5,
   "away_ml": -190,
   "home_ml": 159,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-20",
@@ -3817,7 +3817,7 @@
   "spread": 1.5,
   "away_ml": -111,
   "home_ml": -107,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-21",
@@ -3827,6 +3827,6 @@
   "spread": 2.5,
   "away_ml": 120,
   "home_ml": -143,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
