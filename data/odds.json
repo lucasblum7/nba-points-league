@@ -99,10 +99,10 @@
     },
     {
      "name": "Day'Ron Sharpe",
-     "status": "Day-To-Day",
+     "status": "Out",
      "games": 1,
      "impact": 1.88,
-     "comment": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement."
+     "comment": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers."
     }
    ],
    "injury_wins": -0.7,
@@ -132,7 +132,7 @@
   "Chicago Bulls": {
    "playoffs": 5.7,
    "top6": 0.7,
-   "playin": 25.1,
+   "playin": 24.9,
    "proj_w": 32.2,
    "proj_l": 49.8,
    "seed": 11.5,
@@ -156,6 +156,20 @@
      "games": 1,
      "impact": 2.35,
      "comment": "Smith (calf) has been ruled out for Monday's game at Miami."
+    },
+    {
+     "name": "Nic Claxton",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 0.7,
+     "comment": "Claxton is probable for Monday's game against the Heat due to right groin soreness."
+    },
+    {
+     "name": "Noa Essengue",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 0.04,
+     "comment": "Essengue (pelvis) is listed as questionable for Monday's game against Miami."
     }
    ],
    "injury_wins": -0.3,
@@ -164,7 +178,7 @@
    "prev": 5.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 62.4,
+   "playoffs": 62.5,
    "top6": 21.4,
    "playin": 70.7,
    "proj_w": 40.8,
@@ -192,8 +206,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 55.4,
-   "top6": 27.9,
-   "playin": 60.1,
+   "top6": 27.8,
+   "playin": 60.2,
    "proj_w": 43.8,
    "proj_l": 38.2,
    "seed": 7.9,
@@ -232,9 +246,9 @@
    "prev": 56.5
   },
   "Denver Nuggets": {
-   "playoffs": 91.0,
-   "top6": 72.9,
-   "playin": 26.1,
+   "playoffs": 90.9,
+   "top6": 73.5,
+   "playin": 25.6,
    "proj_w": 49.2,
    "proj_l": 32.8,
    "seed": 5.4,
@@ -261,7 +275,7 @@
   "Detroit Pistons": {
    "playoffs": 94.9,
    "top6": 81.7,
-   "playin": 18.0,
+   "playin": 18.1,
    "proj_w": 48.0,
    "proj_l": 34.0,
    "seed": 4.6,
@@ -348,7 +362,7 @@
   "Indiana Pacers": {
    "playoffs": 40.8,
    "top6": 10.3,
-   "playin": 69.4,
+   "playin": 69.5,
    "proj_w": 38.3,
    "proj_l": 43.7,
    "seed": 9.0,
@@ -383,8 +397,8 @@
    "playoffs": 0.1,
    "top6": 0.0,
    "playin": 0.2,
-   "proj_w": 25.1,
-   "proj_l": 56.9,
+   "proj_w": 25.0,
+   "proj_l": 57.0,
    "seed": 13.3,
    "conf": "West",
    "rating": -4.7,
@@ -401,11 +415,25 @@
      "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
+     "name": "Darius Garland",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.57,
+     "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets."
+    },
+    {
      "name": "Bradley Beal",
      "status": "Out",
      "games": 5,
      "impact": 0.17,
      "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
+    },
+    {
+     "name": "Isaiah Jackson",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.48,
+     "comment": "Jackson (illness) has been ruled out for Monday's game against Denver."
     }
    ],
    "injury_wins": -0.4,
@@ -435,7 +463,7 @@
   "Memphis Grizzlies": {
    "playoffs": 54.1,
    "top6": 24.1,
-   "playin": 64.4,
+   "playin": 64.5,
    "proj_w": 43.5,
    "proj_l": 38.5,
    "seed": 8.0,
@@ -467,7 +495,7 @@
    "prev": 53.6
   },
   "Miami Heat": {
-   "playoffs": 98.3,
+   "playoffs": 98.4,
    "top6": 93.0,
    "playin": 7.0,
    "proj_w": 50.6,
@@ -651,8 +679,8 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 63.4,
-   "top6": 25.7,
-   "playin": 62.5,
+   "top6": 25.6,
+   "playin": 62.6,
    "proj_w": 43.6,
    "proj_l": 38.4,
    "seed": 7.9,
@@ -767,8 +795,8 @@
   },
   "Phoenix Suns": {
    "playoffs": 28.6,
-   "top6": 8.1,
-   "playin": 57.5,
+   "top6": 8.0,
+   "playin": 57.6,
    "proj_w": 40.2,
    "proj_l": 41.8,
    "seed": 9.4,
@@ -800,9 +828,9 @@
    "prev": 28.4
   },
   "Portland Trail Blazers": {
-   "playoffs": 79.4,
-   "top6": 52.0,
-   "playin": 44.7,
+   "playoffs": 79.5,
+   "top6": 51.8,
+   "playin": 44.9,
    "proj_w": 46.7,
    "proj_l": 35.3,
    "seed": 6.5,

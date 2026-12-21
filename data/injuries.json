@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21T12",
+ "as_of": "2026-12-21T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -187,8 +187,8 @@
    "name": "Nic Claxton",
    "status": "Day-To-Day",
    "comment": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "return": "",
+   "fantasy": "",
    "stats": {
     "gp": 18.0,
     "min": 20.833334,
@@ -204,8 +204,8 @@
    "name": "Noa Essengue",
    "status": "Day-To-Day",
    "comment": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "return": "",
+   "fantasy": "",
    "stats": {
     "gp": 25.0,
     "min": 13.52,
@@ -567,6 +567,23 @@
   },
   {
    "team": "Indiana Pacers",
+   "id": "5157066",
+   "name": "Johnny Furphy",
+   "status": "Day-To-Day",
+   "comment": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 1.0,
+    "min": 7.0,
+    "pts": 0,
+    "reb": 3.0,
+    "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "status": "Out",
@@ -601,6 +618,23 @@
   },
   {
    "team": "Indiana Pacers",
+   "id": "2530530",
+   "name": "T.J. McConnell",
+   "status": "Day-To-Day",
+   "comment": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 15.0,
+    "min": 15.066667,
+    "pts": 7.6666665,
+    "reb": 2.0666666,
+    "ast": 4.4,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Indiana Pacers",
    "id": "4433076",
    "name": "Ben Sheppard",
    "status": "Out",
@@ -620,10 +654,10 @@
    "team": "Indiana Pacers",
    "id": "5105854",
    "name": "Braden Smith",
-   "status": "Day-To-Day",
-   "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 14.294118,
@@ -652,18 +686,18 @@
   },
   {
    "team": "LA Clippers",
-   "id": "3064290",
-   "name": "Aaron Gordon",
+   "id": "4396907",
+   "name": "Darius Garland",
    "status": "Out",
-   "comment": "Gordon (reconditioning) is out for Sunday's game against the Pacers.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 23.0,
-    "min": 28.217392,
-    "pts": 10.0,
-    "reb": 4.9130435,
-    "ast": 2.3913043,
+    "gp": 27.0,
+    "min": 32.22222,
+    "pts": 19.518518,
+    "reb": 2.1111112,
+    "ast": 6.962963,
     "this_season": true
    }
   },
@@ -671,10 +705,10 @@
    "team": "LA Clippers",
    "id": "4432170",
    "name": "Isaiah Jackson",
-   "status": "Day-To-Day",
-   "comment": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 16.076923,
@@ -702,30 +736,13 @@
    }
   },
   {
-   "team": "LA Clippers",
-   "id": "5108024",
-   "name": "Yanic Konan Niederhauser",
-   "status": "Out",
-   "comment": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 6.0,
-    "min": 13.666667,
-    "pts": 4.1666665,
-    "reb": 3.5,
-    "ast": 0.33333334,
-    "this_season": true
-   }
-  },
-  {
    "team": "Los Angeles Lakers",
    "id": "5060631",
    "name": "Adou Thiero",
-   "status": "Day-To-Day",
-   "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
     "min": 8.916667,
@@ -749,23 +766,6 @@
     "pts": 6.740741,
     "reb": 2.4444444,
     "ast": 1.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Miami Heat",
-   "id": "3059319",
-   "name": "Andrew Wiggins",
-   "status": "Day-To-Day",
-   "comment": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 24.076923,
-    "pts": 8.461538,
-    "reb": 2.7307692,
-    "ast": 1.4230769,
     "this_season": true
    }
   },
@@ -994,10 +994,10 @@
    "team": "Brooklyn Nets",
    "id": "4432194",
    "name": "Day'Ron Sharpe",
-   "status": "Day-To-Day",
-   "comment": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.",
+   "status": "Out",
+   "comment": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
    "return": "2026-12-23",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 28.0,
     "min": 25.785715,
@@ -1342,23 +1342,6 @@
   },
   {
    "team": "Portland Trail Blazers",
-   "id": "3995",
-   "name": "Jrue Holiday",
-   "status": "Day-To-Day",
-   "comment": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 23.0,
-    "min": 28.304348,
-    "pts": 13.608696,
-    "reb": 4.0434785,
-    "ast": 4.6086955,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
    "id": "4578893",
    "name": "Vit Krejci",
    "status": "Out",
@@ -1681,7 +1664,7 @@
    "id": "5238230",
    "name": "Tre Johnson",
    "status": "Day-To-Day",
-   "comment": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+   "comment": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
    "return": "2026-12-22",
    "fantasy": "GTD",
    "stats": {
@@ -1690,6 +1673,23 @@
     "pts": 8.115385,
     "reb": 1.6923077,
     "ast": 0.84615386,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "5144126",
+   "name": "Will Riley",
+   "status": "Day-To-Day",
+   "comment": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
+   "return": "2026-12-22",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 26.0,
+    "min": 12.307693,
+    "pts": 4.3846154,
+    "reb": 1.1153846,
+    "ast": 0.5,
     "this_season": true
    }
   },
@@ -1749,9 +1749,9 @@
    "id": "4431684",
    "name": "Trayce Jackson-Davis",
    "status": "Out",
-   "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
-   "return": "2026-12-22",
-   "fantasy": "GTD",
+   "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 8.733334,
@@ -1800,7 +1800,7 @@
    "id": "3134908",
    "name": "Jakob Poeltl",
    "status": "Day-To-Day",
-   "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+   "comment": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
    "return": "2026-12-22",
    "fantasy": "GTD",
    "stats": {
