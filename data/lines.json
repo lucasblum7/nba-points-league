@@ -3886,7 +3886,7 @@
   "fav": "Memphis Grizzlies",
   "spread": 4.5,
   "away_ml": -186,
-  "home_ml": 155,
+  "home_ml": 156,
   "book": "DraftKings"
  },
  {
@@ -3905,8 +3905,8 @@
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
   "spread": 11.5,
-  "away_ml": 378,
-  "home_ml": -493,
+  "away_ml": 395,
+  "home_ml": -520,
   "book": "DraftKings"
  }
 ]
