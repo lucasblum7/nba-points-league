@@ -3825,8 +3825,8 @@
   "home": "Charlotte Hornets",
   "fav": "Philadelphia 76ers",
   "spread": 1.5,
-  "away_ml": -125,
-  "home_ml": 105,
+  "away_ml": -129,
+  "home_ml": 109,
   "book": "Draft Kings"
  },
  {
@@ -3905,8 +3905,8 @@
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
   "spread": 15.5,
-  "away_ml": 660,
-  "home_ml": -1020,
+  "away_ml": 640,
+  "home_ml": -970,
   "book": "Draft Kings"
  }
 ]
