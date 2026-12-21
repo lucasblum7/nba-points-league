@@ -3855,8 +3855,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 8.5,
-  "away_ml": 258,
-  "home_ml": -320,
+  "away_ml": 255,
+  "home_ml": -315,
   "book": "DraftKings"
  },
  {
@@ -3867,6 +3867,16 @@
   "spread": 8.5,
   "away_ml": 254,
   "home_ml": -315,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-21",
+  "away": "Memphis Grizzlies",
+  "home": "New Orleans Pelicans",
+  "fav": "Memphis Grizzlies",
+  "spread": 3.5,
+  "away_ml": -161,
+  "home_ml": 135,
   "book": "DraftKings"
  }
 ]
