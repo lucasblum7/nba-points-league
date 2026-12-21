@@ -3904,9 +3904,9 @@
   "away": "Milwaukee Bucks",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 9.5,
-  "away_ml": 299,
-  "home_ml": -376,
+  "spread": 10.5,
+  "away_ml": 360,
+  "home_ml": -467,
   "book": "DraftKings"
  }
 ]
