@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 93.7,
-   "top6": 78.1,
-   "playin": 21.6,
+   "playoffs": 93.8,
+   "top6": 78.9,
+   "playin": 20.8,
    "proj_w": 47.6,
    "proj_l": 34.4,
    "seed": 4.8,
@@ -65,7 +65,7 @@
   "Brooklyn Nets": {
    "playoffs": 0.9,
    "top6": 0.0,
-   "playin": 5.8,
+   "playin": 5.6,
    "proj_w": 27.8,
    "proj_l": 54.2,
    "seed": 13.1,
@@ -90,11 +90,11 @@
    "prev": 1.2
   },
   "Charlotte Hornets": {
-   "playoffs": 5.4,
+   "playoffs": 6.1,
    "top6": 0.3,
-   "playin": 20.5,
-   "proj_w": 31.3,
-   "proj_l": 50.7,
+   "playin": 21.7,
+   "proj_w": 31.5,
+   "proj_l": 50.5,
    "seed": 11.8,
    "conf": "East",
    "rating": -2.9,
@@ -109,9 +109,9 @@
    "prev": 5.0
   },
   "Chicago Bulls": {
-   "playoffs": 5.8,
-   "top6": 0.6,
-   "playin": 25.7,
+   "playoffs": 5.7,
+   "top6": 0.7,
+   "playin": 25.2,
    "proj_w": 32.2,
    "proj_l": 49.8,
    "seed": 11.5,
@@ -143,9 +143,9 @@
    "prev": 5.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 62.4,
-   "top6": 21.3,
-   "playin": 70.8,
+   "playoffs": 62.8,
+   "top6": 21.6,
+   "playin": 70.4,
    "proj_w": 40.8,
    "proj_l": 41.2,
    "seed": 7.9,
@@ -231,9 +231,9 @@
    "prev": 90.8
   },
   "Detroit Pistons": {
-   "playoffs": 94.9,
-   "top6": 81.1,
-   "playin": 18.6,
+   "playoffs": 95.0,
+   "top6": 81.9,
+   "playin": 17.8,
    "proj_w": 48.0,
    "proj_l": 34.0,
    "seed": 4.6,
@@ -318,9 +318,9 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 40.1,
-   "top6": 10.0,
-   "playin": 69.8,
+   "playoffs": 40.6,
+   "top6": 10.4,
+   "playin": 68.9,
    "proj_w": 38.3,
    "proj_l": 43.7,
    "seed": 9.0,
@@ -439,9 +439,9 @@
    "prev": 53.6
   },
   "Miami Heat": {
-   "playoffs": 98.2,
-   "top6": 92.8,
-   "playin": 7.2,
+   "playoffs": 98.3,
+   "top6": 93.0,
+   "playin": 6.9,
    "proj_w": 50.6,
    "proj_l": 31.4,
    "seed": 3.5,
@@ -461,8 +461,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.1,
-   "proj_w": 20.7,
-   "proj_l": 61.3,
+   "proj_w": 20.9,
+   "proj_l": 61.1,
    "seed": 14.7,
    "conf": "East",
    "rating": -7.5,
@@ -553,9 +553,9 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 96.5,
-   "top6": 85.1,
-   "playin": 14.8,
+   "playoffs": 96.6,
+   "top6": 85.8,
+   "playin": 14.1,
    "proj_w": 48.6,
    "proj_l": 33.4,
    "seed": 4.4,
@@ -642,12 +642,12 @@
    "prev": 62.9
   },
   "Orlando Magic": {
-   "playoffs": 76.1,
-   "top6": 40.5,
-   "playin": 56.3,
-   "proj_w": 43.3,
-   "proj_l": 38.7,
-   "seed": 6.8,
+   "playoffs": 72.6,
+   "top6": 35.9,
+   "playin": 59.8,
+   "proj_w": 42.6,
+   "proj_l": 39.4,
+   "seed": 7.1,
    "conf": "East",
    "rating": 0.8,
    "rating_wins": 43.1,
@@ -665,30 +665,30 @@
     {
      "name": "Franz Wagner",
      "status": "Out",
-     "games": 1,
+     "games": 4,
      "impact": 5.37,
-     "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+     "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento."
     },
     {
      "name": "Paolo Banchero",
      "status": "Out",
-     "games": 1,
+     "games": 4,
      "impact": 5.26,
-     "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers."
+     "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -1.4,
    "sos_rank": 16,
    "games_left": 55,
    "prev": 75.2
   },
   "Philadelphia 76ers": {
-   "playoffs": 95.3,
-   "top6": 85.4,
-   "playin": 14.5,
+   "playoffs": 95.5,
+   "top6": 85.8,
+   "playin": 14.0,
    "proj_w": 48.7,
    "proj_l": 33.3,
-   "seed": 4.4,
+   "seed": 4.3,
    "conf": "East",
    "rating": 1.5,
    "rating_wins": 45.0,
@@ -824,12 +824,12 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 28.5,
-   "top6": 5.1,
-   "playin": 63.1,
-   "proj_w": 36.6,
-   "proj_l": 45.4,
-   "seed": 9.7,
+   "playoffs": 29.8,
+   "top6": 5.8,
+   "playin": 63.6,
+   "proj_w": 36.8,
+   "proj_l": 45.2,
+   "seed": 9.6,
    "conf": "East",
    "rating": -0.3,
    "rating_wins": 40.2,
@@ -879,7 +879,7 @@
   "Washington Wizards": {
    "playoffs": 2.1,
    "top6": 0.0,
-   "playin": 11.0,
+   "playin": 10.8,
    "proj_w": 29.7,
    "proj_l": 52.3,
    "seed": 12.4,
