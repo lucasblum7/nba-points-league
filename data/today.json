@@ -82,33 +82,33 @@
    "id": "401910156",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "4:04 - 4th",
+   "detail": "4.4 - 4th",
    "away": "Detroit Pistons",
    "home": "Boston Celtics",
-   "away_score": 101,
-   "home_score": 106,
+   "away_score": 114,
+   "home_score": 116,
    "cup": false
   },
   {
    "id": "401910157",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "4:36 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Golden State Warriors",
    "home": "Milwaukee Bucks",
-   "away_score": 99,
-   "home_score": 91,
+   "away_score": 116,
+   "home_score": 101,
    "cup": false
   },
   {
    "id": "401910158",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "8:51 - 1st",
+   "detail": "2:57 - 1st",
    "away": "Indiana Pacers",
    "home": "LA Clippers",
-   "away_score": 8,
-   "home_score": 7,
+   "away_score": 30,
+   "home_score": 30,
    "cup": false
   }
  ]
