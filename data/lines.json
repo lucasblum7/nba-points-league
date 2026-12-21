@@ -3825,8 +3825,8 @@
   "home": "Cleveland Cavaliers",
   "fav": "Cleveland Cavaliers",
   "spread": 2.5,
-  "away_ml": 120,
-  "home_ml": -143,
+  "away_ml": 109,
+  "home_ml": -128,
   "book": "Draft Kings"
  },
  {
@@ -3835,8 +3835,8 @@
   "home": "Los Angeles Lakers",
   "fav": "Los Angeles Lakers",
   "spread": 10.5,
-  "away_ml": 317,
-  "home_ml": -402,
+  "away_ml": 312,
+  "home_ml": -396,
   "book": "Draft Kings"
  },
  {
