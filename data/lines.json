@@ -3898,5 +3898,15 @@
   "away_ml": 397,
   "home_ml": -524,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-21",
+  "away": "Milwaukee Bucks",
+  "home": "San Antonio Spurs",
+  "fav": "San Antonio Spurs",
+  "spread": 15.5,
+  "away_ml": 566,
+  "home_ml": -820,
+  "book": "DraftKings"
  }
 ]
