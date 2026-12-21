@@ -3785,8 +3785,8 @@
   "home": "Milwaukee Bucks",
   "fav": "Golden State Warriors",
   "spread": 8.5,
-  "away_ml": -353,
-  "home_ml": 282,
+  "away_ml": -321,
+  "home_ml": 259,
   "book": "DraftKings"
  },
  {
@@ -3807,6 +3807,16 @@
   "spread": 8.5,
   "away_ml": -325,
   "home_ml": 262,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-21",
+  "away": "Philadelphia 76ers",
+  "home": "Charlotte Hornets",
+  "fav": "Philadelphia 76ers",
+  "spread": 1.5,
+  "away_ml": -119,
+  "home_ml": 100,
   "book": "DraftKings"
  }
 ]
