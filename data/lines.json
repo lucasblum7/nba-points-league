@@ -3817,7 +3817,7 @@
   "spread": 7.5,
   "away_ml": -259,
   "home_ml": 213,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3827,7 +3827,7 @@
   "spread": 1.5,
   "away_ml": -124,
   "home_ml": 104,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3835,9 +3835,9 @@
   "home": "Cleveland Cavaliers",
   "fav": "Cleveland Cavaliers",
   "spread": 1.5,
-  "away_ml": 105,
-  "home_ml": -125,
-  "book": "Draft Kings"
+  "away_ml": 102,
+  "home_ml": -121,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3847,7 +3847,7 @@
   "spread": 10.5,
   "away_ml": -407,
   "home_ml": 320,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3857,7 +3857,7 @@
   "spread": 9.5,
   "away_ml": 319,
   "home_ml": -406,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3867,7 +3867,7 @@
   "spread": 7.5,
   "away_ml": 228,
   "home_ml": -279,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3877,7 +3877,7 @@
   "spread": 8.5,
   "away_ml": 263,
   "home_ml": -326,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3887,17 +3887,17 @@
   "spread": 4.5,
   "away_ml": -183,
   "home_ml": 153,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
   "away": "Sacramento Kings",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 11.5,
+  "spread": 12.5,
   "away_ml": 406,
   "home_ml": -537,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-21",
@@ -3907,6 +3907,6 @@
   "spread": 15.5,
   "away_ml": 620,
   "home_ml": -930,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
