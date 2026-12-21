@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20T15",
+ "as_of": "2026-12-20T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -100,10 +100,10 @@
    "team": "Boston Celtics",
    "id": "4397424",
    "name": "Neemias Queta",
-   "status": "Day-To-Day",
-   "comment": "Queta (knee) is questionable for Sunday's game against the Pistons.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 23.423077,
@@ -365,10 +365,10 @@
    "team": "Denver Nuggets",
    "id": "4698719",
    "name": "Trevon Brazile",
-   "status": "Day-To-Day",
-   "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 18.0,
@@ -414,23 +414,6 @@
   },
   {
    "team": "Detroit Pistons",
-   "id": "2596112",
-   "name": "Javonte Green",
-   "status": "Out",
-   "comment": "Green (adductor) is questionable for Sunday's game against the Celtics.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 18.363636,
-    "pts": 6.9545455,
-    "reb": 2.909091,
-    "ast": 0.4090909,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
    "id": "2990962",
    "name": "Taurean Prince",
    "status": "Out",
@@ -443,23 +426,6 @@
     "pts": 2.0,
     "reb": 0.6666667,
     "ast": 0.33333334,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
-   "id": "4278562",
-   "name": "Paul Reed",
-   "status": "Out",
-   "comment": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 25.190475,
-    "pts": 11.285714,
-    "reb": 6.857143,
-    "ast": 2.0952382,
     "this_season": true
    }
   },
@@ -478,23 +444,6 @@
     "reb": 5.5526314,
     "ast": 4.868421,
     "this_season": false
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "3975",
-   "name": "Stephen Curry",
-   "status": "Day-To-Day",
-   "comment": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 27.8,
-    "pts": 28.733334,
-    "reb": 3.6666667,
-    "ast": 4.0,
-    "this_season": true
    }
   },
   {
@@ -518,10 +467,10 @@
    "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
-   "status": "Day-To-Day",
-   "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
+   "return": "2026-12-22",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -566,23 +515,6 @@
    }
   },
   {
-   "team": "Golden State Warriors",
-   "id": "4997536",
-   "name": "Gui Santos",
-   "status": "Day-To-Day",
-   "comment": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 20.291666,
-    "pts": 8.5,
-    "reb": 3.6666667,
-    "ast": 2.0416667,
-    "this_season": true
-   }
-  },
-  {
    "team": "Houston Rockets",
    "id": "2991235",
    "name": "Steven Adams",
@@ -614,23 +546,6 @@
     "reb": 6.464286,
     "ast": 1.9285715,
     "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "status": "Out",
-   "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 35.0,
-    "min": 18.37143,
-    "pts": 5.142857,
-    "reb": 4.3714285,
-    "ast": 1.1714286,
-    "this_season": false
    }
   },
   {
@@ -737,40 +652,6 @@
   },
   {
    "team": "LA Clippers",
-   "id": "3913176",
-   "name": "Brandon Ingram",
-   "status": "Day-To-Day",
-   "comment": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 10.0,
-    "min": 29.7,
-    "pts": 16.7,
-    "reb": 5.2,
-    "ast": 4.6,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "4432170",
-   "name": "Isaiah Jackson",
-   "status": "Day-To-Day",
-   "comment": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 16.36,
-    "pts": 7.4,
-    "reb": 4.56,
-    "ast": 1.52,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
    "id": "4396818",
    "name": "Jordan Miller",
    "status": "Out",
@@ -805,44 +686,10 @@
   },
   {
    "team": "Los Angeles Lakers",
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 23.0,
-    "min": 36.391304,
-    "pts": 36.391304,
-    "reb": 6.695652,
-    "ast": 7.826087,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Los Angeles Lakers",
-   "id": "4683774",
-   "name": "Bronny James",
-   "status": "Out",
-   "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 7.0,
-    "min": 2.7142856,
-    "pts": 1.1428572,
-    "reb": 0,
-    "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Los Angeles Lakers",
    "id": "5060631",
    "name": "Adou Thiero",
    "status": "Day-To-Day",
-   "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
+   "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
    "return": "2026-12-21",
    "fantasy": "GTD",
    "stats": {
@@ -859,7 +706,7 @@
    "id": "3907498",
    "name": "Matisse Thybulle",
    "status": "Day-To-Day",
-   "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+   "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
    "return": "2026-12-21",
    "fantasy": "GTD",
    "stats": {
@@ -902,6 +749,23 @@
     "pts": 7.04,
     "reb": 3.16,
     "ast": 0.6,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "id": "4395725",
+   "name": "Tyler Herro",
+   "status": "Out",
+   "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 26.0,
+    "min": 31.576923,
+    "pts": 20.923077,
+    "reb": 4.0384617,
+    "ast": 4.576923,
     "this_season": true
    }
   },
@@ -1012,7 +876,7 @@
    "id": "4592492",
    "name": "Bones Hyland",
    "status": "Day-To-Day",
-   "comment": "Hyland (ankle) is available for Friday's game against the Lakers.",
+   "comment": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
    "return": "2026-12-21",
    "fantasy": "GTD",
    "stats": {
@@ -1029,7 +893,7 @@
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "status": "Out",
-   "comment": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
+   "comment": "Shannon (wrist) is questionable for Monday's game against Phoenix.",
    "return": "2026-12-21",
    "fantasy": "GTD",
    "stats": {
@@ -1372,6 +1236,23 @@
     "reb": 7.95,
     "ast": 0.96666664,
     "this_season": false
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "id": "3995",
+   "name": "Jrue Holiday",
+   "status": "Day-To-Day",
+   "comment": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 23.0,
+    "min": 28.304348,
+    "pts": 13.608696,
+    "reb": 4.0434785,
+    "ast": 4.6086955,
+    "this_season": true
    }
   },
   {

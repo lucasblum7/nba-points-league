@@ -3757,7 +3757,7 @@
   "spread": 5.5,
   "away_ml": -190,
   "home_ml": 159,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-20",
@@ -3817,6 +3817,16 @@
   "spread": 1.5,
   "away_ml": -111,
   "home_ml": -107,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-21",
+  "away": "New York Knicks",
+  "home": "Cleveland Cavaliers",
+  "fav": "Cleveland Cavaliers",
+  "spread": 2.5,
+  "away_ml": 120,
+  "home_ml": -143,
+  "book": "DraftKings"
  }
 ]
