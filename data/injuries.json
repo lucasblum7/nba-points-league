@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20T18",
+ "as_of": "2026-12-20T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -119,7 +119,7 @@
    "name": "AJ Johnson",
    "status": "Day-To-Day",
    "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-   "return": "2026-12-20",
+   "return": "2026-12-21",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
@@ -603,10 +603,10 @@
    "team": "Indiana Pacers",
    "id": "5105854",
    "name": "Braden Smith",
-   "status": "Day-To-Day",
-   "comment": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
-   "return": "2026-12-20",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+   "return": "2026-12-21",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 14.294118,
@@ -647,6 +647,23 @@
     "pts": 10.0,
     "reb": 4.9130435,
     "ast": 2.3913043,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
+   "id": "4432170",
+   "name": "Isaiah Jackson",
+   "status": "Day-To-Day",
+   "comment": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 16.36,
+    "pts": 7.4,
+    "reb": 4.56,
+    "ast": 1.52,
     "this_season": true
    }
   },
@@ -1347,23 +1364,6 @@
     "pts": 12.727273,
     "reb": 4.0454545,
     "ast": 5.7727275,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "6440",
-   "name": "Tobias Harris",
-   "status": "Out",
-   "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
-   "return": "2026-12-21",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 3.0,
-    "min": 20.0,
-    "pts": 9.0,
-    "reb": 7.3333335,
-    "ast": 1.3333334,
     "this_season": true
    }
   },
