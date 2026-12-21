@@ -3854,7 +3854,7 @@
   "away": "Indiana Pacers",
   "home": "Los Angeles Lakers",
   "fav": "Los Angeles Lakers",
-  "spread": 10.5,
+  "spread": 9.5,
   "away_ml": 319,
   "home_ml": -406,
   "book": "DraftKings"
@@ -3865,7 +3865,7 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 7.5,
-  "away_ml": 229,
+  "away_ml": 230,
   "home_ml": -281,
   "book": "DraftKings"
  },
