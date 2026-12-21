@@ -3844,7 +3844,7 @@
   "away": "Denver Nuggets",
   "home": "LA Clippers",
   "fav": "Denver Nuggets",
-  "spread": 10.5,
+  "spread": 9.5,
   "away_ml": -407,
   "home_ml": 320,
   "book": "DraftKings"
@@ -3904,9 +3904,9 @@
   "away": "Milwaukee Bucks",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 15.5,
-  "away_ml": 620,
-  "home_ml": -930,
+  "spread": 8.5,
+  "away_ml": 273,
+  "home_ml": -341,
   "book": "DraftKings"
  }
 ]
