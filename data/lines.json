@@ -3911,12 +3911,22 @@
  },
  {
   "date": "2026-12-22",
+  "away": "Detroit Pistons",
+  "home": "Oklahoma City Thunder",
+  "fav": "Oklahoma City Thunder",
+  "spread": 2.5,
+  "away_ml": 111,
+  "home_ml": -131,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-22",
   "away": "Toronto Raptors",
   "home": "Washington Wizards",
   "fav": "Toronto Raptors",
   "spread": 1.5,
-  "away_ml": -116,
-  "home_ml": -102,
+  "away_ml": -115,
+  "home_ml": -103,
   "book": "DraftKings"
  }
 ]
