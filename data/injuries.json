@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22T09",
+ "as_of": "2026-12-22T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -151,10 +151,10 @@
    "team": "Chicago Bulls",
    "id": "4397189",
    "name": "Jalen Smith",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "Smith (calf) has been ruled out for Monday's game at Miami.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "return": "2026-12-26",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 25.541666,
@@ -341,6 +341,23 @@
     "pts": 6.12,
     "reb": 4.56,
     "ast": 0.28,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Detroit Pistons",
+   "id": "3908845",
+   "name": "John Collins",
+   "status": "Day-To-Day",
+   "comment": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+   "return": "2026-12-22",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 28.0,
+    "min": 26.071428,
+    "pts": 12.5,
+    "reb": 5.678571,
+    "ast": 1.0357143,
     "this_season": true
    }
   },
@@ -533,29 +550,12 @@
   },
   {
    "team": "Houston Rockets",
-   "id": "2991235",
-   "name": "Steven Adams",
-   "status": "Day-To-Day",
-   "comment": "Adams (back) won't play Sunday in Toronto.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 11.0,
-    "min": 13.272727,
-    "pts": 4.0,
-    "reb": 5.2727275,
-    "ast": 1.0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Houston Rockets",
    "id": "4432639",
    "name": "Jabari Smith Jr.",
-   "status": "Day-To-Day",
-   "comment": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 31.586206,
@@ -979,8 +979,8 @@
    "name": "Jordan Clarkson",
    "status": "Out",
    "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "return": "2026-12-25",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -1579,9 +1579,9 @@
    "id": "4432811",
    "name": "Josh Green",
    "status": "Out",
-   "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+   "return": "2026-12-26",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 19.9,
@@ -1597,8 +1597,8 @@
    "name": "Darryn Peterson",
    "status": "Out",
    "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "return": "2026-12-26",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 30.592592,
@@ -1639,23 +1639,6 @@
     "pts": 8.115385,
     "reb": 1.6923077,
     "ast": 0.84615386,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
-   "id": "5144126",
-   "name": "Will Riley",
-   "status": "Day-To-Day",
-   "comment": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
-   "return": "2026-12-22",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 12.307693,
-    "pts": 4.3846154,
-    "reb": 1.1153846,
-    "ast": 0.5,
     "this_season": true
    }
   },
