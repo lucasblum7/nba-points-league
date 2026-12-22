@@ -59,11 +59,11 @@
   {
    "id": "401910164",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "9.6 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Phoenix Suns",
    "home": "Minnesota Timberwolves",
-   "away_score": 117,
+   "away_score": 119,
    "home_score": 113,
    "cup": false
   },
@@ -93,22 +93,22 @@
    "id": "401910167",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "2:49 - 1st",
+   "detail": "10:46 - 2nd",
    "away": "Indiana Pacers",
    "home": "Los Angeles Lakers",
-   "away_score": 13,
-   "home_score": 28,
+   "away_score": 22,
+   "home_score": 32,
    "cup": false
   },
   {
    "id": "401910168",
    "time": "7:30 PM",
-   "state": "pre",
-   "detail": "12/21 - 10:30 PM EST",
+   "state": "in",
+   "detail": "11:43 - 1st",
    "away": "Denver Nuggets",
    "home": "LA Clippers",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 0,
+   "home_score": 0,
    "cup": false
   }
  ]
