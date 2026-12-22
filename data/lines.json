@@ -3914,9 +3914,9 @@
   "away": "Dallas Mavericks",
   "home": "Golden State Warriors",
   "fav": "Dallas Mavericks",
-  "spread": 1.5,
-  "away_ml": -115,
-  "home_ml": -103,
+  "spread": 2.5,
+  "away_ml": -130,
+  "home_ml": 109,
   "book": "DraftKings"
  },
  {
