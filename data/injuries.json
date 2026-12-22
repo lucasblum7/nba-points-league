@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22T06",
+ "as_of": "2026-12-22T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -331,7 +331,7 @@
    "team": "Denver Nuggets",
    "id": "4698719",
    "name": "Trevon Brazile",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
    "return": "2026-12-23",
    "fantasy": "GTD",
@@ -671,10 +671,10 @@
    "team": "LA Clippers",
    "id": "4396907",
    "name": "Darius Garland",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 32.22222,
@@ -688,7 +688,7 @@
    "team": "LA Clippers",
    "id": "4432170",
    "name": "Isaiah Jackson",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
    "return": "2026-12-23",
    "fantasy": "GTD",
@@ -722,10 +722,10 @@
    "team": "Los Angeles Lakers",
    "id": "5060631",
    "name": "Adou Thiero",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 8.916667,
@@ -742,7 +742,7 @@
    "status": "Out",
    "comment": "Herro (back) has been ruled out for Monday's game against the Spurs.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 31.576923,
@@ -776,7 +776,7 @@
    "status": "Out",
    "comment": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 27.6,
@@ -1366,6 +1366,23 @@
    "return": "2027-10-01",
    "fantasy": "OFS",
    "stats": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "5105337",
+   "name": "Maliq Brown",
+   "status": "Day-To-Day",
+   "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 3.0,
+    "min": 1.6666666,
+    "pts": 0,
+    "reb": 0.33333334,
+    "ast": 0.33333334,
+    "this_season": true
+   }
   },
   {
    "team": "San Antonio Spurs",
