@@ -3844,9 +3844,9 @@
   "away": "Denver Nuggets",
   "home": "LA Clippers",
   "fav": "Denver Nuggets",
-  "spread": 11.5,
-  "away_ml": -474,
-  "home_ml": 365,
+  "spread": 10.5,
+  "away_ml": -449,
+  "home_ml": 349,
   "book": "DraftKings"
  },
  {
