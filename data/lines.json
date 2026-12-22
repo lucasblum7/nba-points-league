@@ -3914,10 +3914,10 @@
   "away": "Dallas Mavericks",
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
-  "spread": 3.5,
-  "away_ml": 125,
-  "home_ml": -149,
-  "book": "DraftKings"
+  "spread": 2.5,
+  "away_ml": 120,
+  "home_ml": -142,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-22",
@@ -3925,9 +3925,9 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 1.5,
-  "away_ml": -101,
-  "home_ml": -117,
-  "book": "DraftKings"
+  "away_ml": 102,
+  "home_ml": -121,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-22",
@@ -3937,6 +3937,6 @@
   "spread": 1.5,
   "away_ml": -101,
   "home_ml": -117,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
