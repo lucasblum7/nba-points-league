@@ -3924,9 +3924,9 @@
   "away": "Detroit Pistons",
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
-  "spread": 2.5,
-  "away_ml": 111,
-  "home_ml": -131,
+  "spread": 1.5,
+  "away_ml": 103,
+  "home_ml": -122,
   "book": "Draft Kings"
  },
  {
