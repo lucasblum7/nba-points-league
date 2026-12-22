@@ -6,24 +6,24 @@
    "time": "7:30 PM",
    "away": "Dallas Mavericks",
    "home": "Golden State Warriors",
-   "away_ml": 130,
-   "home_ml": -155
+   "away_ml": 125,
+   "home_ml": -149
   },
   {
    "date": "2026-12-22",
    "time": "5:00 PM",
    "away": "Detroit Pistons",
    "home": "Oklahoma City Thunder",
-   "away_ml": 111,
-   "home_ml": -131
+   "away_ml": 103,
+   "home_ml": -122
   },
   {
    "date": "2026-12-22",
    "time": "4:00 PM",
    "away": "Toronto Raptors",
    "home": "Washington Wizards",
-   "away_ml": -105,
-   "home_ml": -112
+   "away_ml": -101,
+   "home_ml": -117
   },
   {
    "date": "2026-12-23",
@@ -119,33 +119,41 @@
    "date": "2026-12-25",
    "time": "11:30 AM",
    "away": "Miami Heat",
-   "home": "Boston Celtics"
+   "home": "Boston Celtics",
+   "away_ml": 189,
+   "home_ml": -228
   },
   {
    "date": "2026-12-25",
    "time": "7:30 PM",
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
-   "away_ml": -135,
-   "home_ml": 114
+   "away_ml": -101,
+   "home_ml": -117
   },
   {
    "date": "2026-12-25",
    "time": "2:00 PM",
    "away": "Philadelphia 76ers",
-   "home": "Los Angeles Lakers"
+   "home": "Los Angeles Lakers",
+   "away_ml": 233,
+   "home_ml": -285
   },
   {
    "date": "2026-12-25",
    "time": "5:00 PM",
    "away": "Oklahoma City Thunder",
-   "home": "Minnesota Timberwolves"
+   "home": "Minnesota Timberwolves",
+   "away_ml": 137,
+   "home_ml": -163
   },
   {
    "date": "2026-12-25",
    "time": "9:00 AM",
    "away": "San Antonio Spurs",
-   "home": "New York Knicks"
+   "home": "New York Knicks",
+   "away_ml": -133,
+   "home_ml": 112
   },
   {
    "date": "2026-12-26",
