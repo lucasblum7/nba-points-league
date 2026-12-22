@@ -6,8 +6,8 @@
    "time": "7:30 PM",
    "away": "Dallas Mavericks",
    "home": "Golden State Warriors",
-   "away_ml": 124,
-   "home_ml": -148
+   "away_ml": -130,
+   "home_ml": 109
   },
   {
    "date": "2026-12-22",
@@ -128,8 +128,8 @@
    "time": "7:30 PM",
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
-   "away_ml": -106,
-   "home_ml": -112
+   "away_ml": -114,
+   "home_ml": -103
   },
   {
    "date": "2026-12-25",
