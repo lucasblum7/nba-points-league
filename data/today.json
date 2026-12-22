@@ -93,22 +93,22 @@
    "id": "401910167",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "2:38 - 3rd",
+   "detail": "9:35 - 4th",
    "away": "Indiana Pacers",
    "home": "Los Angeles Lakers",
-   "away_score": 73,
-   "home_score": 80,
+   "away_score": 92,
+   "home_score": 88,
    "cup": false
   },
   {
    "id": "401910168",
    "time": "7:30 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "5:52 - 3rd",
    "away": "Denver Nuggets",
    "home": "LA Clippers",
-   "away_score": 61,
-   "home_score": 46,
+   "away_score": 76,
+   "home_score": 51,
    "cup": false
   }
  ]

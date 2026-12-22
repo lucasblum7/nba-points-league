@@ -11,13 +11,17 @@
    "date": "2026-12-22",
    "time": "5:00 PM",
    "away": "Detroit Pistons",
-   "home": "Oklahoma City Thunder"
+   "home": "Oklahoma City Thunder",
+   "away_ml": 111,
+   "home_ml": -131
   },
   {
    "date": "2026-12-22",
    "time": "4:00 PM",
    "away": "Toronto Raptors",
-   "home": "Washington Wizards"
+   "home": "Washington Wizards",
+   "away_ml": -116,
+   "home_ml": -102
   },
   {
    "date": "2026-12-23",

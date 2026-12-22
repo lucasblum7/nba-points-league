@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21T18",
+ "as_of": "2026-12-21T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -550,23 +550,6 @@
   },
   {
    "team": "Indiana Pacers",
-   "id": "5157066",
-   "name": "Johnny Furphy",
-   "status": "Day-To-Day",
-   "comment": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 1.0,
-    "min": 7.0,
-    "pts": 0,
-    "reb": 3.0,
-    "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
    "status": "Out",
@@ -603,10 +586,10 @@
    "team": "Indiana Pacers",
    "id": "2530530",
    "name": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "comment": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
     "min": 15.066667,
@@ -732,23 +715,6 @@
     "pts": 2.5,
     "reb": 1.4166666,
     "ast": 0.6666667,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Los Angeles Lakers",
-   "id": "3907498",
-   "name": "Matisse Thybulle",
-   "status": "Day-To-Day",
-   "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "return": "2026-12-21",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 23.555555,
-    "pts": 6.740741,
-    "reb": 2.4444444,
-    "ast": 1.0,
     "this_season": true
    }
   },
@@ -1308,6 +1274,23 @@
   },
   {
    "team": "Portland Trail Blazers",
+   "id": "4279888",
+   "name": "Ja Morant",
+   "status": "Out",
+   "comment": "Morant (nose) won't return to Monday's game versus the Nets.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 13.0,
+    "min": 30.76923,
+    "pts": 18.76923,
+    "reb": 3.0769231,
+    "ast": 5.4615383,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
    "id": "4914336",
    "name": "Shaedon Sharpe",
    "status": "Out",
@@ -1328,9 +1311,9 @@
    "id": "4066211",
    "name": "Robert Williams III",
    "status": "Day-To-Day",
-   "comment": "",
-   "return": "",
-   "fantasy": "",
+   "comment": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+   "return": "2026-12-21",
+   "fantasy": "GTD",
    "stats": {
     "gp": 22.0,
     "min": 16.681818,
@@ -1855,6 +1838,23 @@
    "return": "2027-01-18",
    "fantasy": "OUT",
    "stats": null
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "id": "5112087",
+   "name": "Jaylen Wells",
+   "status": "Out",
+   "comment": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two rebounds and one turnover in 11 minutes.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 30.0,
+    "min": 25.6,
+    "pts": 10.1,
+    "reb": 3.4333334,
+    "ast": 1.2333333,
+    "this_season": true
+   }
   },
   {
    "team": "Charlotte Hornets",
