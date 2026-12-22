@@ -3915,8 +3915,8 @@
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
   "spread": 3.5,
-  "away_ml": 123,
-  "home_ml": -146,
+  "away_ml": 125,
+  "home_ml": -149,
   "book": "DraftKings"
  },
  {
@@ -3933,10 +3933,10 @@
   "date": "2026-12-22",
   "away": "Toronto Raptors",
   "home": "Washington Wizards",
-  "fav": "Toronto Raptors",
+  "fav": "Washington Wizards",
   "spread": 1.5,
-  "away_ml": -110,
-  "home_ml": -108,
+  "away_ml": -105,
+  "home_ml": -112,
   "book": "DraftKings"
  }
 ]
