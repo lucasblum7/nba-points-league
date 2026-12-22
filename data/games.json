@@ -3456,5 +3456,21 @@
   "home": "Toronto Raptors",
   "away_score": 106,
   "home_score": 108
+ },
+ {
+  "id": "401910160",
+  "date": "2026-12-21",
+  "away": "New York Knicks",
+  "home": "Cleveland Cavaliers",
+  "away_score": 100,
+  "home_score": 107
+ },
+ {
+  "id": "401910161",
+  "date": "2026-12-21",
+  "away": "Sacramento Kings",
+  "home": "Orlando Magic",
+  "away_score": 103,
+  "home_score": 136
  }
 ]
