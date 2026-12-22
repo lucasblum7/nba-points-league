@@ -554,7 +554,9 @@
   "soon|401910167|Lucas": "2026-12-21",
   "lead|10|Parker|Rahul|Parker|2026-12-21": "2026-12-21",
   "lead|10|Darin|Dom|Darin|2026-12-21": "2026-12-21",
-  "hot|401910163|2595516|30": "2026-12-21"
+  "hot|401910163|2595516|30": "2026-12-21",
+  "final|401910159|Parker": "2026-12-21",
+  "final|401910159|Darin": "2026-12-21"
  },
  "state": {
   "leads": {
@@ -575,7 +577,7 @@
    "9|Rahul|OJ": "OJ",
    "10|Lucas|OJ": null,
    "10|Parker|Rahul": "Parker",
-   "10|Darin|Dom": "Darin"
+   "10|Darin|Dom": null
   },
   "places": {
    "Darin": 5,
