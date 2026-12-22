@@ -3908,5 +3908,15 @@
   "away_ml": 443,
   "home_ml": -597,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-22",
+  "away": "Toronto Raptors",
+  "home": "Washington Wizards",
+  "fav": "Toronto Raptors",
+  "spread": 1.5,
+  "away_ml": -114,
+  "home_ml": -104,
+  "book": "DraftKings"
  }
 ]
