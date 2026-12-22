@@ -3938,5 +3938,25 @@
   "away_ml": -101,
   "home_ml": -117,
   "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-23",
+  "away": "Charlotte Hornets",
+  "home": "Orlando Magic",
+  "fav": "Orlando Magic",
+  "spread": 2.5,
+  "away_ml": 113,
+  "home_ml": -133,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-23",
+  "away": "Houston Rockets",
+  "home": "Philadelphia 76ers",
+  "fav": "Houston Rockets",
+  "spread": 4.5,
+  "away_ml": -180,
+  "home_ml": 151,
+  "book": "Draft Kings"
  }
 ]
