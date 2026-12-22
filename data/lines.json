@@ -3935,8 +3935,8 @@
   "home": "Washington Wizards",
   "fav": "Washington Wizards",
   "spread": 1.5,
-  "away_ml": -105,
-  "home_ml": -113,
+  "away_ml": -108,
+  "home_ml": -109,
   "book": "Draft Kings"
  },
  {
@@ -3966,7 +3966,7 @@
   "fav": "Orlando Magic",
   "spread": 2.5,
   "away_ml": 122,
-  "home_ml": -144,
+  "home_ml": -145,
   "book": "Draft Kings"
  },
  {
@@ -3975,7 +3975,7 @@
   "home": "Philadelphia 76ers",
   "fav": "Houston Rockets",
   "spread": 5.5,
-  "away_ml": -203,
+  "away_ml": -202,
   "home_ml": 169,
   "book": "Draft Kings"
  }
