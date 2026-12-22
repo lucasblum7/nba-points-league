@@ -132,7 +132,7 @@
   "Chicago Bulls": {
    "playoffs": 5.7,
    "top6": 0.7,
-   "playin": 24.9,
+   "playin": 25.1,
    "proj_w": 32.2,
    "proj_l": 49.8,
    "seed": 11.5,
@@ -156,20 +156,6 @@
      "games": 1,
      "impact": 2.35,
      "comment": "Smith (calf) has been ruled out for Monday's game at Miami."
-    },
-    {
-     "name": "Nic Claxton",
-     "status": "Day-To-Day",
-     "games": 1,
-     "impact": 0.7,
-     "comment": "Claxton is probable for Monday's game against the Heat due to right groin soreness."
-    },
-    {
-     "name": "Noa Essengue",
-     "status": "Day-To-Day",
-     "games": 1,
-     "impact": 0.04,
-     "comment": "Essengue (pelvis) is listed as questionable for Monday's game against Miami."
     }
    ],
    "injury_wins": -0.3,
@@ -178,8 +164,8 @@
    "prev": 5.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 62.9,
-   "top6": 21.8,
+   "playoffs": 62.7,
+   "top6": 21.7,
    "playin": 70.4,
    "proj_w": 40.8,
    "proj_l": 41.2,
@@ -191,6 +177,13 @@
    "last5_margin": -0.2,
    "season_margin": -2.3,
    "injuries": [
+    {
+     "name": "Peyton Watson",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.53,
+     "comment": "Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+    },
     {
      "name": "Nae'Qwan Tomlin",
      "status": "Out",
@@ -207,7 +200,7 @@
   "Dallas Mavericks": {
    "playoffs": 55.6,
    "top6": 28.1,
-   "playin": 59.9,
+   "playin": 60.0,
    "proj_w": 43.8,
    "proj_l": 38.2,
    "seed": 7.9,
@@ -274,8 +267,8 @@
   },
   "Detroit Pistons": {
    "playoffs": 94.9,
-   "top6": 81.7,
-   "playin": 18.0,
+   "top6": 81.6,
+   "playin": 18.1,
    "proj_w": 48.0,
    "proj_l": 34.0,
    "seed": 4.6,
@@ -292,9 +285,16 @@
      "games": 3,
      "impact": 5.12,
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.79,
+     "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder."
     }
    ],
-   "injury_wins": -0.3,
+   "injury_wins": -0.4,
    "sos_rank": 28,
    "games_left": 54,
    "prev": 95.1
@@ -302,7 +302,7 @@
   "Golden State Warriors": {
    "playoffs": 34.7,
    "top6": 11.4,
-   "playin": 61.7,
+   "playin": 61.8,
    "proj_w": 41.1,
    "proj_l": 40.9,
    "seed": 9.1,
@@ -360,7 +360,7 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 40.8,
+   "playoffs": 40.9,
    "top6": 10.4,
    "playin": 69.3,
    "proj_w": 38.3,
@@ -461,9 +461,9 @@
    "prev": 99.5
   },
   "Memphis Grizzlies": {
-   "playoffs": 53.6,
-   "top6": 23.9,
-   "playin": 64.6,
+   "playoffs": 53.5,
+   "top6": 23.8,
+   "playin": 64.8,
    "proj_w": 43.4,
    "proj_l": 38.6,
    "seed": 8.0,
@@ -497,9 +497,9 @@
   "Miami Heat": {
    "playoffs": 98.3,
    "top6": 93.0,
-   "playin": 6.9,
-   "proj_w": 50.7,
-   "proj_l": 31.3,
+   "playin": 7.0,
+   "proj_w": 50.6,
+   "proj_l": 31.4,
    "seed": 3.5,
    "conf": "East",
    "rating": 2.3,
@@ -562,11 +562,11 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 93.9,
-   "top6": 81.0,
-   "playin": 18.4,
-   "proj_w": 50.3,
-   "proj_l": 31.7,
+   "playoffs": 94.0,
+   "top6": 81.3,
+   "playin": 18.2,
+   "proj_w": 50.4,
+   "proj_l": 31.6,
    "seed": 4.9,
    "conf": "West",
    "rating": 3.1,
@@ -638,8 +638,8 @@
   },
   "New York Knicks": {
    "playoffs": 96.6,
-   "top6": 85.3,
-   "playin": 14.6,
+   "top6": 85.5,
+   "playin": 14.4,
    "proj_w": 48.5,
    "proj_l": 33.5,
    "seed": 4.4,
@@ -655,7 +655,7 @@
      "status": "Out",
      "games": 1,
      "impact": 4.72,
-     "comment": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports."
+     "comment": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Pos"
     },
     {
      "name": "Landry Shamet",
@@ -678,8 +678,8 @@
    "prev": 96.8
   },
   "Oklahoma City Thunder": {
-   "playoffs": 63.7,
-   "top6": 25.7,
+   "playoffs": 63.9,
+   "top6": 25.8,
    "playin": 62.5,
    "proj_w": 43.6,
    "proj_l": 38.4,
@@ -769,7 +769,7 @@
   "Philadelphia 76ers": {
    "playoffs": 95.5,
    "top6": 86.0,
-   "playin": 13.9,
+   "playin": 13.8,
    "proj_w": 48.7,
    "proj_l": 33.3,
    "seed": 4.3,
@@ -794,8 +794,8 @@
    "prev": 95.6
   },
   "Phoenix Suns": {
-   "playoffs": 28.7,
-   "top6": 8.0,
+   "playoffs": 28.5,
+   "top6": 7.8,
    "playin": 57.5,
    "proj_w": 40.2,
    "proj_l": 41.8,
@@ -820,6 +820,13 @@
      "games": 1,
      "impact": 2.66,
      "comment": "Brooks (knee) has been ruled out for Monday's game at Minnesota."
+    },
+    {
+     "name": "Collin Gillespie",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.5,
+     "comment": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves."
     }
    ],
    "injury_wins": -0.5,
@@ -829,8 +836,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 79.4,
-   "top6": 51.8,
-   "playin": 45.0,
+   "top6": 51.7,
+   "playin": 45.1,
    "proj_w": 46.7,
    "proj_l": 35.3,
    "seed": 6.5,
@@ -854,6 +861,13 @@
      "games": 5,
      "impact": 3.61,
      "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in"
+    },
+    {
+     "name": "Robert Williams III",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 0.46,
+     "comment": ""
     }
    ],
    "injury_wins": -1.6,
@@ -937,9 +951,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 29.5,
-   "top6": 5.7,
-   "playin": 63.9,
+   "playoffs": 29.6,
+   "top6": 5.8,
+   "playin": 63.8,
    "proj_w": 36.8,
    "proj_l": 45.2,
    "seed": 9.6,
