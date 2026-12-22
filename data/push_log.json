@@ -582,7 +582,9 @@
   "lead|10|Darin|Dom|Dom|2026-12-21": "2026-12-21",
   "hot|401910167|3945274|30": "2026-12-21",
   "close|401910167|Rahul": "2026-12-21",
-  "close|401910167|Lucas": "2026-12-21"
+  "close|401910167|Lucas": "2026-12-21",
+  "final|401910167|Lucas": "2026-12-21",
+  "final|401910167|Rahul": "2026-12-21"
  },
  "state": {
   "leads": {
@@ -618,7 +620,7 @@
    "Boston Celtics": "lock",
    "Brooklyn Nets": "out",
    "Charlotte Hornets": "mid",
-   "Chicago Bulls": "out",
+   "Chicago Bulls": "mid",
    "Cleveland Cavaliers": "mid",
    "Dallas Mavericks": "mid",
    "Denver Nuggets": "mid",
