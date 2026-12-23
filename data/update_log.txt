@@ -1,5 +1,5 @@
-2026-12-23T02:45:22+00:00 ok
+2026-12-23T03:00:41+00:00 ok
 checked 2026-12-19 through 2026-12-23
 fetched 42 events
 push: sent 2 notification(s)
-changed: games (1 new), lines, today, odds
+changed: today, schedule
