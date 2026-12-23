@@ -3946,7 +3946,7 @@
   "fav": "Atlanta Hawks",
   "spread": 1.5,
   "away_ml": 102,
-  "home_ml": -120,
+  "home_ml": -121,
   "book": "Draft Kings"
  },
  {
@@ -4044,7 +4044,7 @@
   "away": "Charlotte Hornets",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 3.5,
+  "spread": 2.5,
   "away_ml": 125,
   "home_ml": -148,
   "book": "Draft Kings"
@@ -4075,8 +4075,8 @@
   "home": "Sacramento Kings",
   "fav": "Dallas Mavericks",
   "spread": 5.5,
-  "away_ml": -219,
-  "home_ml": 182,
+  "away_ml": -224,
+  "home_ml": 186,
   "book": "Draft Kings"
  },
  {

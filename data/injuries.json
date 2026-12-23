@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22T18",
+ "as_of": "2026-12-22T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -261,23 +261,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "5279129",
-   "name": "Sergio de Larrea",
-   "status": "Out",
-   "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-   "return": "2026-12-22",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 4.0,
-    "min": 11.5,
-    "pts": 5.25,
-    "reb": 2.0,
-    "ast": 1.25,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
    "status": "Out",
@@ -325,23 +308,6 @@
     "reb": 5.285714,
     "ast": 1.8571428,
     "this_season": false
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
-   "id": "4278594",
-   "name": "Naji Marshall",
-   "status": "Day-To-Day",
-   "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-   "return": "2026-12-22",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 23.041666,
-    "pts": 10.458333,
-    "reb": 2.5416667,
-    "ast": 2.9166667,
-    "this_season": true
    }
   },
   {
@@ -502,9 +468,9 @@
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Out",
-   "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-   "return": "2026-12-22",
-   "fantasy": "GTD",
+   "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+   "return": "2026-12-23",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
