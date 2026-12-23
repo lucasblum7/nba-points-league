@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T12",
+ "as_of": "2026-12-23T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -24,7 +24,7 @@
    "name": "Jalen Johnson",
    "status": "Out",
    "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
-   "return": "2026-12-26",
+   "return": "2026-12-29",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
@@ -41,7 +41,7 @@
    "name": "CJ McCollum",
    "status": "Out",
    "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
-   "return": "2026-12-26",
+   "return": "2026-12-29",
    "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
@@ -136,7 +136,7 @@
    "name": "Bennedict Mathurin",
    "status": "Out",
    "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-   "return": "2026-12-26",
+   "return": "2026-12-28",
    "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
@@ -305,7 +305,7 @@
    "id": "5148538",
    "name": "Tarik Biberovic",
    "status": "Out",
-   "comment": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
+   "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
    "return": "2026-12-23",
    "fantasy": "GTD",
    "stats": null
@@ -315,9 +315,9 @@
    "id": "5105806",
    "name": "Jett Howard",
    "status": "Out",
-   "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -350,7 +350,7 @@
    "name": "Dereck Lively II",
    "status": "Out",
    "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
-   "return": "2026-12-26",
+   "return": "2026-12-29",
    "fantasy": "OUT",
    "stats": {
     "gp": 7.0,
@@ -363,11 +363,28 @@
   },
   {
    "team": "Dallas Mavericks",
+   "id": "4278594",
+   "name": "Naji Marshall",
+   "status": "Day-To-Day",
+   "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+   "return": "2026-12-23",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 25.0,
+    "min": 22.6,
+    "pts": 10.16,
+    "reb": 2.44,
+    "ast": 2.84,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
    "id": "4278078",
    "name": "P.J. Washington",
    "status": "Out",
    "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
-   "return": "2026-12-26",
+   "return": "2026-12-29",
    "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
@@ -448,6 +465,23 @@
   },
   {
    "team": "Golden State Warriors",
+   "id": "4397886",
+   "name": "Charles Bassey",
+   "status": "Day-To-Day",
+   "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
+   "return": "2026-12-23",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 27.0,
+    "min": 18.62963,
+    "pts": 9.592592,
+    "reb": 6.962963,
+    "ast": 1.2222222,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
    "id": "6430",
    "name": "Jimmy Butler III",
    "status": "Out",
@@ -468,7 +502,7 @@
    "id": "3975",
    "name": "Stephen Curry",
    "status": "Day-To-Day",
-   "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+   "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
    "return": "2026-12-23",
    "fantasy": "GTD",
    "stats": {
@@ -485,7 +519,7 @@
    "id": "6589",
    "name": "Draymond Green",
    "status": "Out",
-   "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+   "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
    "return": "2026-12-23",
    "fantasy": "GTD",
    "stats": {
@@ -499,29 +533,12 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "3213",
-   "name": "Al Horford",
-   "status": "Day-To-Day",
-   "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 16.56,
-    "pts": 4.2,
-    "reb": 3.72,
-    "ast": 1.92,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Out",
-   "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+   "return": "2026-12-25",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -1026,23 +1043,6 @@
   },
   {
    "team": "New York Knicks",
-   "id": "3934672",
-   "name": "Jalen Brunson",
-   "status": "Day-To-Day",
-   "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 28.0,
-    "min": 35.285713,
-    "pts": 25.357143,
-    "reb": 2.857143,
-    "ast": 6.035714,
-    "this_season": true
-   }
-  },
-  {
-   "team": "New York Knicks",
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Out",
@@ -1273,23 +1273,6 @@
    }
   },
   {
-   "team": "Philadelphia 76ers",
-   "id": "5099752",
-   "name": "Rayan Rupert",
-   "status": "Day-To-Day",
-   "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 5.0,
-    "min": 7.6,
-    "pts": 2.4,
-    "reb": 2.6,
-    "ast": 0.6,
-    "this_season": true
-   }
-  },
-  {
    "team": "Phoenix Suns",
    "id": "4066383",
    "name": "Miles Bridges",
@@ -1463,10 +1446,10 @@
    "team": "Sacramento Kings",
    "id": "4395650",
    "name": "Leaky Black",
-   "status": "Day-To-Day",
-   "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 16.5,
@@ -1490,40 +1473,6 @@
     "pts": 10.764706,
     "reb": 4.5882354,
     "ast": 1.5294118,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Sacramento Kings",
-   "id": "4279318",
-   "name": "Daeqwon Plowden",
-   "status": "Day-To-Day",
-   "comment": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 9.736842,
-    "pts": 2.8421052,
-    "reb": 0.94736844,
-    "ast": 0.36842105,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Sacramento Kings",
-   "id": "3155942",
-   "name": "Domantas Sabonis",
-   "status": "Day-To-Day",
-   "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 31.222221,
-    "pts": 14.148149,
-    "reb": 12.925926,
-    "ast": 4.5185184,
     "this_season": true
    }
   },
@@ -1716,7 +1665,7 @@
    "name": "Josh Green",
    "status": "Out",
    "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
-   "return": "2026-12-26",
+   "return": "2026-12-30",
    "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
@@ -1733,7 +1682,7 @@
    "name": "Darryn Peterson",
    "status": "Out",
    "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "return": "2026-12-26",
+   "return": "2026-12-30",
    "fantasy": "OUT",
    "stats": {
     "gp": 27.0,

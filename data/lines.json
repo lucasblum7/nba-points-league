@@ -4015,8 +4015,8 @@
   "home": "Milwaukee Bucks",
   "fav": "Minnesota Timberwolves",
   "spread": 11.5,
-  "away_ml": -517,
-  "home_ml": 393,
+  "away_ml": -518,
+  "home_ml": 394,
   "book": "Draft Kings"
  },
  {
@@ -4034,9 +4034,9 @@
   "away": "Utah Jazz",
   "home": "New York Knicks",
   "fav": "New York Knicks",
-  "spread": 6.5,
-  "away_ml": 200,
-  "home_ml": -242,
+  "spread": 8.5,
+  "away_ml": 249,
+  "home_ml": -307,
   "book": "Draft Kings"
  },
  {
@@ -4074,7 +4074,7 @@
   "away": "Dallas Mavericks",
   "home": "Sacramento Kings",
   "fav": "Dallas Mavericks",
-  "spread": 6.5,
+  "spread": 7.5,
   "away_ml": -270,
   "home_ml": 221,
   "book": "Draft Kings"
