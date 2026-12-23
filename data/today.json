@@ -4,23 +4,23 @@
   {
    "id": "401910169",
    "time": "4:00 PM",
-   "state": "in",
-   "detail": "1:33 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Toronto Raptors",
    "home": "Washington Wizards",
-   "away_score": 95,
-   "home_score": 97,
+   "away_score": 102,
+   "home_score": 109,
    "cup": false
   },
   {
    "id": "401910170",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "5:43 - 3rd",
    "away": "Detroit Pistons",
    "home": "Oklahoma City Thunder",
-   "away_score": 69,
-   "home_score": 60,
+   "away_score": 90,
+   "home_score": 78,
    "cup": false
   },
   {
