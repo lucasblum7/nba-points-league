@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.4,
-   "top6": 77.2,
+   "top6": 77.3,
    "playin": 22.4,
    "proj_w": 47.4,
    "proj_l": 34.6,
@@ -65,7 +65,7 @@
   "Brooklyn Nets": {
    "playoffs": 1.0,
    "top6": 0.0,
-   "playin": 6.6,
+   "playin": 6.7,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 12.9,
@@ -118,14 +118,14 @@
   },
   "Chicago Bulls": {
    "playoffs": 6.5,
-   "top6": 0.7,
-   "playin": 26.3,
+   "top6": 0.6,
+   "playin": 26.6,
    "proj_w": 32.6,
    "proj_l": 49.4,
    "seed": 11.5,
    "conf": "East",
    "rating": -4.7,
-   "rating_wins": 28.3,
+   "rating_wins": 28.4,
    "prior_wins": 29.5,
    "last5_margin": 1.4,
    "season_margin": -4.2,
@@ -144,9 +144,9 @@
    "prev": 4.9
   },
   "Cleveland Cavaliers": {
-   "playoffs": 64.9,
+   "playoffs": 65.0,
    "top6": 26.6,
-   "playin": 65.6,
+   "playin": 65.5,
    "proj_w": 41.3,
    "proj_l": 40.7,
    "seed": 7.7,
@@ -171,15 +171,15 @@
    "prev": 65.1
   },
   "Dallas Mavericks": {
-   "playoffs": 60.8,
+   "playoffs": 60.9,
    "top6": 33.1,
    "playin": 57.3,
    "proj_w": 44.4,
    "proj_l": 37.6,
-   "seed": 7.6,
+   "seed": 7.5,
    "conf": "West",
    "rating": 0.2,
-   "rating_wins": 41.5,
+   "rating_wins": 41.6,
    "prior_wins": 34.5,
    "last5_margin": 14.6,
    "season_margin": 2.1,
@@ -265,9 +265,9 @@
    "prev": 95.0
   },
   "Golden State Warriors": {
-   "playoffs": 30.7,
+   "playoffs": 30.8,
    "top6": 10.0,
-   "playin": 57.7,
+   "playin": 57.6,
    "proj_w": 40.5,
    "proj_l": 41.5,
    "seed": 9.2,
@@ -321,7 +321,7 @@
    "seed": 2.3,
    "conf": "West",
    "rating": 6.2,
-   "rating_wins": 57.8,
+   "rating_wins": 57.9,
    "prior_wins": 48.5,
    "last5_margin": 4.4,
    "season_margin": 8.6,
@@ -340,7 +340,7 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 38.7,
+   "playoffs": 38.6,
    "top6": 8.9,
    "playin": 68.8,
    "proj_w": 38.2,
@@ -430,12 +430,12 @@
    "playoffs": 58.2,
    "top6": 28.9,
    "playin": 62.0,
-   "proj_w": 44.1,
-   "proj_l": 37.9,
+   "proj_w": 44.0,
+   "proj_l": 38.0,
    "seed": 7.8,
    "conf": "West",
    "rating": -0.1,
-   "rating_wins": 40.8,
+   "rating_wins": 40.7,
    "prior_wins": 29.5,
    "last5_margin": -2.2,
    "season_margin": 5.8,
@@ -462,14 +462,14 @@
   },
   "Miami Heat": {
    "playoffs": 98.4,
-   "top6": 92.7,
-   "playin": 7.3,
+   "top6": 92.6,
+   "playin": 7.4,
    "proj_w": 50.5,
    "proj_l": 31.5,
    "seed": 3.5,
    "conf": "East",
    "rating": 2.2,
-   "rating_wins": 47.0,
+   "rating_wins": 46.9,
    "prior_wins": 46.5,
    "last5_margin": 5.4,
    "season_margin": 2.9,
@@ -609,7 +609,7 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 58.9,
-   "top6": 23.1,
+   "top6": 23.0,
    "playin": 62.3,
    "proj_w": 43.1,
    "proj_l": 38.9,
@@ -657,8 +657,8 @@
   },
   "Orlando Magic": {
    "playoffs": 74.2,
-   "top6": 40.1,
-   "playin": 55.3,
+   "top6": 40.2,
+   "playin": 55.1,
    "proj_w": 43.0,
    "proj_l": 39.0,
    "seed": 6.9,
@@ -731,9 +731,9 @@
    "prev": 94.8
   },
   "Phoenix Suns": {
-   "playoffs": 35.3,
+   "playoffs": 35.2,
    "top6": 10.6,
-   "playin": 62.1,
+   "playin": 62.0,
    "proj_w": 41.0,
    "proj_l": 41.0,
    "seed": 9.1,
@@ -812,8 +812,8 @@
   },
   "San Antonio Spurs": {
    "playoffs": 100.0,
-   "top6": 99.9,
-   "playin": 0.1,
+   "top6": 100.0,
+   "playin": 0.0,
    "proj_w": 60.7,
    "proj_l": 21.3,
    "seed": 1.6,
@@ -845,9 +845,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 29.3,
+   "playoffs": 29.2,
    "top6": 5.9,
-   "playin": 59.6,
+   "playin": 59.5,
    "proj_w": 36.7,
    "proj_l": 45.3,
    "seed": 9.7,
@@ -880,7 +880,7 @@
      "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
     }
    ],
-   "injury_wins": -2.7,
+   "injury_wins": -2.8,
    "sos_rank": 24,
    "games_left": 54,
    "prev": 27.4
@@ -915,7 +915,7 @@
   "Washington Wizards": {
    "playoffs": 2.1,
    "top6": 0.1,
-   "playin": 10.6,
+   "playin": 10.5,
    "proj_w": 29.9,
    "proj_l": 52.1,
    "seed": 12.5,
