@@ -3955,8 +3955,8 @@
   "home": "Brooklyn Nets",
   "fav": "San Antonio Spurs",
   "spread": 11.5,
-  "away_ml": -569,
-  "home_ml": 426,
+  "away_ml": -524,
+  "home_ml": 398,
   "book": "Draft Kings"
  },
  {
@@ -4005,8 +4005,8 @@
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
   "spread": 3.5,
-  "away_ml": 124,
-  "home_ml": -147,
+  "away_ml": 125,
+  "home_ml": -148,
   "book": "Draft Kings"
  },
  {
@@ -4015,7 +4015,7 @@
   "home": "Philadelphia 76ers",
   "fav": "Houston Rockets",
   "spread": 5.5,
-  "away_ml": -203,
+  "away_ml": -202,
   "home_ml": 169,
   "book": "Draft Kings"
  },
