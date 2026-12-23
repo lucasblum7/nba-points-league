@@ -3975,8 +3975,8 @@
   "home": "LA Clippers",
   "fav": "Golden State Warriors",
   "spread": 4.5,
-  "away_ml": -174,
-  "home_ml": 146,
+  "away_ml": -180,
+  "home_ml": 151,
   "book": "DraftKings"
  },
  {
@@ -4035,8 +4035,8 @@
   "home": "New York Knicks",
   "fav": "New York Knicks",
   "spread": 8.5,
-  "away_ml": 251,
-  "home_ml": -310,
+  "away_ml": 262,
+  "home_ml": -325,
   "book": "DraftKings"
  },
  {
@@ -4074,7 +4074,7 @@
   "away": "Dallas Mavericks",
   "home": "Sacramento Kings",
   "fav": "Dallas Mavericks",
-  "spread": 7.5,
+  "spread": 6.5,
   "away_ml": -270,
   "home_ml": 221,
   "book": "DraftKings"
@@ -4085,8 +4085,8 @@
   "home": "Washington Wizards",
   "fav": "Cleveland Cavaliers",
   "spread": 10.5,
-  "away_ml": -442,
-  "home_ml": 344,
+  "away_ml": -441,
+  "home_ml": 343,
   "book": "DraftKings"
  }
 ]
