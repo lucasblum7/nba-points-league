@@ -3981,12 +3981,22 @@
  },
  {
   "date": "2026-12-23",
+  "away": "Utah Jazz",
+  "home": "New York Knicks",
+  "fav": "New York Knicks",
+  "spread": 8.5,
+  "away_ml": 235,
+  "home_ml": -289,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-23",
   "away": "Charlotte Hornets",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 2.5,
-  "away_ml": 121,
-  "home_ml": -143,
+  "spread": 3.5,
+  "away_ml": 124,
+  "home_ml": -147,
   "book": "DraftKings"
  },
  {
