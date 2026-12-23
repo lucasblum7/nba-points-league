@@ -4025,8 +4025,8 @@
   "home": "New Orleans Pelicans",
   "fav": "Oklahoma City Thunder",
   "spread": 2.5,
-  "away_ml": -134,
-  "home_ml": 113,
+  "away_ml": -140,
+  "home_ml": 118,
   "book": "DraftKings"
  },
  {
@@ -4074,7 +4074,7 @@
   "away": "Dallas Mavericks",
   "home": "Sacramento Kings",
   "fav": "Dallas Mavericks",
-  "spread": 7.5,
+  "spread": 6.5,
   "away_ml": -270,
   "home_ml": 221,
   "book": "DraftKings"

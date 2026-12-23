@@ -62,16 +62,16 @@
    "time": "5:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Milwaukee Bucks",
-   "away_ml": -465,
-   "home_ml": 359
+   "away_ml": -491,
+   "home_ml": 376
   },
   {
    "date": "2026-12-23",
    "time": "5:00 PM",
    "away": "Oklahoma City Thunder",
    "home": "New Orleans Pelicans",
-   "away_ml": -134,
-   "home_ml": 113
+   "away_ml": -140,
+   "home_ml": 118
   },
   {
    "date": "2026-12-23",
@@ -102,16 +102,16 @@
    "time": "6:00 PM",
    "away": "Indiana Pacers",
    "home": "Phoenix Suns",
-   "away_ml": 114,
-   "home_ml": -135
+   "away_ml": 105,
+   "home_ml": -124
   },
   {
    "date": "2026-12-23",
    "time": "7:00 PM",
    "away": "Dallas Mavericks",
    "home": "Sacramento Kings",
-   "away_ml": -297,
-   "home_ml": 242
+   "away_ml": -270,
+   "home_ml": 221
   },
   {
    "date": "2026-12-23",
