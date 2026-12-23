@@ -3975,8 +3975,8 @@
   "home": "LA Clippers",
   "fav": "Golden State Warriors",
   "spread": 4.5,
-  "away_ml": -170,
-  "home_ml": 143,
+  "away_ml": -181,
+  "home_ml": 151,
   "book": "Draft Kings"
  },
  {
@@ -4005,8 +4005,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 8.5,
-  "away_ml": 268,
-  "home_ml": -333,
+  "away_ml": 276,
+  "home_ml": -345,
   "book": "Draft Kings"
  },
  {
@@ -4044,9 +4044,9 @@
   "away": "Charlotte Hornets",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 2.5,
-  "away_ml": 125,
-  "home_ml": -148,
+  "spread": 3.5,
+  "away_ml": 129,
+  "home_ml": -154,
   "book": "Draft Kings"
  },
  {
