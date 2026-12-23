@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 93.3,
-   "top6": 77.5,
-   "playin": 22.0,
+   "playoffs": 93.4,
+   "top6": 77.8,
+   "playin": 21.8,
    "proj_w": 47.7,
    "proj_l": 34.3,
    "seed": 4.8,
@@ -45,8 +45,8 @@
   },
   "Boston Celtics": {
    "playoffs": 100.0,
-   "top6": 99.8,
-   "playin": 0.2,
+   "top6": 99.9,
+   "playin": 0.1,
    "proj_w": 58.2,
    "proj_l": 23.8,
    "seed": 1.3,
@@ -98,7 +98,7 @@
    "seed": 11.5,
    "conf": "East",
    "rating": -2.6,
-   "rating_wins": 34.0,
+   "rating_wins": 34.1,
    "prior_wins": 38.5,
    "last5_margin": 9.2,
    "season_margin": -4.5,
@@ -117,15 +117,15 @@
    "prev": 7.3
   },
   "Chicago Bulls": {
-   "playoffs": 5.8,
+   "playoffs": 6.0,
    "top6": 0.5,
-   "playin": 26.1,
-   "proj_w": 32.4,
-   "proj_l": 49.6,
+   "playin": 26.5,
+   "proj_w": 32.5,
+   "proj_l": 49.5,
    "seed": 11.5,
    "conf": "East",
    "rating": -4.6,
-   "rating_wins": 28.5,
+   "rating_wins": 28.6,
    "prior_wins": 29.5,
    "last5_margin": 1.4,
    "season_margin": -4.2,
@@ -152,18 +152,25 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 68.0,
-   "top6": 27.2,
+   "top6": 27.1,
    "playin": 67.6,
    "proj_w": 41.8,
    "proj_l": 40.2,
    "seed": 7.5,
    "conf": "East",
    "rating": 1.3,
-   "rating_wins": 44.5,
+   "rating_wins": 44.4,
    "prior_wins": 48.5,
    "last5_margin": 3.2,
    "season_margin": -2.0,
    "injuries": [
+    {
+     "name": "Jaylon Tyson",
+     "status": "Out",
+     "games": 3,
+     "impact": 0.42,
+     "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
+    },
     {
      "name": "Nae'Qwan Tomlin",
      "status": "Out",
@@ -178,15 +185,15 @@
    "prev": 68.3
   },
   "Dallas Mavericks": {
-   "playoffs": 67.5,
-   "top6": 39.4,
-   "playin": 54.4,
+   "playoffs": 67.6,
+   "top6": 39.5,
+   "playin": 54.3,
    "proj_w": 45.2,
    "proj_l": 36.8,
    "seed": 7.2,
    "conf": "West",
    "rating": 0.4,
-   "rating_wins": 42.0,
+   "rating_wins": 42.1,
    "prior_wins": 34.5,
    "last5_margin": 9.8,
    "season_margin": 2.4,
@@ -221,7 +228,7 @@
   "Denver Nuggets": {
    "playoffs": 92.1,
    "top6": 76.9,
-   "playin": 22.1,
+   "playin": 22.2,
    "proj_w": 49.4,
    "proj_l": 32.6,
    "seed": 5.2,
@@ -246,9 +253,9 @@
    "prev": 92.7
   },
   "Detroit Pistons": {
-   "playoffs": 96.9,
-   "top6": 88.0,
-   "playin": 12.0,
+   "playoffs": 96.8,
+   "top6": 87.7,
+   "playin": 12.2,
    "proj_w": 49.3,
    "proj_l": 32.7,
    "seed": 4.1,
@@ -265,17 +272,24 @@
      "games": 2,
      "impact": 5.12,
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.79,
+     "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
     }
    ],
-   "injury_wins": -0.2,
+   "injury_wins": -0.3,
    "sos_rank": 29,
    "games_left": 53,
    "prev": 97.1
   },
   "Golden State Warriors": {
-   "playoffs": 27.7,
-   "top6": 7.4,
-   "playin": 57.6,
+   "playoffs": 27.6,
+   "top6": 7.3,
+   "playin": 57.5,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 9.4,
@@ -309,7 +323,7 @@
     }
    ],
    "injury_wins": -0.8,
-   "sos_rank": 11,
+   "sos_rank": 12,
    "games_left": 53,
    "prev": 28.9
   },
@@ -341,9 +355,9 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 39.9,
+   "playoffs": 40.0,
    "top6": 9.1,
-   "playin": 70.1,
+   "playin": 70.0,
    "proj_w": 38.4,
    "proj_l": 43.6,
    "seed": 9.0,
@@ -442,8 +456,8 @@
    "prev": 99.3
   },
   "Memphis Grizzlies": {
-   "playoffs": 60.6,
-   "top6": 31.2,
+   "playoffs": 60.4,
+   "top6": 31.1,
    "playin": 60.4,
    "proj_w": 44.3,
    "proj_l": 37.7,
@@ -476,15 +490,15 @@
    "prev": 62.9
   },
   "Miami Heat": {
-   "playoffs": 97.9,
-   "top6": 92.4,
-   "playin": 7.5,
+   "playoffs": 97.8,
+   "top6": 92.2,
+   "playin": 7.7,
    "proj_w": 50.5,
    "proj_l": 31.5,
    "seed": 3.6,
    "conf": "East",
-   "rating": 2.3,
-   "rating_wins": 47.1,
+   "rating": 2.2,
+   "rating_wins": 47.0,
    "prior_wins": 46.5,
    "last5_margin": 5.4,
    "season_margin": 2.9,
@@ -516,6 +530,13 @@
      "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
     },
     {
+     "name": "Tyler Herro",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.79,
+     "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
+    },
+    {
      "name": "Jaime Jaquez Jr.",
      "status": "Out",
      "games": 1,
@@ -523,15 +544,15 @@
      "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
     }
    ],
-   "injury_wins": -0.2,
+   "injury_wins": -0.3,
    "sos_rank": 30,
    "games_left": 51,
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 93.0,
-   "top6": 78.8,
-   "playin": 20.5,
+   "playoffs": 93.2,
+   "top6": 79.1,
+   "playin": 20.2,
    "proj_w": 49.8,
    "proj_l": 32.2,
    "seed": 5.1,
@@ -557,9 +578,16 @@
      "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com report"
     },
     {
-     "name": "Joan Beringer",
+     "name": "Terrence Shannon Jr.",
      "status": "Out",
      "games": 1,
+     "impact": 1.98,
+     "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+    },
+    {
+     "name": "Joan Beringer",
+     "status": "Out",
+     "games": 2,
      "impact": 0.32,
      "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
     }
@@ -582,8 +610,23 @@
    "prior_wins": 28.5,
    "last5_margin": -9.0,
    "season_margin": -6.2,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Zion Williamson",
+     "status": "Out",
+     "games": 1,
+     "impact": 4.08,
+     "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
+    },
+    {
+     "name": "Karlo Matkovic",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.08,
+     "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 2,
    "games_left": 51,
    "prev": 0.0
@@ -623,9 +666,9 @@
    "prev": 95.9
   },
   "Oklahoma City Thunder": {
-   "playoffs": 51.3,
-   "top6": 17.0,
-   "playin": 63.7,
+   "playoffs": 51.5,
+   "top6": 17.3,
+   "playin": 63.8,
    "proj_w": 42.1,
    "proj_l": 39.9,
    "seed": 8.6,
@@ -665,15 +708,15 @@
      "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season,"
     }
    ],
-   "injury_wins": -5.1,
+   "injury_wins": -5.2,
    "sos_rank": 9,
    "games_left": 53,
    "prev": 48.1
   },
   "Orlando Magic": {
-   "playoffs": 76.6,
-   "top6": 42.3,
-   "playin": 54.4,
+   "playoffs": 76.5,
+   "top6": 42.5,
+   "playin": 54.3,
    "proj_w": 43.5,
    "proj_l": 38.5,
    "seed": 6.8,
@@ -714,7 +757,7 @@
   "Philadelphia 76ers": {
    "playoffs": 93.8,
    "top6": 79.2,
-   "playin": 20.5,
+   "playin": 20.4,
    "proj_w": 47.7,
    "proj_l": 34.3,
    "seed": 4.8,
@@ -746,7 +789,7 @@
    "prev": 93.8
   },
   "Phoenix Suns": {
-   "playoffs": 36.8,
+   "playoffs": 36.7,
    "top6": 11.6,
    "playin": 63.3,
    "proj_w": 41.1,
@@ -780,12 +823,12 @@
    "prev": 34.9
   },
   "Portland Trail Blazers": {
-   "playoffs": 71.5,
-   "top6": 40.4,
-   "playin": 53.9,
-   "proj_w": 45.3,
-   "proj_l": 36.7,
-   "seed": 7.1,
+   "playoffs": 71.3,
+   "top6": 39.9,
+   "playin": 54.2,
+   "proj_w": 45.2,
+   "proj_l": 36.8,
+   "seed": 7.2,
    "conf": "West",
    "rating": 1.9,
    "rating_wins": 46.2,
@@ -806,6 +849,13 @@
      "games": 4,
      "impact": 3.61,
      "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in"
+    },
+    {
+     "name": "Ja Morant",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.21,
+     "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
     }
    ],
    "injury_wins": -1.5,
@@ -836,7 +886,7 @@
     }
    ],
    "injury_wins": -0.0,
-   "sos_rank": 12,
+   "sos_rank": 11,
    "games_left": 54,
    "prev": 0.0
   },
@@ -875,9 +925,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 22.6,
+   "playoffs": 22.5,
    "top6": 3.4,
-   "playin": 55.4,
+   "playin": 55.2,
    "proj_w": 35.8,
    "proj_l": 46.2,
    "seed": 10.1,
@@ -938,7 +988,7 @@
   "Washington Wizards": {
    "playoffs": 2.1,
    "top6": 0.0,
-   "playin": 11.2,
+   "playin": 11.3,
    "proj_w": 30.1,
    "proj_l": 51.9,
    "seed": 12.5,
