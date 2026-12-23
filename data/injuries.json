@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T03",
+ "as_of": "2026-12-23T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -256,7 +256,7 @@
    "status": "Out",
    "comment": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": null
   },
   {
@@ -266,7 +266,7 @@
    "status": "Out",
    "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -368,7 +368,7 @@
    "status": "Out",
    "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 3.0,
     "min": 18.666666,
@@ -416,10 +416,10 @@
    "team": "Golden State Warriors",
    "id": "3975",
    "name": "Stephen Curry",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 28.0,
@@ -436,7 +436,7 @@
    "status": "Out",
    "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 25.904762,
@@ -450,10 +450,10 @@
    "team": "Golden State Warriors",
    "id": "3213",
    "name": "Al Horford",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 16.56,
@@ -470,7 +470,7 @@
    "status": "Out",
    "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -1520,7 +1520,7 @@
    "status": "Out",
    "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 21.5,
@@ -1612,10 +1612,10 @@
    "team": "Oklahoma City Thunder",
    "id": "4432823",
    "name": "Jaylin Williams",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 17.25,
@@ -1782,10 +1782,10 @@
    "team": "Toronto Raptors",
    "id": "3134908",
    "name": "Jakob Poeltl",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
    "return": "2026-12-23",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 25.96,
