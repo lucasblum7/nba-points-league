@@ -15,12 +15,12 @@
   {
    "id": "401910170",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "3:05 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Detroit Pistons",
    "home": "Oklahoma City Thunder",
-   "away_score": 122,
-   "home_score": 114,
+   "away_score": 127,
+   "home_score": 117,
    "cup": false
   },
   {
