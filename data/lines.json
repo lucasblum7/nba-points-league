@@ -3954,9 +3954,9 @@
   "away": "Portland Trail Blazers",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
-  "spread": 9.5,
-  "away_ml": 339,
-  "home_ml": -434,
+  "spread": 10.5,
+  "away_ml": 358,
+  "home_ml": -463,
   "book": "DraftKings"
  },
  {
@@ -4004,7 +4004,7 @@
   "away": "Chicago Bulls",
   "home": "Miami Heat",
   "fav": "Miami Heat",
-  "spread": 8.5,
+  "spread": 9.5,
   "away_ml": 276,
   "home_ml": -345,
   "book": "DraftKings"
@@ -4024,9 +4024,9 @@
   "away": "Oklahoma City Thunder",
   "home": "New Orleans Pelicans",
   "fav": "Oklahoma City Thunder",
-  "spread": 2.5,
-  "away_ml": -133,
-  "home_ml": 113,
+  "spread": 1.5,
+  "away_ml": -129,
+  "home_ml": 109,
   "book": "DraftKings"
  },
  {
@@ -4035,8 +4035,8 @@
   "home": "New York Knicks",
   "fav": "New York Knicks",
   "spread": 6.5,
-  "away_ml": 206,
-  "home_ml": -250,
+  "away_ml": 200,
+  "home_ml": -242,
   "book": "DraftKings"
  },
  {
@@ -4045,8 +4045,8 @@
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
   "spread": 3.5,
-  "away_ml": 135,
-  "home_ml": -161,
+  "away_ml": 140,
+  "home_ml": -166,
   "book": "DraftKings"
  },
  {
