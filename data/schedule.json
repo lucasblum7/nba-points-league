@@ -2,30 +2,6 @@
  "as_of": "2026-12-23",
  "games": [
   {
-   "date": "2026-12-23",
-   "time": "7:30 PM",
-   "away": "Golden State Warriors",
-   "home": "LA Clippers",
-   "away_ml": -224,
-   "home_ml": 186
-  },
-  {
-   "date": "2026-12-23",
-   "time": "7:00 PM",
-   "away": "Denver Nuggets",
-   "home": "Los Angeles Lakers",
-   "away_ml": 125,
-   "home_ml": -148
-  },
-  {
-   "date": "2026-12-23",
-   "time": "7:00 PM",
-   "away": "Dallas Mavericks",
-   "home": "Sacramento Kings",
-   "away_ml": -279,
-   "home_ml": 228
-  },
-  {
    "date": "2026-12-25",
    "time": "11:30 AM",
    "away": "Miami Heat",
@@ -46,8 +22,8 @@
    "time": "2:00 PM",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
-   "away_ml": 248,
-   "home_ml": -305
+   "away_ml": 233,
+   "home_ml": -285
   },
   {
    "date": "2026-12-25",
