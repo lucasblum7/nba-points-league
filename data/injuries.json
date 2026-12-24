@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T12",
+ "as_of": "2026-12-24T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -101,8 +101,8 @@
    "id": "4702745",
    "name": "Amari Williams",
    "status": "Out",
-   "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-   "return": "2026-12-25",
+   "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+   "return": "2026-12-28",
    "fantasy": "OUT",
    "stats": {
     "gp": 1.0,
@@ -859,9 +859,9 @@
    "id": "2528426",
    "name": "Jordan Clarkson",
    "status": "Out",
-   "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "return": "2026-12-27",
-   "fantasy": "OUT",
+   "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+   "return": "2026-12-25",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 9.615385,
@@ -893,9 +893,9 @@
    "id": "4431823",
    "name": "Miles McBride",
    "status": "Out",
-   "comment": "McBride (groin) won't play in Wednesday's game against the Jazz.",
-   "return": "2026-12-25",
-   "fantasy": "GTD",
+   "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -910,9 +910,9 @@
    "id": "3914044",
    "name": "Landry Shamet",
    "status": "Out",
-   "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
-   "return": "2026-12-25",
-   "fantasy": "GTD",
+   "comment": "Shamet (calf) won't play Friday against the Spurs.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 28.407408,
@@ -1328,23 +1328,6 @@
   },
   {
    "team": "Oklahoma City Thunder",
-   "id": "2991350",
-   "name": "Alex Caruso",
-   "status": "Out",
-   "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-   "return": "2026-12-27",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 20.0,
-    "min": 21.5,
-    "pts": 8.85,
-    "reb": 3.6,
-    "ast": 2.8,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Oklahoma City Thunder",
    "id": "4433255",
    "name": "Chet Holmgren",
    "status": "Out",
@@ -1426,8 +1409,8 @@
    "id": "4432823",
    "name": "Jaylin Williams",
    "status": "Out",
-   "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-   "return": "2026-12-25",
+   "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+   "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
