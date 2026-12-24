@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T21",
+ "as_of": "2026-12-24T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -664,6 +664,23 @@
     "pts": 11.214286,
     "reb": 3.392857,
     "ast": 2.4285715,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "id": "3945274",
+   "name": "Luka Doncic",
+   "status": "Day-To-Day",
+   "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+   "return": "2026-12-25",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 36.416668,
+    "pts": 36.5,
+    "reb": 6.6666665,
+    "ast": 7.7916665,
     "this_season": true
    }
   },
