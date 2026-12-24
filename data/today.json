@@ -137,33 +137,33 @@
    "id": "401910184",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "33.0 - 3rd",
+   "detail": "6:57 - 4th",
    "away": "Denver Nuggets",
    "home": "Los Angeles Lakers",
-   "away_score": 105,
-   "home_score": 80,
+   "away_score": 118,
+   "home_score": 94,
    "cup": false
   },
   {
    "id": "401910185",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "1:03 - 3rd",
+   "detail": "8:08 - 4th",
    "away": "Dallas Mavericks",
    "home": "Sacramento Kings",
-   "away_score": 86,
-   "home_score": 87,
+   "away_score": 93,
+   "home_score": 96,
    "cup": false
   },
   {
    "id": "401910186",
    "time": "7:30 PM",
    "state": "in",
-   "detail": "8:27 - 3rd",
+   "detail": "4:04 - 3rd",
    "away": "Golden State Warriors",
    "home": "LA Clippers",
-   "away_score": 53,
-   "home_score": 60,
+   "away_score": 66,
+   "home_score": 72,
    "cup": false
   }
  ]
