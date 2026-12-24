@@ -3560,5 +3560,21 @@
   "home": "Washington Wizards",
   "away_score": 102,
   "home_score": 109
+ },
+ {
+  "id": "401910172",
+  "date": "2026-12-23",
+  "away": "Detroit Pistons",
+  "home": "Atlanta Hawks",
+  "away_score": 102,
+  "home_score": 129
+ },
+ {
+  "id": "401910174",
+  "date": "2026-12-23",
+  "away": "Cleveland Cavaliers",
+  "home": "Washington Wizards",
+  "away_score": 125,
+  "home_score": 112
  }
 ]
