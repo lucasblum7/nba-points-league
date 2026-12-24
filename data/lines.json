@@ -3974,9 +3974,9 @@
   "away": "Golden State Warriors",
   "home": "LA Clippers",
   "fav": "Golden State Warriors",
-  "spread": 4.5,
-  "away_ml": -170,
-  "home_ml": 143,
+  "spread": 6.5,
+  "away_ml": -224,
+  "home_ml": 186,
   "book": "DraftKings"
  },
  {
@@ -3984,7 +3984,7 @@
   "away": "Denver Nuggets",
   "home": "Los Angeles Lakers",
   "fav": "Los Angeles Lakers",
-  "spread": 3.5,
+  "spread": 2.5,
   "away_ml": 125,
   "home_ml": -148,
   "book": "DraftKings"
@@ -4075,8 +4075,8 @@
   "home": "Sacramento Kings",
   "fav": "Dallas Mavericks",
   "spread": 7.5,
-  "away_ml": -270,
-  "home_ml": 221,
+  "away_ml": -279,
+  "home_ml": 228,
   "book": "DraftKings"
  },
  {
