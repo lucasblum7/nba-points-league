@@ -3,30 +3,6 @@
  "games": [
   {
    "date": "2026-12-23",
-   "time": "4:00 PM",
-   "away": "Detroit Pistons",
-   "home": "Atlanta Hawks",
-   "away_ml": 116,
-   "home_ml": -138
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:30 PM",
-   "away": "Portland Trail Blazers",
-   "home": "Boston Celtics",
-   "away_ml": 358,
-   "home_ml": -463
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:30 PM",
-   "away": "San Antonio Spurs",
-   "home": "Brooklyn Nets",
-   "away_ml": -492,
-   "home_ml": 377
-  },
-  {
-   "date": "2026-12-23",
    "time": "7:30 PM",
    "away": "Golden State Warriors",
    "home": "LA Clippers",
@@ -46,24 +22,16 @@
    "time": "5:00 PM",
    "away": "Toronto Raptors",
    "home": "Memphis Grizzlies",
-   "away_ml": 207,
-   "home_ml": -251
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:30 PM",
-   "away": "Chicago Bulls",
-   "home": "Miami Heat",
-   "away_ml": 276,
-   "home_ml": -345
+   "away_ml": 196,
+   "home_ml": -238
   },
   {
    "date": "2026-12-23",
    "time": "5:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Milwaukee Bucks",
-   "away_ml": -518,
-   "home_ml": 394
+   "away_ml": -516,
+   "home_ml": 392
   },
   {
    "date": "2026-12-23",
@@ -72,30 +40,6 @@
    "home": "New Orleans Pelicans",
    "away_ml": -140,
    "home_ml": 118
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:30 PM",
-   "away": "Utah Jazz",
-   "home": "New York Knicks",
-   "away_ml": 262,
-   "home_ml": -325
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:00 PM",
-   "away": "Charlotte Hornets",
-   "home": "Orlando Magic",
-   "away_ml": 140,
-   "home_ml": -166
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:30 PM",
-   "away": "Houston Rockets",
-   "home": "Philadelphia 76ers",
-   "away_ml": -218,
-   "home_ml": 181
   },
   {
    "date": "2026-12-23",
@@ -112,14 +56,6 @@
    "home": "Sacramento Kings",
    "away_ml": -270,
    "home_ml": 221
-  },
-  {
-   "date": "2026-12-23",
-   "time": "4:00 PM",
-   "away": "Cleveland Cavaliers",
-   "home": "Washington Wizards",
-   "away_ml": -441,
-   "home_ml": 343
   },
   {
    "date": "2026-12-25",
