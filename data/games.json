@@ -3586,6 +3586,14 @@
   "home_score": 90
  },
  {
+  "id": "401910184",
+  "date": "2026-12-23",
+  "away": "Denver Nuggets",
+  "home": "Los Angeles Lakers",
+  "away_score": 132,
+  "home_score": 110
+ },
+ {
   "id": "401910180",
   "date": "2026-12-23",
   "away": "Toronto Raptors",
@@ -3648,6 +3656,14 @@
   "home": "Phoenix Suns",
   "away_score": 111,
   "home_score": 82
+ },
+ {
+  "id": "401910185",
+  "date": "2026-12-23",
+  "away": "Dallas Mavericks",
+  "home": "Sacramento Kings",
+  "away_score": 117,
+  "home_score": 111
  },
  {
   "id": "401910174",
