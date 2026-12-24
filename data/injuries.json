@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T03",
+ "as_of": "2026-12-24T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -618,6 +618,23 @@
   },
   {
    "team": "LA Clippers",
+   "id": "4396907",
+   "name": "Darius Garland",
+   "status": "Day-To-Day",
+   "comment": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors.",
+   "return": "2026-12-26",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 28.0,
+    "min": 31.357143,
+    "pts": 18.892857,
+    "reb": 2.0357144,
+    "ast": 6.785714,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
    "id": "4432170",
    "name": "Isaiah Jackson",
    "status": "Out",
@@ -784,23 +801,6 @@
     "reb": 6.24,
     "ast": 0.6,
     "this_season": true
-   }
-  },
-  {
-   "team": "Minnesota Timberwolves",
-   "id": "3934673",
-   "name": "Donte DiVincenzo",
-   "status": "Out",
-   "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "return": "2027-01-03",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 82.0,
-    "min": 30.414635,
-    "pts": 12.195122,
-    "reb": 4.097561,
-    "ast": 3.817073,
-    "this_season": false
    }
   },
   {
