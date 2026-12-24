@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T09",
+ "as_of": "2026-12-24T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -385,7 +385,7 @@
    "status": "Out",
    "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
    "return": "2026-12-25",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 18.0,
@@ -470,7 +470,7 @@
    "status": "Out",
    "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
    "return": "2026-12-25",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -808,8 +808,8 @@
    "id": "4594268",
    "name": "Anthony Edwards",
    "status": "Out",
-   "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-   "return": "2026-12-28",
+   "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+   "return": "2027-01-18",
    "fantasy": "OUT",
    "stats": {
     "gp": 4.0,
@@ -824,10 +824,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
    "return": "2026-12-25",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 24.782608,
@@ -860,7 +860,7 @@
    "name": "Jordan Clarkson",
    "status": "Out",
    "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "return": "2026-12-25",
+   "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
@@ -895,7 +895,7 @@
    "status": "Out",
    "comment": "McBride (groin) won't play in Wednesday's game against the Jazz.",
    "return": "2026-12-25",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -912,7 +912,7 @@
    "status": "Out",
    "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
    "return": "2026-12-25",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 28.407408,
@@ -1072,10 +1072,10 @@
    "team": "Philadelphia 76ers",
    "id": "1966",
    "name": "LeBron James",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "James (back) won't play in Wednesday's game against the Rockets.",
    "return": "2026-12-25",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 32.869564,
@@ -1332,7 +1332,7 @@
    "name": "Alex Caruso",
    "status": "Out",
    "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-   "return": "2026-12-25",
+   "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
