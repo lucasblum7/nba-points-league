@@ -4064,9 +4064,9 @@
   "away": "Indiana Pacers",
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
-  "spread": 1.5,
-  "away_ml": 105,
-  "home_ml": -124,
+  "spread": 2.5,
+  "away_ml": 113,
+  "home_ml": -134,
   "book": "DraftKings"
  },
  {
