@@ -30,16 +30,16 @@
    "time": "5:00 PM",
    "away": "Oklahoma City Thunder",
    "home": "Minnesota Timberwolves",
-   "away_ml": 183,
-   "home_ml": -220
+   "away_ml": 187,
+   "home_ml": -226
   },
   {
    "date": "2026-12-25",
    "time": "9:00 AM",
    "away": "San Antonio Spurs",
    "home": "New York Knicks",
-   "away_ml": -203,
-   "home_ml": 169
+   "away_ml": -216,
+   "home_ml": 180
   },
   {
    "date": "2026-12-26",
