@@ -162,8 +162,8 @@
    "prev": 68.3
   },
   "Dallas Mavericks": {
-   "playoffs": 67.0,
-   "top6": 38.1,
+   "playoffs": 66.9,
+   "top6": 37.9,
    "playin": 55.9,
    "proj_w": 45.2,
    "proj_l": 36.8,
@@ -188,6 +188,13 @@
      "games": 1,
      "impact": 3.48,
      "comment": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Chr"
+    },
+    {
+     "name": "Naji Marshall",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.12,
+     "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
     },
     {
      "name": "Dereck Lively II",
@@ -257,9 +264,9 @@
    "prev": 97.1
   },
   "Golden State Warriors": {
-   "playoffs": 28.7,
+   "playoffs": 28.8,
    "top6": 7.8,
-   "playin": 58.7,
+   "playin": 58.8,
    "proj_w": 40.1,
    "proj_l": 41.9,
    "seed": 9.4,
@@ -426,7 +433,7 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 66.0,
-   "top6": 36.0,
+   "top6": 36.1,
    "playin": 58.5,
    "proj_w": 45.0,
    "proj_l": 37.0,
@@ -505,7 +512,7 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 93.4,
+   "playoffs": 93.5,
    "top6": 80.1,
    "playin": 19.4,
    "proj_w": 50.1,
@@ -700,7 +707,7 @@
    "prev": 93.8
   },
   "Phoenix Suns": {
-   "playoffs": 26.8,
+   "playoffs": 26.7,
    "top6": 6.5,
    "playin": 59.0,
    "proj_w": 40.0,
@@ -735,8 +742,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 70.4,
-   "top6": 36.5,
-   "playin": 58.1,
+   "top6": 36.6,
+   "playin": 58.0,
    "proj_w": 45.2,
    "proj_l": 36.8,
    "seed": 7.2,
@@ -771,8 +778,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 17.1,
-   "proj_l": 64.9,
+   "proj_w": 17.2,
+   "proj_l": 64.8,
    "seed": 14.8,
    "conf": "West",
    "rating": -9.2,

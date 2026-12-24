@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T18",
+ "as_of": "2026-12-23T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -93,23 +93,6 @@
     "pts": 13.692307,
     "reb": 3.2692308,
     "ast": 2.1923077,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Boston Celtics",
-   "id": "3078576",
-   "name": "Derrick White",
-   "status": "Day-To-Day",
-   "comment": "White exited to the locker room in the second quarter of Wednesday's game against Portland, Bobby Krivitsky of Forbes.com reports.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 30.37037,
-    "pts": 13.592592,
-    "reb": 3.2592592,
-    "ast": 5.185185,
     "this_season": true
    }
   },
@@ -288,9 +271,9 @@
    "id": "5148538",
    "name": "Tarik Biberovic",
    "status": "Out",
-   "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+   "return": "2026-12-26",
+   "fantasy": "OUT",
    "stats": null
   },
   {
@@ -365,10 +348,10 @@
    "team": "Dallas Mavericks",
    "id": "4278594",
    "name": "Naji Marshall",
-   "status": "Day-To-Day",
-   "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+   "return": "2026-12-26",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 22.6,
@@ -465,23 +448,6 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "4397886",
-   "name": "Charles Bassey",
-   "status": "Day-To-Day",
-   "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 18.62963,
-    "pts": 9.592592,
-    "reb": 6.962963,
-    "ast": 1.2222222,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "6430",
    "name": "Jimmy Butler III",
    "status": "Out",
@@ -495,40 +461,6 @@
     "reb": 5.5526314,
     "ast": 4.868421,
     "this_season": false
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "3975",
-   "name": "Stephen Curry",
-   "status": "Day-To-Day",
-   "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 16.0,
-    "min": 28.0,
-    "pts": 28.875,
-    "reb": 3.5625,
-    "ast": 4.125,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "6589",
-   "name": "Draymond Green",
-   "status": "Out",
-   "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
-   "return": "2026-12-23",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 25.904762,
-    "pts": 4.142857,
-    "reb": 4.6190476,
-    "ast": 5.952381,
-    "this_season": true
    }
   },
   {
