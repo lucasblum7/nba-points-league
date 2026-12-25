@@ -1,4 +1,60 @@
 {
- "date": "2026-12-24",
- "games": []
+ "date": "2026-12-25",
+ "games": [
+  {
+   "id": "401909097",
+   "time": "9:00 AM",
+   "state": "pre",
+   "detail": "12/25 - 12:00 PM EST",
+   "away": "San Antonio Spurs",
+   "home": "New York Knicks",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401909098",
+   "time": "11:30 AM",
+   "state": "pre",
+   "detail": "12/25 - 2:30 PM EST",
+   "away": "Miami Heat",
+   "home": "Boston Celtics",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401909099",
+   "time": "2:00 PM",
+   "state": "pre",
+   "detail": "12/25 - 5:00 PM EST",
+   "away": "Philadelphia 76ers",
+   "home": "Los Angeles Lakers",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401909100",
+   "time": "5:00 PM",
+   "state": "pre",
+   "detail": "12/25 - 8:00 PM EST",
+   "away": "Oklahoma City Thunder",
+   "home": "Minnesota Timberwolves",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  },
+  {
+   "id": "401909101",
+   "time": "7:30 PM",
+   "state": "pre",
+   "detail": "12/25 - 10:30 PM EST",
+   "away": "Denver Nuggets",
+   "home": "Golden State Warriors",
+   "away_score": null,
+   "home_score": null,
+   "cup": false
+  }
+ ]
 }
