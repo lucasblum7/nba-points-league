@@ -3,14 +3,6 @@
  "games": [
   {
    "date": "2026-12-25",
-   "time": "11:30 AM",
-   "away": "Miami Heat",
-   "home": "Boston Celtics",
-   "away_ml": 191,
-   "home_ml": -230
-  },
-  {
-   "date": "2026-12-25",
    "time": "7:30 PM",
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
@@ -22,8 +14,8 @@
    "time": "2:00 PM",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
-   "away_ml": -105,
-   "home_ml": -112
+   "away_ml": -101,
+   "home_ml": -117
   },
   {
    "date": "2026-12-25",

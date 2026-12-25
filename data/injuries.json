@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T09",
+ "as_of": "2026-12-25T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -926,10 +926,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4433247",
    "name": "Jonathan Kuminga",
-   "status": "Day-To-Day",
-   "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-   "return": "2026-12-25",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 30.0,
     "min": 32.3,

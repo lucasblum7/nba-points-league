@@ -4,23 +4,23 @@
   {
    "id": "401909097",
    "time": "9:00 AM",
-   "state": "in",
-   "detail": "14.0 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "San Antonio Spurs",
    "home": "New York Knicks",
-   "away_score": 91,
-   "home_score": 86,
+   "away_score": 93,
+   "home_score": 91,
    "cup": false
   },
   {
    "id": "401909098",
    "time": "11:30 AM",
-   "state": "pre",
-   "detail": "12/25 - 2:30 PM EST",
+   "state": "in",
+   "detail": "6:13 - 1st",
    "away": "Miami Heat",
    "home": "Boston Celtics",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 7,
+   "home_score": 16,
    "cup": false
   },
   {

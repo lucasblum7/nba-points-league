@@ -3680,5 +3680,13 @@
   "home": "Washington Wizards",
   "away_score": 125,
   "home_score": 112
+ },
+ {
+  "id": "401909097",
+  "date": "2026-12-25",
+  "away": "San Antonio Spurs",
+  "home": "New York Knicks",
+  "away_score": 93,
+  "home_score": 91
  }
 ]
