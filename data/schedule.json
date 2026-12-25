@@ -11,19 +11,11 @@
   },
   {
    "date": "2026-12-25",
-   "time": "2:00 PM",
-   "away": "Philadelphia 76ers",
-   "home": "Los Angeles Lakers",
-   "away_ml": 111,
-   "home_ml": -131
-  },
-  {
-   "date": "2026-12-25",
    "time": "5:00 PM",
    "away": "Oklahoma City Thunder",
    "home": "Minnesota Timberwolves",
-   "away_ml": 155,
-   "home_ml": -185
+   "away_ml": 149,
+   "home_ml": -178
   },
   {
    "date": "2026-12-26",
