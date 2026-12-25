@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 94.5,
-   "top6": 82.3,
-   "playin": 17.2,
+   "top6": 82.1,
+   "playin": 17.3,
    "proj_w": 48.2,
    "proj_l": 33.8,
    "seed": 4.4,
@@ -128,9 +128,9 @@
    "prev": 9.8
   },
   "Cleveland Cavaliers": {
-   "playoffs": 73.5,
-   "top6": 37.9,
-   "playin": 57.0,
+   "playoffs": 73.4,
+   "top6": 37.7,
+   "playin": 57.2,
    "proj_w": 42.8,
    "proj_l": 39.2,
    "seed": 7.0,
@@ -163,7 +163,7 @@
   },
   "Dallas Mavericks": {
    "playoffs": 71.2,
-   "top6": 42.8,
+   "top6": 42.9,
    "playin": 52.3,
    "proj_w": 45.6,
    "proj_l": 36.4,
@@ -197,10 +197,10 @@
   },
   "Denver Nuggets": {
    "playoffs": 96.2,
-   "top6": 85.8,
-   "playin": 14.0,
-   "proj_w": 51.1,
-   "proj_l": 30.9,
+   "top6": 85.6,
+   "playin": 14.2,
+   "proj_w": 51.0,
+   "proj_l": 31.0,
    "seed": 4.6,
    "conf": "West",
    "rating": 4.1,
@@ -208,16 +208,31 @@
    "prior_wins": 49.5,
    "last5_margin": 10.8,
    "season_margin": 1.2,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "DeMar DeRozan",
+     "status": "Out",
+     "games": 4,
+     "impact": 0.87,
+     "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
+    },
+    {
+     "name": "Trevon Brazile",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.24,
+     "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 20,
    "games_left": 54,
    "prev": 95.3
   },
   "Detroit Pistons": {
    "playoffs": 94.3,
-   "top6": 83.1,
-   "playin": 16.5,
+   "top6": 83.0,
+   "playin": 16.6,
    "proj_w": 48.0,
    "proj_l": 34.0,
    "seed": 4.4,
@@ -244,7 +259,7 @@
   "Golden State Warriors": {
    "playoffs": 22.8,
    "top6": 4.8,
-   "playin": 56.2,
+   "playin": 56.0,
    "proj_w": 39.3,
    "proj_l": 42.7,
    "seed": 9.7,
@@ -275,6 +290,13 @@
      "games": 4,
      "impact": 1.41,
      "comment": "Porzingis announced on his social media that he's stepping away from basketball."
+    },
+    {
+     "name": "De'Anthony Melton",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.33,
+     "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
     }
    ],
    "injury_wins": -0.7,
@@ -302,9 +324,9 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 47.8,
+   "playoffs": 48.0,
    "top6": 14.8,
-   "playin": 68.8,
+   "playin": 69.0,
    "proj_w": 39.6,
    "proj_l": 42.4,
    "seed": 8.6,
@@ -370,28 +392,36 @@
    "prev": 0.0
   },
   "Los Angeles Lakers": {
-   "playoffs": 99.0,
-   "top6": 96.3,
-   "playin": 3.6,
-   "proj_w": 54.3,
-   "proj_l": 27.7,
-   "seed": 3.4,
+   "playoffs": 98.9,
+   "top6": 96.0,
+   "playin": 3.9,
+   "proj_w": 54.1,
+   "proj_l": 27.9,
+   "seed": 3.5,
    "conf": "West",
    "rating": 3.3,
    "rating_wins": 49.9,
    "prior_wins": 46.5,
    "last5_margin": 1.0,
    "season_margin": 4.7,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Luka Doncic",
+     "status": "Out",
+     "games": 1,
+     "impact": 7.6,
+     "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
+    }
+   ],
+   "injury_wins": -0.2,
    "sos_rank": 5,
    "games_left": 52,
    "prev": 99.1
   },
   "Memphis Grizzlies": {
-   "playoffs": 65.6,
-   "top6": 34.5,
-   "playin": 60.4,
+   "playoffs": 65.5,
+   "top6": 34.6,
+   "playin": 60.3,
    "proj_w": 44.9,
    "proj_l": 37.1,
    "seed": 7.3,
@@ -423,9 +453,9 @@
    "prev": 65.1
   },
   "Miami Heat": {
-   "playoffs": 96.2,
-   "top6": 87.2,
-   "playin": 12.6,
+   "playoffs": 96.1,
+   "top6": 87.1,
+   "playin": 12.7,
    "proj_w": 49.0,
    "proj_l": 33.0,
    "seed": 4.0,
@@ -469,11 +499,11 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 91.5,
-   "top6": 74.0,
-   "playin": 25.2,
-   "proj_w": 49.0,
-   "proj_l": 33.0,
+   "playoffs": 91.2,
+   "top6": 74.2,
+   "playin": 25.0,
+   "proj_w": 48.9,
+   "proj_l": 33.1,
    "seed": 5.5,
    "conf": "West",
    "rating": 3.1,
@@ -490,11 +520,25 @@
      "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
     },
     {
+     "name": "Terrence Shannon Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.98,
+     "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
+    },
+    {
+     "name": "Bones Hyland",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.35,
+     "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+    },
+    {
      "name": "Joan Beringer",
      "status": "Out",
      "games": 1,
      "impact": 0.32,
-     "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
+     "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
     }
    ],
    "injury_wins": -1.7,
@@ -522,9 +566,9 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 92.0,
-   "top6": 73.2,
-   "playin": 26.1,
+   "playoffs": 91.9,
+   "top6": 73.1,
+   "playin": 26.2,
    "proj_w": 46.4,
    "proj_l": 35.6,
    "seed": 5.2,
@@ -556,12 +600,12 @@
    "prev": 93.3
   },
   "Oklahoma City Thunder": {
-   "playoffs": 54.0,
-   "top6": 16.9,
-   "playin": 67.4,
+   "playoffs": 54.6,
+   "top6": 17.1,
+   "playin": 67.6,
    "proj_w": 42.4,
    "proj_l": 39.6,
-   "seed": 8.5,
+   "seed": 8.4,
    "conf": "West",
    "rating": 3.3,
    "rating_wins": 49.9,
@@ -604,9 +648,9 @@
    "prev": 55.6
   },
   "Orlando Magic": {
-   "playoffs": 68.9,
-   "top6": 36.0,
-   "playin": 57.6,
+   "playoffs": 68.8,
+   "top6": 35.8,
+   "playin": 57.7,
    "proj_w": 42.4,
    "proj_l": 39.6,
    "seed": 7.2,
@@ -645,11 +689,11 @@
    "prev": 68.1
   },
   "Philadelphia 76ers": {
-   "playoffs": 92.9,
-   "top6": 79.5,
-   "playin": 19.9,
-   "proj_w": 47.5,
-   "proj_l": 34.5,
+   "playoffs": 93.2,
+   "top6": 80.5,
+   "playin": 19.1,
+   "proj_w": 47.7,
+   "proj_l": 34.3,
    "seed": 4.6,
    "conf": "East",
    "rating": 1.1,
@@ -673,8 +717,8 @@
   },
   "Phoenix Suns": {
    "playoffs": 27.9,
-   "top6": 6.6,
-   "playin": 61.7,
+   "top6": 6.7,
+   "playin": 61.5,
    "proj_w": 39.9,
    "proj_l": 42.1,
    "seed": 9.4,
@@ -707,8 +751,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 71.2,
-   "top6": 38.4,
-   "playin": 56.4,
+   "top6": 38.3,
+   "playin": 56.5,
    "proj_w": 45.2,
    "proj_l": 36.8,
    "seed": 7.2,
@@ -801,7 +845,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 18.5,
+   "playoffs": 18.3,
    "top6": 2.8,
    "playin": 46.5,
    "proj_w": 35.5,
