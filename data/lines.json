@@ -4113,10 +4113,10 @@
   "date": "2026-12-25",
   "away": "Philadelphia 76ers",
   "home": "Los Angeles Lakers",
-  "fav": "Philadelphia 76ers",
+  "fav": "Los Angeles Lakers",
   "spread": 1.5,
-  "away_ml": -114,
-  "home_ml": -104,
+  "away_ml": -110,
+  "home_ml": -108,
   "book": "DraftKings"
  },
  {
@@ -4124,9 +4124,9 @@
   "away": "Oklahoma City Thunder",
   "home": "Minnesota Timberwolves",
   "fav": "Minnesota Timberwolves",
-  "spread": 5.5,
-  "away_ml": 177,
-  "home_ml": -213,
+  "spread": 4.5,
+  "away_ml": 155,
+  "home_ml": -185,
   "book": "DraftKings"
  },
  {
@@ -4134,9 +4134,9 @@
   "away": "San Antonio Spurs",
   "home": "New York Knicks",
   "fav": "San Antonio Spurs",
-  "spread": 5.5,
-  "away_ml": -204,
-  "home_ml": 170,
+  "spread": 4.5,
+  "away_ml": -185,
+  "home_ml": 155,
   "book": "DraftKings"
  }
 ]
