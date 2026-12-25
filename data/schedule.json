@@ -14,8 +14,8 @@
    "time": "2:00 PM",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
-   "away_ml": -101,
-   "home_ml": -117
+   "away_ml": 111,
+   "home_ml": -131
   },
   {
    "date": "2026-12-25",
