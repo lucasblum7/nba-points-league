@@ -22,16 +22,16 @@
    "time": "5:00 PM",
    "away": "Detroit Pistons",
    "home": "Chicago Bulls",
-   "away_ml": -185,
-   "home_ml": 155
+   "away_ml": -192,
+   "home_ml": 160
   },
   {
    "date": "2026-12-26",
    "time": "5:00 PM",
    "away": "Phoenix Suns",
    "home": "Dallas Mavericks",
-   "away_ml": 124,
-   "home_ml": -146
+   "away_ml": 119,
+   "home_ml": -140
   },
   {
    "date": "2026-12-26",

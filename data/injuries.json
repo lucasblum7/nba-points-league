@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26T06",
+ "as_of": "2026-12-26T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -100,10 +100,10 @@
    "team": "Boston Celtics",
    "id": "4702745",
    "name": "Amari Williams",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
    "return": "2026-12-28",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 1.0,
     "min": 3.0,
@@ -368,7 +368,7 @@
    "status": "Out",
    "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 18.0,
@@ -399,10 +399,10 @@
    "team": "Denver Nuggets",
    "id": "4066648",
    "name": "Rui Hachimura",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 29.6,
@@ -419,7 +419,7 @@
    "status": "Out",
    "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 13.0,
     "min": 16.615385,
@@ -504,7 +504,7 @@
    "status": "Out",
    "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -552,10 +552,10 @@
    "team": "Houston Rockets",
    "id": "4432639",
    "name": "Jabari Smith Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 31.586206,
@@ -688,10 +688,10 @@
    "team": "Los Angeles Lakers",
    "id": "3945274",
    "name": "Luka Doncic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 35.92,
@@ -705,10 +705,10 @@
    "team": "Milwaukee Bucks",
    "id": "5164559",
    "name": "Nate Ament",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 19.038462,
@@ -725,7 +725,7 @@
    "status": "Out",
    "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 31.576923,
@@ -742,7 +742,7 @@
    "status": "Out",
    "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 27.666666,
@@ -759,7 +759,7 @@
    "status": "Out",
    "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 10.909091,
@@ -1040,8 +1040,8 @@
    "name": "Jase Richardson",
    "status": "Day-To-Day",
    "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 14.631579,
@@ -1225,10 +1225,10 @@
    "team": "Sacramento Kings",
    "id": "4395650",
    "name": "Leaky Black",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 16.5,
@@ -1411,7 +1411,7 @@
    "status": "Out",
    "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 17.25,
