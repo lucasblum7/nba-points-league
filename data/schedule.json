@@ -38,8 +38,8 @@
    "time": "7:30 PM",
    "away": "Memphis Grizzlies",
    "home": "LA Clippers",
-   "away_ml": -359,
-   "home_ml": 286
+   "away_ml": -372,
+   "home_ml": 295
   },
   {
    "date": "2026-12-26",
@@ -56,14 +56,6 @@
    "home": "Utah Jazz",
    "away_ml": -148,
    "home_ml": 125
-  },
-  {
-   "date": "2026-12-26",
-   "time": "10:00 AM",
-   "away": "Portland Trail Blazers",
-   "home": "Washington Wizards",
-   "away_ml": -308,
-   "home_ml": 249
   },
   {
    "date": "2026-12-27",
