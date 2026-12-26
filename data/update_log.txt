@@ -1,6 +1,4 @@
-2026-12-26T17:00:26+00:00 ok
+2026-12-26T17:15:18+00:00 ok
 checked 2026-12-23 through 2026-12-27
 fetched 40 events
-odds: 111 injured players, 110 in ESPN's report
-push: sent 6 notification(s)
-changed: lines, schedule, injuries
+changed: lines, odds
