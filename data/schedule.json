@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "games": [
   {
    "date": "2026-12-26",
@@ -30,8 +30,8 @@
    "time": "5:00 PM",
    "away": "Phoenix Suns",
    "home": "Dallas Mavericks",
-   "away_ml": 135,
-   "home_ml": -161
+   "away_ml": 131,
+   "home_ml": -155
   },
   {
    "date": "2026-12-26",
@@ -688,6 +688,42 @@
    "time": "4:00 PM",
    "away": "Minnesota Timberwolves",
    "home": "Washington Wizards"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "3:00 PM",
+   "away": "Houston Rockets",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "2:00 PM",
+   "away": "Denver Nuggets",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "5:30 PM",
+   "away": "Chicago Bulls",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "4:00 PM",
+   "away": "Milwaukee Bucks",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "7:30 PM",
+   "away": "Boston Celtics",
+   "home": "LA Clippers"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "7:00 PM",
+   "away": "Charlotte Hornets",
+   "home": "Portland Trail Blazers"
   }
  ]
 }

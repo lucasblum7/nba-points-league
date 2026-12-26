@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T21",
+ "as_of": "2026-12-26T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -495,23 +495,6 @@
     "reb": 5.5526314,
     "ast": 4.868421,
     "this_season": false
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "6589",
-   "name": "Draymond Green",
-   "status": "Out",
-   "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-   "return": "",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 22.0,
-    "min": 26.136364,
-    "pts": 4.1363635,
-    "reb": 4.6363635,
-    "ast": 6.0454545,
-    "this_season": true
    }
   },
   {
