@@ -49,11 +49,11 @@
    "id": "401909101",
    "time": "7:30 PM",
    "state": "in",
-   "detail": "3:34 - 1st",
+   "detail": "End of 1st",
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
-   "away_score": 17,
-   "home_score": 18,
+   "away_score": 24,
+   "home_score": 30,
    "cup": false
   }
  ]
