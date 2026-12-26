@@ -541,7 +541,9 @@
   "final|401909098|OJ": "2026-12-25",
   "final|401909098|Rahul": "2026-12-25",
   "soon|401909100|Parker": "2026-12-25",
-  "soon|401909100|Darin": "2026-12-25"
+  "soon|401909100|Darin": "2026-12-25",
+  "final|401909099|Darin": "2026-12-25",
+  "final|401909099|Lucas": "2026-12-25"
  },
  "state": {
   "leads": {
@@ -586,7 +588,7 @@
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
    "LA Clippers": "out",
-   "Los Angeles Lakers": "lock",
+   "Los Angeles Lakers": "mid",
    "Memphis Grizzlies": "mid",
    "Miami Heat": "mid",
    "Milwaukee Bucks": "out",

@@ -26,12 +26,12 @@
   {
    "id": "401909099",
    "time": "2:00 PM",
-   "state": "in",
-   "detail": "4:44 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
-   "away_score": 114,
-   "home_score": 91,
+   "away_score": 126,
+   "home_score": 104,
    "cup": false
   },
   {
