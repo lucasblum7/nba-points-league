@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T15",
+ "as_of": "2026-12-25T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -148,28 +148,11 @@
    }
   },
   {
-   "team": "New Orleans Pelicans",
-   "id": "4395628",
-   "name": "Zion Williamson",
-   "status": "Day-To-Day",
-   "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 28.0,
-    "min": 33.642857,
-    "pts": 22.464285,
-    "reb": 5.535714,
-    "ast": 2.9642856,
-    "this_season": true
-   }
-  },
-  {
    "team": "Chicago Bulls",
    "id": "5242496",
    "name": "Noa Essengue",
    "status": "Day-To-Day",
-   "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+   "comment": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
@@ -186,9 +169,9 @@
    "id": "4397189",
    "name": "Jalen Smith",
    "status": "Out",
-   "comment": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 25.541666,
@@ -203,7 +186,7 @@
    "id": "4431687",
    "name": "Patrick Williams",
    "status": "Day-To-Day",
-   "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+   "comment": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
@@ -220,7 +203,7 @@
    "id": "5095151",
    "name": "Caleb Wilson",
    "status": "Out",
-   "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
+   "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
@@ -271,7 +254,7 @@
    "id": "5148538",
    "name": "Tarik Biberovic",
    "status": "Out",
-   "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+   "comment": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": null
@@ -298,9 +281,9 @@
    "id": "6442",
    "name": "Kyrie Irving",
    "status": "Out",
-   "comment": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 30.8,
@@ -315,7 +298,7 @@
    "id": "5106040",
    "name": "Tobi Lawal",
    "status": "Day-To-Day",
-   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+   "comment": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
@@ -349,7 +332,7 @@
    "id": "4278594",
    "name": "Naji Marshall",
    "status": "Day-To-Day",
-   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+   "comment": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
@@ -468,8 +451,8 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
-   "return": "2026-12-26",
+   "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
+   "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
     "gp": 3.0,
@@ -705,10 +688,10 @@
    "team": "LA Clippers",
    "id": "4396907",
    "name": "Darius Garland",
-   "status": "Day-To-Day",
-   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 28.0,
     "min": 31.357143,
@@ -722,10 +705,10 @@
    "team": "LA Clippers",
    "id": "4432170",
    "name": "Isaiah Jackson",
-   "status": "Day-To-Day",
-   "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 16.076923,
@@ -750,23 +733,6 @@
     "reb": 3.0333333,
     "ast": 2.2666667,
     "this_season": false
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "5254165",
-   "name": "Keaton Wagler",
-   "status": "Day-To-Day",
-   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 28.0,
-    "min": 21.642857,
-    "pts": 11.214286,
-    "reb": 3.392857,
-    "ast": 2.4285715,
-    "this_season": true
    }
   },
   {
@@ -886,23 +852,6 @@
     "reb": 6.24,
     "ast": 0.6,
     "this_season": true
-   }
-  },
-  {
-   "team": "Minnesota Timberwolves",
-   "id": "3934673",
-   "name": "Donte DiVincenzo",
-   "status": "Out",
-   "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-   "return": "2026-12-25",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 82.0,
-    "min": 30.414635,
-    "pts": 12.195122,
-    "reb": 4.097561,
-    "ast": 3.817073,
-    "this_season": false
    }
   },
   {
@@ -1209,7 +1158,7 @@
    "id": "4278585",
    "name": "Collin Gillespie",
    "status": "Out",
-   "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
+   "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
@@ -1525,6 +1474,40 @@
   },
   {
    "team": "Utah Jazz",
+   "id": "4066336",
+   "name": "Lauri Markkanen",
+   "status": "Day-To-Day",
+   "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
+   "return": "2026-12-26",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 15.0,
+    "min": 30.8,
+    "pts": 18.0,
+    "reb": 6.133333,
+    "ast": 1.7333333,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Utah Jazz",
+   "id": "3102530",
+   "name": "Jusuf Nurkic",
+   "status": "Day-To-Day",
+   "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
+   "return": "2026-12-26",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 12.0,
+    "min": 21.0,
+    "pts": 7.0833335,
+    "reb": 8.0,
+    "ast": 6.8333335,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Utah Jazz",
    "id": "5041955",
    "name": "Darryn Peterson",
    "status": "Out",
@@ -1800,9 +1783,9 @@
    "id": "4593016",
    "name": "Quinten Post",
    "status": "Out",
-   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 9.764706,

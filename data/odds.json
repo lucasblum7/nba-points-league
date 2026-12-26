@@ -68,7 +68,7 @@
    "playin": 5.8,
    "proj_w": 28.7,
    "proj_l": 53.3,
-   "seed": 13.1,
+   "seed": 13.0,
    "conf": "East",
    "rating": -5.3,
    "rating_wins": 26.8,
@@ -124,11 +124,11 @@
    "prev": 8.9
   },
   "Chicago Bulls": {
-   "playoffs": 9.6,
+   "playoffs": 9.5,
    "top6": 1.4,
    "playin": 36.6,
-   "proj_w": 34.4,
-   "proj_l": 47.6,
+   "proj_w": 34.3,
+   "proj_l": 47.7,
    "seed": 11.0,
    "conf": "East",
    "rating": -4.1,
@@ -136,8 +136,16 @@
    "prior_wins": 29.5,
    "last5_margin": 9.0,
    "season_margin": -3.0,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jalen Smith",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.35,
+     "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 27,
    "games_left": 52,
    "prev": 10.6
@@ -177,12 +185,12 @@
    "prev": 73.4
   },
   "Dallas Mavericks": {
-   "playoffs": 69.5,
-   "top6": 41.4,
-   "playin": 53.8,
+   "playoffs": 68.9,
+   "top6": 40.9,
+   "playin": 54.2,
    "proj_w": 45.5,
    "proj_l": 36.5,
-   "seed": 7.0,
+   "seed": 7.1,
    "conf": "West",
    "rating": 0.4,
    "rating_wins": 42.0,
@@ -190,6 +198,13 @@
    "last5_margin": 8.0,
    "season_margin": 2.5,
    "injuries": [
+    {
+     "name": "Kyrie Irving",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.48,
+     "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns."
+    },
     {
      "name": "P.J. Washington",
      "status": "Out",
@@ -252,11 +267,11 @@
    "prev": 96.2
   },
   "Detroit Pistons": {
-   "playoffs": 95.1,
-   "top6": 83.1,
-   "playin": 16.6,
-   "proj_w": 48.1,
-   "proj_l": 33.9,
+   "playoffs": 95.2,
+   "top6": 83.2,
+   "playin": 16.5,
+   "proj_w": 48.2,
+   "proj_l": 33.8,
    "seed": 4.4,
    "conf": "East",
    "rating": 2.4,
@@ -271,17 +286,24 @@
      "games": 1,
      "impact": 5.12,
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+    },
+    {
+     "name": "Jalen Duren",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.79,
+     "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 29,
    "games_left": 52,
    "prev": 94.3
   },
   "Golden State Warriors": {
-   "playoffs": 21.7,
+   "playoffs": 21.6,
    "top6": 5.1,
-   "playin": 54.8,
+   "playin": 54.6,
    "proj_w": 39.2,
    "proj_l": 42.8,
    "seed": 9.7,
@@ -327,7 +349,7 @@
    "prev": 22.8
   },
   "Houston Rockets": {
-   "playoffs": 100.0,
+   "playoffs": 99.9,
    "top6": 99.8,
    "playin": 0.2,
    "proj_w": 58.6,
@@ -347,7 +369,7 @@
   },
   "Indiana Pacers": {
    "playoffs": 48.8,
-   "top6": 16.3,
+   "top6": 16.2,
    "playin": 66.5,
    "proj_w": 39.7,
    "proj_l": 42.3,
@@ -383,8 +405,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.2,
-   "proj_w": 24.8,
-   "proj_l": 57.2,
+   "proj_w": 24.7,
+   "proj_l": 57.3,
    "seed": 13.3,
    "conf": "West",
    "rating": -4.9,
@@ -401,22 +423,36 @@
      "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
+     "name": "Darius Garland",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.41,
+     "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
+    },
+    {
      "name": "Bradley Beal",
      "status": "Out",
      "games": 3,
      "impact": 0.17,
      "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
+    },
+    {
+     "name": "Isaiah Jackson",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.48,
+     "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
     }
    ],
-   "injury_wins": -0.3,
+   "injury_wins": -0.4,
    "sos_rank": 13,
    "games_left": 53,
    "prev": 0.0
   },
   "Los Angeles Lakers": {
-   "playoffs": 98.2,
-   "top6": 94.4,
-   "playin": 5.5,
+   "playoffs": 98.1,
+   "top6": 94.3,
+   "playin": 5.6,
    "proj_w": 53.2,
    "proj_l": 28.8,
    "seed": 3.7,
@@ -433,11 +469,11 @@
    "prev": 98.9
   },
   "Memphis Grizzlies": {
-   "playoffs": 65.1,
-   "top6": 35.3,
-   "playin": 59.3,
-   "proj_w": 44.8,
-   "proj_l": 37.2,
+   "playoffs": 65.6,
+   "top6": 36.1,
+   "playin": 58.7,
+   "proj_w": 44.9,
+   "proj_l": 37.1,
    "seed": 7.3,
    "conf": "West",
    "rating": 0.2,
@@ -514,8 +550,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 90.7,
-   "top6": 72.1,
-   "playin": 27.1,
+   "top6": 72.0,
+   "playin": 27.2,
    "proj_w": 48.8,
    "proj_l": 33.2,
    "seed": 5.5,
@@ -599,12 +635,12 @@
    "prev": 91.9
   },
   "Oklahoma City Thunder": {
-   "playoffs": 56.1,
-   "top6": 18.8,
+   "playoffs": 55.9,
+   "top6": 18.7,
    "playin": 66.5,
    "proj_w": 42.6,
    "proj_l": 39.4,
-   "seed": 8.3,
+   "seed": 8.4,
    "conf": "West",
    "rating": 3.4,
    "rating_wins": 50.1,
@@ -648,7 +684,7 @@
   },
   "Orlando Magic": {
    "playoffs": 68.6,
-   "top6": 36.4,
+   "top6": 36.3,
    "playin": 57.1,
    "proj_w": 42.4,
    "proj_l": 39.6,
@@ -715,9 +751,9 @@
    "prev": 93.2
   },
   "Phoenix Suns": {
-   "playoffs": 29.8,
-   "top6": 7.3,
-   "playin": 61.2,
+   "playoffs": 30.3,
+   "top6": 7.5,
+   "playin": 61.3,
    "proj_w": 40.1,
    "proj_l": 41.9,
    "seed": 9.4,
@@ -749,9 +785,9 @@
    "prev": 27.9
   },
   "Portland Trail Blazers": {
-   "playoffs": 72.4,
-   "top6": 39.5,
-   "playin": 55.8,
+   "playoffs": 72.2,
+   "top6": 39.4,
+   "playin": 56.0,
    "proj_w": 45.4,
    "proj_l": 36.6,
    "seed": 7.1,
@@ -844,9 +880,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 18.3,
+   "playoffs": 18.2,
    "top6": 3.3,
-   "playin": 45.1,
+   "playin": 45.2,
    "proj_w": 35.4,
    "proj_l": 46.6,
    "seed": 10.5,
