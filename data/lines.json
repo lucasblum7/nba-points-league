@@ -4155,8 +4155,8 @@
   "home": "Brooklyn Nets",
   "fav": "Brooklyn Nets",
   "spread": 1.5,
-  "away_ml": 105,
-  "home_ml": -125,
+  "away_ml": 109,
+  "home_ml": -129,
   "book": "DraftKings"
  },
  {
@@ -4205,8 +4205,8 @@
   "home": "Utah Jazz",
   "fav": "Indiana Pacers",
   "spread": 2.5,
-  "away_ml": -134,
-  "home_ml": 114,
+  "away_ml": -130,
+  "home_ml": 110,
   "book": "DraftKings"
  },
  {
