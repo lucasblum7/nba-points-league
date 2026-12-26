@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26T12",
+ "as_of": "2026-12-26T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -400,8 +400,8 @@
    "id": "4432166",
    "name": "Cade Cunningham",
    "status": "Out",
-   "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-   "return": "2026-12-27",
+   "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+   "return": "2027-01-10",
    "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
@@ -669,35 +669,18 @@
   },
   {
    "team": "Milwaukee Bucks",
-   "id": "5164559",
-   "name": "Nate Ament",
-   "status": "Day-To-Day",
-   "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 19.038462,
-    "pts": 6.923077,
-    "reb": 3.0769231,
-    "ast": 0.7307692,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "4395725",
-   "name": "Tyler Herro",
+   "id": "4997526",
+   "name": "Ousmane Dieng",
    "status": "Out",
-   "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 26.0,
-    "min": 31.576923,
-    "pts": 20.923077,
-    "reb": 4.0384617,
-    "ast": 4.576923,
+    "gp": 22.0,
+    "min": 17.59091,
+    "pts": 5.909091,
+    "reb": 2.6363637,
+    "ast": 3.0454545,
     "this_season": true
    }
   },
@@ -706,9 +689,9 @@
    "id": "4432848",
    "name": "Jaime Jaquez Jr.",
    "status": "Out",
-   "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 27.666666,
@@ -720,10 +703,27 @@
   },
   {
    "team": "Milwaukee Bucks",
+   "id": "3134907",
+   "name": "Kyle Kuzma",
+   "status": "Out",
+   "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 26.0,
+    "min": 27.884615,
+    "pts": 13.076923,
+    "reb": 4.9615383,
+    "ast": 2.5384614,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
    "id": "2991043",
    "name": "Caris LeVert",
    "status": "Out",
-   "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
+   "comment": "LeVert (knee) is probable for Sunday's game against Orlando.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -749,6 +749,23 @@
     "pts": 7.894737,
     "reb": 6.4210525,
     "ast": 2.5263157,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "id": "5105623",
+   "name": "Kel'el Ware",
+   "status": "Day-To-Day",
+   "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 32.0,
+    "min": 23.15625,
+    "pts": 11.34375,
+    "reb": 8.03125,
+    "ast": 1.34375,
     "this_season": true
    }
   },
@@ -876,9 +893,9 @@
    "id": "5289900",
    "name": "Mohamed Diawara",
    "status": "Out",
-   "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 11.1875,
@@ -893,9 +910,9 @@
    "id": "4431823",
    "name": "Miles McBride",
    "status": "Out",
-   "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -910,7 +927,7 @@
    "id": "3914044",
    "name": "Landry Shamet",
    "status": "Out",
-   "comment": "Shamet (calf) won't play Friday against the Spurs.",
+   "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -1191,10 +1208,10 @@
    "team": "Sacramento Kings",
    "id": "4395650",
    "name": "Leaky Black",
-   "status": "Day-To-Day",
-   "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 16.5,
@@ -1291,6 +1308,23 @@
    "return": "2027-01-01",
    "fantasy": "OUT",
    "stats": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "5104157",
+   "name": "Victor Wembanyama",
+   "status": "Day-To-Day",
+   "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 30.0,
+    "min": 31.866667,
+    "pts": 31.933332,
+    "reb": 12.666667,
+    "ast": 2.8666666,
+    "this_season": true
+   }
   },
   {
    "team": "Oklahoma City Thunder",
@@ -1392,7 +1426,7 @@
    "id": "4432811",
    "name": "Josh Green",
    "status": "Out",
-   "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+   "comment": "Green (ankle) was cleared to return to practice Saturday.",
    "return": "2026-12-30",
    "fantasy": "OUT",
    "stats": {
@@ -1406,29 +1440,12 @@
   },
   {
    "team": "Utah Jazz",
-   "id": "4066336",
-   "name": "Lauri Markkanen",
-   "status": "Day-To-Day",
-   "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 15.0,
-    "min": 30.8,
-    "pts": 18.0,
-    "reb": 6.133333,
-    "ast": 1.7333333,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Utah Jazz",
    "id": "3102530",
    "name": "Jusuf Nurkic",
-   "status": "Day-To-Day",
-   "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
     "min": 21.0,
@@ -1443,8 +1460,8 @@
    "id": "5041955",
    "name": "Darryn Peterson",
    "status": "Out",
-   "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "return": "2026-12-30",
+   "comment": "Peterson (adductor) will be re-evaluated in one week.",
+   "return": "2027-01-04",
    "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
@@ -1563,8 +1580,8 @@
    "name": "Jamison Battle",
    "status": "Day-To-Day",
    "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 20.481482,

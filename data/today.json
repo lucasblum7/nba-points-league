@@ -15,11 +15,11 @@
   {
    "id": "401910188",
    "time": "12:30 PM",
-   "state": "in",
-   "detail": "47.6 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Charlotte Hornets",
    "home": "Atlanta Hawks",
-   "away_score": 108,
+   "away_score": 111,
    "home_score": 107,
    "cup": false
   },
@@ -27,11 +27,11 @@
    "id": "401910189",
    "time": "2:00 PM",
    "state": "in",
-   "detail": "9:04 - 2nd",
+   "detail": "3:38 - 2nd",
    "away": "Indiana Pacers",
    "home": "Utah Jazz",
-   "away_score": 35,
-   "home_score": 21,
+   "away_score": 50,
+   "home_score": 40,
    "cup": false
   },
   {

@@ -4194,9 +4194,9 @@
   "away": "Toronto Raptors",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 3.5,
-  "away_ml": 142,
-  "home_ml": -169,
+  "spread": 4.5,
+  "away_ml": 150,
+  "home_ml": -178,
   "book": "DraftKings"
  },
  {
