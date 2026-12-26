@@ -4105,8 +4105,8 @@
   "home": "Golden State Warriors",
   "fav": "Denver Nuggets",
   "spread": 3.5,
-  "away_ml": -162,
-  "home_ml": 137,
+  "away_ml": -155,
+  "home_ml": 131,
   "book": "DraftKings"
  },
  {
@@ -4145,8 +4145,8 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 4.5,
-  "away_ml": 152,
-  "home_ml": -181,
+  "away_ml": 149,
+  "home_ml": -178,
   "book": "DraftKings"
  },
  {
@@ -4155,8 +4155,8 @@
   "home": "Brooklyn Nets",
   "fav": "Brooklyn Nets",
   "spread": 2.5,
-  "away_ml": 120,
-  "home_ml": -143,
+  "away_ml": 119,
+  "home_ml": -141,
   "book": "DraftKings"
  },
  {
@@ -4185,8 +4185,8 @@
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
   "spread": 3.5,
-  "away_ml": 128,
-  "home_ml": -152,
+  "away_ml": 125,
+  "home_ml": -148,
   "book": "DraftKings"
  },
  {
