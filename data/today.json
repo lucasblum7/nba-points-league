@@ -4,23 +4,23 @@
   {
    "id": "401910187",
    "time": "10:00 AM",
-   "state": "in",
-   "detail": "23.2 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Portland Trail Blazers",
    "home": "Washington Wizards",
-   "away_score": 112,
-   "home_score": 120,
+   "away_score": 113,
+   "home_score": 123,
    "cup": false
   },
   {
    "id": "401910188",
    "time": "12:30 PM",
-   "state": "pre",
-   "detail": "12/26 - 3:30 PM EST",
+   "state": "in",
+   "detail": "9:08 - 1st",
    "away": "Charlotte Hornets",
    "home": "Atlanta Hawks",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 6,
+   "home_score": 7,
    "cup": false
   },
   {
