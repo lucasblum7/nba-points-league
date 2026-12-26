@@ -37,12 +37,12 @@
   {
    "id": "401909100",
    "time": "5:00 PM",
-   "state": "pre",
-   "detail": "12/25 - 8:00 PM EST",
+   "state": "in",
+   "detail": "10:11 - 1st",
    "away": "Oklahoma City Thunder",
    "home": "Minnesota Timberwolves",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 2,
+   "home_score": 6,
    "cup": false
   },
   {
