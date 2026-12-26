@@ -4165,7 +4165,7 @@
   "home": "Chicago Bulls",
   "fav": "Detroit Pistons",
   "spread": 4.5,
-  "away_ml": -185,
+  "away_ml": -186,
   "home_ml": 155,
   "book": "DraftKings"
  },
@@ -4224,9 +4224,9 @@
   "away": "Oklahoma City Thunder",
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
-  "spread": 7.5,
-  "away_ml": 249,
-  "home_ml": -308,
+  "spread": 13.5,
+  "away_ml": 640,
+  "home_ml": -960,
   "book": "DraftKings"
  }
 ]
