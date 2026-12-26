@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T18",
+ "as_of": "2026-12-25T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -499,29 +499,12 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "3975",
-   "name": "Stephen Curry",
-   "status": "Day-To-Day",
-   "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
-   "return": "2026-12-25",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 28.17647,
-    "pts": 29.058823,
-    "reb": 3.9411764,
-    "ast": 4.0588236,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "6589",
    "name": "Draymond Green",
    "status": "Out",
-   "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
-   "return": "2026-12-25",
-   "fantasy": "GTD",
+   "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
+   "return": "",
+   "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
     "min": 26.136364,
@@ -647,23 +630,6 @@
     "pts": 3.0,
     "reb": 1.0,
     "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "5105854",
-   "name": "Braden Smith",
-   "status": "Day-To-Day",
-   "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 14.294118,
-    "pts": 3.9411764,
-    "reb": 1.4705882,
-    "ast": 3.0,
     "this_season": true
    }
   },
@@ -844,13 +810,30 @@
    "status": "Out",
    "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 17.48,
     "pts": 5.28,
     "reb": 6.24,
     "ast": 0.6,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "id": "4432247",
+   "name": "Jaylen Clark",
+   "status": "Day-To-Day",
+   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 16.0,
+    "min": 13.625,
+    "pts": 4.25,
+    "reb": 2.0625,
+    "ast": 0.875,
     "this_season": true
    }
   },
@@ -875,10 +858,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4592492",
    "name": "Bones Hyland",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 17.724138,
@@ -892,10 +875,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4433247",
    "name": "Jonathan Kuminga",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
     "min": 32.3,
@@ -909,10 +892,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 24.782608,
@@ -946,7 +929,7 @@
    "status": "Out",
    "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 16.0,
     "min": 11.1875,
@@ -963,7 +946,7 @@
    "status": "Out",
    "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -980,7 +963,7 @@
    "status": "Out",
    "comment": "Shamet (calf) won't play Friday against the Spurs.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 28.407408,

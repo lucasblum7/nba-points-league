@@ -185,7 +185,7 @@
    "prev": 73.4
   },
   "Dallas Mavericks": {
-   "playoffs": 69.7,
+   "playoffs": 69.6,
    "top6": 41.4,
    "playin": 53.7,
    "proj_w": 45.5,
@@ -226,9 +226,9 @@
    "prev": 71.2
   },
   "Denver Nuggets": {
-   "playoffs": 95.5,
-   "top6": 86.1,
-   "playin": 13.7,
+   "playoffs": 95.6,
+   "top6": 86.2,
+   "playin": 13.5,
    "proj_w": 50.9,
    "proj_l": 31.1,
    "seed": 4.6,
@@ -301,11 +301,11 @@
    "prev": 94.3
   },
   "Golden State Warriors": {
-   "playoffs": 21.9,
-   "top6": 5.3,
-   "playin": 53.9,
-   "proj_w": 39.3,
-   "proj_l": 42.7,
+   "playoffs": 21.6,
+   "top6": 5.1,
+   "playin": 53.5,
+   "proj_w": 39.2,
+   "proj_l": 42.8,
    "seed": 9.7,
    "conf": "West",
    "rating": -1.0,
@@ -336,14 +336,14 @@
      "comment": "Porzingis announced on his social media that he's stepping away from basketball."
     },
     {
-     "name": "De'Anthony Melton",
+     "name": "Draymond Green",
      "status": "Out",
-     "games": 1,
-     "impact": 1.33,
-     "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
+     "games": 5,
+     "impact": 0.72,
+     "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -0.8,
    "sos_rank": 8,
    "games_left": 52,
    "prev": 22.8
@@ -451,7 +451,7 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 98.7,
-   "top6": 94.3,
+   "top6": 94.4,
    "playin": 5.6,
    "proj_w": 53.2,
    "proj_l": 28.8,
@@ -471,7 +471,7 @@
   "Memphis Grizzlies": {
    "playoffs": 67.4,
    "top6": 37.9,
-   "playin": 57.0,
+   "playin": 57.1,
    "proj_w": 45.2,
    "proj_l": 36.8,
    "seed": 7.2,
@@ -551,7 +551,7 @@
   "Minnesota Timberwolves": {
    "playoffs": 87.7,
    "top6": 66.5,
-   "playin": 32.3,
+   "playin": 32.2,
    "proj_w": 48.1,
    "proj_l": 33.9,
    "seed": 5.8,
@@ -730,9 +730,9 @@
    "prev": 93.2
   },
   "Phoenix Suns": {
-   "playoffs": 26.4,
+   "playoffs": 26.5,
    "top6": 6.7,
-   "playin": 61.0,
+   "playin": 61.4,
    "proj_w": 40.0,
    "proj_l": 42.0,
    "seed": 9.5,
@@ -764,8 +764,8 @@
    "prev": 27.9
   },
   "Portland Trail Blazers": {
-   "playoffs": 72.3,
-   "top6": 40.0,
+   "playoffs": 72.2,
+   "top6": 40.1,
    "playin": 54.4,
    "proj_w": 45.3,
    "proj_l": 36.7,
