@@ -6,16 +6,16 @@
    "time": "12:30 PM",
    "away": "Charlotte Hornets",
    "home": "Atlanta Hawks",
-   "away_ml": 171,
-   "home_ml": -205
+   "away_ml": 180,
+   "home_ml": -216
   },
   {
    "date": "2026-12-26",
    "time": "3:00 PM",
    "away": "New Orleans Pelicans",
    "home": "Brooklyn Nets",
-   "away_ml": 114,
-   "home_ml": -135
+   "away_ml": 110,
+   "home_ml": -130
   },
   {
    "date": "2026-12-26",
