@@ -4165,8 +4165,8 @@
   "home": "Chicago Bulls",
   "fav": "Detroit Pistons",
   "spread": 4.5,
-  "away_ml": -179,
-  "home_ml": 150,
+  "away_ml": -185,
+  "home_ml": 155,
   "book": "DraftKings"
  },
  {
@@ -4175,8 +4175,8 @@
   "home": "Dallas Mavericks",
   "fav": "Dallas Mavericks",
   "spread": 2.5,
-  "away_ml": 119,
-  "home_ml": -140,
+  "away_ml": 123,
+  "home_ml": -146,
   "book": "DraftKings"
  },
  {
@@ -4225,8 +4225,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 7.5,
-  "away_ml": 233,
-  "home_ml": -286,
+  "away_ml": 238,
+  "home_ml": -292,
   "book": "DraftKings"
  }
 ]
