@@ -2,20 +2,12 @@
  "as_of": "2026-12-25",
  "games": [
   {
-   "date": "2026-12-25",
-   "time": "7:30 PM",
-   "away": "Denver Nuggets",
-   "home": "Golden State Warriors",
-   "away_ml": -161,
-   "home_ml": 135
-  },
-  {
    "date": "2026-12-26",
    "time": "12:30 PM",
    "away": "Charlotte Hornets",
    "home": "Atlanta Hawks",
-   "away_ml": 149,
-   "home_ml": -178
+   "away_ml": 158,
+   "home_ml": -189
   },
   {
    "date": "2026-12-26",
