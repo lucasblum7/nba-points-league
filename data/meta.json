@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-26T00:45:31+00:00",
+ "updated": "2026-12-26T01:00:31+00:00",
  "changed": [
-  "games (1 new)",
-  "today",
-  "odds"
+  "lines",
+  "schedule"
  ]
 }
