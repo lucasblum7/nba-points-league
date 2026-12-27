@@ -4295,8 +4295,8 @@
   "home": "Miami Heat",
   "fav": "Miami Heat",
   "spread": 9.5,
-  "away_ml": 335,
-  "home_ml": -428,
+  "away_ml": 311,
+  "home_ml": -393,
   "book": "DraftKings"
  },
  {
@@ -4334,9 +4334,9 @@
   "away": "Atlanta Hawks",
   "home": "San Antonio Spurs",
   "fav": "San Antonio Spurs",
-  "spread": 6.5,
-  "away_ml": 203,
-  "home_ml": -246,
+  "spread": 5.5,
+  "away_ml": 196,
+  "home_ml": -237,
   "book": "DraftKings"
  }
 ]
