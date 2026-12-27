@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26T18",
+ "as_of": "2026-12-26T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -339,7 +339,7 @@
    "id": "3908845",
    "name": "John Collins",
    "status": "Out",
-   "comment": "Collins exited to the locker room during Saturday's game against the Bulls due to a lower body injury, Coty M. Davis of The Detroit News reports.",
+   "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
    "return": "2026-12-27",
    "fantasy": "OUT",
    "stats": {
@@ -865,8 +865,8 @@
    "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
-   "status": "Day-To-Day",
-   "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+   "status": "Out",
+   "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
    "return": "2026-12-28",
    "fantasy": "OUT",
    "stats": {
@@ -1123,23 +1123,6 @@
     "pts": 17.333334,
     "reb": 3.3703704,
     "ast": 2.2962964,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Phoenix Suns",
-   "id": "4888725",
-   "name": "Ryan Dunn",
-   "status": "Day-To-Day",
-   "comment": "Dunn exited to the locker room during Saturday's game against the Mavericks after limping badly on his left ankle, Ron Harrod Jr. reports.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 30.0,
-    "min": 16.4,
-    "pts": 4.133333,
-    "reb": 3.9,
-    "ast": 1.0666667,
     "this_season": true
    }
   },

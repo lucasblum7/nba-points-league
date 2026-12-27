@@ -14,8 +14,8 @@
    "time": "5:00 PM",
    "away": "Indiana Pacers",
    "home": "Denver Nuggets",
-   "away_ml": 306,
-   "home_ml": -387
+   "away_ml": 318,
+   "home_ml": -404
   },
   {
    "date": "2026-12-27",
@@ -46,8 +46,8 @@
    "time": "6:00 PM",
    "away": "Philadelphia 76ers",
    "home": "LA Clippers",
-   "away_ml": -366,
-   "home_ml": 291
+   "away_ml": -335,
+   "home_ml": 269
   },
   {
    "date": "2026-12-27",
