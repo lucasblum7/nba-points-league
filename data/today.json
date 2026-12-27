@@ -26,11 +26,11 @@
   {
    "id": "401910189",
    "time": "2:00 PM",
-   "state": "in",
-   "detail": "16.3 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Indiana Pacers",
    "home": "Utah Jazz",
-   "away_score": 117,
+   "away_score": 118,
    "home_score": 114,
    "cup": false
   },
@@ -38,22 +38,22 @@
    "id": "401910190",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "8:52 - 3rd",
+   "detail": "3:25 - 3rd",
    "away": "New Orleans Pelicans",
    "home": "Brooklyn Nets",
-   "away_score": 64,
-   "home_score": 64,
+   "away_score": 72,
+   "home_score": 72,
    "cup": false
   },
   {
    "id": "401910191",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "4:07 - 1st",
+   "detail": "11:16 - 2nd",
    "away": "Toronto Raptors",
    "home": "Orlando Magic",
-   "away_score": 11,
-   "home_score": 19,
+   "away_score": 24,
+   "home_score": 26,
    "cup": false
   },
   {
