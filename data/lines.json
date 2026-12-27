@@ -4231,12 +4231,32 @@
  },
  {
   "date": "2026-12-27",
+  "away": "Minnesota Timberwolves",
+  "home": "Golden State Warriors",
+  "fav": "Minnesota Timberwolves",
+  "spread": 2.5,
+  "away_ml": -138,
+  "home_ml": 116,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-27",
   "away": "Oklahoma City Thunder",
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
-  "spread": 13.5,
+  "spread": 14.5,
   "away_ml": 640,
   "home_ml": -970,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-27",
+  "away": "Memphis Grizzlies",
+  "home": "Los Angeles Lakers",
+  "fav": "Los Angeles Lakers",
+  "spread": 2.5,
+  "away_ml": 116,
+  "home_ml": -137,
   "book": "DraftKings"
  },
  {
@@ -4255,8 +4275,38 @@
   "home": "New York Knicks",
   "fav": "New York Knicks",
   "spread": 10.5,
-  "away_ml": 365,
+  "away_ml": 364,
   "home_ml": -473,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-27",
+  "away": "Milwaukee Bucks",
+  "home": "Orlando Magic",
+  "fav": "Orlando Magic",
+  "spread": 7.5,
+  "away_ml": 266,
+  "home_ml": -330,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-27",
+  "away": "Utah Jazz",
+  "home": "Sacramento Kings",
+  "fav": "Utah Jazz",
+  "spread": 2.5,
+  "away_ml": -137,
+  "home_ml": 116,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-27",
+  "away": "Atlanta Hawks",
+  "home": "San Antonio Spurs",
+  "fav": "San Antonio Spurs",
+  "spread": 6.5,
+  "away_ml": 203,
+  "home_ml": -246,
   "book": "DraftKings"
  }
 ]
