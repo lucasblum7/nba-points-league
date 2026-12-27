@@ -4265,8 +4265,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 17.5,
-  "away_ml": 790,
-  "home_ml": -1300,
+  "away_ml": 800,
+  "home_ml": -1320,
   "book": "Draft Kings"
  },
  {
@@ -4314,9 +4314,9 @@
   "away": "Milwaukee Bucks",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 9.5,
-  "away_ml": 276,
-  "home_ml": -344,
+  "spread": 8.5,
+  "away_ml": 257,
+  "home_ml": -318,
   "book": "Draft Kings"
  },
  {
