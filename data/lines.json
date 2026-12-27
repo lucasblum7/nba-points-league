@@ -4244,9 +4244,9 @@
   "away": "Portland Trail Blazers",
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
-  "spread": 2.5,
-  "away_ml": 113,
-  "home_ml": -134,
+  "spread": 1.5,
+  "away_ml": 105,
+  "home_ml": -124,
   "book": "DraftKings"
  },
  {
@@ -4294,9 +4294,9 @@
   "away": "Charlotte Hornets",
   "home": "Miami Heat",
   "fav": "Miami Heat",
-  "spread": 9.5,
-  "away_ml": 334,
-  "home_ml": -427,
+  "spread": 10.5,
+  "away_ml": 341,
+  "home_ml": -438,
   "book": "DraftKings"
  },
  {
@@ -4314,7 +4314,7 @@
   "away": "Milwaukee Bucks",
   "home": "Orlando Magic",
   "fav": "Orlando Magic",
-  "spread": 9.5,
+  "spread": 8.5,
   "away_ml": 272,
   "home_ml": -339,
   "book": "DraftKings"
