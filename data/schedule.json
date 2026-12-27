@@ -38,8 +38,8 @@
    "time": "6:00 PM",
    "away": "Philadelphia 76ers",
    "home": "LA Clippers",
-   "away_ml": -397,
-   "home_ml": 313
+   "away_ml": -384,
+   "home_ml": 304
   },
   {
    "date": "2026-12-27",
@@ -70,16 +70,16 @@
    "time": "3:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Orlando Magic",
-   "away_ml": 262,
-   "home_ml": -325
+   "away_ml": 270,
+   "home_ml": -336
   },
   {
    "date": "2026-12-27",
    "time": "3:00 PM",
    "away": "Utah Jazz",
    "home": "Sacramento Kings",
-   "away_ml": -147,
-   "home_ml": 124
+   "away_ml": -153,
+   "home_ml": 129
   },
   {
    "date": "2026-12-27",
