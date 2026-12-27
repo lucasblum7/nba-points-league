@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26T15",
+ "as_of": "2026-12-26T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -115,28 +115,11 @@
   },
   {
    "team": "Chicago Bulls",
-   "id": "5242496",
-   "name": "Noa Essengue",
-   "status": "Day-To-Day",
-   "comment": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 13.576923,
-    "pts": 5.9615383,
-    "reb": 2.9615386,
-    "ast": 0.61538464,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
    "id": "4397189",
    "name": "Jalen Smith",
    "status": "Out",
-   "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
-   "return": "2026-12-29",
+   "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+   "return": "2027-01-04",
    "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
@@ -161,23 +144,6 @@
     "pts": 6.590909,
     "reb": 2.9545455,
     "ast": 1.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
-   "id": "5095151",
-   "name": "Caleb Wilson",
-   "status": "Out",
-   "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 10.0,
-    "min": 30.8,
-    "pts": 18.9,
-    "reb": 6.2,
-    "ast": 1.9,
     "this_season": true
    }
   },
@@ -217,16 +183,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "5148538",
-   "name": "Tarik Biberovic",
-   "status": "Out",
-   "comment": "Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": null
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
    "status": "Out",
@@ -263,10 +219,10 @@
    "team": "Dallas Mavericks",
    "id": "5106040",
    "name": "Tobi Lawal",
-   "status": "Day-To-Day",
-   "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Lawal (ankle) is out for Saturday's game against the Suns.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 8.0,
     "min": 4.5,
@@ -295,23 +251,6 @@
   },
   {
    "team": "Dallas Mavericks",
-   "id": "4278594",
-   "name": "Naji Marshall",
-   "status": "Day-To-Day",
-   "comment": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 22.6,
-    "pts": 10.16,
-    "reb": 2.44,
-    "ast": 2.84,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Dallas Mavericks",
    "id": "4278078",
    "name": "P.J. Washington",
    "status": "Out",
@@ -332,9 +271,9 @@
    "id": "4698719",
    "name": "Trevon Brazile",
    "status": "Out",
-   "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Brazile (thumb) is out for Sunday's game against the Pacers.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 18.0,
@@ -366,7 +305,7 @@
    "id": "4066648",
    "name": "Rui Hachimura",
    "status": "Day-To-Day",
-   "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+   "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -392,6 +331,23 @@
     "pts": 3.3846154,
     "reb": 2.0,
     "ast": 0.61538464,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Detroit Pistons",
+   "id": "3908845",
+   "name": "John Collins",
+   "status": "Out",
+   "comment": "Collins exited to the locker room during Saturday's game against the Bulls due to a lower body injury, Coty M. Davis of The Detroit News reports.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 30.0,
+    "min": 26.1,
+    "pts": 12.6,
+    "reb": 5.5,
+    "ast": 1.0333333,
     "this_season": true
    }
   },
@@ -465,12 +421,29 @@
   },
   {
    "team": "Golden State Warriors",
+   "id": "3975",
+   "name": "Stephen Curry",
+   "status": "Day-To-Day",
+   "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 18.0,
+    "min": 28.277779,
+    "pts": 28.722221,
+    "reb": 3.8888888,
+    "ast": 3.9444444,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Out",
-   "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -519,7 +492,7 @@
    "id": "4432639",
    "name": "Jabari Smith Jr.",
    "status": "Day-To-Day",
-   "comment": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports.",
+   "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -652,10 +625,27 @@
   },
   {
    "team": "Los Angeles Lakers",
+   "id": "5113969",
+   "name": "Cameron Carr",
+   "status": "Day-To-Day",
+   "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 11.0,
+    "min": 6.5454545,
+    "pts": 3.3636363,
+    "reb": 1.0,
+    "ast": 0.27272728,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Los Angeles Lakers",
    "id": "3945274",
    "name": "Luka Doncic",
    "status": "Day-To-Day",
-   "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+   "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -774,9 +764,9 @@
    "id": "5279133",
    "name": "Joan Beringer",
    "status": "Out",
-   "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 17.48,
@@ -790,16 +780,33 @@
    "team": "Minnesota Timberwolves",
    "id": "4432247",
    "name": "Jaylen Clark",
-   "status": "Day-To-Day",
-   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 13.764706,
     "pts": 4.1764708,
     "reb": 2.0588236,
     "ast": 0.9411765,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "id": "3934673",
+   "name": "Donte DiVincenzo",
+   "status": "Out",
+   "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 1.0,
+    "min": 24.0,
+    "pts": 13.0,
+    "reb": 0,
+    "ast": 3.0,
     "this_season": true
    }
   },
@@ -824,10 +831,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4592492",
    "name": "Bones Hyland",
-   "status": "Day-To-Day",
-   "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 17.724138,
@@ -842,7 +849,7 @@
    "id": "4433247",
    "name": "Jonathan Kuminga",
    "status": "Day-To-Day",
-   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+   "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -860,8 +867,8 @@
    "name": "Terrence Shannon Jr.",
    "status": "Day-To-Day",
    "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 24.782608,
@@ -1019,6 +1026,23 @@
   },
   {
    "team": "Orlando Magic",
+   "id": "4397140",
+   "name": "Kevin Porter Jr.",
+   "status": "Out",
+   "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "return": "2026-12-27",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 10.0,
+    "min": 18.3,
+    "pts": 10.7,
+    "reb": 3.4,
+    "ast": 2.3,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Orlando Magic",
    "id": "5239561",
    "name": "Jase Richardson",
    "status": "Out",
@@ -1056,9 +1080,9 @@
    "id": "3059318",
    "name": "Joel Embiid",
    "status": "Out",
-   "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+   "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 31.857143,
@@ -1104,18 +1128,18 @@
   },
   {
    "team": "Phoenix Suns",
-   "id": "4278585",
-   "name": "Collin Gillespie",
-   "status": "Out",
-   "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
+   "id": "4888725",
+   "name": "Ryan Dunn",
+   "status": "Day-To-Day",
+   "comment": "Dunn exited to the locker room during Saturday's game against the Mavericks after limping badly on his left ankle, Ron Harrod Jr. reports.",
    "return": "2026-12-26",
    "fantasy": "GTD",
    "stats": {
-    "gp": 25.0,
-    "min": 25.64,
-    "pts": 10.44,
-    "reb": 3.28,
-    "ast": 3.92,
+    "gp": 30.0,
+    "min": 16.4,
+    "pts": 4.133333,
+    "reb": 3.9,
+    "ast": 1.0666667,
     "this_season": true
    }
   },
@@ -1328,6 +1352,57 @@
   },
   {
    "team": "Oklahoma City Thunder",
+   "id": "2991350",
+   "name": "Alex Caruso",
+   "status": "Out",
+   "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 21.0,
+    "min": 21.904762,
+    "pts": 8.761905,
+    "reb": 3.5238094,
+    "ast": 2.9047618,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Oklahoma City Thunder",
+   "id": "4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "status": "Out",
+   "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 30.0,
+    "min": 34.5,
+    "pts": 30.733334,
+    "reb": 4.133333,
+    "ast": 5.1666665,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Oklahoma City Thunder",
+   "id": "4222252",
+   "name": "Isaiah Hartenstein",
+   "status": "Out",
+   "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 29.0,
+    "min": 27.413794,
+    "pts": 8.551724,
+    "reb": 11.034483,
+    "ast": 3.5172415,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Oklahoma City Thunder",
    "id": "4433255",
    "name": "Chet Holmgren",
    "status": "Out",
@@ -1409,9 +1484,9 @@
    "id": "4432823",
    "name": "Jaylin Williams",
    "status": "Out",
-   "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Williams (illness) won't play in Sunday's game against the Rockets.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
     "min": 17.25,
@@ -1493,10 +1568,10 @@
    "team": "Washington Wizards",
    "id": "6583",
    "name": "Anthony Davis",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 34.576923,
@@ -1510,10 +1585,10 @@
    "team": "Washington Wizards",
    "id": "5174563",
    "name": "Kyshawn George",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 33.70968,
@@ -1578,8 +1653,8 @@
    "team": "Toronto Raptors",
    "id": "4431893",
    "name": "Jamison Battle",
-   "status": "Day-To-Day",
-   "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
+   "status": "Out",
+   "comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
    "return": "2026-12-28",
    "fantasy": "OUT",
    "stats": {
@@ -1640,23 +1715,6 @@
     "reb": 1.3333334,
     "ast": 0.95238096,
     "this_season": false
-   }
-  },
-  {
-   "team": "Toronto Raptors",
-   "id": "3134908",
-   "name": "Jakob Poeltl",
-   "status": "Out",
-   "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando.",
-   "return": "2026-12-26",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 25.96,
-    "pts": 10.56,
-    "reb": 7.24,
-    "ast": 1.72,
-    "this_season": true
    }
   },
   {
@@ -1758,10 +1816,10 @@
    "team": "Charlotte Hornets",
    "id": "3135045",
    "name": "Grayson Allen",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 28.12,
@@ -1775,10 +1833,10 @@
    "team": "Charlotte Hornets",
    "id": "4433249",
    "name": "Moussa Diabate",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 29.64,
@@ -1809,10 +1867,10 @@
    "team": "Charlotte Hornets",
    "id": "4395651",
    "name": "Coby White",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 25.52381,
