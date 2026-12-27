@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T09",
+ "as_of": "2026-12-27T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -32,6 +32,23 @@
     "pts": 19.666666,
     "reb": 8.857142,
     "ast": 6.1904764,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Atlanta Hawks",
+   "id": "4280151",
+   "name": "Corey Kispert",
+   "status": "Out",
+   "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 23.0,
+    "min": 16.956522,
+    "pts": 9.521739,
+    "reb": 2.9130435,
+    "ast": 1.2608696,
     "this_season": true
    }
   },
@@ -237,7 +254,7 @@
    "id": "4683688",
    "name": "Dereck Lively II",
    "status": "Out",
-   "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
+   "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -338,10 +355,10 @@
    "team": "Detroit Pistons",
    "id": "3908845",
    "name": "John Collins",
-   "status": "Day-To-Day",
-   "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 25.258064,
@@ -373,9 +390,9 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 3.0,
     "min": 18.666666,
@@ -390,15 +407,32 @@
    "id": "2990962",
    "name": "Taurean Prince",
    "status": "Out",
-   "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 3.0,
     "min": 7.3333335,
     "pts": 2.0,
     "reb": 0.6666667,
     "ast": 0.33333334,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Detroit Pistons",
+   "id": "4397882",
+   "name": "Tolu Smith",
+   "status": "Day-To-Day",
+   "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 10.578947,
+    "pts": 3.3157895,
+    "reb": 3.9473684,
+    "ast": 0.57894737,
     "this_season": true
    }
   },
@@ -485,23 +519,6 @@
     "reb": 5.21875,
     "ast": 2.53125,
     "this_season": false
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "4432639",
-   "name": "Jabari Smith Jr.",
-   "status": "Day-To-Day",
-   "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 29.0,
-    "min": 31.586206,
-    "pts": 15.068966,
-    "reb": 6.37931,
-    "ast": 1.8965517,
-    "this_season": true
    }
   },
   {
@@ -995,7 +1012,7 @@
    "id": "4397140",
    "name": "Kevin Porter Jr.",
    "status": "Day-To-Day",
-   "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
@@ -1011,10 +1028,10 @@
    "team": "Orlando Magic",
    "id": "5239561",
    "name": "Jase Richardson",
-   "status": "Day-To-Day",
-   "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 14.631579,
@@ -1047,7 +1064,7 @@
    "name": "Joel Embiid",
    "status": "Out",
    "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
-   "return": "2026-12-29",
+   "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
@@ -1178,6 +1195,23 @@
    }
   },
   {
+   "team": "Portland Trail Blazers",
+   "id": "4066211",
+   "name": "Robert Williams III",
+   "status": "Out",
+   "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 25.0,
+    "min": 16.48,
+    "pts": 5.6,
+    "reb": 6.64,
+    "ast": 0.88,
+    "this_season": true
+   }
+  },
+  {
    "team": "Sacramento Kings",
    "id": "4395650",
    "name": "Leaky Black",
@@ -1274,6 +1308,23 @@
   },
   {
    "team": "San Antonio Spurs",
+   "id": "3134916",
+   "name": "Jordan McLaughlin",
+   "status": "Day-To-Day",
+   "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 11.083333,
+    "pts": 2.625,
+    "reb": 1.7083334,
+    "ast": 1.4583334,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
@@ -1286,10 +1337,10 @@
    "team": "San Antonio Spurs",
    "id": "5104157",
    "name": "Victor Wembanyama",
-   "status": "Day-To-Day",
-   "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 30.0,
     "min": 31.866667,
@@ -1466,10 +1517,10 @@
    "team": "Utah Jazz",
    "id": "3102530",
    "name": "Jusuf Nurkic",
-   "status": "Day-To-Day",
-   "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
     "min": 21.0,
@@ -1515,29 +1566,12 @@
   },
   {
    "team": "Washington Wizards",
-   "id": "6583",
-   "name": "Anthony Davis",
-   "status": "Day-To-Day",
-   "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 26.0,
-    "min": 34.576923,
-    "pts": 24.307692,
-    "reb": 11.307693,
-    "ast": 2.5,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
    "id": "5174563",
    "name": "Kyshawn George",
-   "status": "Day-To-Day",
-   "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 33.70968,
@@ -1549,12 +1583,29 @@
   },
   {
    "team": "Washington Wizards",
+   "id": "5144126",
+   "name": "Will Riley",
+   "status": "Day-To-Day",
+   "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
+   "return": "2026-12-27",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 29.0,
+    "min": 14.24138,
+    "pts": 5.413793,
+    "reb": 1.4827586,
+    "ast": 0.6896552,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
    "id": "4997537",
    "name": "Tristan Vukcevic",
    "status": "Out",
-   "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 49.0,
     "min": 13.693877,
@@ -1763,29 +1814,12 @@
   },
   {
    "team": "Charlotte Hornets",
-   "id": "3135045",
-   "name": "Grayson Allen",
-   "status": "Day-To-Day",
-   "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 28.12,
-    "pts": 14.0,
-    "reb": 3.16,
-    "ast": 3.04,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Charlotte Hornets",
    "id": "4433249",
    "name": "Moussa Diabate",
-   "status": "Day-To-Day",
-   "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 29.64,
@@ -1809,6 +1843,23 @@
     "pts": 3.0,
     "reb": 0,
     "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Charlotte Hornets",
+   "id": "4396971",
+   "name": "Naz Reid",
+   "status": "Out",
+   "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 30.0,
+    "min": 33.3,
+    "pts": 17.7,
+    "reb": 8.666667,
+    "ast": 2.5666666,
     "this_season": true
    }
   },
