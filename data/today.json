@@ -81,12 +81,12 @@
   {
    "id": "401910194",
    "time": "7:30 PM",
-   "state": "in",
-   "detail": "3:55 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Memphis Grizzlies",
    "home": "LA Clippers",
-   "away_score": 112,
-   "home_score": 91,
+   "away_score": 122,
+   "home_score": 100,
    "cup": false
   }
  ]
