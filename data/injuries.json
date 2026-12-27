@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T00",
+ "as_of": "2026-12-27T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -188,7 +188,7 @@
    "status": "Out",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -239,7 +239,7 @@
    "status": "Out",
    "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
     "min": 16.428572,
@@ -322,9 +322,9 @@
    "id": "4592427",
    "name": "Spencer Jones",
    "status": "Out",
-   "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 13.0,
     "min": 16.615385,
@@ -343,11 +343,11 @@
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
-    "gp": 30.0,
-    "min": 26.1,
-    "pts": 12.6,
-    "reb": 5.5,
-    "ast": 1.0333333,
+    "gp": 31.0,
+    "min": 25.258064,
+    "pts": 12.193548,
+    "reb": 5.322581,
+    "ast": 1.0,
     "this_season": true
    }
   },
@@ -392,7 +392,7 @@
    "status": "Out",
    "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 3.0,
     "min": 7.3333335,
@@ -596,7 +596,7 @@
    "status": "Out",
    "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 16.076923,
@@ -667,10 +667,10 @@
    "fantasy": "OUT",
    "stats": {
     "gp": 22.0,
-    "min": 17.59091,
+    "min": 17.90909,
     "pts": 5.909091,
-    "reb": 2.6363637,
-    "ast": 3.0454545,
+    "reb": 2.6818182,
+    "ast": 3.1363637,
     "this_season": true
    }
   },
@@ -701,7 +701,7 @@
    "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
-    "min": 27.884615,
+    "min": 27.73077,
     "pts": 13.076923,
     "reb": 4.9615383,
     "ast": 2.5384614,
@@ -752,9 +752,9 @@
    "fantasy": "GTD",
    "stats": {
     "gp": 32.0,
-    "min": 23.15625,
-    "pts": 11.34375,
-    "reb": 8.03125,
+    "min": 23.34375,
+    "pts": 11.625,
+    "reb": 8.125,
     "ast": 1.34375,
     "this_season": true
    }
@@ -786,9 +786,9 @@
    "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
-    "min": 13.764706,
+    "min": 14.235294,
     "pts": 4.1764708,
-    "reb": 2.0588236,
+    "reb": 2.1176472,
     "ast": 0.9411765,
     "this_season": true
    }
@@ -837,8 +837,8 @@
    "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
-    "min": 17.724138,
-    "pts": 12.586206,
+    "min": 17.896551,
+    "pts": 12.862069,
     "reb": 2.2068965,
     "ast": 3.413793,
     "this_season": true
@@ -854,7 +854,7 @@
    "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
-    "min": 32.3,
+    "min": 32.2,
     "pts": 14.433333,
     "reb": 5.6,
     "ast": 2.5666666,
@@ -1033,11 +1033,11 @@
    "return": "2026-12-27",
    "fantasy": "GTD",
    "stats": {
-    "gp": 10.0,
-    "min": 18.3,
-    "pts": 10.7,
-    "reb": 3.4,
-    "ast": 2.3,
+    "gp": 11.0,
+    "min": 17.09091,
+    "pts": 10.0,
+    "reb": 3.2727273,
+    "ast": 2.090909,
     "this_season": true
    }
   },
@@ -1500,10 +1500,10 @@
    "team": "Utah Jazz",
    "id": "3102530",
    "name": "Jusuf Nurkic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 21.0,
@@ -1588,7 +1588,7 @@
    "status": "Out",
    "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
    "return": "2026-12-27",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 49.0,
     "min": 13.693877,
@@ -1622,7 +1622,7 @@
    "status": "Out",
    "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
    "return": "2026-12-28",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 34.95,
@@ -1656,7 +1656,7 @@
    "status": "Out",
    "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
    "return": "2026-12-28",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 15.0,
     "min": 8.733334,
@@ -1850,10 +1850,10 @@
    "team": "Charlotte Hornets",
    "id": "4395651",
    "name": "Coby White",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
    "return": "2026-12-29",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 25.52381,
