@@ -22,8 +22,8 @@
    "time": "4:00 PM",
    "away": "Portland Trail Blazers",
    "home": "Detroit Pistons",
-   "away_ml": 105,
-   "home_ml": -124
+   "away_ml": 101,
+   "home_ml": -120
   },
   {
    "date": "2026-12-27",
@@ -38,8 +38,8 @@
    "time": "6:00 PM",
    "away": "Philadelphia 76ers",
    "home": "LA Clippers",
-   "away_ml": -394,
-   "home_ml": 311
+   "away_ml": -397,
+   "home_ml": 313
   },
   {
    "date": "2026-12-27",
