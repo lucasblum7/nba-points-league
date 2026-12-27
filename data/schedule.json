@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "games": [
   {
    "date": "2026-12-27",
@@ -38,8 +38,8 @@
    "time": "12:30 PM",
    "away": "Oklahoma City Thunder",
    "home": "Houston Rockets",
-   "away_ml": 620,
-   "home_ml": -920
+   "away_ml": 670,
+   "home_ml": -1040
   },
   {
    "date": "2026-12-27",
@@ -78,24 +78,24 @@
    "time": "3:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Orlando Magic",
-   "away_ml": 250,
-   "home_ml": -309
+   "away_ml": 242,
+   "home_ml": -298
   },
   {
    "date": "2026-12-27",
    "time": "3:00 PM",
    "away": "Utah Jazz",
    "home": "Sacramento Kings",
-   "away_ml": -142,
-   "home_ml": 119
+   "away_ml": -134,
+   "home_ml": 114
   },
   {
    "date": "2026-12-27",
    "time": "4:00 PM",
    "away": "Atlanta Hawks",
    "home": "San Antonio Spurs",
-   "away_ml": 196,
-   "home_ml": -237
+   "away_ml": 188,
+   "home_ml": -227
   },
   {
    "date": "2026-12-28",
@@ -684,6 +684,54 @@
    "time": "7:00 PM",
    "away": "Charlotte Hornets",
    "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "12:00 PM",
+   "away": "San Antonio Spurs",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "3:00 PM",
+   "away": "Utah Jazz",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "3:00 PM",
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "3:00 PM",
+   "away": "New Orleans Pelicans",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "3:00 PM",
+   "away": "Oklahoma City Thunder",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "4:00 PM",
+   "away": "Chicago Bulls",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "6:00 PM",
+   "away": "Charlotte Hornets",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "3:00 PM",
+   "away": "Philadelphia 76ers",
+   "home": "Toronto Raptors"
   }
  ]
 }
