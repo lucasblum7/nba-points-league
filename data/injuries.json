@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T06",
+ "as_of": "2026-12-27T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -710,23 +710,6 @@
   },
   {
    "team": "Milwaukee Bucks",
-   "id": "2991043",
-   "name": "Caris LeVert",
-   "status": "Out",
-   "comment": "LeVert (knee) is probable for Sunday's game against Orlando.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 11.0,
-    "min": 10.909091,
-    "pts": 2.6363637,
-    "reb": 1.4545455,
-    "ast": 0.90909094,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
    "id": "3133628",
    "name": "Myles Turner",
    "status": "Out",
@@ -739,23 +722,6 @@
     "pts": 7.894737,
     "reb": 6.4210525,
     "ast": 2.5263157,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Milwaukee Bucks",
-   "id": "5105623",
-   "name": "Kel'el Ware",
-   "status": "Day-To-Day",
-   "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 32.0,
-    "min": 23.34375,
-    "pts": 11.625,
-    "reb": 8.125,
-    "ast": 1.34375,
     "this_season": true
    }
   },
