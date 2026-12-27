@@ -4265,8 +4265,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 17.5,
-  "away_ml": 800,
-  "home_ml": -1320,
+  "away_ml": 840,
+  "home_ml": -1440,
   "book": "DraftKings"
  },
  {
@@ -4294,9 +4294,9 @@
   "away": "Charlotte Hornets",
   "home": "Miami Heat",
   "fav": "Miami Heat",
-  "spread": 10.5,
-  "away_ml": 341,
-  "home_ml": -438,
+  "spread": 9.5,
+  "away_ml": 321,
+  "home_ml": -408,
   "book": "DraftKings"
  },
  {
@@ -4325,8 +4325,8 @@
   "home": "Sacramento Kings",
   "fav": "Utah Jazz",
   "spread": 2.5,
-  "away_ml": -142,
-  "home_ml": 120,
+  "away_ml": -147,
+  "home_ml": 124,
   "book": "DraftKings"
  },
  {
