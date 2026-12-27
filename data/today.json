@@ -4,12 +4,12 @@
   {
    "id": "401910195",
    "time": "12:30 PM",
-   "state": "pre",
-   "detail": "12/27 - 3:30 PM EST",
+   "state": "in",
+   "detail": "9:09 - 1st",
    "away": "Oklahoma City Thunder",
    "home": "Houston Rockets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 8,
+   "home_score": 5,
    "cup": false
   },
   {
