@@ -38,22 +38,22 @@
    "id": "401910190",
    "time": "3:00 PM",
    "state": "in",
-   "detail": "3:25 - 3rd",
+   "detail": "9:21 - 4th",
    "away": "New Orleans Pelicans",
    "home": "Brooklyn Nets",
-   "away_score": 72,
-   "home_score": 72,
+   "away_score": 85,
+   "home_score": 87,
    "cup": false
   },
   {
    "id": "401910191",
    "time": "4:00 PM",
    "state": "in",
-   "detail": "11:16 - 2nd",
+   "detail": "6:10 - 2nd",
    "away": "Toronto Raptors",
    "home": "Orlando Magic",
-   "away_score": 24,
-   "home_score": 26,
+   "away_score": 37,
+   "home_score": 33,
    "cup": false
   },
   {
