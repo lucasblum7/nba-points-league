@@ -60,22 +60,22 @@
    "id": "401910192",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "10:17 - 3rd",
+   "detail": "5:06 - 3rd",
    "away": "Detroit Pistons",
    "home": "Chicago Bulls",
-   "away_score": 66,
-   "home_score": 58,
+   "away_score": 79,
+   "home_score": 71,
    "cup": false
   },
   {
    "id": "401910193",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "9:24 - 3rd",
+   "detail": "5:12 - 3rd",
    "away": "Phoenix Suns",
    "home": "Dallas Mavericks",
-   "away_score": 63,
-   "home_score": 61,
+   "away_score": 75,
+   "home_score": 73,
    "cup": false
   },
   {
