@@ -2,22 +2,6 @@
  "as_of": "2026-12-27",
  "games": [
   {
-   "date": "2026-12-27",
-   "time": "6:00 PM",
-   "away": "Philadelphia 76ers",
-   "home": "LA Clippers",
-   "away_ml": -499,
-   "home_ml": 381
-  },
-  {
-   "date": "2026-12-27",
-   "time": "6:00 PM",
-   "away": "Memphis Grizzlies",
-   "home": "Los Angeles Lakers",
-   "away_ml": 105,
-   "home_ml": -124
-  },
-  {
    "date": "2026-12-28",
    "time": "5:00 PM",
    "away": "Cleveland Cavaliers",
