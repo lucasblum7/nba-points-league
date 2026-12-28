@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T15",
+ "as_of": "2026-12-27T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -304,10 +304,10 @@
    "team": "Denver Nuggets",
    "id": "4066648",
    "name": "Rui Hachimura",
-   "status": "Day-To-Day",
-   "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+   "return": "2026-12-28",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 29.6,
@@ -438,23 +438,6 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "3975",
-   "name": "Stephen Curry",
-   "status": "Day-To-Day",
-   "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 28.277779,
-    "pts": 28.722221,
-    "reb": 3.8888888,
-    "ast": 3.9444444,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Out",
@@ -508,10 +491,10 @@
    "team": "Indiana Pacers",
    "id": "5157066",
    "name": "Johnny Furphy",
-   "status": "Day-To-Day",
-   "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 4.0,
     "min": 9.5,
@@ -552,23 +535,6 @@
     "pts": 9.095238,
     "reb": 3.1904762,
     "ast": 2.6190476,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 15.529411,
-    "pts": 7.7058825,
-    "reb": 2.235294,
-    "ast": 4.5882354,
     "this_season": true
    }
   },
@@ -695,10 +661,10 @@
    "team": "LA Clippers",
    "id": "5075626",
    "name": "Baba Miller",
-   "status": "Day-To-Day",
-   "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 12.4,
@@ -729,10 +695,10 @@
    "team": "Los Angeles Lakers",
    "id": "5113969",
    "name": "Cameron Carr",
-   "status": "Day-To-Day",
-   "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 11.0,
     "min": 6.5454545,
@@ -746,10 +712,10 @@
    "team": "Los Angeles Lakers",
    "id": "3945274",
    "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 35.92,
@@ -909,23 +875,6 @@
     "pts": 12.862069,
     "reb": 2.2068965,
     "ast": 3.413793,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Minnesota Timberwolves",
-   "id": "4433247",
-   "name": "Jonathan Kuminga",
-   "status": "Day-To-Day",
-   "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 30.0,
-    "min": 32.2,
-    "pts": 14.433333,
-    "reb": 5.6,
-    "ast": 2.5666666,
     "this_season": true
    }
   },
@@ -1106,23 +1055,6 @@
     "pts": 24.695652,
     "reb": 6.7826085,
     "ast": 7.695652,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "status": "Out",
-   "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 21.0,
-    "min": 31.857143,
-    "pts": 20.095238,
-    "reb": 8.809524,
-    "ast": 4.3333335,
     "this_season": true
    }
   },
@@ -1342,23 +1274,6 @@
   },
   {
    "team": "San Antonio Spurs",
-   "id": "4845367",
-   "name": "Stephon Castle",
-   "status": "Day-To-Day",
-   "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 32.0,
-    "min": 31.65625,
-    "pts": 17.40625,
-    "reb": 5.0625,
-    "ast": 6.90625,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
    "id": "4066259",
    "name": "De'Aaron Fox",
    "status": "Out",
@@ -1439,10 +1354,10 @@
    "team": "Oklahoma City Thunder",
    "id": "2991350",
    "name": "Alex Caruso",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 21.904762,
@@ -1456,10 +1371,10 @@
    "team": "Oklahoma City Thunder",
    "id": "4278073",
    "name": "Shai Gilgeous-Alexander",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
     "min": 34.5,
@@ -1473,10 +1388,10 @@
    "team": "Oklahoma City Thunder",
    "id": "4222252",
    "name": "Isaiah Hartenstein",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 27.413794,
@@ -1571,7 +1486,7 @@
    "status": "Out",
    "comment": "Williams (illness) won't play in Sunday's game against the Rockets.",
    "return": "2026-12-29",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 17.25,
@@ -1612,6 +1527,23 @@
     "pts": 7.0833335,
     "reb": 8.0,
     "ast": 6.8333335,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Utah Jazz",
+   "id": "4065663",
+   "name": "Josh Okogie",
+   "status": "Day-To-Day",
+   "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 16.225807,
+    "pts": 3.6451614,
+    "reb": 2.580645,
+    "ast": 1.0,
     "this_season": true
    }
   },
@@ -1663,6 +1595,23 @@
     "pts": 17.580645,
     "reb": 4.7419353,
     "ast": 4.2580647,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "5144126",
+   "name": "Will Riley",
+   "status": "Day-To-Day",
+   "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 29.0,
+    "min": 14.24138,
+    "pts": 5.413793,
+    "reb": 1.4827586,
+    "ast": 0.6896552,
     "this_season": true
    }
   },
@@ -1857,33 +1806,16 @@
    "team": "Memphis Grizzlies",
    "id": "4594326",
    "name": "Kris Murray",
-   "status": "Day-To-Day",
-   "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Murray (back) is out for Sunday's game against the Lakers.",
+   "return": "2026-12-29",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 20.137932,
     "pts": 4.4827585,
     "reb": 3.1724138,
     "ast": 1.5862069,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Memphis Grizzlies",
-   "id": "4431785",
-   "name": "Scotty Pippen Jr.",
-   "status": "Day-To-Day",
-   "comment": "Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
-   "return": "2026-12-27",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 16.357143,
-    "pts": 8.071428,
-    "reb": 2.2142856,
-    "ast": 1.9285715,
     "this_season": true
    }
   },
