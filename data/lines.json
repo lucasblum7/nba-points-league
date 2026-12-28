@@ -4365,8 +4365,8 @@
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
   "spread": 10.5,
-  "away_ml": 310,
-  "home_ml": -392,
+  "away_ml": 314,
+  "home_ml": -398,
   "book": "Draft Kings"
  },
  {
@@ -4375,8 +4375,8 @@
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
   "spread": 5.5,
-  "away_ml": 181,
-  "home_ml": -218,
+  "away_ml": 171,
+  "home_ml": -205,
   "book": "Draft Kings"
  }
 ]
