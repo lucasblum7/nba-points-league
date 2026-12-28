@@ -5,7 +5,9 @@
    "date": "2026-12-28",
    "time": "5:00 PM",
    "away": "Cleveland Cavaliers",
-   "home": "Boston Celtics"
+   "home": "Boston Celtics",
+   "away_ml": 326,
+   "home_ml": -416
   },
   {
    "date": "2026-12-28",
@@ -24,8 +26,8 @@
    "time": "4:30 PM",
    "away": "New Orleans Pelicans",
    "home": "Toronto Raptors",
-   "away_ml": 195,
-   "home_ml": -236
+   "away_ml": 181,
+   "home_ml": -218
   },
   {
    "date": "2026-12-29",
