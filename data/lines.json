@@ -4345,8 +4345,8 @@
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
   "spread": 10.5,
-  "away_ml": 311,
-  "home_ml": -394,
+  "away_ml": 319,
+  "home_ml": -405,
   "book": "Draft Kings"
  },
  {
@@ -4354,9 +4354,9 @@
   "away": "Minnesota Timberwolves",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 4.5,
-  "away_ml": 163,
-  "home_ml": -196,
+  "spread": 5.5,
+  "away_ml": 180,
+  "home_ml": -216,
   "book": "Draft Kings"
  },
  {
@@ -4365,8 +4365,8 @@
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
   "spread": 9.5,
-  "away_ml": 314,
-  "home_ml": -398,
+  "away_ml": 296,
+  "home_ml": -372,
   "book": "Draft Kings"
  },
  {
