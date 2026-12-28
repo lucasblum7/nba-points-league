@@ -4355,7 +4355,7 @@
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
   "spread": 5.5,
-  "away_ml": 170,
+  "away_ml": 169,
   "home_ml": -203,
   "book": "Draft Kings"
  },
@@ -4364,7 +4364,7 @@
   "away": "Golden State Warriors",
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
-  "spread": 9.5,
+  "spread": 10.5,
   "away_ml": 310,
   "home_ml": -392,
   "book": "Draft Kings"
