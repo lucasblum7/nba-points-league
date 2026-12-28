@@ -4274,19 +4274,19 @@
   "away": "Philadelphia 76ers",
   "home": "LA Clippers",
   "fav": "Philadelphia 76ers",
-  "spread": 10.5,
-  "away_ml": -465,
-  "home_ml": 359,
+  "spread": 11.5,
+  "away_ml": -481,
+  "home_ml": 370,
   "book": "Draft Kings"
  },
  {
   "date": "2026-12-27",
   "away": "Memphis Grizzlies",
   "home": "Los Angeles Lakers",
-  "fav": "Memphis Grizzlies",
+  "fav": "Los Angeles Lakers",
   "spread": 1.5,
-  "away_ml": -123,
-  "home_ml": 104,
+  "away_ml": 105,
+  "home_ml": -124,
   "book": "Draft Kings"
  },
  {
