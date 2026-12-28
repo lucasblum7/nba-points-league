@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T21",
+ "as_of": "2026-12-28T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -450,6 +450,23 @@
     "pts": 28.722221,
     "reb": 3.8888888,
     "ast": 3.9444444,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
+   "id": "6589",
+   "name": "Draymond Green",
+   "status": "Out",
+   "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 23.0,
+    "min": 25.869566,
+    "pts": 4.0869565,
+    "reb": 4.521739,
+    "ast": 5.869565,
     "this_season": true
    }
   },
@@ -1329,7 +1346,7 @@
    "name": "Maliq Brown",
    "status": "Day-To-Day",
    "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "return": "2026-12-27",
+   "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
     "gp": 3.0,
@@ -1859,7 +1876,7 @@
    "name": "Lawson Lovering",
    "status": "Day-To-Day",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "return": "2026-12-27",
+   "return": "2026-12-28",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
