@@ -51,7 +51,7 @@
   "Brooklyn Nets": {
    "playoffs": 1.0,
    "top6": 0.0,
-   "playin": 5.1,
+   "playin": 5.2,
    "proj_w": 29.1,
    "proj_l": 52.9,
    "seed": 13.0,
@@ -156,7 +156,7 @@
    "prev": 72.2
   },
   "Dallas Mavericks": {
-   "playoffs": 71.7,
+   "playoffs": 71.8,
    "top6": 46.1,
    "playin": 49.6,
    "proj_w": 46.0,
@@ -229,9 +229,9 @@
    "prev": 95.4
   },
   "Golden State Warriors": {
-   "playoffs": 20.1,
+   "playoffs": 20.0,
    "top6": 4.3,
-   "playin": 51.8,
+   "playin": 51.7,
    "proj_w": 39.0,
    "proj_l": 43.0,
    "seed": 9.8,
@@ -266,12 +266,12 @@
     {
      "name": "Kristaps Porzingis",
      "status": "Out",
-     "games": 2,
+     "games": 3,
      "impact": 1.41,
      "comment": "Porzingis announced on his social media that he's stepping away from basketball."
     }
    ],
-   "injury_wins": -0.6,
+   "injury_wins": -0.7,
    "sos_rank": 12,
    "games_left": 50,
    "prev": 19.8
@@ -298,7 +298,7 @@
   "Indiana Pacers": {
    "playoffs": 43.9,
    "top6": 13.0,
-   "playin": 68.3,
+   "playin": 68.2,
    "proj_w": 39.5,
    "proj_l": 42.5,
    "seed": 8.7,
@@ -576,7 +576,7 @@
    "prev": 63.4
   },
   "Orlando Magic": {
-   "playoffs": 77.4,
+   "playoffs": 77.3,
    "top6": 47.2,
    "playin": 49.3,
    "proj_w": 43.8,
@@ -658,7 +658,7 @@
   "Portland Trail Blazers": {
    "playoffs": 65.1,
    "top6": 30.7,
-   "playin": 61.5,
+   "playin": 61.6,
    "proj_w": 44.4,
    "proj_l": 37.6,
    "seed": 7.6,
