@@ -4341,6 +4341,16 @@
  },
  {
   "date": "2026-12-28",
+  "away": "Cleveland Cavaliers",
+  "home": "Boston Celtics",
+  "fav": "Boston Celtics",
+  "spread": 10.5,
+  "away_ml": 326,
+  "home_ml": -416,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-28",
   "away": "New Orleans Pelicans",
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
