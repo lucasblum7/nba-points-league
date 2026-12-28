@@ -14,7 +14,7 @@
    "time": "7:30 PM",
    "away": "Minnesota Timberwolves",
    "home": "Denver Nuggets",
-   "away_ml": 170,
+   "away_ml": 169,
    "home_ml": -203
   },
   {
@@ -22,16 +22,16 @@
    "time": "6:00 PM",
    "away": "Golden State Warriors",
    "home": "Phoenix Suns",
-   "away_ml": 310,
-   "home_ml": -392
+   "away_ml": 314,
+   "home_ml": -398
   },
   {
    "date": "2026-12-28",
    "time": "4:30 PM",
    "away": "New Orleans Pelicans",
    "home": "Toronto Raptors",
-   "away_ml": 181,
-   "home_ml": -218
+   "away_ml": 171,
+   "home_ml": -205
   },
   {
    "date": "2026-12-29",
