@@ -4344,7 +4344,7 @@
   "away": "Cleveland Cavaliers",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
-  "spread": 10.5,
+  "spread": 9.5,
   "away_ml": 319,
   "home_ml": -405,
   "book": "Draft Kings"
@@ -4354,7 +4354,7 @@
   "away": "Minnesota Timberwolves",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 5.5,
+  "spread": 6.5,
   "away_ml": 189,
   "home_ml": -228,
   "book": "Draft Kings"
@@ -4377,6 +4377,16 @@
   "spread": 4.5,
   "away_ml": 150,
   "home_ml": -179,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-29",
+  "away": "Chicago Bulls",
+  "home": "Atlanta Hawks",
+  "fav": "Atlanta Hawks",
+  "spread": 4.5,
+  "away_ml": 159,
+  "home_ml": -190,
   "book": "Draft Kings"
  }
 ]
