@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28T09",
+ "as_of": "2026-12-28T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -187,8 +187,8 @@
    "name": "Jett Howard",
    "status": "Out",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -203,7 +203,7 @@
    "id": "6442",
    "name": "Kyrie Irving",
    "status": "Out",
-   "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
+   "comment": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -280,23 +280,6 @@
     "pts": 6.12,
     "reb": 4.56,
     "ast": 0.28,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Denver Nuggets",
-   "id": "3978",
-   "name": "DeMar DeRozan",
-   "status": "Out",
-   "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
-   "return": "2027-01-02",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 26.0,
-    "min": 20.692308,
-    "pts": 9.769231,
-    "reb": 2.3076923,
-    "ast": 2.1538463,
     "this_season": true
    }
   },
@@ -612,7 +595,7 @@
    "name": "Ben Sheppard",
    "status": "Out",
    "comment": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
-   "return": "2027-01-02",
+   "return": "2027-01-04",
    "fantasy": "OUT",
    "stats": {
     "gp": 1.0,
@@ -814,7 +797,7 @@
    "team": "Milwaukee Bucks",
    "id": "3134907",
    "name": "Kyle Kuzma",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
    "return": "2026-12-29",
    "fantasy": "GTD",
@@ -1036,9 +1019,9 @@
    "id": "4432573",
    "name": "Paolo Banchero",
    "status": "Out",
-   "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "comment": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 2.0,
     "min": 34.0,
@@ -1070,7 +1053,7 @@
    "id": "4065654",
    "name": "Jonathan Isaac",
    "status": "Out",
-   "comment": "Isaac (knee) won't play Wednesday versus the Cavs.",
+   "comment": "Isaac (knee) is out for Tuesday's game against Charlotte.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -1098,7 +1081,7 @@
    "name": "Noah Penda",
    "status": "Out",
    "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-   "return": "2027-01-06",
+   "return": "2027-01-12",
    "fantasy": "OUT",
    "stats": {
     "gp": 59.0,
@@ -1114,7 +1097,7 @@
    "id": "5239561",
    "name": "Jase Richardson",
    "status": "Out",
-   "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
+   "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -1132,8 +1115,8 @@
    "name": "Franz Wagner",
    "status": "Out",
    "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "return": "2026-12-31",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 35.565216,
@@ -1756,8 +1739,8 @@
    "id": "4433134",
    "name": "Scottie Barnes",
    "status": "Out",
-   "comment": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-   "return": "2026-12-30",
+   "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
+   "return": "2027-01-05",
    "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
@@ -1782,6 +1765,23 @@
     "pts": 9.814815,
     "reb": 3.074074,
     "ast": 0.4814815,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "4432586",
+   "name": "Nate Bittle",
+   "status": "Day-To-Day",
+   "comment": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
+   "return": "2026-12-28",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 8.0,
+    "min": 10.375,
+    "pts": 4.625,
+    "reb": 1.875,
+    "ast": 0.5,
     "this_season": true
    }
   },
@@ -1859,7 +1859,7 @@
    "name": "Ty Jerome",
    "status": "Out",
    "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
-   "return": "2027-01-03",
+   "return": "2027-01-05",
    "fantasy": "OUT",
    "stats": {
     "gp": 19.0,

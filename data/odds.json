@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 92.7,
-   "top6": 76.9,
-   "playin": 22.4,
+   "top6": 77.2,
+   "playin": 22.1,
    "proj_w": 47.2,
    "proj_l": 34.8,
    "seed": 4.8,
@@ -76,12 +76,12 @@
    "prev": 0.9
   },
   "Charlotte Hornets": {
-   "playoffs": 12.8,
-   "top6": 1.9,
-   "playin": 42.0,
-   "proj_w": 35.0,
-   "proj_l": 47.0,
-   "seed": 10.7,
+   "playoffs": 13.7,
+   "top6": 2.0,
+   "playin": 44.5,
+   "proj_w": 35.3,
+   "proj_l": 46.7,
+   "seed": 10.6,
    "conf": "East",
    "rating": -2.0,
    "rating_wins": 35.6,
@@ -95,9 +95,9 @@
    "prev": 14.2
   },
   "Chicago Bulls": {
-   "playoffs": 7.9,
-   "top6": 1.0,
-   "playin": 31.4,
+   "playoffs": 8.0,
+   "top6": 1.1,
+   "playin": 31.6,
    "proj_w": 33.9,
    "proj_l": 48.1,
    "seed": 11.2,
@@ -122,9 +122,9 @@
    "prev": 7.4
   },
   "Cleveland Cavaliers": {
-   "playoffs": 72.0,
-   "top6": 36.2,
-   "playin": 58.6,
+   "playoffs": 72.1,
+   "top6": 36.9,
+   "playin": 57.9,
    "proj_w": 42.7,
    "proj_l": 39.3,
    "seed": 7.1,
@@ -156,9 +156,9 @@
    "prev": 72.2
   },
   "Dallas Mavericks": {
-   "playoffs": 71.8,
-   "top6": 46.2,
-   "playin": 49.5,
+   "playoffs": 71.7,
+   "top6": 46.0,
+   "playin": 49.7,
    "proj_w": 46.0,
    "proj_l": 36.0,
    "seed": 6.9,
@@ -176,8 +176,8 @@
   },
   "Denver Nuggets": {
    "playoffs": 98.0,
-   "top6": 91.7,
-   "playin": 8.2,
+   "top6": 91.8,
+   "playin": 8.1,
    "proj_w": 52.4,
    "proj_l": 29.6,
    "seed": 4.1,
@@ -187,27 +187,19 @@
    "prior_wins": 49.5,
    "last5_margin": 16.6,
    "season_margin": 2.2,
-   "injuries": [
-    {
-     "name": "DeMar DeRozan",
-     "status": "Out",
-     "games": 2,
-     "impact": 0.87,
-     "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
-    }
-   ],
-   "injury_wins": -0.0,
+   "injuries": [],
+   "injury_wins": 0.0,
    "sos_rank": 19,
    "games_left": 52,
    "prev": 97.9
   },
   "Detroit Pistons": {
-   "playoffs": 95.6,
-   "top6": 84.8,
-   "playin": 14.9,
-   "proj_w": 48.4,
-   "proj_l": 33.6,
-   "seed": 4.3,
+   "playoffs": 96.0,
+   "top6": 85.8,
+   "playin": 13.9,
+   "proj_w": 48.5,
+   "proj_l": 33.5,
+   "seed": 4.2,
    "conf": "East",
    "rating": 2.4,
    "rating_wins": 47.6,
@@ -296,12 +288,12 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 43.9,
-   "top6": 12.9,
-   "playin": 68.2,
-   "proj_w": 39.5,
-   "proj_l": 42.5,
-   "seed": 8.8,
+   "playoffs": 45.5,
+   "top6": 14.4,
+   "playin": 67.7,
+   "proj_w": 39.6,
+   "proj_l": 42.4,
+   "seed": 8.7,
    "conf": "East",
    "rating": 0.1,
    "rating_wins": 41.2,
@@ -333,8 +325,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 22.7,
-   "proj_l": 59.3,
+   "proj_w": 22.8,
+   "proj_l": 59.2,
    "seed": 13.6,
    "conf": "West",
    "rating": -5.8,
@@ -365,10 +357,10 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 98.4,
-   "top6": 94.7,
-   "playin": 5.3,
-   "proj_w": 53.5,
-   "proj_l": 28.5,
+   "top6": 95.0,
+   "playin": 5.0,
+   "proj_w": 53.6,
+   "proj_l": 28.4,
    "seed": 3.6,
    "conf": "West",
    "rating": 3.0,
@@ -383,11 +375,11 @@
    "prev": 98.3
   },
   "Memphis Grizzlies": {
-   "playoffs": 71.8,
-   "top6": 42.8,
-   "playin": 53.9,
-   "proj_w": 45.7,
-   "proj_l": 36.3,
+   "playoffs": 72.1,
+   "top6": 43.0,
+   "playin": 53.8,
+   "proj_w": 45.8,
+   "proj_l": 36.2,
    "seed": 6.9,
    "conf": "West",
    "rating": 0.7,
@@ -399,7 +391,7 @@
     {
      "name": "Ty Jerome",
      "status": "Out",
-     "games": 1,
+     "games": 2,
      "impact": 3.94,
      "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
@@ -411,15 +403,15 @@
      "comment": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 1,
    "games_left": 48,
    "prev": 72.6
   },
   "Miami Heat": {
-   "playoffs": 93.1,
-   "top6": 78.8,
-   "playin": 20.7,
+   "playoffs": 93.4,
+   "top6": 79.3,
+   "playin": 20.2,
    "proj_w": 47.5,
    "proj_l": 34.5,
    "seed": 4.7,
@@ -463,9 +455,9 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 83.4,
-   "top6": 56.8,
-   "playin": 41.5,
+   "playoffs": 83.1,
+   "top6": 56.5,
+   "playin": 41.7,
    "proj_w": 47.1,
    "proj_l": 34.9,
    "seed": 6.3,
@@ -509,9 +501,9 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 90.9,
-   "top6": 68.2,
-   "playin": 31.0,
+   "playoffs": 91.0,
+   "top6": 68.8,
+   "playin": 30.5,
    "proj_w": 46.0,
    "proj_l": 36.0,
    "seed": 5.4,
@@ -528,9 +520,9 @@
    "prev": 90.2
   },
   "Oklahoma City Thunder": {
-   "playoffs": 63.3,
-   "top6": 26.5,
-   "playin": 64.1,
+   "playoffs": 63.4,
+   "top6": 26.4,
+   "playin": 64.2,
    "proj_w": 43.8,
    "proj_l": 38.2,
    "seed": 7.8,
@@ -576,12 +568,12 @@
    "prev": 63.4
   },
   "Orlando Magic": {
-   "playoffs": 77.2,
-   "top6": 47.2,
-   "playin": 49.2,
-   "proj_w": 43.8,
-   "proj_l": 38.2,
-   "seed": 6.6,
+   "playoffs": 74.6,
+   "top6": 42.5,
+   "playin": 53.0,
+   "proj_w": 43.3,
+   "proj_l": 38.7,
+   "seed": 6.8,
    "conf": "East",
    "rating": 0.9,
    "rating_wins": 43.5,
@@ -595,17 +587,31 @@
      "games": 51,
      "impact": 0.43,
      "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando S"
+    },
+    {
+     "name": "Paolo Banchero",
+     "status": "Out",
+     "games": 4,
+     "impact": 5.26,
+     "comment": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
+    },
+    {
+     "name": "Franz Wagner",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.37,
+     "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of Orla"
     }
    ],
-   "injury_wins": -0.5,
+   "injury_wins": -1.1,
    "sos_rank": 5,
    "games_left": 51,
    "prev": 76.5
   },
   "Philadelphia 76ers": {
-   "playoffs": 96.9,
-   "top6": 89.4,
-   "playin": 10.5,
+   "playoffs": 97.1,
+   "top6": 89.8,
+   "playin": 10.1,
    "proj_w": 49.4,
    "proj_l": 32.6,
    "seed": 3.8,
@@ -624,7 +630,7 @@
   "Phoenix Suns": {
    "playoffs": 28.0,
    "top6": 6.9,
-   "playin": 62.1,
+   "playin": 62.0,
    "proj_w": 40.1,
    "proj_l": 41.9,
    "seed": 9.4,
@@ -751,12 +757,12 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 14.6,
-   "top6": 2.5,
-   "playin": 38.5,
-   "proj_w": 34.8,
-   "proj_l": 47.2,
-   "seed": 10.8,
+   "playoffs": 13.5,
+   "top6": 2.1,
+   "playin": 35.8,
+   "proj_w": 34.5,
+   "proj_l": 47.5,
+   "seed": 11.0,
    "conf": "East",
    "rating": -0.8,
    "rating_wins": 38.8,
@@ -774,12 +780,12 @@
     {
      "name": "Scottie Barnes",
      "status": "Out",
-     "games": 1,
+     "games": 4,
      "impact": 5.74,
-     "comment": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
+     "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, p"
     }
    ],
-   "injury_wins": -2.3,
+   "injury_wins": -2.6,
    "sos_rank": 22,
    "games_left": 51,
    "prev": 14.3
@@ -812,11 +818,11 @@
    "prev": 0.3
   },
   "Washington Wizards": {
-   "playoffs": 1.2,
+   "playoffs": 1.4,
    "top6": 0.1,
-   "playin": 7.3,
-   "proj_w": 29.9,
-   "proj_l": 52.1,
+   "playin": 7.5,
+   "proj_w": 30.0,
+   "proj_l": 52.0,
    "seed": 12.7,
    "conf": "East",
    "rating": -4.8,
