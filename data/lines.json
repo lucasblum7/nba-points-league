@@ -4235,9 +4235,9 @@
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
   "spread": 12.5,
-  "away_ml": 396,
-  "home_ml": -521,
-  "book": "Draft Kings"
+  "away_ml": 407,
+  "home_ml": -540,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-27",
@@ -4247,7 +4247,7 @@
   "spread": 1.5,
   "away_ml": 105,
   "home_ml": -124,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-27",
@@ -4257,7 +4257,7 @@
   "spread": 1.5,
   "away_ml": -109,
   "home_ml": -108,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-27",
@@ -4277,7 +4277,7 @@
   "spread": 9.5,
   "away_ml": -384,
   "home_ml": 304,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-27",
@@ -4287,7 +4287,7 @@
   "spread": 2.5,
   "away_ml": 111,
   "home_ml": -131,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-27",
@@ -4337,6 +4337,6 @@
   "spread": 5.5,
   "away_ml": 160,
   "home_ml": -191,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
