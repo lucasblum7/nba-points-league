@@ -37,7 +37,9 @@
    "date": "2026-12-29",
    "time": "4:00 PM",
    "away": "Chicago Bulls",
-   "home": "Atlanta Hawks"
+   "home": "Atlanta Hawks",
+   "away_ml": 159,
+   "home_ml": -190
   },
   {
    "date": "2026-12-29",
