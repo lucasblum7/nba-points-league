@@ -4344,7 +4344,7 @@
   "away": "Cleveland Cavaliers",
   "home": "Boston Celtics",
   "fav": "Boston Celtics",
-  "spread": 10.5,
+  "spread": 9.5,
   "away_ml": 319,
   "home_ml": -405,
   "book": "Draft Kings"
@@ -4354,7 +4354,7 @@
   "away": "Minnesota Timberwolves",
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
-  "spread": 5.5,
+  "spread": 6.5,
   "away_ml": 189,
   "home_ml": -228,
   "book": "Draft Kings"
