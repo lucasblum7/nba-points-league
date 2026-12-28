@@ -4374,9 +4374,9 @@
   "away": "New Orleans Pelicans",
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
-  "spread": 4.5,
-  "away_ml": 155,
-  "home_ml": -184,
+  "spread": 3.5,
+  "away_ml": 145,
+  "home_ml": -173,
   "book": "DraftKings"
  }
 ]

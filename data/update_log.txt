@@ -1,4 +1,4 @@
-2026-12-28T16:15:18+00:00 ok
+2026-12-28T16:30:22+00:00 ok
 checked 2026-12-25 through 2026-12-29
 fetched 38 events
-changed: nothing
+changed: lines, odds
