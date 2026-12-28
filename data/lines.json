@@ -4347,7 +4347,17 @@
   "spread": 10.5,
   "away_ml": 326,
   "home_ml": -416,
-  "book": "DraftKings"
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-28",
+  "away": "Golden State Warriors",
+  "home": "Phoenix Suns",
+  "fav": "Phoenix Suns",
+  "spread": 8.5,
+  "away_ml": 291,
+  "home_ml": -365,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-28",
@@ -4357,6 +4367,6 @@
   "spread": 5.5,
   "away_ml": 181,
   "home_ml": -218,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
