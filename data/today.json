@@ -114,23 +114,23 @@
   {
    "id": "401910205",
    "time": "6:00 PM",
-   "state": "in",
-   "detail": "10.9 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Philadelphia 76ers",
    "home": "LA Clippers",
-   "away_score": 117,
-   "home_score": 113,
+   "away_score": 119,
+   "home_score": 117,
    "cup": false
   },
   {
    "id": "401910206",
    "time": "6:00 PM",
-   "state": "in",
-   "detail": "1:59 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Memphis Grizzlies",
    "home": "Los Angeles Lakers",
-   "away_score": 92,
-   "home_score": 103,
+   "away_score": 98,
+   "home_score": 110,
    "cup": false
   }
  ]
