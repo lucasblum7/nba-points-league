@@ -13,13 +13,17 @@
    "date": "2026-12-28",
    "time": "7:30 PM",
    "away": "Minnesota Timberwolves",
-   "home": "Denver Nuggets"
+   "home": "Denver Nuggets",
+   "away_ml": 170,
+   "home_ml": -203
   },
   {
    "date": "2026-12-28",
    "time": "6:00 PM",
    "away": "Golden State Warriors",
-   "home": "Phoenix Suns"
+   "home": "Phoenix Suns",
+   "away_ml": 310,
+   "home_ml": -392
   },
   {
    "date": "2026-12-28",

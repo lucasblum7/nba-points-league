@@ -4351,12 +4351,22 @@
  },
  {
   "date": "2026-12-28",
+  "away": "Minnesota Timberwolves",
+  "home": "Denver Nuggets",
+  "fav": "Denver Nuggets",
+  "spread": 5.5,
+  "away_ml": 170,
+  "home_ml": -203,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-28",
   "away": "Golden State Warriors",
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
-  "spread": 8.5,
-  "away_ml": 291,
-  "home_ml": -365,
+  "spread": 9.5,
+  "away_ml": 310,
+  "home_ml": -392,
   "book": "Draft Kings"
  },
  {

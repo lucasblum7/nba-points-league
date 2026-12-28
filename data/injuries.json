@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T18",
+ "as_of": "2026-12-27T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -438,11 +438,45 @@
   },
   {
    "team": "Golden State Warriors",
+   "id": "3975",
+   "name": "Stephen Curry",
+   "status": "Out",
+   "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 18.0,
+    "min": 28.277779,
+    "pts": 28.722221,
+    "reb": 3.8888888,
+    "ast": 3.9444444,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
+   "id": "3213",
+   "name": "Al Horford",
+   "status": "Out",
+   "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 27.0,
+    "min": 16.703703,
+    "pts": 4.3333335,
+    "reb": 3.7407408,
+    "ast": 1.8518518,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Out",
-   "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
-   "return": "2026-12-28",
+   "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+   "return": "2026-12-30",
    "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
@@ -880,6 +914,23 @@
   },
   {
    "team": "Minnesota Timberwolves",
+   "id": "4433247",
+   "name": "Jonathan Kuminga",
+   "status": "Day-To-Day",
+   "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
+   "return": "2026-12-28",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 30.0,
+    "min": 32.2,
+    "pts": 14.433333,
+    "reb": 5.6,
+    "ast": 2.5666666,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Minnesota Timberwolves",
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "status": "Out",
@@ -1141,6 +1192,23 @@
     "reb": 7.95,
     "ast": 0.96666664,
     "this_season": false
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "id": "5105565",
+   "name": "Donovan Clingan",
+   "status": "Day-To-Day",
+   "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.",
+   "return": "2026-12-29",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 27.419355,
+    "pts": 11.354838,
+    "reb": 10.83871,
+    "ast": 2.032258,
+    "this_season": true
    }
   },
   {
