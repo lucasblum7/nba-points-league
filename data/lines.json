@@ -4388,5 +4388,15 @@
   "away_ml": 159,
   "home_ml": -190,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-29",
+  "away": "Miami Heat",
+  "home": "Dallas Mavericks",
+  "fav": "Miami Heat",
+  "spread": 1.5,
+  "away_ml": -117,
+  "home_ml": -101,
+  "book": "DraftKings"
  }
 ]
