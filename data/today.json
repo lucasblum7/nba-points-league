@@ -104,33 +104,33 @@
    "id": "401910204",
    "time": "5:30 PM",
    "state": "in",
-   "detail": "7:36 - 4th",
+   "detail": "2:40 - 4th",
    "away": "Minnesota Timberwolves",
    "home": "Golden State Warriors",
-   "away_score": 89,
-   "home_score": 87,
+   "away_score": 101,
+   "home_score": 100,
    "cup": false
   },
   {
    "id": "401910205",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "5:14 - 3rd",
+   "detail": "End of 3rd",
    "away": "Philadelphia 76ers",
    "home": "LA Clippers",
-   "away_score": 77,
-   "home_score": 68,
+   "away_score": 89,
+   "home_score": 85,
    "cup": false
   },
   {
    "id": "401910206",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "10:18 - 3rd",
+   "detail": "5:25 - 3rd",
    "away": "Memphis Grizzlies",
    "home": "Los Angeles Lakers",
-   "away_score": 59,
-   "home_score": 51,
+   "away_score": 64,
+   "home_score": 76,
    "cup": false
   }
  ]
