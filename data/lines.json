@@ -4283,10 +4283,10 @@
   "date": "2026-12-27",
   "away": "Memphis Grizzlies",
   "home": "Los Angeles Lakers",
-  "fav": "Los Angeles Lakers",
-  "spread": 2.5,
-  "away_ml": 111,
-  "home_ml": -131,
+  "fav": "Memphis Grizzlies",
+  "spread": 1.5,
+  "away_ml": -118,
+  "home_ml": 100,
   "book": "DraftKings"
  },
  {
