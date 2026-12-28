@@ -3832,5 +3832,13 @@
   "home": "Sacramento Kings",
   "away_score": 122,
   "home_score": 117
+ },
+ {
+  "id": "401910202",
+  "date": "2026-12-27",
+  "away": "Atlanta Hawks",
+  "home": "San Antonio Spurs",
+  "away_score": 96,
+  "home_score": 132
  }
 ]
