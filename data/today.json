@@ -15,23 +15,23 @@
   {
    "id": "401910208",
    "time": "5:00 PM",
-   "state": "in",
-   "detail": "4:48 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Cleveland Cavaliers",
    "home": "Boston Celtics",
-   "away_score": 111,
-   "home_score": 122,
+   "away_score": 120,
+   "home_score": 134,
    "cup": false
   },
   {
    "id": "401910209",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "8:44 - 3rd",
+   "detail": "1:59 - 3rd",
    "away": "Golden State Warriors",
    "home": "Phoenix Suns",
-   "away_score": 54,
-   "home_score": 74,
+   "away_score": 72,
+   "home_score": 91,
    "cup": false
   },
   {
