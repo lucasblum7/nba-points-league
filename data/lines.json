@@ -4384,9 +4384,9 @@
   "away": "Chicago Bulls",
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
-  "spread": 4.5,
-  "away_ml": 159,
-  "home_ml": -190,
+  "spread": 5.5,
+  "away_ml": 173,
+  "home_ml": -208,
   "book": "DraftKings"
  },
  {
@@ -4445,7 +4445,7 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 12.5,
-  "away_ml": 450,
+  "away_ml": 449,
   "home_ml": -610,
   "book": "DraftKings"
  },
@@ -4456,7 +4456,17 @@
   "fav": "Portland Trail Blazers",
   "spread": 6.5,
   "away_ml": 199,
-  "home_ml": -241,
+  "home_ml": -240,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-29",
+  "away": "Philadelphia 76ers",
+  "home": "Sacramento Kings",
+  "fav": "Philadelphia 76ers",
+  "spread": 8.5,
+  "away_ml": -332,
+  "home_ml": 267,
   "book": "DraftKings"
  }
 ]

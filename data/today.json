@@ -27,22 +27,22 @@
    "id": "401910209",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "1:59 - 3rd",
+   "detail": "7:41 - 4th",
    "away": "Golden State Warriors",
    "home": "Phoenix Suns",
-   "away_score": 72,
-   "home_score": 91,
+   "away_score": 91,
+   "home_score": 99,
    "cup": false
   },
   {
    "id": "401910210",
    "time": "7:30 PM",
-   "state": "pre",
-   "detail": "12/28 - 10:30 PM EST",
+   "state": "in",
+   "detail": "5:06 - 1st",
    "away": "Minnesota Timberwolves",
    "home": "Denver Nuggets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 16,
+   "home_score": 14,
    "cup": false
   }
  ]
