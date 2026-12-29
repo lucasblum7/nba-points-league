@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T09",
+ "as_of": "2026-12-29T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -57,7 +57,7 @@
    "id": "2490149",
    "name": "CJ McCollum",
    "status": "Out",
-   "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
+   "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -187,8 +187,8 @@
    "name": "Jaylon Tyson",
    "status": "Out",
    "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 22.647058,
@@ -355,10 +355,10 @@
    "team": "Detroit Pistons",
    "id": "3908845",
    "name": "John Collins",
-   "status": "Day-To-Day",
-   "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 25.258064,
@@ -472,18 +472,18 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "6589",
-   "name": "Draymond Green",
+   "id": "6583",
+   "name": "Anthony Davis",
    "status": "Day-To-Day",
-   "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+   "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
-    "gp": 24.0,
-    "min": 25.833334,
-    "pts": 4.25,
-    "reb": 4.4583335,
-    "ast": 5.7083335,
+    "gp": 27.0,
+    "min": 34.51852,
+    "pts": 24.222221,
+    "reb": 11.259259,
+    "ast": 2.4444444,
     "this_season": true
    }
   },
@@ -519,40 +519,6 @@
     "reb": 3.75,
     "ast": 3.1666667,
     "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "4432171",
-   "name": "Moses Moody",
-   "status": "Out",
-   "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
-   "return": "2027-01-15",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 60.0,
-    "min": 25.666666,
-    "pts": 12.133333,
-    "reb": 3.3333333,
-    "ast": 1.6333333,
-    "this_season": false
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "3102531",
-   "name": "Kristaps Porzingis",
-   "status": "Out",
-   "comment": "Porzingis announced on his social media that he's stepping away from basketball.",
-   "return": "2027-01-06",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 32.0,
-    "min": 24.03125,
-    "pts": 16.65625,
-    "reb": 5.21875,
-    "ast": 2.53125,
-    "this_season": false
    }
   },
   {
@@ -679,7 +645,7 @@
    "id": "4396907",
    "name": "Darius Garland",
    "status": "Day-To-Day",
-   "comment": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+   "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -696,7 +662,7 @@
    "id": "4432170",
    "name": "Isaiah Jackson",
    "status": "Out",
-   "comment": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
+   "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -713,7 +679,7 @@
    "id": "5075626",
    "name": "Baba Miller",
    "status": "Day-To-Day",
-   "comment": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+   "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -807,6 +773,23 @@
     "pts": 13.076923,
     "reb": 4.9615383,
     "ast": 2.5384614,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "id": "4591725",
+   "name": "Ryan Rollins",
+   "status": "Out",
+   "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
+   "return": "2026-12-31",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 31.0,
+    "min": 26.161291,
+    "pts": 12.67742,
+    "reb": 4.193548,
+    "ast": 4.354839,
     "this_season": true
    }
   },
@@ -918,8 +901,8 @@
    "name": "Terrence Shannon Jr.",
    "status": "Out",
    "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
     "min": 24.782608,
@@ -952,8 +935,8 @@
    "name": "Mohamed Diawara",
    "status": "Out",
    "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
     "min": 11.1875,
@@ -1077,23 +1060,6 @@
   },
   {
    "team": "Orlando Magic",
-   "id": "5239561",
-   "name": "Jase Richardson",
-   "status": "Out",
-   "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 14.631579,
-    "pts": 4.3157897,
-    "reb": 1.2631578,
-    "ast": 1.7368422,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Orlando Magic",
    "id": "4566434",
    "name": "Franz Wagner",
    "status": "Out",
@@ -1106,6 +1072,23 @@
     "pts": 24.695652,
     "reb": 6.7826085,
     "ast": 7.695652,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "id": "3917376",
+   "name": "Jaylen Brown",
+   "status": "Day-To-Day",
+   "comment": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 21.0,
+    "min": 32.285713,
+    "pts": 19.857143,
+    "reb": 5.6190476,
+    "ast": 3.2857144,
     "this_season": true
    }
   },
@@ -1166,8 +1149,8 @@
    "name": "Dillon Brooks",
    "status": "Out",
    "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 29.148148,
@@ -1183,8 +1166,8 @@
    "name": "Koa Peat",
    "status": "Out",
    "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
     "min": 4.428571,
@@ -1250,7 +1233,7 @@
    "id": "6606",
    "name": "Damian Lillard",
    "status": "Out",
-   "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
+   "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -1519,8 +1502,8 @@
    "name": "Josh Green",
    "status": "Out",
    "comment": "Green (ankle) was cleared to return to practice Saturday.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 19.9,
@@ -1613,6 +1596,57 @@
     "reb": 4.7419353,
     "ast": 4.2580647,
     "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "6589",
+   "name": "Draymond Green",
+   "status": "Day-To-Day",
+   "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 25.833334,
+    "pts": 4.25,
+    "reb": 4.4583335,
+    "ast": 5.7083335,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "4432171",
+   "name": "Moses Moody",
+   "status": "Out",
+   "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
+   "return": "2027-01-15",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 60.0,
+    "min": 25.666666,
+    "pts": 12.133333,
+    "reb": 3.3333333,
+    "ast": 1.6333333,
+    "this_season": false
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "3102531",
+   "name": "Kristaps Porzingis",
+   "status": "Out",
+   "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",
+   "return": "2027-01-15",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 32.0,
+    "min": 24.03125,
+    "pts": 16.65625,
+    "reb": 5.21875,
+    "ast": 2.53125,
+    "this_season": false
    }
   },
   {
@@ -1868,8 +1902,8 @@
    "id": "5061575",
    "name": "Kon Knueppel",
    "status": "Out",
-   "comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
-   "return": "2026-12-31",
+   "comment": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 1.0,
@@ -1902,8 +1936,8 @@
    "id": "4395651",
    "name": "Coby White",
    "status": "Out",
-   "comment": "White (groin) won't play Tuesday against the Magic.",
-   "return": "2026-12-31",
+   "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,

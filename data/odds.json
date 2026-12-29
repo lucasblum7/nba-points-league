@@ -3,12 +3,12 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 90.5,
-   "top6": 73.4,
-   "playin": 25.8,
-   "proj_w": 46.7,
-   "proj_l": 35.3,
-   "seed": 5.1,
+   "playoffs": 90.7,
+   "top6": 74.1,
+   "playin": 25.3,
+   "proj_w": 46.8,
+   "proj_l": 35.2,
+   "seed": 5.0,
    "conf": "East",
    "rating": 1.4,
    "rating_wins": 44.8,
@@ -59,8 +59,8 @@
    "playoffs": 0.8,
    "top6": 0.1,
    "playin": 4.6,
-   "proj_w": 29.1,
-   "proj_l": 52.9,
+   "proj_w": 29.0,
+   "proj_l": 53.0,
    "seed": 13.1,
    "conf": "East",
    "rating": -5.2,
@@ -83,12 +83,12 @@
    "prev": 0.8
   },
   "Charlotte Hornets": {
-   "playoffs": 14.3,
-   "top6": 2.5,
-   "playin": 43.0,
-   "proj_w": 35.5,
-   "proj_l": 46.5,
-   "seed": 10.6,
+   "playoffs": 13.1,
+   "top6": 2.2,
+   "playin": 41.3,
+   "proj_w": 35.2,
+   "proj_l": 46.8,
+   "seed": 10.7,
    "conf": "East",
    "rating": -1.9,
    "rating_wins": 35.8,
@@ -99,12 +99,12 @@
     {
      "name": "Coby White",
      "status": "Out",
-     "games": 1,
+     "games": 5,
      "impact": 2.97,
-     "comment": "White (groin) won't play Tuesday against the Magic."
+     "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.3,
    "sos_rank": 7,
    "games_left": 51,
    "prev": 14.7
@@ -112,7 +112,7 @@
   "Chicago Bulls": {
    "playoffs": 9.2,
    "top6": 1.3,
-   "playin": 31.6,
+   "playin": 32.3,
    "proj_w": 34.2,
    "proj_l": 47.8,
    "seed": 11.2,
@@ -137,12 +137,12 @@
    "prev": 8.7
   },
   "Cleveland Cavaliers": {
-   "playoffs": 72.6,
-   "top6": 35.5,
-   "playin": 59.0,
+   "playoffs": 73.0,
+   "top6": 36.0,
+   "playin": 58.8,
    "proj_w": 42.6,
    "proj_l": 39.4,
-   "seed": 7.2,
+   "seed": 7.1,
    "conf": "East",
    "rating": 1.4,
    "rating_wins": 44.8,
@@ -150,6 +150,13 @@
    "last5_margin": 5.8,
    "season_margin": -1.3,
    "injuries": [
+    {
+     "name": "Jaylon Tyson",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.42,
+     "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
+    },
     {
      "name": "Nae'Qwan Tomlin",
      "status": "Out",
@@ -164,8 +171,8 @@
    "prev": 72.7
   },
   "Dallas Mavericks": {
-   "playoffs": 71.1,
-   "top6": 44.2,
+   "playoffs": 71.0,
+   "top6": 44.3,
    "playin": 51.5,
    "proj_w": 45.8,
    "proj_l": 36.2,
@@ -205,12 +212,12 @@
    "prev": 70.0
   },
   "Denver Nuggets": {
-   "playoffs": 96.7,
-   "top6": 88.4,
-   "playin": 11.4,
-   "proj_w": 51.4,
-   "proj_l": 30.6,
-   "seed": 4.4,
+   "playoffs": 97.0,
+   "top6": 88.8,
+   "playin": 11.0,
+   "proj_w": 51.5,
+   "proj_l": 30.5,
+   "seed": 4.3,
    "conf": "West",
    "rating": 4.3,
    "rating_wins": 52.6,
@@ -232,12 +239,12 @@
    "prev": 97.3
   },
   "Detroit Pistons": {
-   "playoffs": 95.5,
-   "top6": 85.9,
-   "playin": 13.8,
-   "proj_w": 48.5,
-   "proj_l": 33.5,
-   "seed": 4.2,
+   "playoffs": 95.2,
+   "top6": 85.3,
+   "playin": 14.5,
+   "proj_w": 48.4,
+   "proj_l": 33.6,
+   "seed": 4.3,
    "conf": "East",
    "rating": 2.4,
    "rating_wins": 47.6,
@@ -251,20 +258,27 @@
      "games": 6,
      "impact": 5.12,
      "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+    },
+    {
+     "name": "John Collins",
+     "status": "Out",
+     "games": 3,
+     "impact": 1.72,
+     "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Ath"
     }
    ],
-   "injury_wins": -0.6,
+   "injury_wins": -0.7,
    "sos_rank": 27,
    "games_left": 50,
    "prev": 96.3
   },
   "Golden State Warriors": {
-   "playoffs": 19.7,
-   "top6": 4.0,
-   "playin": 50.6,
-   "proj_w": 38.8,
-   "proj_l": 43.2,
-   "seed": 9.9,
+   "playoffs": 20.0,
+   "top6": 4.2,
+   "playin": 51.5,
+   "proj_w": 39.0,
+   "proj_l": 43.0,
+   "seed": 9.8,
    "conf": "West",
    "rating": -1.1,
    "rating_wins": 37.9,
@@ -278,23 +292,9 @@
      "games": 7,
      "impact": 1.93,
      "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice"
-    },
-    {
-     "name": "Moses Moody",
-     "status": "Out",
-     "games": 7,
-     "impact": 0.76,
-     "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
-    },
-    {
-     "name": "Kristaps Porzingis",
-     "status": "Out",
-     "games": 2,
-     "impact": 1.41,
-     "comment": "Porzingis announced on his social media that he's stepping away from basketball."
     }
    ],
-   "injury_wins": -0.5,
+   "injury_wins": -0.3,
    "sos_rank": 12,
    "games_left": 49,
    "prev": 19.5
@@ -319,9 +319,9 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 47.1,
-   "top6": 15.9,
-   "playin": 66.6,
+   "playoffs": 47.5,
+   "top6": 15.8,
+   "playin": 67.5,
    "proj_w": 39.8,
    "proj_l": 42.2,
    "seed": 8.6,
@@ -356,8 +356,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.1,
-   "proj_w": 22.7,
-   "proj_l": 59.3,
+   "proj_w": 22.8,
+   "proj_l": 59.2,
    "seed": 13.5,
    "conf": "West",
    "rating": -5.8,
@@ -387,7 +387,7 @@
    "prev": 0.0
   },
   "Los Angeles Lakers": {
-   "playoffs": 98.5,
+   "playoffs": 98.4,
    "top6": 94.9,
    "playin": 5.0,
    "proj_w": 53.6,
@@ -406,7 +406,7 @@
    "prev": 98.7
   },
   "Memphis Grizzlies": {
-   "playoffs": 73.0,
+   "playoffs": 72.9,
    "top6": 45.1,
    "playin": 51.7,
    "proj_w": 46.0,
@@ -440,9 +440,9 @@
    "prev": 73.4
   },
   "Miami Heat": {
-   "playoffs": 93.3,
-   "top6": 81.7,
-   "playin": 18.0,
+   "playoffs": 93.2,
+   "top6": 81.6,
+   "playin": 18.1,
    "proj_w": 47.8,
    "proj_l": 34.2,
    "seed": 4.5,
@@ -487,6 +487,13 @@
      "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
     },
     {
+     "name": "Ryan Rollins",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.13,
+     "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+    },
+    {
      "name": "Kyle Kuzma",
      "status": "Out",
      "games": 1,
@@ -500,11 +507,11 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 85.7,
-   "top6": 60.9,
-   "playin": 37.8,
-   "proj_w": 47.5,
-   "proj_l": 34.5,
+   "playoffs": 85.3,
+   "top6": 60.1,
+   "playin": 38.5,
+   "proj_w": 47.4,
+   "proj_l": 34.6,
    "seed": 6.1,
    "conf": "West",
    "rating": 2.8,
@@ -528,6 +535,13 @@
      "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
     },
     {
+     "name": "Terrence Shannon Jr.",
+     "status": "Out",
+     "games": 3,
+     "impact": 1.98,
+     "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
+    },
+    {
      "name": "Joan Beringer",
      "status": "Out",
      "games": 3,
@@ -535,7 +549,7 @@
      "comment": "Beringer (knee) has been ruled out for Monday's game at Denver."
     }
    ],
-   "injury_wins": -2.0,
+   "injury_wins": -2.1,
    "sos_rank": 3,
    "games_left": 48,
    "prev": 85.2
@@ -560,8 +574,8 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 89.5,
-   "top6": 68.2,
+   "playoffs": 89.9,
+   "top6": 68.3,
    "playin": 30.4,
    "proj_w": 45.9,
    "proj_l": 36.1,
@@ -579,11 +593,11 @@
    "prev": 90.5
   },
   "Oklahoma City Thunder": {
-   "playoffs": 62.6,
-   "top6": 26.0,
+   "playoffs": 63.5,
+   "top6": 26.5,
    "playin": 64.1,
-   "proj_w": 43.7,
-   "proj_l": 38.3,
+   "proj_w": 43.8,
+   "proj_l": 38.2,
    "seed": 7.9,
    "conf": "West",
    "rating": 3.3,
@@ -627,11 +641,11 @@
    "prev": 63.3
   },
   "Orlando Magic": {
-   "playoffs": 73.4,
-   "top6": 41.5,
-   "playin": 53.3,
-   "proj_w": 43.1,
-   "proj_l": 38.9,
+   "playoffs": 73.6,
+   "top6": 41.6,
+   "playin": 53.5,
+   "proj_w": 43.2,
+   "proj_l": 38.8,
    "seed": 6.9,
    "conf": "East",
    "rating": 0.9,
@@ -680,18 +694,26 @@
    "prior_wins": 50.5,
    "last5_margin": -2.2,
    "season_margin": -1.2,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jaylen Brown",
+     "status": "Day-To-Day",
+     "games": 1,
+     "impact": 3.62,
+     "comment": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 24,
    "games_left": 50,
    "prev": 97.3
   },
   "Phoenix Suns": {
-   "playoffs": 27.9,
-   "top6": 7.3,
-   "playin": 63.2,
-   "proj_w": 40.3,
-   "proj_l": 41.7,
+   "playoffs": 27.1,
+   "top6": 7.0,
+   "playin": 61.9,
+   "proj_w": 40.2,
+   "proj_l": 41.8,
    "seed": 9.4,
    "conf": "West",
    "rating": -0.3,
@@ -706,17 +728,24 @@
      "games": 17,
      "impact": 0.98,
      "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
+    },
+    {
+     "name": "Dillon Brooks",
+     "status": "Out",
+     "games": 2,
+     "impact": 2.66,
+     "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
     }
    ],
-   "injury_wins": -0.4,
+   "injury_wins": -0.5,
    "sos_rank": 15,
    "games_left": 50,
    "prev": 27.9
   },
   "Portland Trail Blazers": {
-   "playoffs": 64.4,
-   "top6": 29.6,
-   "playin": 62.7,
+   "playoffs": 64.5,
+   "top6": 29.5,
+   "playin": 62.8,
    "proj_w": 44.3,
    "proj_l": 37.7,
    "seed": 7.6,
@@ -744,8 +773,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 16.4,
-   "proj_l": 65.6,
+   "proj_w": 16.5,
+   "proj_l": 65.5,
    "seed": 14.8,
    "conf": "West",
    "rating": -9.2,
@@ -771,8 +800,8 @@
    "playoffs": 100.0,
    "top6": 100.0,
    "playin": 0.0,
-   "proj_w": 61.8,
-   "proj_l": 20.2,
+   "proj_w": 61.9,
+   "proj_l": 20.1,
    "seed": 1.4,
    "conf": "West",
    "rating": 7.4,
@@ -802,12 +831,12 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 15.2,
-   "top6": 2.2,
-   "playin": 38.5,
+   "playoffs": 15.3,
+   "top6": 2.1,
+   "playin": 39.6,
    "proj_w": 35.2,
    "proj_l": 46.8,
-   "seed": 10.8,
+   "seed": 10.7,
    "conf": "East",
    "rating": -0.7,
    "rating_wins": 39.0,
@@ -838,7 +867,7 @@
   "Utah Jazz": {
    "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 1.6,
+   "playin": 1.5,
    "proj_w": 29.1,
    "proj_l": 52.9,
    "seed": 12.2,
@@ -863,11 +892,11 @@
    "prev": 0.4
   },
   "Washington Wizards": {
-   "playoffs": 1.2,
+   "playoffs": 1.1,
    "top6": 0.0,
-   "playin": 7.1,
-   "proj_w": 30.2,
-   "proj_l": 51.8,
+   "playin": 6.0,
+   "proj_w": 29.8,
+   "proj_l": 52.2,
    "seed": 12.8,
    "conf": "East",
    "rating": -4.7,
@@ -891,14 +920,21 @@
      "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
     },
     {
-     "name": "Tristan Vukcevic",
+     "name": "Kristaps Porzingis",
      "status": "Out",
-     "games": 3,
-     "impact": 0.26,
-     "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+     "games": 8,
+     "impact": 1.41,
+     "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins"
+    },
+    {
+     "name": "Moses Moody",
+     "status": "Out",
+     "games": 8,
+     "impact": 0.76,
+     "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
     }
    ],
-   "injury_wins": -0.7,
+   "injury_wins": -1.0,
    "sos_rank": 20,
    "games_left": 49,
    "prev": 1.2
