@@ -4425,8 +4425,8 @@
   "home": "Los Angeles Lakers",
   "fav": "Houston Rockets",
   "spread": 3.5,
-  "away_ml": -147,
-  "home_ml": 124,
+  "away_ml": -154,
+  "home_ml": 130,
   "book": "DraftKings"
  },
  {
@@ -4454,9 +4454,9 @@
   "away": "Brooklyn Nets",
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
-  "spread": 8.5,
-  "away_ml": 284,
-  "home_ml": -356,
+  "spread": 9.5,
+  "away_ml": 287,
+  "home_ml": -359,
   "book": "DraftKings"
  },
  {
