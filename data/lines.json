@@ -4387,7 +4387,7 @@
   "spread": 5.5,
   "away_ml": 180,
   "home_ml": -216,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
@@ -4397,7 +4397,7 @@
   "spread": 1.5,
   "away_ml": -101,
   "home_ml": -117,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
@@ -4407,7 +4407,7 @@
   "spread": 1.5,
   "away_ml": -122,
   "home_ml": 103,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
@@ -4417,17 +4417,17 @@
   "spread": 9.5,
   "away_ml": 311,
   "home_ml": -394,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
   "away": "Houston Rockets",
   "home": "Los Angeles Lakers",
   "fav": "Houston Rockets",
-  "spread": 3.5,
-  "away_ml": -154,
-  "home_ml": 130,
-  "book": "DraftKings"
+  "spread": 2.5,
+  "away_ml": -130,
+  "home_ml": 110,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
@@ -4435,9 +4435,9 @@
   "home": "Memphis Grizzlies",
   "fav": "San Antonio Spurs",
   "spread": 3.5,
-  "away_ml": -160,
-  "home_ml": 135,
-  "book": "DraftKings"
+  "away_ml": -166,
+  "home_ml": 139,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
@@ -4447,7 +4447,7 @@
   "spread": 12.5,
   "away_ml": 454,
   "home_ml": -620,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
@@ -4457,16 +4457,16 @@
   "spread": 9.5,
   "away_ml": 296,
   "home_ml": -373,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-29",
   "away": "Philadelphia 76ers",
   "home": "Sacramento Kings",
   "fav": "Philadelphia 76ers",
-  "spread": 8.5,
+  "spread": 9.5,
   "away_ml": -352,
   "home_ml": 281,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
