@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T12",
+ "as_of": "2026-12-29T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -32,40 +32,6 @@
     "pts": 19.666666,
     "reb": 8.857142,
     "ast": 6.1904764,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Atlanta Hawks",
-   "id": "4280151",
-   "name": "Corey Kispert",
-   "status": "Day-To-Day",
-   "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 23.0,
-    "min": 16.956522,
-    "pts": 9.521739,
-    "reb": 2.9130435,
-    "ast": 1.2608696,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Atlanta Hawks",
-   "id": "2490149",
-   "name": "CJ McCollum",
-   "status": "Out",
-   "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 14.0,
-    "min": 26.357143,
-    "pts": 14.5,
-    "reb": 3.0714285,
-    "ast": 3.857143,
     "this_season": true
    }
   },
@@ -114,36 +80,36 @@
    }
   },
   {
-   "team": "Chicago Bulls",
-   "id": "4278067",
-   "name": "Nic Claxton",
+   "team": "Boston Celtics",
+   "id": "4433188",
+   "name": "Devin Carter",
    "status": "Day-To-Day",
-   "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
-   "return": "2026-12-29",
+   "comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
+   "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
-    "gp": 21.0,
-    "min": 22.0,
-    "pts": 8.952381,
-    "reb": 5.3333335,
-    "ast": 1.3809524,
+    "gp": 4.0,
+    "min": 6.5,
+    "pts": 0,
+    "reb": 2.0,
+    "ast": 1.0,
     "this_season": true
    }
   },
   {
-   "team": "Chicago Bulls",
-   "id": "4066650",
-   "name": "Zach Collins",
+   "team": "New Orleans Pelicans",
+   "id": "4397136",
+   "name": "Saddiq Bey",
    "status": "Day-To-Day",
-   "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
-   "return": "2026-12-29",
+   "comment": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+   "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
-    "gp": 19.0,
-    "min": 11.631579,
-    "pts": 3.7894738,
-    "reb": 2.5263157,
-    "ast": 1.1578947,
+    "gp": 34.0,
+    "min": 28.382353,
+    "pts": 14.264706,
+    "reb": 4.4117646,
+    "ast": 2.3235295,
     "this_season": true
    }
   },
@@ -390,7 +356,7 @@
    "id": "4433621",
    "name": "Jalen Duren",
    "status": "Out",
-   "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
+   "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
@@ -424,7 +390,7 @@
    "id": "4397882",
    "name": "Tolu Smith",
    "status": "Day-To-Day",
-   "comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+   "comment": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
@@ -539,6 +505,23 @@
    }
   },
   {
+   "team": "Houston Rockets",
+   "id": "4433192",
+   "name": "Tari Eason",
+   "status": "Day-To-Day",
+   "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+   "return": "2026-12-29",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 24.258064,
+    "pts": 10.774194,
+    "reb": 5.83871,
+    "ast": 1.6451613,
+    "this_season": true
+   }
+  },
+  {
    "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
@@ -590,40 +573,6 @@
    }
   },
   {
-   "team": "Indiana Pacers",
-   "id": "3149673",
-   "name": "Pascal Siakam",
-   "status": "Day-To-Day",
-   "comment": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 30.0,
-    "min": 31.5,
-    "pts": 21.866667,
-    "reb": 5.366667,
-    "ast": 3.4666667,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "5106060",
-   "name": "Jarace Walker",
-   "status": "Day-To-Day",
-   "comment": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 15.75,
-    "pts": 5.375,
-    "reb": 4.0,
-    "ast": 1.625,
-    "this_season": true
-   }
-  },
-  {
    "team": "LA Clippers",
    "id": "6580",
    "name": "Bradley Beal",
@@ -663,8 +612,8 @@
    "name": "Isaiah Jackson",
    "status": "Out",
    "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "return": "",
+   "fantasy": "",
    "stats": {
     "gp": 26.0,
     "min": 16.076923,
@@ -680,8 +629,8 @@
    "name": "Baba Miller",
    "status": "Day-To-Day",
    "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "return": "",
+   "fantasy": "",
    "stats": {
     "gp": 25.0,
     "min": 12.4,
@@ -951,9 +900,9 @@
    "id": "4431823",
    "name": "Miles McBride",
    "status": "Out",
-   "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "comment": "McBride (groin) is out for Wednesday's game against the Jazz.",
+   "return": "2027-01-06",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 18.0,
@@ -977,6 +926,23 @@
     "pts": 1.25,
     "reb": 0,
     "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "3914044",
+   "name": "Landry Shamet",
+   "status": "Day-To-Day",
+   "comment": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 28.0,
+    "min": 28.214285,
+    "pts": 11.392858,
+    "reb": 2.392857,
+    "ast": 1.8928572,
     "this_season": true
    }
   },
@@ -1079,10 +1045,10 @@
    "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
-   "status": "Day-To-Day",
-   "comment": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+   "status": "Out",
+   "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
    "return": "2026-12-30",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
     "min": 32.285713,
@@ -1225,23 +1191,6 @@
     "pts": 2.7142856,
     "reb": 1.5714285,
     "ast": 1.1428572,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "id": "6606",
-   "name": "Damian Lillard",
-   "status": "Out",
-   "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 18.0,
-    "min": 29.88889,
-    "pts": 20.88889,
-    "reb": 3.1666667,
-    "ast": 4.2222223,
     "this_season": true
    }
   },
@@ -1586,7 +1535,7 @@
    "id": "5174563",
    "name": "Kyshawn George",
    "status": "Day-To-Day",
-   "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+   "comment": "George (groin) is questionable for Wednesday's game against Toronto.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
@@ -1654,7 +1603,7 @@
    "id": "5144126",
    "name": "Will Riley",
    "status": "Day-To-Day",
-   "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
+   "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
@@ -1719,6 +1668,23 @@
   },
   {
    "team": "Toronto Raptors",
+   "id": "4432586",
+   "name": "Nate Bittle",
+   "status": "Day-To-Day",
+   "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 9.0,
+    "min": 9.777778,
+    "pts": 4.111111,
+    "reb": 1.7777778,
+    "ast": 0.44444445,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Toronto Raptors",
    "id": "4431684",
    "name": "Trayce Jackson-Davis",
    "status": "Out",
@@ -1766,6 +1732,23 @@
     "reb": 1.3333334,
     "ast": 0.95238096,
     "this_season": false
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "4395724",
+   "name": "Immanuel Quickley",
+   "status": "Day-To-Day",
+   "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 29.0,
+    "min": 32.13793,
+    "pts": 17.965517,
+    "reb": 3.7931035,
+    "ast": 7.1034484,
+    "this_season": true
    }
   },
   {
@@ -1882,23 +1865,6 @@
   },
   {
    "team": "Charlotte Hornets",
-   "id": "4433249",
-   "name": "Moussa Diabate",
-   "status": "Out",
-   "comment": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 29.64,
-    "pts": 9.84,
-    "reb": 10.16,
-    "ast": 2.24,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Charlotte Hornets",
    "id": "5061575",
    "name": "Kon Knueppel",
    "status": "Out",
@@ -1911,23 +1877,6 @@
     "pts": 3.0,
     "reb": 0,
     "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Charlotte Hornets",
-   "id": "4396971",
-   "name": "Naz Reid",
-   "status": "Day-To-Day",
-   "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 30.0,
-    "min": 33.3,
-    "pts": 17.7,
-    "reb": 8.666667,
-    "ast": 2.5666666,
     "this_season": true
    }
   },
