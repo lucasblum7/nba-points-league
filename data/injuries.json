@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28T18",
+ "as_of": "2026-12-28T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -287,10 +287,10 @@
    "team": "Denver Nuggets",
    "id": "4066648",
    "name": "Rui Hachimura",
-   "status": "Day-To-Day",
-   "comment": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-   "return": "2026-12-28",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
+   "return": "2026-12-31",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 29.6,
@@ -314,6 +314,23 @@
     "pts": 3.3846154,
     "reb": 2.0,
     "ast": 0.61538464,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Denver Nuggets",
+   "id": "3936099",
+   "name": "Derrick Jones Jr.",
+   "status": "Day-To-Day",
+   "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
+   "return": "2026-12-28",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 29.0,
+    "min": 27.275862,
+    "pts": 10.689655,
+    "reb": 4.6896553,
+    "ast": 1.0,
     "this_season": true
    }
   },
@@ -519,6 +536,23 @@
     "reb": 5.21875,
     "ast": 2.53125,
     "this_season": false
+   }
+  },
+  {
+   "team": "Golden State Warriors",
+   "id": "4897262",
+   "name": "Will Richard",
+   "status": "Out",
+   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 29.0,
+    "min": 17.724138,
+    "pts": 5.586207,
+    "reb": 2.275862,
+    "ast": 1.137931,
+    "this_season": true
    }
   },
   {

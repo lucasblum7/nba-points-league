@@ -165,8 +165,8 @@
   },
   "Dallas Mavericks": {
    "playoffs": 70.7,
-   "top6": 44.4,
-   "playin": 51.3,
+   "top6": 44.2,
+   "playin": 51.4,
    "proj_w": 45.7,
    "proj_l": 36.3,
    "seed": 6.9,
@@ -205,9 +205,9 @@
    "prev": 71.5
   },
   "Denver Nuggets": {
-   "playoffs": 98.1,
-   "top6": 93.9,
-   "playin": 5.9,
+   "playoffs": 98.0,
+   "top6": 93.8,
+   "playin": 6.1,
    "proj_w": 52.6,
    "proj_l": 29.4,
    "seed": 3.9,
@@ -219,6 +219,13 @@
    "season_margin": 2.2,
    "injuries": [
     {
+     "name": "Rui Hachimura",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.29,
+     "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+    },
+    {
      "name": "Trevon Brazile",
      "status": "Out",
      "games": 4,
@@ -226,7 +233,7 @@
      "comment": "Brazile (thumb) has been ruled out for Monday's game against Minnesota."
     }
    ],
-   "injury_wins": -0.0,
+   "injury_wins": -0.1,
    "sos_rank": 20,
    "games_left": 52,
    "prev": 97.9
@@ -388,7 +395,7 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 98.6,
-   "top6": 95.3,
+   "top6": 95.2,
    "playin": 4.7,
    "proj_w": 53.5,
    "proj_l": 28.5,
@@ -406,15 +413,15 @@
    "prev": 98.3
   },
   "Memphis Grizzlies": {
-   "playoffs": 73.0,
-   "top6": 45.6,
-   "playin": 50.8,
-   "proj_w": 45.7,
-   "proj_l": 36.3,
+   "playoffs": 73.3,
+   "top6": 46.1,
+   "playin": 50.4,
+   "proj_w": 45.8,
+   "proj_l": 36.2,
    "seed": 6.9,
    "conf": "West",
-   "rating": 0.6,
-   "rating_wins": 42.7,
+   "rating": 0.7,
+   "rating_wins": 42.8,
    "prior_wins": 29.5,
    "last5_margin": 10.0,
    "season_margin": 6.6,
@@ -441,7 +448,7 @@
   },
   "Miami Heat": {
    "playoffs": 94.1,
-   "top6": 80.9,
+   "top6": 81.0,
    "playin": 18.6,
    "proj_w": 47.6,
    "proj_l": 34.4,
@@ -501,8 +508,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 80.1,
-   "top6": 49.6,
-   "playin": 47.7,
+   "top6": 49.8,
+   "playin": 47.6,
    "proj_w": 46.3,
    "proj_l": 35.7,
    "seed": 6.6,
@@ -586,9 +593,9 @@
    "prev": 90.2
   },
   "Oklahoma City Thunder": {
-   "playoffs": 64.8,
-   "top6": 29.0,
-   "playin": 61.7,
+   "playoffs": 64.7,
+   "top6": 28.8,
+   "playin": 61.9,
    "proj_w": 43.9,
    "proj_l": 38.1,
    "seed": 7.8,
@@ -694,8 +701,8 @@
    "prev": 96.7
   },
   "Phoenix Suns": {
-   "playoffs": 29.9,
-   "top6": 7.8,
+   "playoffs": 29.8,
+   "top6": 7.7,
    "playin": 62.3,
    "proj_w": 40.2,
    "proj_l": 41.8,
@@ -721,8 +728,8 @@
    "prev": 28.0
   },
   "Portland Trail Blazers": {
-   "playoffs": 65.2,
-   "top6": 31.0,
+   "playoffs": 65.0,
+   "top6": 30.9,
    "playin": 61.9,
    "proj_w": 44.3,
    "proj_l": 37.7,
@@ -778,12 +785,12 @@
    "playoffs": 100.0,
    "top6": 100.0,
    "playin": 0.0,
-   "proj_w": 61.9,
-   "proj_l": 20.1,
+   "proj_w": 61.8,
+   "proj_l": 20.2,
    "seed": 1.4,
    "conf": "West",
    "rating": 7.5,
-   "rating_wins": 61.3,
+   "rating_wins": 61.2,
    "prior_wins": 60.5,
    "last5_margin": 14.0,
    "season_margin": 10.4,
