@@ -4391,12 +4391,32 @@
  },
  {
   "date": "2026-12-29",
+  "away": "Orlando Magic",
+  "home": "Charlotte Hornets",
+  "fav": "Charlotte Hornets",
+  "spread": 1.5,
+  "away_ml": -107,
+  "home_ml": -110,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-29",
   "away": "Miami Heat",
   "home": "Dallas Mavericks",
   "fav": "Miami Heat",
   "spread": 1.5,
   "away_ml": -117,
   "home_ml": -101,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-29",
+  "away": "Milwaukee Bucks",
+  "home": "Oklahoma City Thunder",
+  "fav": "Oklahoma City Thunder",
+  "spread": 12.5,
+  "away_ml": 450,
+  "home_ml": -610,
   "book": "Draft Kings"
  }
 ]
