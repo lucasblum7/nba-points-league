@@ -138,8 +138,8 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 72.8,
-   "top6": 37.9,
-   "playin": 57.1,
+   "top6": 37.8,
+   "playin": 57.2,
    "proj_w": 42.9,
    "proj_l": 39.1,
    "seed": 7.0,
@@ -171,9 +171,9 @@
    "prev": 72.2
   },
   "Dallas Mavericks": {
-   "playoffs": 70.5,
+   "playoffs": 70.6,
    "top6": 45.1,
-   "playin": 50.4,
+   "playin": 50.3,
    "proj_w": 45.7,
    "proj_l": 36.3,
    "seed": 6.9,
@@ -315,8 +315,8 @@
   },
   "Houston Rockets": {
    "playoffs": 99.9,
-   "top6": 99.6,
-   "playin": 0.4,
+   "top6": 99.7,
+   "playin": 0.3,
    "proj_w": 58.2,
    "proj_l": 23.8,
    "seed": 2.2,
@@ -333,12 +333,12 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 44.1,
-   "top6": 13.9,
+   "playoffs": 44.0,
+   "top6": 13.8,
    "playin": 67.0,
    "proj_w": 39.5,
    "proj_l": 42.5,
-   "seed": 8.7,
+   "seed": 8.8,
    "conf": "East",
    "rating": 0.0,
    "rating_wins": 41.1,
@@ -401,7 +401,7 @@
    "prev": 0.0
   },
   "Los Angeles Lakers": {
-   "playoffs": 98.6,
+   "playoffs": 98.5,
    "top6": 95.4,
    "playin": 4.6,
    "proj_w": 53.6,
@@ -456,7 +456,7 @@
   "Miami Heat": {
    "playoffs": 94.1,
    "top6": 81.5,
-   "playin": 18.0,
+   "playin": 18.1,
    "proj_w": 47.9,
    "proj_l": 34.1,
    "seed": 4.5,
@@ -514,7 +514,7 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 79.8,
+   "playoffs": 79.7,
    "top6": 49.9,
    "playin": 47.4,
    "proj_w": 46.2,
@@ -583,7 +583,7 @@
   "New York Knicks": {
    "playoffs": 91.4,
    "top6": 69.9,
-   "playin": 29.5,
+   "playin": 29.4,
    "proj_w": 46.1,
    "proj_l": 35.9,
    "seed": 5.3,
@@ -648,9 +648,9 @@
    "prev": 63.4
   },
   "Orlando Magic": {
-   "playoffs": 73.6,
-   "top6": 42.0,
-   "playin": 53.1,
+   "playoffs": 73.7,
+   "top6": 42.1,
+   "playin": 53.0,
    "proj_w": 43.2,
    "proj_l": 38.8,
    "seed": 6.9,
@@ -743,7 +743,7 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 65.3,
-   "top6": 31.0,
+   "top6": 30.9,
    "playin": 61.1,
    "proj_w": 44.2,
    "proj_l": 37.8,
