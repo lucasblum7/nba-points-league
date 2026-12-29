@@ -37,12 +37,12 @@
   {
    "id": "401910210",
    "time": "7:30 PM",
-   "state": "in",
-   "detail": "2:59 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Minnesota Timberwolves",
    "home": "Denver Nuggets",
-   "away_score": 108,
-   "home_score": 93,
+   "away_score": 113,
+   "home_score": 101,
    "cup": false
   }
  ]
