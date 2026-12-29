@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "games": [
   {
    "date": "2026-12-29",
@@ -54,8 +54,8 @@
    "time": "5:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Oklahoma City Thunder",
-   "away_ml": 439,
-   "home_ml": -591
+   "away_ml": 452,
+   "home_ml": -610
   },
   {
    "date": "2026-12-29",
@@ -70,8 +70,8 @@
    "time": "7:00 PM",
    "away": "Philadelphia 76ers",
    "home": "Sacramento Kings",
-   "away_ml": -332,
-   "home_ml": 267
+   "away_ml": -343,
+   "home_ml": 275
   },
   {
    "date": "2026-12-30",
@@ -666,6 +666,54 @@
    "time": "4:00 PM",
    "away": "Atlanta Hawks",
    "home": "Washington Wizards"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "7:00 PM",
+   "away": "Sacramento Kings",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "5:00 PM",
+   "away": "Dallas Mavericks",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "4:30 PM",
+   "away": "Brooklyn Nets",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "5:00 PM",
+   "away": "Denver Nuggets",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "5:00 PM",
+   "away": "Washington Wizards",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "8:00 PM",
+   "away": "Orlando Magic",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "4:30 PM",
+   "away": "Detroit Pistons",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "6:00 PM",
+   "away": "Chicago Bulls",
+   "home": "Utah Jazz"
   }
  ]
 }

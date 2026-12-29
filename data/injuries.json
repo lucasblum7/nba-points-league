@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28T21",
+ "as_of": "2026-12-29T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -290,7 +290,7 @@
    "status": "Out",
    "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 29.6,
@@ -323,7 +323,7 @@
    "name": "Derrick Jones Jr.",
    "status": "Day-To-Day",
    "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
-   "return": "2026-12-28",
+   "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
@@ -1774,7 +1774,7 @@
    "name": "Lawson Lovering",
    "status": "Day-To-Day",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "return": "2026-12-28",
+   "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
