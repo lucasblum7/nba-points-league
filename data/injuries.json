@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T03",
+ "as_of": "2026-12-29T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -171,7 +171,7 @@
    "status": "Out",
    "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 22.647058,
@@ -322,7 +322,7 @@
    "id": "3936099",
    "name": "Derrick Jones Jr.",
    "status": "Day-To-Day",
-   "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
+   "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
@@ -440,10 +440,10 @@
    "team": "Golden State Warriors",
    "id": "3975",
    "name": "Stephen Curry",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 28.421053,
@@ -457,10 +457,10 @@
    "team": "Golden State Warriors",
    "id": "6589",
    "name": "Draymond Green",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 25.833334,
@@ -474,10 +474,10 @@
    "team": "Golden State Warriors",
    "id": "3213",
    "name": "Al Horford",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 28.0,
     "min": 16.714285,
@@ -494,7 +494,7 @@
    "status": "Out",
    "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -542,10 +542,10 @@
    "team": "Golden State Warriors",
    "id": "4897262",
    "name": "Will Richard",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
     "min": 17.633333,
@@ -831,10 +831,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432247",
    "name": "Jaylen Clark",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 14.235294,
@@ -868,7 +868,7 @@
    "status": "Out",
    "comment": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 17.896551,
@@ -902,7 +902,7 @@
    "status": "Out",
    "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 24.782608,
@@ -1150,7 +1150,7 @@
    "status": "Out",
    "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 29.148148,
@@ -1167,7 +1167,7 @@
    "status": "Out",
    "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 14.0,
     "min": 4.428571,
@@ -1672,7 +1672,7 @@
    "name": "Trayce Jackson-Davis",
    "status": "Out",
    "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
-   "return": "2026-12-30",
+   "return": "2027-01-05",
    "fantasy": "OUT",
    "stats": {
     "gp": 15.0,
