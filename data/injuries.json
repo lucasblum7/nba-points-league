@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T06",
+ "as_of": "2026-12-29T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -118,7 +118,7 @@
    "id": "4278067",
    "name": "Nic Claxton",
    "status": "Day-To-Day",
-   "comment": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
+   "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
    "return": "2026-12-29",
    "fantasy": "GTD",
    "stats": {
@@ -127,6 +127,23 @@
     "pts": 8.952381,
     "reb": 5.3333335,
     "ast": 1.3809524,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Chicago Bulls",
+   "id": "4066650",
+   "name": "Zach Collins",
+   "status": "Day-To-Day",
+   "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+   "return": "2026-12-29",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 11.631579,
+    "pts": 3.7894738,
+    "reb": 2.5263157,
+    "ast": 1.1578947,
     "this_season": true
    }
   },
@@ -1757,7 +1774,7 @@
    "name": "Karim Lopez",
    "status": "Out",
    "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
-   "return": "2027-01-02",
+   "return": "2027-01-05",
    "fantasy": "OUT",
    "stats": {
     "gp": 7.0,
@@ -1808,7 +1825,7 @@
    "name": "Quinten Post",
    "status": "Out",
    "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
-   "return": "2027-01-03",
+   "return": "2027-01-05",
    "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
