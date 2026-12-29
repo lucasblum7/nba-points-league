@@ -4395,8 +4395,8 @@
   "home": "Charlotte Hornets",
   "fav": "Charlotte Hornets",
   "spread": 1.5,
-  "away_ml": -103,
-  "home_ml": -115,
+  "away_ml": -101,
+  "home_ml": -117,
   "book": "DraftKings"
  },
  {
@@ -4415,8 +4415,8 @@
   "home": "Indiana Pacers",
   "fav": "Indiana Pacers",
   "spread": 8.5,
-  "away_ml": 248,
-  "home_ml": -306,
+  "away_ml": 262,
+  "home_ml": -325,
   "book": "DraftKings"
  },
  {
