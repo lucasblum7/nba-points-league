@@ -4464,9 +4464,9 @@
   "away": "Philadelphia 76ers",
   "home": "Sacramento Kings",
   "fav": "Philadelphia 76ers",
-  "spread": 8.5,
-  "away_ml": -352,
-  "home_ml": 281,
+  "spread": 9.5,
+  "away_ml": -396,
+  "home_ml": 313,
   "book": "DraftKings"
  }
 ]
