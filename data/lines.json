@@ -4434,9 +4434,9 @@
   "away": "San Antonio Spurs",
   "home": "Memphis Grizzlies",
   "fav": "San Antonio Spurs",
-  "spread": 4.5,
-  "away_ml": -197,
-  "home_ml": 165,
+  "spread": 6.5,
+  "away_ml": -248,
+  "home_ml": 205,
   "book": "Draft Kings"
  },
  {
@@ -4475,8 +4475,8 @@
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
   "spread": 9.5,
-  "away_ml": 295,
-  "home_ml": -371,
+  "away_ml": 293,
+  "home_ml": -369,
   "book": "Draft Kings"
  }
 ]
