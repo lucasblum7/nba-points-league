@@ -4477,7 +4477,7 @@
   "spread": 11.5,
   "away_ml": -581,
   "home_ml": 433,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4487,7 +4487,7 @@
   "spread": 9.5,
   "away_ml": 295,
   "home_ml": -371,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4497,7 +4497,7 @@
   "spread": 6.5,
   "away_ml": -288,
   "home_ml": 234,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4505,9 +4505,9 @@
   "home": "Phoenix Suns",
   "fav": "Phoenix Suns",
   "spread": 4.5,
-  "away_ml": 132,
-  "home_ml": -156,
-  "book": "Draft Kings"
+  "away_ml": 127,
+  "home_ml": -150,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4517,7 +4517,7 @@
   "spread": 8.5,
   "away_ml": 238,
   "home_ml": -293,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4527,6 +4527,6 @@
   "spread": 5.5,
   "away_ml": -217,
   "home_ml": 181,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
