@@ -4425,8 +4425,8 @@
   "home": "Los Angeles Lakers",
   "fav": "Houston Rockets",
   "spread": 1.5,
-  "away_ml": -113,
-  "home_ml": -105,
+  "away_ml": -118,
+  "home_ml": 100,
   "book": "DraftKings"
  },
  {
