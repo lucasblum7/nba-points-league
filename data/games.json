@@ -3960,5 +3960,21 @@
   "home": "Oklahoma City Thunder",
   "away_score": 104,
   "home_score": 116
+ },
+ {
+  "id": "401910217",
+  "date": "2026-12-29",
+  "away": "Brooklyn Nets",
+  "home": "Portland Trail Blazers",
+  "away_score": 118,
+  "home_score": 132
+ },
+ {
+  "id": "401910218",
+  "date": "2026-12-29",
+  "away": "Philadelphia 76ers",
+  "home": "Sacramento Kings",
+  "away_score": 128,
+  "home_score": 85
  }
 ]
