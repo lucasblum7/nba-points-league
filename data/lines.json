@@ -4478,5 +4478,15 @@
   "away_ml": 294,
   "home_ml": -369,
   "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-30",
+  "away": "New York Knicks",
+  "home": "Utah Jazz",
+  "fav": "New York Knicks",
+  "spread": 4.5,
+  "away_ml": -189,
+  "home_ml": 158,
+  "book": "Draft Kings"
  }
 ]
