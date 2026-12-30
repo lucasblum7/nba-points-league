@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T03",
+ "as_of": "2026-12-30T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -166,12 +166,29 @@
   },
   {
    "team": "Dallas Mavericks",
+   "id": "5041939",
+   "name": "Cooper Flagg",
+   "status": "Day-To-Day",
+   "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 30.0,
+    "min": 35.4,
+    "pts": 28.0,
+    "reb": 7.0333333,
+    "ast": 8.233334,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
    "status": "Out",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 3.625,
@@ -188,7 +205,7 @@
    "status": "Out",
    "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 20.0,
     "min": 30.8,
@@ -205,7 +222,7 @@
    "status": "Out",
    "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 8.0,
     "min": 4.5,
@@ -222,7 +239,7 @@
    "status": "Out",
    "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
     "min": 16.428572,
@@ -367,6 +384,16 @@
     "ast": 2.3333333,
     "this_season": true
    }
+  },
+  {
+   "team": "Detroit Pistons",
+   "id": "5037878",
+   "name": "Ugonna Onyenso",
+   "status": "Day-To-Day",
+   "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": null
   },
   {
    "team": "Detroit Pistons",
@@ -850,7 +877,7 @@
    "name": "Tyler Nickel",
    "status": "Day-To-Day",
    "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-   "return": "2026-12-29",
+   "return": "2027-01-01",
    "fantasy": "GTD",
    "stats": {
     "gp": 4.0,
@@ -944,7 +971,7 @@
    "id": "5214637",
    "name": "Noah Penda",
    "status": "Out",
-   "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
+   "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
    "return": "2027-01-12",
    "fantasy": "OUT",
    "stats": {
@@ -1099,7 +1126,7 @@
    "status": "Out",
    "comment": "Black (ankle) won't play in Tuesday's game against the 76ers.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 16.5,
@@ -1116,7 +1143,7 @@
    "status": "Out",
    "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
     "min": 30.647058,
@@ -1159,7 +1186,7 @@
    "name": "Maliq Brown",
    "status": "Day-To-Day",
    "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "return": "2026-12-29",
+   "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
     "gp": 3.0,
@@ -1430,6 +1457,23 @@
   },
   {
    "team": "Washington Wizards",
+   "id": "5105841",
+   "name": "Felix Okpara",
+   "status": "Day-To-Day",
+   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 5.0,
+    "min": 2.0,
+    "pts": 1.4,
+    "reb": 0.4,
+    "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
    "id": "3102531",
    "name": "Kristaps Porzingis",
    "status": "Out",
@@ -1670,10 +1714,10 @@
    "team": "Memphis Grizzlies",
    "id": "4594326",
    "name": "Kris Murray",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
    "return": "2027-01-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 20.137932,
