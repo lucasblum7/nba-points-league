@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T06",
+ "as_of": "2026-12-30T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -528,6 +528,23 @@
     "pts": 10.774194,
     "reb": 5.83871,
     "ast": 1.6451613,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Houston Rockets",
+   "id": "5105553",
+   "name": "Julian Phillips",
+   "status": "Day-To-Day",
+   "comment": "",
+   "return": "",
+   "fantasy": "",
+   "stats": {
+    "gp": 1.0,
+    "min": 3.0,
+    "pts": 3.0,
+    "reb": 0,
+    "ast": 0,
     "this_season": true
    }
   },
@@ -1117,6 +1134,23 @@
     "reb": 4.34,
     "ast": 2.64,
     "this_season": false
+   }
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "id": "4706557",
+   "name": "Chris Youngblood",
+   "status": "Day-To-Day",
+   "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 11.0,
+    "min": 10.272727,
+    "pts": 4.0,
+    "reb": 1.0909091,
+    "ast": 0.6363636,
+    "this_season": true
    }
   },
   {
