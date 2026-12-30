@@ -9,7 +9,8 @@
   "recap|2026-12-25",
   "recap|2026-12-26",
   "recap|2026-12-27",
-  "recap|2026-12-28"
+  "recap|2026-12-28",
+  "recap|2026-12-29"
  ],
  "sent": {
   "lineup|2026-12-19|Darin": "2026-12-19",
@@ -594,7 +595,15 @@
   "final|401910218|Darin": "2026-12-29",
   "final|401910218|Dom": "2026-12-29",
   "hot|401910219|3945274|30": "2026-12-29",
-  "hot|401910219|3945274|40": "2026-12-29"
+  "hot|401910219|3945274|40": "2026-12-29",
+  "final|401910219|Lucas": "2026-12-29",
+  "final|401910219|Parker": "2026-12-29",
+  "recap|2026-12-29|Darin": "2026-12-29",
+  "recap|2026-12-29|Dom": "2026-12-29",
+  "recap|2026-12-29|Lucas": "2026-12-29",
+  "recap|2026-12-29|OJ": "2026-12-29",
+  "recap|2026-12-29|Parker": "2026-12-29",
+  "recap|2026-12-29|Rahul": "2026-12-29"
  },
  "state": {
   "leads": {
@@ -616,7 +625,7 @@
    "10|Lucas|OJ": "OJ",
    "10|Parker|Rahul": "Parker",
    "10|Darin|Dom": "Dom",
-   "11|Lucas|Parker": "Parker",
+   "11|Lucas|Parker": null,
    "11|Rahul|Darin": "Darin",
    "11|Dom|OJ": "OJ"
   },
@@ -642,7 +651,7 @@
    "Houston Rockets": "lock",
    "Indiana Pacers": "mid",
    "LA Clippers": "out",
-   "Los Angeles Lakers": "mid",
+   "Los Angeles Lakers": "lock",
    "Memphis Grizzlies": "mid",
    "Miami Heat": "mid",
    "Milwaukee Bucks": "out",
