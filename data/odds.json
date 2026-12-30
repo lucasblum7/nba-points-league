@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 90.8,
+   "playoffs": 90.7,
    "top6": 74.1,
-   "playin": 25.2,
+   "playin": 25.3,
    "proj_w": 46.8,
    "proj_l": 35.2,
    "seed": 5.0,
@@ -38,8 +38,8 @@
   },
   "Boston Celtics": {
    "playoffs": 100.0,
-   "top6": 100.0,
-   "playin": 0.0,
+   "top6": 99.9,
+   "playin": 0.1,
    "proj_w": 59.3,
    "proj_l": 22.7,
    "seed": 1.1,
@@ -83,7 +83,7 @@
    "prev": 0.8
   },
   "Charlotte Hornets": {
-   "playoffs": 13.1,
+   "playoffs": 13.0,
    "top6": 2.2,
    "playin": 41.2,
    "proj_w": 35.2,
@@ -110,9 +110,9 @@
    "prev": 14.7
   },
   "Chicago Bulls": {
-   "playoffs": 9.5,
+   "playoffs": 9.6,
    "top6": 1.2,
-   "playin": 32.3,
+   "playin": 32.2,
    "proj_w": 34.2,
    "proj_l": 47.8,
    "seed": 11.1,
@@ -137,7 +137,7 @@
    "prev": 8.7
   },
   "Cleveland Cavaliers": {
-   "playoffs": 73.2,
+   "playoffs": 73.0,
    "top6": 36.1,
    "playin": 58.7,
    "proj_w": 42.6,
@@ -212,7 +212,7 @@
    "prev": 70.0
   },
   "Denver Nuggets": {
-   "playoffs": 97.0,
+   "playoffs": 97.1,
    "top6": 88.9,
    "playin": 10.9,
    "proj_w": 51.5,
@@ -234,7 +234,7 @@
     }
    ],
    "injury_wins": -0.0,
-   "sos_rank": 23,
+   "sos_rank": 22,
    "games_left": 51,
    "prev": 97.3
   },
@@ -273,12 +273,12 @@
    "prev": 96.3
   },
   "Golden State Warriors": {
-   "playoffs": 20.0,
-   "top6": 4.3,
-   "playin": 51.7,
-   "proj_w": 39.0,
-   "proj_l": 43.0,
-   "seed": 9.8,
+   "playoffs": 19.4,
+   "top6": 3.9,
+   "playin": 50.8,
+   "proj_w": 38.8,
+   "proj_l": 43.2,
+   "seed": 9.9,
    "conf": "West",
    "rating": -1.1,
    "rating_wins": 37.9,
@@ -292,9 +292,30 @@
      "games": 7,
      "impact": 1.93,
      "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice"
+    },
+    {
+     "name": "Stephen Curry",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.21,
+     "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston."
+    },
+    {
+     "name": "Anthony Davis",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.16,
+     "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
+    },
+    {
+     "name": "De'Anthony Melton",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.33,
+     "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
     }
    ],
-   "injury_wins": -0.3,
+   "injury_wins": -0.5,
    "sos_rank": 12,
    "games_left": 49,
    "prev": 19.5
@@ -303,12 +324,12 @@
    "playoffs": 100.0,
    "top6": 99.7,
    "playin": 0.3,
-   "proj_w": 58.2,
-   "proj_l": 23.8,
+   "proj_w": 58.3,
+   "proj_l": 23.7,
    "seed": 2.2,
    "conf": "West",
    "rating": 6.7,
-   "rating_wins": 59.1,
+   "rating_wins": 59.0,
    "prior_wins": 48.5,
    "last5_margin": 9.2,
    "season_margin": 8.4,
@@ -319,9 +340,9 @@
    "prev": 100.0
   },
   "Indiana Pacers": {
-   "playoffs": 46.8,
-   "top6": 15.6,
-   "playin": 67.3,
+   "playoffs": 47.4,
+   "top6": 15.8,
+   "playin": 67.5,
    "proj_w": 39.8,
    "proj_l": 42.2,
    "seed": 8.6,
@@ -374,11 +395,11 @@
      "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
-     "name": "Isaiah Jackson",
+     "name": "Darius Garland",
      "status": "Out",
-     "games": 5,
-     "impact": 0.48,
-     "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
+     "games": 1,
+     "impact": 3.41,
+     "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
     },
     {
      "name": "Bradley Beal",
@@ -388,21 +409,21 @@
      "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
     }
    ],
-   "injury_wins": -0.3,
+   "injury_wins": -0.4,
    "sos_rank": 14,
    "games_left": 51,
    "prev": 0.0
   },
   "Los Angeles Lakers": {
    "playoffs": 98.4,
-   "top6": 94.7,
-   "playin": 5.2,
-   "proj_w": 53.5,
-   "proj_l": 28.5,
+   "top6": 94.8,
+   "playin": 5.1,
+   "proj_w": 53.6,
+   "proj_l": 28.4,
    "seed": 3.6,
    "conf": "West",
    "rating": 2.9,
-   "rating_wins": 48.8,
+   "rating_wins": 48.9,
    "prior_wins": 46.5,
    "last5_margin": -4.6,
    "season_margin": 4.1,
@@ -415,7 +436,7 @@
   "Memphis Grizzlies": {
    "playoffs": 72.1,
    "top6": 44.3,
-   "playin": 52.3,
+   "playin": 52.5,
    "proj_w": 45.9,
    "proj_l": 36.1,
    "seed": 6.9,
@@ -447,9 +468,9 @@
    "prev": 73.4
   },
   "Miami Heat": {
-   "playoffs": 93.4,
-   "top6": 82.1,
-   "playin": 17.6,
+   "playoffs": 93.3,
+   "top6": 82.0,
+   "playin": 17.7,
    "proj_w": 47.9,
    "proj_l": 34.1,
    "seed": 4.5,
@@ -474,7 +495,7 @@
    "seed": 14.9,
    "conf": "East",
    "rating": -7.4,
-   "rating_wins": 21.0,
+   "rating_wins": 20.9,
    "prior_wins": 25.5,
    "last5_margin": -13.0,
    "season_margin": -11.0,
@@ -514,9 +535,9 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 85.3,
-   "top6": 60.1,
-   "playin": 38.5,
+   "playoffs": 85.5,
+   "top6": 60.3,
+   "playin": 38.3,
    "proj_w": 47.4,
    "proj_l": 34.6,
    "seed": 6.1,
@@ -581,9 +602,9 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 89.8,
-   "top6": 68.4,
-   "playin": 30.2,
+   "playoffs": 89.9,
+   "top6": 68.6,
+   "playin": 30.1,
    "proj_w": 46.0,
    "proj_l": 36.0,
    "seed": 5.4,
@@ -609,11 +630,11 @@
   },
   "Oklahoma City Thunder": {
    "playoffs": 63.8,
-   "top6": 26.7,
-   "playin": 64.0,
+   "top6": 26.8,
+   "playin": 64.1,
    "proj_w": 43.8,
    "proj_l": 38.2,
-   "seed": 7.9,
+   "seed": 7.8,
    "conf": "West",
    "rating": 3.3,
    "rating_wins": 49.9,
@@ -656,8 +677,8 @@
    "prev": 63.3
   },
   "Orlando Magic": {
-   "playoffs": 73.5,
-   "top6": 41.5,
+   "playoffs": 73.4,
+   "top6": 41.4,
    "playin": 53.6,
    "proj_w": 43.2,
    "proj_l": 38.8,
@@ -698,8 +719,8 @@
   },
   "Philadelphia 76ers": {
    "playoffs": 97.3,
-   "top6": 91.2,
-   "playin": 8.6,
+   "top6": 91.1,
+   "playin": 8.7,
    "proj_w": 49.6,
    "proj_l": 32.4,
    "seed": 3.7,
@@ -724,9 +745,9 @@
    "prev": 97.3
   },
   "Phoenix Suns": {
-   "playoffs": 27.4,
+   "playoffs": 27.7,
    "top6": 7.1,
-   "playin": 61.8,
+   "playin": 62.3,
    "proj_w": 40.2,
    "proj_l": 41.8,
    "seed": 9.4,
@@ -759,8 +780,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 64.8,
-   "top6": 30.0,
-   "playin": 62.2,
+   "top6": 29.9,
+   "playin": 62.6,
    "proj_w": 44.3,
    "proj_l": 37.7,
    "seed": 7.6,
@@ -846,9 +867,9 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 15.5,
+   "playoffs": 15.3,
    "top6": 2.2,
-   "playin": 39.8,
+   "playin": 39.7,
    "proj_w": 35.2,
    "proj_l": 46.8,
    "seed": 10.7,
@@ -883,12 +904,12 @@
    "playoffs": 0.3,
    "top6": 0.0,
    "playin": 1.5,
-   "proj_w": 29.1,
-   "proj_l": 52.9,
+   "proj_w": 29.0,
+   "proj_l": 53.0,
    "seed": 12.2,
    "conf": "West",
    "rating": -3.6,
-   "rating_wins": 31.1,
+   "rating_wins": 31.2,
    "prior_wins": 38.5,
    "last5_margin": -1.0,
    "season_margin": -5.6,
@@ -899,17 +920,24 @@
      "games": 3,
      "impact": 2.63,
      "comment": "Peterson (adductor) will be re-evaluated in one week."
+    },
+    {
+     "name": "Jusuf Nurkic",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.7,
+     "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
     }
    ],
-   "injury_wins": -0.1,
-   "sos_rank": 22,
+   "injury_wins": -0.2,
+   "sos_rank": 23,
    "games_left": 49,
    "prev": 0.4
   },
   "Washington Wizards": {
    "playoffs": 1.1,
    "top6": 0.0,
-   "playin": 6.1,
+   "playin": 6.0,
    "proj_w": 29.8,
    "proj_l": 52.2,
    "seed": 12.8,

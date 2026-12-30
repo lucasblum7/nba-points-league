@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T15",
+ "as_of": "2026-12-29T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -423,10 +423,10 @@
    "team": "Golden State Warriors",
    "id": "3975",
    "name": "Stephen Curry",
-   "status": "Day-To-Day",
-   "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 28.421053,
@@ -440,10 +440,10 @@
    "team": "Golden State Warriors",
    "id": "6583",
    "name": "Anthony Davis",
-   "status": "Day-To-Day",
-   "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
     "min": 34.51852,
@@ -455,29 +455,12 @@
   },
   {
    "team": "Golden State Warriors",
-   "id": "3213",
-   "name": "Al Horford",
-   "status": "Day-To-Day",
-   "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 28.0,
-    "min": 16.714285,
-    "pts": 4.285714,
-    "reb": 3.6785715,
-    "ast": 1.8214285,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
    "id": "4066436",
    "name": "De'Anthony Melton",
    "status": "Out",
-   "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -492,7 +475,7 @@
    "id": "4897262",
    "name": "Will Richard",
    "status": "Day-To-Day",
-   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+   "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
@@ -593,50 +576,16 @@
    "team": "LA Clippers",
    "id": "4396907",
    "name": "Darius Garland",
-   "status": "Day-To-Day",
-   "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
+   "return": "2026-12-31",
+   "fantasy": "OUT",
    "stats": {
     "gp": 28.0,
     "min": 31.357143,
     "pts": 18.892857,
     "reb": 2.0357144,
     "ast": 6.785714,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "4432170",
-   "name": "Isaiah Jackson",
-   "status": "Out",
-   "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-   "return": "",
-   "fantasy": "",
-   "stats": {
-    "gp": 26.0,
-    "min": 16.076923,
-    "pts": 7.1153846,
-    "reb": 4.5,
-    "ast": 1.4615384,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
-   "id": "5075626",
-   "name": "Baba Miller",
-   "status": "Day-To-Day",
-   "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
-   "return": "",
-   "fantasy": "",
-   "stats": {
-    "gp": 25.0,
-    "min": 12.4,
-    "pts": 5.2,
-    "reb": 2.88,
-    "ast": 1.12,
     "this_season": true
    }
   },
@@ -1162,23 +1111,6 @@
   },
   {
    "team": "Portland Trail Blazers",
-   "id": "5105565",
-   "name": "Donovan Clingan",
-   "status": "Day-To-Day",
-   "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 32.0,
-    "min": 27.125,
-    "pts": 11.3125,
-    "reb": 10.8125,
-    "ast": 1.96875,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Portland Trail Blazers",
    "id": "4578893",
    "name": "Vit Krejci",
    "status": "Out",
@@ -1308,23 +1240,6 @@
   },
   {
    "team": "San Antonio Spurs",
-   "id": "3134916",
-   "name": "Jordan McLaughlin",
-   "status": "Day-To-Day",
-   "comment": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 11.083333,
-    "pts": 2.625,
-    "reb": 1.7083334,
-    "ast": 1.4583334,
-    "this_season": true
-   }
-  },
-  {
-   "team": "San Antonio Spurs",
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
@@ -1332,23 +1247,6 @@
    "return": "2027-01-01",
    "fantasy": "OUT",
    "stats": null
-  },
-  {
-   "team": "San Antonio Spurs",
-   "id": "5104157",
-   "name": "Victor Wembanyama",
-   "status": "Day-To-Day",
-   "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 30.0,
-    "min": 31.866667,
-    "pts": 31.933332,
-    "reb": 12.666667,
-    "ast": 2.8666666,
-    "this_season": true
-   }
   },
   {
    "team": "Oklahoma City Thunder",
@@ -1466,33 +1364,16 @@
    "team": "Utah Jazz",
    "id": "3102530",
    "name": "Jusuf Nurkic",
-   "status": "Day-To-Day",
-   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 12.0,
     "min": 21.0,
     "pts": 7.0833335,
     "reb": 8.0,
     "ast": 6.8333335,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Utah Jazz",
-   "id": "4065663",
-   "name": "Josh Okogie",
-   "status": "Day-To-Day",
-   "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 32.0,
-    "min": 16.0,
-    "pts": 3.6875,
-    "reb": 2.625,
-    "ast": 1.0,
     "this_season": true
    }
   },
@@ -1823,10 +1704,10 @@
    "team": "Memphis Grizzlies",
    "id": "4594326",
    "name": "Kris Murray",
-   "status": "Day-To-Day",
-   "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 20.137932,
