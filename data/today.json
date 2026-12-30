@@ -71,33 +71,33 @@
    "id": "401910217",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "4:16 - 2nd",
+   "detail": "Halftime",
    "away": "Brooklyn Nets",
    "home": "Portland Trail Blazers",
-   "away_score": 41,
-   "home_score": 57,
+   "away_score": 58,
+   "home_score": 71,
    "cup": false
   },
   {
    "id": "401910218",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "5:30 - 2nd",
+   "detail": "Halftime",
    "away": "Philadelphia 76ers",
    "home": "Sacramento Kings",
-   "away_score": 51,
-   "home_score": 26,
+   "away_score": 62,
+   "home_score": 32,
    "cup": false
   },
   {
    "id": "401910219",
    "time": "7:30 PM",
    "state": "in",
-   "detail": "4:29 - 1st",
+   "detail": "25.5 - 1st",
    "away": "Houston Rockets",
    "home": "Los Angeles Lakers",
-   "away_score": 14,
-   "home_score": 15,
+   "away_score": 23,
+   "home_score": 34,
    "cup": false
   }
  ]
