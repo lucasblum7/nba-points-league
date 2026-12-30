@@ -4423,11 +4423,11 @@
   "date": "2026-12-29",
   "away": "Houston Rockets",
   "home": "Los Angeles Lakers",
-  "fav": "Los Angeles Lakers",
+  "fav": "Houston Rockets",
   "spread": 1.5,
-  "away_ml": -109,
-  "home_ml": -108,
-  "book": "Draft Kings"
+  "away_ml": -113,
+  "home_ml": -105,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-29",
@@ -4455,9 +4455,9 @@
   "home": "Portland Trail Blazers",
   "fav": "Portland Trail Blazers",
   "spread": 9.5,
-  "away_ml": 296,
-  "home_ml": -372,
-  "book": "Draft Kings"
+  "away_ml": 309,
+  "home_ml": -391,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-29",
@@ -4467,7 +4467,17 @@
   "spread": 10.5,
   "away_ml": -477,
   "home_ml": 367,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-30",
+  "away": "Boston Celtics",
+  "home": "Chicago Bulls",
+  "fav": "Boston Celtics",
+  "spread": 11.5,
+  "away_ml": -581,
+  "home_ml": 433,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4477,7 +4487,17 @@
   "spread": 9.5,
   "away_ml": 294,
   "home_ml": -369,
-  "book": "Draft Kings"
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-30",
+  "away": "Washington Wizards",
+  "home": "Toronto Raptors",
+  "fav": "Toronto Raptors",
+  "spread": 8.5,
+  "away_ml": 276,
+  "home_ml": -344,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-30",
@@ -4487,6 +4507,6 @@
   "spread": 4.5,
   "away_ml": -189,
   "home_ml": 158,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
