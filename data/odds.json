@@ -319,8 +319,16 @@
    "prior_wins": 48.5,
    "last5_margin": 9.2,
    "season_margin": 8.4,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Tari Eason",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.6,
+     "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 25,
    "games_left": 51,
    "prev": 100.0
@@ -388,8 +396,8 @@
   },
   "Los Angeles Lakers": {
    "playoffs": 98.5,
-   "top6": 95.4,
-   "playin": 4.5,
+   "top6": 95.6,
+   "playin": 4.4,
    "proj_w": 53.7,
    "proj_l": 28.3,
    "seed": 3.6,
@@ -589,7 +597,7 @@
   "Oklahoma City Thunder": {
    "playoffs": 65.4,
    "top6": 28.4,
-   "playin": 63.3,
+   "playin": 63.4,
    "proj_w": 44.1,
    "proj_l": 37.9,
    "seed": 7.7,
@@ -731,7 +739,7 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 64.6,
-   "top6": 29.9,
+   "top6": 29.8,
    "playin": 62.4,
    "proj_w": 44.3,
    "proj_l": 37.7,

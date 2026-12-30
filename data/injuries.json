@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T18",
+ "as_of": "2026-12-29T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -491,10 +491,10 @@
    "team": "Houston Rockets",
    "id": "4433192",
    "name": "Tari Eason",
-   "status": "Day-To-Day",
-   "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+   "return": "2026-12-30",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 24.258064,
@@ -562,7 +562,7 @@
    "status": "Out",
    "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 6.0,
     "min": 20.166666,
@@ -579,7 +579,7 @@
    "status": "Out",
    "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 28.0,
     "min": 31.357143,
@@ -624,23 +624,6 @@
    }
   },
   {
-   "team": "Los Angeles Lakers",
-   "id": "3945274",
-   "name": "Luka Doncic",
-   "status": "Day-To-Day",
-   "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 25.0,
-    "min": 35.92,
-    "pts": 36.0,
-    "reb": 6.48,
-    "ast": 7.8,
-    "this_season": true
-   }
-  },
-  {
    "team": "Milwaukee Bucks",
    "id": "4432848",
    "name": "Jaime Jaquez Jr.",
@@ -661,10 +644,10 @@
    "team": "Milwaukee Bucks",
    "id": "3134907",
    "name": "Kyle Kuzma",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 27.73077,
@@ -678,10 +661,10 @@
    "team": "Milwaukee Bucks",
    "id": "4591725",
    "name": "Ryan Rollins",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 26.161291,
@@ -980,7 +963,7 @@
    "status": "Out",
    "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 35.565216,
@@ -1009,23 +992,6 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "3059318",
-   "name": "Joel Embiid",
-   "status": "Day-To-Day",
-   "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 31.818182,
-    "pts": 19.90909,
-    "reb": 8.863636,
-    "ast": 4.318182,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
    "id": "4871141",
    "name": "Ariel Hukporti",
    "status": "Out",
@@ -1039,23 +1005,6 @@
     "reb": 2.9444444,
     "ast": 0.537037,
     "this_season": false
-   }
-  },
-  {
-   "team": "Philadelphia 76ers",
-   "id": "1966",
-   "name": "LeBron James",
-   "status": "Day-To-Day",
-   "comment": "James (back) is listed as questionable for Tuesday's game against the Kings.",
-   "return": "2026-12-29",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 24.0,
-    "min": 32.833332,
-    "pts": 18.083334,
-    "reb": 6.625,
-    "ast": 6.5,
-    "this_season": true
    }
   },
   {
