@@ -3,9 +3,9 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 92.4,
+   "playoffs": 92.3,
    "top6": 77.1,
-   "playin": 22.3,
+   "playin": 22.4,
    "proj_w": 47.0,
    "proj_l": 35.0,
    "seed": 4.9,
@@ -83,9 +83,9 @@
    "prev": 0.5
   },
   "Charlotte Hornets": {
-   "playoffs": 18.6,
-   "top6": 4.0,
-   "playin": 47.7,
+   "playoffs": 18.3,
+   "top6": 4.1,
+   "playin": 47.3,
    "proj_w": 36.2,
    "proj_l": 45.8,
    "seed": 10.3,
@@ -112,7 +112,7 @@
   "Chicago Bulls": {
    "playoffs": 6.9,
    "top6": 1.0,
-   "playin": 28.4,
+   "playin": 28.2,
    "proj_w": 34.0,
    "proj_l": 48.0,
    "seed": 11.3,
@@ -137,8 +137,8 @@
    "prev": 6.8
   },
   "Cleveland Cavaliers": {
-   "playoffs": 73.2,
-   "top6": 38.9,
+   "playoffs": 73.3,
+   "top6": 38.8,
    "playin": 55.9,
    "proj_w": 42.9,
    "proj_l": 39.1,
@@ -198,11 +198,11 @@
    "prev": 75.9
   },
   "Denver Nuggets": {
-   "playoffs": 97.0,
-   "top6": 88.6,
-   "playin": 11.3,
-   "proj_w": 51.4,
-   "proj_l": 30.6,
+   "playoffs": 96.9,
+   "top6": 88.5,
+   "playin": 11.4,
+   "proj_w": 51.3,
+   "proj_l": 30.7,
    "seed": 4.4,
    "conf": "West",
    "rating": 4.2,
@@ -211,6 +211,13 @@
    "last5_margin": 15.8,
    "season_margin": 1.7,
    "injuries": [
+    {
+     "name": "Derrick Jones Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.27,
+     "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com."
+    },
     {
      "name": "Trevon Brazile",
      "status": "Out",
@@ -225,11 +232,11 @@
    "prev": 97.0
   },
   "Detroit Pistons": {
-   "playoffs": 95.6,
-   "top6": 85.0,
-   "playin": 14.7,
-   "proj_w": 48.3,
-   "proj_l": 33.7,
+   "playoffs": 95.7,
+   "top6": 85.1,
+   "playin": 14.6,
+   "proj_w": 48.4,
+   "proj_l": 33.6,
    "seed": 4.3,
    "conf": "East",
    "rating": 2.3,
@@ -259,7 +266,7 @@
    "prev": 95.5
   },
   "Golden State Warriors": {
-   "playoffs": 17.4,
+   "playoffs": 17.5,
    "top6": 3.1,
    "playin": 49.3,
    "proj_w": 38.6,
@@ -326,11 +333,11 @@
    "prev": 99.8
   },
   "Indiana Pacers": {
-   "playoffs": 47.9,
-   "top6": 16.6,
-   "playin": 66.2,
-   "proj_w": 40.1,
-   "proj_l": 41.9,
+   "playoffs": 48.8,
+   "top6": 17.4,
+   "playin": 66.0,
+   "proj_w": 40.2,
+   "proj_l": 41.8,
    "seed": 8.5,
    "conf": "East",
    "rating": 0.1,
@@ -379,6 +386,13 @@
      "games": 28,
      "impact": 0.53,
      "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
+    },
+    {
+     "name": "Bradley Beal",
+     "status": "Out",
+     "games": 3,
+     "impact": 0.17,
+     "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
     }
    ],
    "injury_wins": -0.3,
@@ -494,8 +508,8 @@
   },
   "Minnesota Timberwolves": {
    "playoffs": 85.3,
-   "top6": 57.5,
-   "playin": 41.2,
+   "top6": 57.7,
+   "playin": 41.0,
    "proj_w": 47.2,
    "proj_l": 34.8,
    "seed": 6.2,
@@ -544,8 +558,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.1,
-   "proj_w": 23.4,
-   "proj_l": 58.6,
+   "proj_w": 23.3,
+   "proj_l": 58.7,
    "seed": 13.3,
    "conf": "West",
    "rating": -5.2,
@@ -553,15 +567,23 @@
    "prior_wins": 28.5,
    "last5_margin": -10.2,
    "season_margin": -6.4,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Saddiq Bey",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.2,
+     "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 1,
    "games_left": 48,
    "prev": 0.0
   },
   "New York Knicks": {
    "playoffs": 90.8,
-   "top6": 70.4,
+   "top6": 70.5,
    "playin": 28.5,
    "proj_w": 46.0,
    "proj_l": 36.0,
@@ -635,11 +657,11 @@
    "prev": 64.2
   },
   "Orlando Magic": {
-   "playoffs": 67.3,
-   "top6": 34.5,
-   "playin": 58.7,
-   "proj_w": 42.4,
-   "proj_l": 39.6,
+   "playoffs": 66.3,
+   "top6": 33.5,
+   "playin": 59.3,
+   "proj_w": 42.3,
+   "proj_l": 39.7,
    "seed": 7.3,
    "conf": "East",
    "rating": 0.6,
@@ -661,9 +683,16 @@
      "games": 3,
      "impact": 5.26,
      "comment": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
+    },
+    {
+     "name": "Franz Wagner",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.37,
+     "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of Orla"
     }
    ],
-   "injury_wins": -0.8,
+   "injury_wins": -0.9,
    "sos_rank": 5,
    "games_left": 50,
    "prev": 66.6
@@ -771,8 +800,8 @@
    "playoffs": 100.0,
    "top6": 100.0,
    "playin": 0.0,
-   "proj_w": 62.7,
-   "proj_l": 19.3,
+   "proj_w": 62.6,
+   "proj_l": 19.4,
    "seed": 1.3,
    "conf": "West",
    "rating": 7.7,
@@ -791,7 +820,7 @@
     {
      "name": "Keldon Johnson",
      "status": "Out",
-     "games": 1,
+     "games": 2,
      "impact": 1.07,
      "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
     }
@@ -802,11 +831,11 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 15.8,
-   "top6": 2.7,
-   "playin": 39.2,
-   "proj_w": 35.3,
-   "proj_l": 46.7,
+   "playoffs": 16.1,
+   "top6": 2.8,
+   "playin": 39.8,
+   "proj_w": 35.4,
+   "proj_l": 46.6,
    "seed": 10.7,
    "conf": "East",
    "rating": -0.7,
@@ -872,9 +901,9 @@
   "Washington Wizards": {
    "playoffs": 1.1,
    "top6": 0.1,
-   "playin": 5.3,
-   "proj_w": 29.7,
-   "proj_l": 52.3,
+   "playin": 5.1,
+   "proj_w": 29.6,
+   "proj_l": 52.4,
    "seed": 12.9,
    "conf": "East",
    "rating": -4.8,
@@ -912,7 +941,7 @@
      "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
     }
    ],
-   "injury_wins": -1.0,
+   "injury_wins": -1.1,
    "sos_rank": 22,
    "games_left": 49,
    "prev": 0.8
