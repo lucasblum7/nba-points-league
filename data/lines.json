@@ -4423,10 +4423,10 @@
   "date": "2026-12-29",
   "away": "Houston Rockets",
   "home": "Los Angeles Lakers",
-  "fav": "Houston Rockets",
-  "spread": 2.5,
-  "away_ml": -130,
-  "home_ml": 110,
+  "fav": "Los Angeles Lakers",
+  "spread": 1.5,
+  "away_ml": -109,
+  "home_ml": -108,
   "book": "Draft Kings"
  },
  {
@@ -4464,9 +4464,9 @@
   "away": "Philadelphia 76ers",
   "home": "Sacramento Kings",
   "fav": "Philadelphia 76ers",
-  "spread": 8.5,
-  "away_ml": -358,
-  "home_ml": 286,
+  "spread": 10.5,
+  "away_ml": -477,
+  "home_ml": 367,
   "book": "Draft Kings"
  },
  {
