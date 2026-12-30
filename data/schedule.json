@@ -14,8 +14,8 @@
    "time": "4:00 PM",
    "away": "New Orleans Pelicans",
    "home": "Detroit Pistons",
-   "away_ml": 313,
-   "home_ml": -397
+   "away_ml": 349,
+   "home_ml": -450
   },
   {
    "date": "2026-12-30",
@@ -38,8 +38,8 @@
    "time": "4:30 PM",
    "away": "Washington Wizards",
    "home": "Toronto Raptors",
-   "away_ml": 252,
-   "home_ml": -311
+   "away_ml": 238,
+   "home_ml": -293
   },
   {
    "date": "2026-12-30",

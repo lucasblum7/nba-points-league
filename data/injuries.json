@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T12",
+ "as_of": "2026-12-30T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -117,10 +117,10 @@
    "team": "New Orleans Pelicans",
    "id": "4278104",
    "name": "Michael Porter Jr.",
-   "status": "Day-To-Day",
-   "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+   "return": "2026-12-31",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 32.935482,
@@ -339,9 +339,9 @@
    "id": "4066648",
    "name": "Rui Hachimura",
    "status": "Out",
-   "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 29.6,
@@ -416,23 +416,6 @@
     "pts": 24.2,
     "reb": 5.0666666,
     "ast": 8.333333,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Detroit Pistons",
-   "id": "4433621",
-   "name": "Jalen Duren",
-   "status": "Out",
-   "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 3.0,
-    "min": 18.666666,
-    "pts": 12.333333,
-    "reb": 7.0,
-    "ast": 2.3333333,
     "this_season": true
    }
   },
@@ -550,6 +533,23 @@
   },
   {
    "team": "Golden State Warriors",
+   "id": "3134903",
+   "name": "Gary Payton II",
+   "status": "Day-To-Day",
+   "comment": "Payton (knee) is questionable for Wednesday's game against Houston.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 30.0,
+    "min": 14.7,
+    "pts": 5.1666665,
+    "reb": 2.6333334,
+    "ast": 1.1333333,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Golden State Warriors",
    "id": "4897262",
    "name": "Will Richard",
    "status": "Day-To-Day",
@@ -567,10 +567,27 @@
   },
   {
    "team": "Houston Rockets",
+   "id": "3202",
+   "name": "Kevin Durant",
+   "status": "Out",
+   "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 32.0,
+    "min": 33.1875,
+    "pts": 21.3125,
+    "reb": 4.71875,
+    "ast": 3.8125,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Houston Rockets",
    "id": "4433192",
    "name": "Tari Eason",
    "status": "Day-To-Day",
-   "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+   "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
    "return": "2026-12-30",
    "fantasy": "GTD",
    "stats": {
@@ -596,6 +613,40 @@
     "pts": 3.0,
     "reb": 0,
     "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Houston Rockets",
+   "id": "4871144",
+   "name": "Alperen Sengun",
+   "status": "Day-To-Day",
+   "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
+   "return": "2026-12-30",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 29.0,
+    "min": 33.517242,
+    "pts": 23.172413,
+    "reb": 9.172414,
+    "ast": 7.206897,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Houston Rockets",
+   "id": "2991230",
+   "name": "Fred VanVleet",
+   "status": "Out",
+   "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 27.0,
+    "min": 29.444445,
+    "pts": 11.962963,
+    "reb": 2.5555556,
+    "ast": 5.5185184,
     "this_season": true
    }
   },
@@ -672,7 +723,7 @@
    "id": "4396907",
    "name": "Darius Garland",
    "status": "Out",
-   "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
+   "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
@@ -681,6 +732,23 @@
     "pts": 18.892857,
     "reb": 2.0357144,
     "ast": 6.785714,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
+   "id": "5075626",
+   "name": "Baba Miller",
+   "status": "Day-To-Day",
+   "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 26.0,
+    "min": 12.653846,
+    "pts": 5.730769,
+    "reb": 2.9615386,
+    "ast": 1.1538461,
     "this_season": true
    }
   },
@@ -699,6 +767,23 @@
     "reb": 3.0333333,
     "ast": 2.2666667,
     "this_season": false
+   }
+  },
+  {
+   "team": "LA Clippers",
+   "id": "5254165",
+   "name": "Keaton Wagler",
+   "status": "Day-To-Day",
+   "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 21.774193,
+    "pts": 11.645162,
+    "reb": 3.451613,
+    "ast": 2.419355,
+    "this_season": true
    }
   },
   {
@@ -739,10 +824,10 @@
    "team": "Milwaukee Bucks",
    "id": "3134907",
    "name": "Kyle Kuzma",
-   "status": "Day-To-Day",
-   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 27.73077,
@@ -756,10 +841,10 @@
    "team": "Milwaukee Bucks",
    "id": "4591725",
    "name": "Ryan Rollins",
-   "status": "Day-To-Day",
-   "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 26.161291,
@@ -807,10 +892,10 @@
    "team": "Minnesota Timberwolves",
    "id": "4432247",
    "name": "Jaylen Clark",
-   "status": "Day-To-Day",
-   "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Clark (hamstring) is out for Thursday's game against Denver.",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 14.235294,
@@ -842,9 +927,9 @@
    "id": "4592492",
    "name": "Bones Hyland",
    "status": "Out",
-   "comment": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 17.896551,
@@ -1039,8 +1124,8 @@
    "id": "4566434",
    "name": "Franz Wagner",
    "status": "Out",
-   "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
-   "return": "2027-01-01",
+   "comment": "Wagner (ankle) is out for Thursday's game against the Pacers.",
+   "return": "2027-01-03",
    "fantasy": "OUT",
    "stats": {
     "gp": 23.0,
@@ -1053,18 +1138,18 @@
   },
   {
    "team": "Philadelphia 76ers",
-   "id": "3917376",
-   "name": "Jaylen Brown",
-   "status": "Day-To-Day",
-   "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "id": "3059318",
+   "name": "Joel Embiid",
+   "status": "Out",
+   "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
-    "gp": 21.0,
-    "min": 32.285713,
-    "pts": 19.857143,
-    "reb": 5.6190476,
-    "ast": 3.2857144,
+    "gp": 23.0,
+    "min": 31.652174,
+    "pts": 19.826086,
+    "reb": 8.956522,
+    "ast": 4.173913,
     "this_season": true
    }
   },
@@ -1083,6 +1168,23 @@
     "reb": 2.9444444,
     "ast": 0.537037,
     "this_season": false
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "id": "1966",
+   "name": "LeBron James",
+   "status": "Out",
+   "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 25.0,
+    "min": 32.48,
+    "pts": 18.0,
+    "reb": 6.76,
+    "ast": 6.68,
+    "this_season": true
    }
   },
   {
@@ -1644,23 +1746,6 @@
   },
   {
    "team": "Toronto Raptors",
-   "id": "4432586",
-   "name": "Nate Bittle",
-   "status": "Day-To-Day",
-   "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 9.0,
-    "min": 9.777778,
-    "pts": 4.111111,
-    "reb": 1.7777778,
-    "ast": 0.44444445,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Toronto Raptors",
    "id": "4431684",
    "name": "Trayce Jackson-Davis",
    "status": "Out",
@@ -1714,10 +1799,10 @@
    "team": "Toronto Raptors",
    "id": "4395724",
    "name": "Immanuel Quickley",
-   "status": "Day-To-Day",
+   "status": "Out",
    "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 32.13793,
