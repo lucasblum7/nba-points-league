@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29T21",
+ "as_of": "2026-12-30T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -491,10 +491,10 @@
    "team": "Houston Rockets",
    "id": "4433192",
    "name": "Tari Eason",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 24.258064,
@@ -610,10 +610,10 @@
    "team": "Los Angeles Lakers",
    "id": "5113969",
    "name": "Cameron Carr",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 11.0,
     "min": 6.5454545,
@@ -977,10 +977,10 @@
    "team": "Philadelphia 76ers",
    "id": "3917376",
    "name": "Jaylen Brown",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
    "return": "2026-12-30",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 21.0,
     "min": 32.285713,
@@ -1135,6 +1135,23 @@
    "return": "2027-10-01",
    "fantasy": "OFS",
    "stats": null
+  },
+  {
+   "team": "Sacramento Kings",
+   "id": "3137259",
+   "name": "Gabe Vincent",
+   "status": "Day-To-Day",
+   "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 12.461538,
+    "pts": 4.1538463,
+    "reb": 0.7692308,
+    "ast": 1.4615384,
+    "this_season": true
+   }
   },
   {
    "team": "San Antonio Spurs",
