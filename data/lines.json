@@ -4574,9 +4574,9 @@
   "away": "Denver Nuggets",
   "home": "Minnesota Timberwolves",
   "fav": "Denver Nuggets",
-  "spread": 1.5,
-  "away_ml": -125,
-  "home_ml": 105,
+  "spread": 2.5,
+  "away_ml": -129,
+  "home_ml": 109,
   "book": "Draft Kings"
  },
  {
@@ -4614,7 +4614,7 @@
   "away": "Brooklyn Nets",
   "home": "Sacramento Kings",
   "fav": "Brooklyn Nets",
-  "spread": 5.5,
+  "spread": 4.5,
   "away_ml": -197,
   "home_ml": 164,
   "book": "Draft Kings"
