@@ -583,7 +583,11 @@
   "soon|401910224|Rahul": "2026-12-30",
   "soon|401910224|Darin": "2026-12-30",
   "soon|401910225|Parker": "2026-12-30",
-  "soon|401910225|Rahul": "2026-12-30"
+  "soon|401910225|Rahul": "2026-12-30",
+  "final|401910220|OJ": "2026-12-30",
+  "final|401910220|Parker": "2026-12-30",
+  "lead|11|Lucas|Parker|Lucas|2026-12-30": "2026-12-30",
+  "hot|401910221|4395625|30": "2026-12-30"
  },
  "state": {
   "leads": {
@@ -605,7 +609,7 @@
    "10|Lucas|OJ": "OJ",
    "10|Parker|Rahul": "Parker",
    "10|Darin|Dom": "Dom",
-   "11|Lucas|Parker": null,
+   "11|Lucas|Parker": "Lucas",
    "11|Rahul|Darin": "Darin",
    "11|Dom|OJ": "OJ"
   },

@@ -3984,5 +3984,13 @@
   "home": "Sacramento Kings",
   "away_score": 128,
   "home_score": 85
+ },
+ {
+  "id": "401910220",
+  "date": "2026-12-30",
+  "away": "New Orleans Pelicans",
+  "home": "Detroit Pistons",
+  "away_score": 97,
+  "home_score": 115
  }
 ]
