@@ -4,12 +4,12 @@
   {
    "id": "401910226",
    "time": "10:00 AM",
-   "state": "pre",
-   "detail": "12/31 - 1:00 PM EST",
+   "state": "in",
+   "detail": "8:09 - 1st",
    "away": "San Antonio Spurs",
    "home": "Charlotte Hornets",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 7,
+   "home_score": 8,
    "cup": false
   },
   {
