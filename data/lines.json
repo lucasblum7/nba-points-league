@@ -4565,8 +4565,8 @@
   "home": "Indiana Pacers",
   "fav": "Indiana Pacers",
   "spread": 2.5,
-  "away_ml": 116,
-  "home_ml": -138,
+  "away_ml": 117,
+  "home_ml": -139,
   "book": "Draft Kings"
  },
  {
@@ -4597,6 +4597,16 @@
   "spread": 2.5,
   "away_ml": 116,
   "home_ml": -137,
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2026-12-31",
+  "away": "Brooklyn Nets",
+  "home": "Sacramento Kings",
+  "fav": "Brooklyn Nets",
+  "spread": 4.5,
+  "away_ml": -187,
+  "home_ml": 157,
   "book": "Draft Kings"
  }
 ]

@@ -54,8 +54,8 @@
    "time": "12:00 PM",
    "away": "Orlando Magic",
    "home": "Indiana Pacers",
-   "away_ml": 116,
-   "home_ml": -138
+   "away_ml": 117,
+   "home_ml": -139
   },
   {
    "date": "2026-12-31",
@@ -91,7 +91,9 @@
    "date": "2026-12-31",
    "time": "3:00 PM",
    "away": "Brooklyn Nets",
-   "home": "Sacramento Kings"
+   "home": "Sacramento Kings",
+   "away_ml": -187,
+   "home_ml": 157
   },
   {
    "date": "2027-01-01",
