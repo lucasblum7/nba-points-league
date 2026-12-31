@@ -3992,5 +3992,13 @@
   "home": "Detroit Pistons",
   "away_score": 97,
   "home_score": 115
+ },
+ {
+  "id": "401910221",
+  "date": "2026-12-30",
+  "away": "Washington Wizards",
+  "home": "Toronto Raptors",
+  "away_score": 100,
+  "home_score": 113
  }
 ]
