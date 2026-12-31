@@ -4545,8 +4545,8 @@
   "home": "Charlotte Hornets",
   "fav": "San Antonio Spurs",
   "spread": 8.5,
-  "away_ml": -365,
-  "home_ml": 290,
+  "away_ml": -359,
+  "home_ml": 287,
   "book": "DraftKings"
  },
  {
@@ -4575,8 +4575,8 @@
   "home": "Minnesota Timberwolves",
   "fav": "Denver Nuggets",
   "spread": 2.5,
-  "away_ml": -130,
-  "home_ml": 110,
+  "away_ml": -135,
+  "home_ml": 114,
   "book": "DraftKings"
  },
  {
@@ -4595,8 +4595,8 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 2.5,
-  "away_ml": 107,
-  "home_ml": -126,
+  "away_ml": 113,
+  "home_ml": -134,
   "book": "DraftKings"
  },
  {
