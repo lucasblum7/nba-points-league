@@ -3,14 +3,6 @@
  "games": [
   {
    "date": "2026-12-31",
-   "time": "1:00 PM",
-   "away": "Denver Nuggets",
-   "home": "Minnesota Timberwolves",
-   "away_ml": -140,
-   "home_ml": 119
-  },
-  {
-   "date": "2026-12-31",
    "time": "5:00 PM",
    "away": "Los Angeles Lakers",
    "home": "New Orleans Pelicans",
@@ -30,8 +22,8 @@
    "time": "6:00 PM",
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "away_ml": 103,
-   "home_ml": -122
+   "away_ml": 110,
+   "home_ml": -130
   },
   {
    "date": "2026-12-31",
