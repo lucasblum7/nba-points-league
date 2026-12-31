@@ -4603,10 +4603,10 @@
   "date": "2026-12-31",
   "away": "New York Knicks",
   "home": "Phoenix Suns",
-  "fav": "New York Knicks",
-  "spread": 2.5,
-  "away_ml": -135,
-  "home_ml": 114,
+  "fav": "Phoenix Suns",
+  "spread": 1.5,
+  "away_ml": 101,
+  "home_ml": -120,
   "book": "DraftKings"
  },
  {
