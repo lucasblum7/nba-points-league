@@ -602,7 +602,13 @@
   "hot|401910223|3917376|30": "2026-12-30",
   "hot|401910223|3136193|30": "2026-12-30",
   "final|401910223|OJ": "2026-12-30",
-  "final|401910223|Darin": "2026-12-30"
+  "final|401910223|Darin": "2026-12-30",
+  "final|401910224|Rahul": "2026-12-30",
+  "final|401910224|Darin": "2026-12-30",
+  "lead|11|Rahul|Darin|Rahul|2026-12-30": "2026-12-30",
+  "move|Lucas|3|2026-12-30": "2026-12-30",
+  "close|401910225|Parker": "2026-12-30",
+  "close|401910225|Rahul": "2026-12-30"
  },
  "state": {
   "leads": {
@@ -625,13 +631,13 @@
    "10|Parker|Rahul": "Parker",
    "10|Darin|Dom": "Dom",
    "11|Lucas|Parker": "Lucas",
-   "11|Rahul|Darin": "Darin",
+   "11|Rahul|Darin": "Rahul",
    "11|Dom|OJ": "OJ"
   },
   "places": {
    "Darin": 5,
    "Dom": 6,
-   "Lucas": 2,
+   "Lucas": 3,
    "OJ": 1,
    "Parker": 4,
    "Rahul": 2

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T18",
+ "as_of": "2026-12-30T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -83,10 +83,10 @@
    "team": "Boston Celtics",
    "id": "4433188",
    "name": "Devin Carter",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 4.0,
     "min": 6.5,
@@ -100,10 +100,10 @@
    "team": "New Orleans Pelicans",
    "id": "4397136",
    "name": "Saddiq Bey",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 34.0,
     "min": 28.382353,
@@ -117,10 +117,10 @@
    "team": "New Orleans Pelicans",
    "id": "4278104",
    "name": "Michael Porter Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
    "return": "2026-12-31",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 32.935482,
@@ -545,23 +545,6 @@
     "pts": 3.0,
     "reb": 0,
     "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "4871144",
-   "name": "Alperen Sengun",
-   "status": "Day-To-Day",
-   "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 29.0,
-    "min": 33.517242,
-    "pts": 23.172413,
-    "reb": 9.172414,
-    "ast": 7.206897,
     "this_season": true
    }
   },
@@ -1070,12 +1053,29 @@
   },
   {
    "team": "Philadelphia 76ers",
+   "id": "5124612",
+   "name": "VJ Edgecombe",
+   "status": "Day-To-Day",
+   "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 32.0,
+    "min": 34.0625,
+    "pts": 13.46875,
+    "reb": 5.53125,
+    "ast": 4.46875,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Philadelphia 76ers",
    "id": "3059318",
    "name": "Joel Embiid",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 31.652174,
@@ -1106,10 +1106,10 @@
    "team": "Philadelphia 76ers",
    "id": "1966",
    "name": "LeBron James",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 25.0,
     "min": 32.48,
@@ -1530,7 +1530,7 @@
    "status": "Out",
    "comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 33.70968,
@@ -1612,10 +1612,10 @@
    "team": "Washington Wizards",
    "id": "5144126",
    "name": "Will Riley",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
     "min": 14.533334,
@@ -1731,10 +1731,10 @@
    "team": "Toronto Raptors",
    "id": "4395724",
    "name": "Immanuel Quickley",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 32.13793,

@@ -48,23 +48,23 @@
   {
    "id": "401910224",
    "time": "6:00 PM",
-   "state": "in",
-   "detail": "5.9 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "New York Knicks",
    "home": "Utah Jazz",
-   "away_score": 111,
-   "home_score": 108,
+   "away_score": 115,
+   "home_score": 111,
    "cup": false
   },
   {
    "id": "401910225",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "2:30 - 3rd",
+   "detail": "6:49 - 4th",
    "away": "Houston Rockets",
    "home": "Golden State Warriors",
-   "away_score": 80,
-   "home_score": 75,
+   "away_score": 92,
+   "home_score": 92,
    "cup": false
   }
  ]
