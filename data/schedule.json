@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "games": [
   {
    "date": "2026-12-31",
    "time": "12:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Atlanta Hawks",
-   "away_ml": 331,
-   "home_ml": -423
+   "away_ml": 341,
+   "home_ml": -438
   },
   {
    "date": "2026-12-31",
@@ -30,8 +30,8 @@
    "time": "12:00 PM",
    "away": "Orlando Magic",
    "home": "Indiana Pacers",
-   "away_ml": 124,
-   "home_ml": -147
+   "away_ml": 119,
+   "home_ml": -142
   },
   {
    "date": "2026-12-31",
@@ -62,16 +62,16 @@
    "time": "6:00 PM",
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "away_ml": -132,
-   "home_ml": 111
+   "away_ml": -126,
+   "home_ml": 106
   },
   {
    "date": "2026-12-31",
    "time": "3:00 PM",
    "away": "Brooklyn Nets",
    "home": "Sacramento Kings",
-   "away_ml": -177,
-   "home_ml": 148
+   "away_ml": -197,
+   "home_ml": 164
   },
   {
    "date": "2027-01-01",
@@ -666,6 +666,60 @@
    "time": "4:30 PM",
    "away": "Phoenix Suns",
    "home": "Toronto Raptors"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "5:00 PM",
+   "away": "Minnesota Timberwolves",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "6:00 PM",
+   "away": "Memphis Grizzlies",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "4:00 PM",
+   "away": "Dallas Mavericks",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "7:00 PM",
+   "away": "Orlando Magic",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "4:30 PM",
+   "away": "Miami Heat",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "4:00 PM",
+   "away": "Brooklyn Nets",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "7:00 PM",
+   "away": "LA Clippers",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "11:00 AM",
+   "away": "New Orleans Pelicans",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "6:00 PM",
+   "away": "Charlotte Hornets",
+   "home": "Utah Jazz"
   }
  ]
 }

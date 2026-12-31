@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T21",
+ "as_of": "2026-12-31T00",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -433,10 +433,10 @@
    "team": "Golden State Warriors",
    "id": "3975",
    "name": "Stephen Curry",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
    "return": "2027-01-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 28.421053,
@@ -450,10 +450,10 @@
    "team": "Golden State Warriors",
    "id": "6583",
    "name": "Anthony Davis",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
    "return": "2027-01-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 34.51852,
@@ -470,7 +470,7 @@
    "status": "Out",
    "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
    "return": "2027-01-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 24.0,
     "min": 23.25,
@@ -484,10 +484,10 @@
    "team": "Golden State Warriors",
    "id": "3134903",
    "name": "Gary Payton II",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
    "return": "2027-01-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
     "min": 14.7,
@@ -498,13 +498,30 @@
    }
   },
   {
+   "team": "Golden State Warriors",
+   "id": "4709138",
+   "name": "Brandin Podziemski",
+   "status": "Day-To-Day",
+   "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
+   "return": "2027-01-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 33.258064,
+    "pts": 17.0,
+    "reb": 4.645161,
+    "ast": 3.8709676,
+    "this_season": true
+   }
+  },
+  {
    "team": "Houston Rockets",
    "id": "3202",
    "name": "Kevin Durant",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 32.0,
     "min": 33.1875,
@@ -518,10 +535,10 @@
    "team": "Houston Rockets",
    "id": "4433192",
    "name": "Tari Eason",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 24.258064,
@@ -552,10 +569,10 @@
    "team": "Houston Rockets",
    "id": "2991230",
    "name": "Fred VanVleet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 27.0,
     "min": 29.444445,
@@ -1459,10 +1476,10 @@
    "team": "Utah Jazz",
    "id": "4397077",
    "name": "Jaxson Hayes",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 29.0,
     "min": 23.37931,
@@ -1479,7 +1496,7 @@
    "status": "Out",
    "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 12.0,
     "min": 21.0,
@@ -1801,7 +1818,7 @@
    "name": "Lawson Lovering",
    "status": "Day-To-Day",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "return": "2026-12-30",
+   "return": "2027-01-02",
    "fantasy": "GTD",
    "stats": {
     "gp": 7.0,
