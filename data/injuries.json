@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T15",
+ "as_of": "2026-12-30T18",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -132,40 +132,6 @@
   },
   {
    "team": "Chicago Bulls",
-   "id": "4278067",
-   "name": "Nic Claxton",
-   "status": "Day-To-Day",
-   "comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 22.0,
-    "min": 22.227272,
-    "pts": 9.090909,
-    "reb": 5.5454545,
-    "ast": 1.5454545,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
-   "id": "4066650",
-   "name": "Zach Collins",
-   "status": "Day-To-Day",
-   "comment": "Collins (illness) is probable for Wednesday's game against the Celtics.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 20.0,
-    "min": 12.0,
-    "pts": 3.9,
-    "reb": 2.6,
-    "ast": 1.2,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Chicago Bulls",
    "id": "4397189",
    "name": "Jalen Smith",
    "status": "Out",
@@ -203,8 +169,8 @@
    "id": "4683747",
    "name": "Jaylon Tyson",
    "status": "Out",
-   "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
-   "return": "2027-01-02",
+   "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
@@ -447,23 +413,6 @@
    }
   },
   {
-   "team": "Detroit Pistons",
-   "id": "4397882",
-   "name": "Tolu Smith",
-   "status": "Day-To-Day",
-   "comment": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 10.578947,
-    "pts": 3.3157895,
-    "reb": 3.9473684,
-    "ast": 0.57894737,
-    "this_season": true
-   }
-  },
-  {
    "team": "Golden State Warriors",
    "id": "6430",
    "name": "Jimmy Butler III",
@@ -485,7 +434,7 @@
    "id": "3975",
    "name": "Stephen Curry",
    "status": "Out",
-   "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
+   "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
    "return": "2027-01-02",
    "fantasy": "OUT",
    "stats": {
@@ -535,32 +484,15 @@
    "team": "Golden State Warriors",
    "id": "3134903",
    "name": "Gary Payton II",
-   "status": "Day-To-Day",
-   "comment": "Payton (knee) is questionable for Wednesday's game against Houston.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 30.0,
     "min": 14.7,
     "pts": 5.1666665,
     "reb": 2.6333334,
-    "ast": 1.1333333,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "4897262",
-   "name": "Will Richard",
-   "status": "Day-To-Day",
-   "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 30.0,
-    "min": 17.633333,
-    "pts": 5.5333333,
-    "reb": 2.2666667,
     "ast": 1.1333333,
     "this_season": true
    }
@@ -586,10 +518,10 @@
    "team": "Houston Rockets",
    "id": "4433192",
    "name": "Tari Eason",
-   "status": "Day-To-Day",
-   "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 24.258064,
@@ -791,7 +723,7 @@
    "id": "5113969",
    "name": "Cameron Carr",
    "status": "Day-To-Day",
-   "comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
+   "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
@@ -995,8 +927,8 @@
    "id": "5289900",
    "name": "Mohamed Diawara",
    "status": "Out",
-   "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
-   "return": "2027-01-02",
+   "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
+   "return": "2027-01-06",
    "fantasy": "OUT",
    "stats": {
     "gp": 16.0,
@@ -1012,8 +944,8 @@
    "id": "4431823",
    "name": "Miles McBride",
    "status": "Out",
-   "comment": "McBride (groin) is out for Wednesday's game against the Jazz.",
-   "return": "2027-01-06",
+   "comment": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",
+   "return": "2027-01-09",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
@@ -1192,8 +1124,8 @@
    "id": "3155526",
    "name": "Dillon Brooks",
    "status": "Out",
-   "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
-   "return": "2027-01-02",
+   "comment": "Brooks (knee) is out for Wednesday's game against the 76ers.",
+   "return": "2027-01-08",
    "fantasy": "OUT",
    "stats": {
     "gp": 27.0,
@@ -1209,8 +1141,8 @@
    "id": "5041953",
    "name": "Koa Peat",
    "status": "Out",
-   "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
-   "return": "2027-01-02",
+   "comment": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
@@ -1294,9 +1226,9 @@
    "id": "4395650",
    "name": "Leaky Black",
    "status": "Out",
-   "comment": "Black (ankle) won't play in Tuesday's game against the 76ers.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets.",
+   "return": "2027-01-08",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 16.5,
@@ -1308,10 +1240,27 @@
   },
   {
    "team": "Sacramento Kings",
+   "id": "4065732",
+   "name": "De'Andre Hunter",
+   "status": "Day-To-Day",
+   "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 29.0,
+    "min": 33.793102,
+    "pts": 14.103448,
+    "reb": 4.586207,
+    "ast": 2.0344827,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Sacramento Kings",
    "id": "4594327",
    "name": "Keegan Murray",
    "status": "Out",
-   "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+   "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
@@ -1337,10 +1286,10 @@
    "team": "Sacramento Kings",
    "id": "3137259",
    "name": "Gabe Vincent",
-   "status": "Day-To-Day",
-   "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Vincent (knee) is on the inactive list for Thursday's game against the Nets.",
+   "return": "2027-01-15",
+   "fantasy": "OUT",
    "stats": {
     "gp": 14.0,
     "min": 12.071428,
@@ -1389,8 +1338,8 @@
    "id": "4395723",
    "name": "Keldon Johnson",
    "status": "Out",
-   "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-   "return": "2027-01-03",
+   "comment": "Johnson (hamstring) won't play Thursday against the Hornets.",
+   "return": "2027-01-06",
    "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
@@ -1406,8 +1355,8 @@
    "id": "5101845",
    "name": "Jayden Quaintance",
    "status": "Out",
-   "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "return": "2027-01-03",
+   "comment": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": null
   },
@@ -1416,8 +1365,8 @@
    "id": "4433255",
    "name": "Chet Holmgren",
    "status": "Out",
-   "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
-   "return": "2027-01-02",
+   "comment": "Holmgren (knee) is out for Thursday's game against the Heat.",
+   "return": "2027-01-07",
    "fantasy": "OUT",
    "stats": {
     "gp": 3.0,
@@ -1490,23 +1439,6 @@
    }
   },
   {
-   "team": "Oklahoma City Thunder",
-   "id": "4432823",
-   "name": "Jaylin Williams",
-   "status": "Out",
-   "comment": "Williams (illness) is out for Tuesday's game against the Bucks.",
-   "return": "2027-01-06",
-   "fantasy": "OUT",
-   "stats": {
-    "gp": 12.0,
-    "min": 17.25,
-    "pts": 2.75,
-    "reb": 4.0,
-    "ast": 1.4166666,
-    "this_season": true
-   }
-  },
-  {
    "team": "Utah Jazz",
    "id": "4432811",
    "name": "Josh Green",
@@ -1527,10 +1459,10 @@
    "team": "Utah Jazz",
    "id": "4397077",
    "name": "Jaxson Hayes",
-   "status": "Day-To-Day",
-   "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 23.37931,
@@ -1800,7 +1732,7 @@
    "id": "4395724",
    "name": "Immanuel Quickley",
    "status": "Out",
-   "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+   "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
    "return": "2027-01-01",
    "fantasy": "OUT",
    "stats": {
