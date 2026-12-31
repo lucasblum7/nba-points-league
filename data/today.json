@@ -38,33 +38,33 @@
    "id": "401910223",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "9:45 - 3rd",
+   "detail": "3:35 - 3rd",
    "away": "Philadelphia 76ers",
    "home": "Phoenix Suns",
-   "away_score": 65,
-   "home_score": 64,
+   "away_score": 83,
+   "home_score": 78,
    "cup": false
   },
   {
    "id": "401910224",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "6:55 - 3rd",
    "away": "New York Knicks",
    "home": "Utah Jazz",
-   "away_score": 67,
-   "home_score": 57,
+   "away_score": 72,
+   "home_score": 71,
    "cup": false
   },
   {
    "id": "401910225",
    "time": "7:00 PM",
    "state": "in",
-   "detail": "2:51 - 1st",
+   "detail": "7:55 - 2nd",
    "away": "Houston Rockets",
    "home": "Golden State Warriors",
-   "away_score": 20,
-   "home_score": 23,
+   "away_score": 41,
+   "home_score": 41,
    "cup": false
   }
  ]
