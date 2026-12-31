@@ -4064,5 +4064,13 @@
   "home": "Indiana Pacers",
   "away_score": 135,
   "home_score": 110
+ },
+ {
+  "id": "401910230",
+  "date": "2026-12-31",
+  "away": "Denver Nuggets",
+  "home": "Minnesota Timberwolves",
+  "away_score": 123,
+  "home_score": 114
  }
 ]
