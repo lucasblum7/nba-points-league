@@ -4601,6 +4601,16 @@
  },
  {
   "date": "2026-12-31",
+  "away": "New York Knicks",
+  "home": "Phoenix Suns",
+  "fav": "New York Knicks",
+  "spread": 2.5,
+  "away_ml": -131,
+  "home_ml": 111,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-31",
   "away": "Brooklyn Nets",
   "home": "Sacramento Kings",
   "fav": "Brooklyn Nets",
