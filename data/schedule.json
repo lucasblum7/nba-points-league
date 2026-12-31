@@ -11,14 +11,6 @@
   },
   {
    "date": "2026-12-31",
-   "time": "10:00 AM",
-   "away": "San Antonio Spurs",
-   "home": "Charlotte Hornets",
-   "away_ml": -358,
-   "home_ml": 286
-  },
-  {
-   "date": "2026-12-31",
    "time": "12:00 PM",
    "away": "LA Clippers",
    "home": "Cleveland Cavaliers",
@@ -30,8 +22,8 @@
    "time": "12:00 PM",
    "away": "Orlando Magic",
    "home": "Indiana Pacers",
-   "away_ml": 109,
-   "home_ml": -129
+   "away_ml": 105,
+   "home_ml": -125
   },
   {
    "date": "2026-12-31",

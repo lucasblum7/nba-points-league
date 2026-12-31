@@ -3,7 +3,7 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 91.0,
+   "playoffs": 90.9,
    "top6": 76.8,
    "playin": 22.4,
    "proj_w": 47.0,
@@ -78,12 +78,12 @@
     }
    ],
    "injury_wins": -0.4,
-   "sos_rank": 11,
+   "sos_rank": 12,
    "games_left": 49,
    "prev": 0.6
   },
   "Charlotte Hornets": {
-   "playoffs": 17.4,
+   "playoffs": 17.5,
    "top6": 3.7,
    "playin": 46.5,
    "proj_w": 36.2,
@@ -117,7 +117,7 @@
    "prev": 17.7
   },
   "Chicago Bulls": {
-   "playoffs": 7.0,
+   "playoffs": 7.1,
    "top6": 0.8,
    "playin": 25.6,
    "proj_w": 33.6,
@@ -144,7 +144,7 @@
    "prev": 6.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 72.7,
+   "playoffs": 72.8,
    "top6": 38.1,
    "playin": 56.2,
    "proj_w": 42.9,
@@ -200,7 +200,7 @@
     }
    ],
    "injury_wins": -0.1,
-   "sos_rank": 12,
+   "sos_rank": 11,
    "games_left": 51,
    "prev": 74.1
   },
@@ -247,8 +247,8 @@
   },
   "Detroit Pistons": {
    "playoffs": 96.3,
-   "top6": 88.1,
-   "playin": 11.7,
+   "top6": 88.0,
+   "playin": 11.8,
    "proj_w": 48.9,
    "proj_l": 33.1,
    "seed": 4.0,
@@ -275,7 +275,7 @@
     }
    ],
    "injury_wins": -0.6,
-   "sos_rank": 25,
+   "sos_rank": 26,
    "games_left": 49,
    "prev": 96.5
   },
@@ -326,15 +326,15 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 50.3,
-   "top6": 17.6,
+   "playoffs": 49.7,
+   "top6": 17.2,
    "playin": 67.0,
-   "proj_w": 40.3,
-   "proj_l": 41.7,
-   "seed": 8.4,
+   "proj_w": 40.2,
+   "proj_l": 41.8,
+   "seed": 8.5,
    "conf": "East",
    "rating": 0.2,
-   "rating_wins": 41.6,
+   "rating_wins": 41.5,
    "prior_wins": 44.5,
    "last5_margin": 2.2,
    "season_margin": 0.5,
@@ -368,7 +368,7 @@
    "seed": 13.5,
    "conf": "West",
    "rating": -5.8,
-   "rating_wins": 25.5,
+   "rating_wins": 25.4,
    "prior_wins": 30.5,
    "last5_margin": -11.8,
    "season_margin": -7.6,
@@ -396,7 +396,7 @@
   "Los Angeles Lakers": {
    "playoffs": 99.2,
    "top6": 97.4,
-   "playin": 2.5,
+   "playin": 2.6,
    "proj_w": 54.6,
    "proj_l": 27.4,
    "seed": 3.2,
@@ -414,7 +414,7 @@
   },
   "Memphis Grizzlies": {
    "playoffs": 68.8,
-   "top6": 38.5,
+   "top6": 38.4,
    "playin": 56.3,
    "proj_w": 45.4,
    "proj_l": 36.6,
@@ -474,7 +474,7 @@
    "seed": 14.9,
    "conf": "East",
    "rating": -7.4,
-   "rating_wins": 21.1,
+   "rating_wins": 21.2,
    "prior_wins": 25.5,
    "last5_margin": -14.2,
    "season_margin": -11.0,
@@ -581,7 +581,7 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 91.0,
+   "playoffs": 90.9,
    "top6": 72.0,
    "playin": 27.2,
    "proj_w": 46.4,
@@ -608,7 +608,7 @@
    "prev": 92.1
   },
   "Oklahoma City Thunder": {
-   "playoffs": 60.3,
+   "playoffs": 60.2,
    "top6": 25.5,
    "playin": 62.9,
    "proj_w": 43.7,
@@ -656,15 +656,15 @@
    "prev": 61.0
   },
   "Orlando Magic": {
-   "playoffs": 66.1,
-   "top6": 31.1,
-   "playin": 61.6,
+   "playoffs": 66.6,
+   "top6": 31.5,
+   "playin": 61.3,
    "proj_w": 42.2,
    "proj_l": 39.8,
    "seed": 7.4,
    "conf": "East",
    "rating": 0.6,
-   "rating_wins": 42.6,
+   "rating_wins": 42.7,
    "prior_wins": 44.5,
    "last5_margin": 5.2,
    "season_margin": 0.6,
@@ -716,7 +716,7 @@
    "prev": 97.4
   },
   "Phoenix Suns": {
-   "playoffs": 30.3,
+   "playoffs": 30.2,
    "top6": 7.7,
    "playin": 61.7,
    "proj_w": 40.6,
@@ -751,8 +751,8 @@
   },
   "Portland Trail Blazers": {
    "playoffs": 65.0,
-   "top6": 30.9,
-   "playin": 61.1,
+   "top6": 31.0,
+   "playin": 61.0,
    "proj_w": 44.5,
    "proj_l": 37.5,
    "seed": 7.6,
@@ -832,7 +832,7 @@
   "Toronto Raptors": {
    "playoffs": 17.4,
    "top6": 3.0,
-   "playin": 43.2,
+   "playin": 43.3,
    "proj_w": 35.8,
    "proj_l": 46.2,
    "seed": 10.5,
@@ -866,7 +866,7 @@
   "Utah Jazz": {
    "playoffs": 0.3,
    "top6": 0.0,
-   "playin": 1.1,
+   "playin": 1.2,
    "proj_w": 29.0,
    "proj_l": 53.0,
    "seed": 12.2,
@@ -886,7 +886,7 @@
     }
    ],
    "injury_wins": -0.1,
-   "sos_rank": 26,
+   "sos_rank": 25,
    "games_left": 48,
    "prev": 0.0
   },
