@@ -4525,8 +4525,8 @@
   "home": "Utah Jazz",
   "fav": "New York Knicks",
   "spread": 5.5,
-  "away_ml": -213,
-  "home_ml": 177,
+  "away_ml": -224,
+  "home_ml": 186,
   "book": "DraftKings"
  },
  {
@@ -4565,8 +4565,8 @@
   "home": "Indiana Pacers",
   "fav": "Indiana Pacers",
   "spread": 2.5,
-  "away_ml": 117,
-  "home_ml": -139,
+  "away_ml": 118,
+  "home_ml": -140,
   "book": "DraftKings"
  },
  {
@@ -4585,8 +4585,8 @@
   "home": "New Orleans Pelicans",
   "fav": "Los Angeles Lakers",
   "spread": 12.5,
-  "away_ml": -610,
-  "home_ml": 447,
+  "away_ml": -600,
+  "home_ml": 446,
   "book": "DraftKings"
  },
  {
