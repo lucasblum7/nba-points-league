@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T03",
+ "as_of": "2026-12-31T06",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -254,7 +254,7 @@
    "id": "4683688",
    "name": "Dereck Lively II",
    "status": "Out",
-   "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
+   "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
    "return": "2027-01-01",
    "fantasy": "GTD",
    "stats": {
@@ -613,6 +613,23 @@
     "pts": 9.095238,
     "reb": 3.1904762,
     "ast": 2.6190476,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Indiana Pacers",
+   "id": "2530530",
+   "name": "T.J. McConnell",
+   "status": "Day-To-Day",
+   "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 19.0,
+    "min": 15.210526,
+    "pts": 7.0,
+    "reb": 2.3157895,
+    "ast": 4.631579,
     "this_season": true
    }
   },
@@ -1904,6 +1921,23 @@
     "pts": 18.095238,
     "reb": 2.5238094,
     "ast": 4.2380953,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Charlotte Hornets",
+   "id": "4066218",
+   "name": "Grant Williams",
+   "status": "Out",
+   "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 19.0,
+    "min": 21.31579,
+    "pts": 7.894737,
+    "reb": 2.5789473,
+    "ast": 0.7368421,
     "this_season": true
    }
   }
