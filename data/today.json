@@ -59,12 +59,12 @@
   {
    "id": "401910225",
    "time": "7:00 PM",
-   "state": "in",
-   "detail": "2:44 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Houston Rockets",
    "home": "Golden State Warriors",
-   "away_score": 99,
-   "home_score": 102,
+   "away_score": 105,
+   "home_score": 106,
    "cup": false
   }
  ]
