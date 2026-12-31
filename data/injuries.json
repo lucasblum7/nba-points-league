@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T12",
+ "as_of": "2026-12-31T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -39,10 +39,10 @@
    "team": "Atlanta Hawks",
    "id": "3146557",
    "name": "Jock Landale",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
    "return": "2027-01-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 15.947369,
@@ -268,6 +268,23 @@
   },
   {
    "team": "Dallas Mavericks",
+   "id": "4278049",
+   "name": "Daniel Gafford",
+   "status": "Day-To-Day",
+   "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 25.096775,
+    "pts": 10.32258,
+    "reb": 6.322581,
+    "ast": 2.096774,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
    "id": "5105806",
    "name": "Jett Howard",
    "status": "Out",
@@ -332,6 +349,23 @@
     "reb": 5.285714,
     "ast": 1.8571428,
     "this_season": false
+   }
+  },
+  {
+   "team": "Dallas Mavericks",
+   "id": "3138160",
+   "name": "Caleb Martin",
+   "status": "Day-To-Day",
+   "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 24.0,
+    "min": 23.791666,
+    "pts": 7.7916665,
+    "reb": 3.5,
+    "ast": 2.75,
+    "this_season": true
    }
   },
   {
@@ -569,32 +603,15 @@
    "team": "Golden State Warriors",
    "id": "4709138",
    "name": "Brandin Podziemski",
-   "status": "Day-To-Day",
-   "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
-   "return": "2027-01-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+   "return": "2027-01-15",
+   "fantasy": "OUT",
    "stats": {
     "gp": 32.0,
     "min": 33.3125,
     "pts": 17.28125,
     "reb": 4.625,
-    "ast": 3.8125,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "3202",
-   "name": "Kevin Durant",
-   "status": "Day-To-Day",
-   "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 32.0,
-    "min": 33.1875,
-    "pts": 21.3125,
-    "reb": 4.71875,
     "ast": 3.8125,
     "this_season": true
    }
@@ -630,23 +647,6 @@
     "pts": 3.0,
     "reb": 0,
     "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Houston Rockets",
-   "id": "2991230",
-   "name": "Fred VanVleet",
-   "status": "Day-To-Day",
-   "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 29.444445,
-    "pts": 11.962963,
-    "reb": 2.5555556,
-    "ast": 5.5185184,
     "this_season": true
    }
   },
@@ -722,10 +722,10 @@
    "team": "LA Clippers",
    "id": "5075626",
    "name": "Baba Miller",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 12.653846,
@@ -827,7 +827,7 @@
    "status": "Out",
    "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 26.0,
     "min": 27.73077,
@@ -841,10 +841,10 @@
    "team": "Milwaukee Bucks",
    "id": "4591725",
    "name": "Ryan Rollins",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
    "return": "2027-01-01",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 26.161291,
@@ -992,6 +992,40 @@
   },
   {
    "team": "New York Knicks",
+   "id": "3934719",
+   "name": "OG Anunoby",
+   "status": "Out",
+   "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 27.0,
+    "min": 33.48148,
+    "pts": 16.037037,
+    "reb": 5.5185184,
+    "ast": 2.1851852,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "3934672",
+   "name": "Jalen Brunson",
+   "status": "Day-To-Day",
+   "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 32.0,
+    "min": 35.5625,
+    "pts": 25.65625,
+    "reb": 3.0,
+    "ast": 6.0625,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
    "id": "5289900",
    "name": "Mohamed Diawara",
    "status": "Out",
@@ -1038,6 +1072,23 @@
     "pts": 1.25,
     "reb": 0,
     "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New York Knicks",
+   "id": "3914044",
+   "name": "Landry Shamet",
+   "status": "Out",
+   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 29.0,
+    "min": 28.068966,
+    "pts": 11.172414,
+    "reb": 2.3793104,
+    "ast": 1.8275862,
     "this_season": true
    }
   },
@@ -1630,9 +1681,9 @@
    "id": "5174563",
    "name": "Kyshawn George",
    "status": "Out",
-   "comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "comment": "George (right groin strain) is out for Friday's game against the Spurs.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 31.0,
     "min": 33.70968,
@@ -1698,7 +1749,7 @@
    "id": "5144126",
    "name": "Will Riley",
    "status": "Day-To-Day",
-   "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+   "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
    "return": "2027-01-01",
    "fantasy": "GTD",
    "stats": {
@@ -1707,6 +1758,23 @@
     "pts": 5.4333334,
     "reb": 1.5,
     "ast": 0.76666665,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Washington Wizards",
+   "id": "5160992",
+   "name": "Alex Sarr",
+   "status": "Day-To-Day",
+   "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 33.0,
+    "min": 26.90909,
+    "pts": 11.121212,
+    "reb": 6.060606,
+    "ast": 1.5454545,
     "this_season": true
    }
   },
@@ -1810,6 +1878,23 @@
     "reb": 1.3333334,
     "ast": 0.95238096,
     "this_season": false
+   }
+  },
+  {
+   "team": "Toronto Raptors",
+   "id": "3134908",
+   "name": "Jakob Poeltl",
+   "status": "Day-To-Day",
+   "comment": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 28.0,
+    "min": 26.142857,
+    "pts": 11.0,
+    "reb": 7.428571,
+    "ast": 1.75,
+    "this_season": true
    }
   },
   {
@@ -1979,10 +2064,10 @@
    "team": "Charlotte Hornets",
    "id": "4066218",
    "name": "Grant Williams",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
    "return": "2027-01-02",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 19.0,
     "min": 21.31579,
