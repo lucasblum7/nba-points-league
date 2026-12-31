@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T09",
+ "as_of": "2026-12-31T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -32,6 +32,23 @@
     "pts": 19.666666,
     "reb": 8.857142,
     "ast": 6.1904764,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Atlanta Hawks",
+   "id": "3146557",
+   "name": "Jock Landale",
+   "status": "Out",
+   "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 19.0,
+    "min": 15.947369,
+    "pts": 7.0526314,
+    "reb": 4.5263157,
+    "ast": 1.7894737,
     "this_season": true
    }
   },
@@ -101,7 +118,7 @@
    "id": "4397136",
    "name": "Saddiq Bey",
    "status": "Day-To-Day",
-   "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+   "comment": "Bey (illness) is questionable for Thursday's game against the Lakers.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
@@ -115,10 +132,27 @@
   },
   {
    "team": "New Orleans Pelicans",
+   "id": "4277813",
+   "name": "Herbert Jones",
+   "status": "Day-To-Day",
+   "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
+   "return": "2026-12-31",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 33.0,
+    "min": 23.272728,
+    "pts": 5.3636365,
+    "reb": 2.5757575,
+    "ast": 1.3939394,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New Orleans Pelicans",
    "id": "4278104",
    "name": "Michael Porter Jr.",
    "status": "Day-To-Day",
-   "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+   "comment": "Porter (illness) is questionable for Thursday's game against the Lakers.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
@@ -127,6 +161,23 @@
     "pts": 19.032259,
     "reb": 6.903226,
     "ast": 1.9354838,
+    "this_season": true
+   }
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "id": "4395628",
+   "name": "Zion Williamson",
+   "status": "Out",
+   "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 31.0,
+    "min": 33.64516,
+    "pts": 22.161291,
+    "reb": 5.387097,
+    "ast": 2.8709676,
     "this_season": true
    }
   },
@@ -237,9 +288,9 @@
    "id": "6442",
    "name": "Kyrie Irving",
    "status": "Out",
-   "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 20.0,
     "min": 30.8,
@@ -272,8 +323,8 @@
    "name": "Dereck Lively II",
    "status": "Out",
    "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 7.0,
     "min": 16.428572,
@@ -621,8 +672,8 @@
    "id": "4592829",
    "name": "Quenton Jackson",
    "status": "Out",
-   "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-   "return": "2027-03-02",
+   "comment": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
+   "return": "2027-03-22",
    "fantasy": "OUT",
    "stats": {
     "gp": 21.0,
@@ -630,23 +681,6 @@
     "pts": 9.095238,
     "reb": 3.1904762,
     "ast": 2.6190476,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Indiana Pacers",
-   "id": "2530530",
-   "name": "T.J. McConnell",
-   "status": "Day-To-Day",
-   "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 19.0,
-    "min": 15.210526,
-    "pts": 7.0,
-    "reb": 2.3157895,
-    "ast": 4.631579,
     "this_season": true
    }
   },
@@ -686,29 +720,12 @@
   },
   {
    "team": "LA Clippers",
-   "id": "4396907",
-   "name": "Darius Garland",
-   "status": "Out",
-   "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 28.0,
-    "min": 31.357143,
-    "pts": 18.892857,
-    "reb": 2.0357144,
-    "ast": 6.785714,
-    "this_season": true
-   }
-  },
-  {
-   "team": "LA Clippers",
    "id": "5075626",
    "name": "Baba Miller",
-   "status": "Day-To-Day",
-   "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "return": "2027-01-01",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 12.653846,
@@ -736,36 +753,53 @@
    }
   },
   {
-   "team": "LA Clippers",
-   "id": "5254165",
-   "name": "Keaton Wagler",
+   "team": "Los Angeles Lakers",
+   "id": "4433136",
+   "name": "Walker Kessler",
    "status": "Day-To-Day",
-   "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
+   "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
-    "gp": 31.0,
-    "min": 21.774193,
-    "pts": 11.645162,
-    "reb": 3.451613,
-    "ast": 2.419355,
+    "gp": 32.0,
+    "min": 31.84375,
+    "pts": 12.0625,
+    "reb": 11.375,
+    "ast": 2.03125,
     "this_season": true
    }
   },
   {
    "team": "Los Angeles Lakers",
-   "id": "5113969",
-   "name": "Cameron Carr",
+   "id": "4702972",
+   "name": "Chris Manon",
    "status": "Day-To-Day",
-   "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com.",
+   "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+   "return": "2027-01-03",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 2.0,
+    "min": 3.5,
+    "pts": 1.0,
+    "reb": 0.5,
+    "ast": 0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Miami Heat",
+   "id": "2528210",
+   "name": "Tim Hardaway Jr.",
+   "status": "Day-To-Day",
+   "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City.",
    "return": "2026-12-31",
    "fantasy": "GTD",
    "stats": {
-    "gp": 11.0,
-    "min": 6.5454545,
-    "pts": 3.3636363,
-    "reb": 1.0,
-    "ast": 0.27272728,
+    "gp": 18.0,
+    "min": 14.0,
+    "pts": 5.4444447,
+    "reb": 1.3888888,
+    "ast": 0.7222222,
     "this_season": true
    }
   },
@@ -1293,33 +1327,16 @@
    "team": "Sacramento Kings",
    "id": "4065732",
    "name": "De'Andre Hunter",
-   "status": "Day-To-Day",
-   "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 33.793102,
     "pts": 14.103448,
     "reb": 4.586207,
     "ast": 2.0344827,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Sacramento Kings",
-   "id": "4594327",
-   "name": "Keegan Murray",
-   "status": "Out",
-   "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
-   "return": "2026-12-31",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 17.0,
-    "min": 30.647058,
-    "pts": 10.764706,
-    "reb": 4.5882354,
-    "ast": 1.5294118,
     "this_season": true
    }
   },
@@ -1661,23 +1678,6 @@
   },
   {
    "team": "Washington Wizards",
-   "id": "5105841",
-   "name": "Felix Okpara",
-   "status": "Day-To-Day",
-   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-   "return": "2026-12-30",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 5.0,
-    "min": 2.0,
-    "pts": 1.4,
-    "reb": 0.4,
-    "ast": 0,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
    "id": "3102531",
    "name": "Kristaps Porzingis",
    "status": "Out",
@@ -1817,7 +1817,7 @@
    "id": "4395724",
    "name": "Immanuel Quickley",
    "status": "Day-To-Day",
-   "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
+   "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
    "return": "2027-01-01",
    "fantasy": "GTD",
    "stats": {

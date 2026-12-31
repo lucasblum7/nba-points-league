@@ -4535,8 +4535,8 @@
   "home": "Atlanta Hawks",
   "fav": "Atlanta Hawks",
   "spread": 11.5,
-  "away_ml": 370,
-  "home_ml": -481,
+  "away_ml": 393,
+  "home_ml": -517,
   "book": "DraftKings"
  },
  {
@@ -4554,9 +4554,9 @@
   "away": "LA Clippers",
   "home": "Cleveland Cavaliers",
   "fav": "Cleveland Cavaliers",
-  "spread": 11.5,
-  "away_ml": 407,
-  "home_ml": -539,
+  "spread": 10.5,
+  "away_ml": 359,
+  "home_ml": -464,
   "book": "DraftKings"
  },
  {
