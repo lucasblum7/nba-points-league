@@ -2,20 +2,12 @@
  "as_of": "2026-12-30",
  "games": [
   {
-   "date": "2026-12-30",
-   "time": "7:00 PM",
-   "away": "Houston Rockets",
-   "home": "Golden State Warriors",
-   "away_ml": -222,
-   "home_ml": 184
-  },
-  {
    "date": "2026-12-31",
    "time": "12:00 PM",
    "away": "Milwaukee Bucks",
    "home": "Atlanta Hawks",
-   "away_ml": 310,
-   "home_ml": -393
+   "away_ml": 320,
+   "home_ml": -407
   },
   {
    "date": "2026-12-31",
@@ -46,8 +38,8 @@
    "time": "1:00 PM",
    "away": "Denver Nuggets",
    "home": "Minnesota Timberwolves",
-   "away_ml": -124,
-   "home_ml": 105
+   "away_ml": -130,
+   "home_ml": 110
   },
   {
    "date": "2026-12-31",
@@ -76,8 +68,8 @@
    "time": "3:00 PM",
    "away": "Brooklyn Nets",
    "home": "Sacramento Kings",
-   "away_ml": -181,
-   "home_ml": 152
+   "away_ml": -176,
+   "home_ml": 148
   },
   {
    "date": "2027-01-01",
