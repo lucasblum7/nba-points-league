@@ -4578,5 +4578,25 @@
   "away_ml": -113,
   "home_ml": -104,
   "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-31",
+  "away": "Los Angeles Lakers",
+  "home": "New Orleans Pelicans",
+  "fav": "Los Angeles Lakers",
+  "spread": 12.5,
+  "away_ml": -610,
+  "home_ml": 447,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2026-12-31",
+  "away": "Miami Heat",
+  "home": "Oklahoma City Thunder",
+  "fav": "Oklahoma City Thunder",
+  "spread": 2.5,
+  "away_ml": 116,
+  "home_ml": -137,
+  "book": "DraftKings"
  }
 ]
