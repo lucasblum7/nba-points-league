@@ -4,12 +4,12 @@
   {
    "id": "401910220",
    "time": "4:00 PM",
-   "state": "pre",
-   "detail": "12/30 - 7:00 PM EST",
+   "state": "in",
+   "detail": "9:30 - 1st",
    "away": "New Orleans Pelicans",
    "home": "Detroit Pistons",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 3,
+   "home_score": 5,
    "cup": false
   },
   {
