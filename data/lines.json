@@ -4627,7 +4627,17 @@
   "spread": 16.5,
   "away_ml": 740,
   "home_ml": -1180,
-  "book": "DraftKings"
+  "book": "Draft Kings"
+ },
+ {
+  "date": "2027-01-01",
+  "away": "Philadelphia 76ers",
+  "home": "Milwaukee Bucks",
+  "fav": "Philadelphia 76ers",
+  "spread": 11.5,
+  "away_ml": -610,
+  "home_ml": 447,
+  "book": "Draft Kings"
  },
  {
   "date": "2027-01-01",
@@ -4637,6 +4647,6 @@
   "spread": 7.5,
   "away_ml": -285,
   "home_ml": 233,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  }
 ]
