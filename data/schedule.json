@@ -14,8 +14,8 @@
    "time": "5:30 PM",
    "away": "Dallas Mavericks",
    "home": "Houston Rockets",
-   "away_ml": 720,
-   "home_ml": -1140
+   "away_ml": 600,
+   "home_ml": -880
   },
   {
    "date": "2027-01-01",
@@ -38,16 +38,16 @@
    "time": "6:30 PM",
    "away": "Boston Celtics",
    "home": "Utah Jazz",
-   "away_ml": -295,
-   "home_ml": 240
+   "away_ml": -308,
+   "home_ml": 249
   },
   {
    "date": "2027-01-01",
    "time": "2:00 PM",
    "away": "San Antonio Spurs",
    "home": "Washington Wizards",
-   "away_ml": -940,
-   "home_ml": 630
+   "away_ml": -820,
+   "home_ml": 567
   },
   {
    "date": "2027-01-02",
