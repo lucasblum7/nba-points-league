@@ -71,33 +71,33 @@
    "id": "401910232",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "8:17 - 3rd",
+   "detail": "2:13 - 3rd",
    "away": "Los Angeles Lakers",
    "home": "New Orleans Pelicans",
-   "away_score": 78,
-   "home_score": 65,
+   "away_score": 86,
+   "home_score": 74,
    "cup": false
   },
   {
    "id": "401910233",
    "time": "5:00 PM",
    "state": "in",
-   "detail": "9:24 - 3rd",
+   "detail": "4:19 - 3rd",
    "away": "Miami Heat",
    "home": "Oklahoma City Thunder",
-   "away_score": 59,
-   "home_score": 66,
+   "away_score": 74,
+   "home_score": 78,
    "cup": false
   },
   {
    "id": "401910234",
    "time": "6:00 PM",
    "state": "in",
-   "detail": "3:46 - 1st",
+   "detail": "9:17 - 2nd",
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "away_score": 21,
-   "home_score": 20,
+   "away_score": 30,
+   "home_score": 36,
    "cup": false
   }
  ]

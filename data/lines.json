@@ -4625,8 +4625,8 @@
   "home": "Houston Rockets",
   "fav": "Houston Rockets",
   "spread": 16.5,
-  "away_ml": 740,
-  "home_ml": -1180,
+  "away_ml": 720,
+  "home_ml": -1140,
   "book": "Draft Kings"
  },
  {
@@ -4645,8 +4645,8 @@
   "home": "Utah Jazz",
   "fav": "Boston Celtics",
   "spread": 7.5,
-  "away_ml": -285,
-  "home_ml": 233,
+  "away_ml": -295,
+  "home_ml": 240,
   "book": "Draft Kings"
  }
 ]
