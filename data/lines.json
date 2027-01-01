@@ -4624,7 +4624,7 @@
   "away": "Orlando Magic",
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
-  "spread": 7.5,
+  "spread": 6.5,
   "away_ml": 212,
   "home_ml": -259,
   "book": "DraftKings"
@@ -4675,8 +4675,8 @@
   "home": "Washington Wizards",
   "fav": "San Antonio Spurs",
   "spread": 12.5,
-  "away_ml": -690,
-  "home_ml": 498,
+  "away_ml": -660,
+  "home_ml": 481,
   "book": "DraftKings"
  }
 ]
