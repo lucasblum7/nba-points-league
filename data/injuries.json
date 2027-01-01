@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T06",
+ "as_of": "2027-01-01T09",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -579,23 +579,6 @@
     "pts": 28.421053,
     "reb": 4.105263,
     "ast": 3.9473684,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Golden State Warriors",
-   "id": "6583",
-   "name": "Anthony Davis",
-   "status": "Day-To-Day",
-   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-   "return": "2027-01-02",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 27.0,
-    "min": 34.51852,
-    "pts": 24.222221,
-    "reb": 11.259259,
-    "ast": 2.4444444,
     "this_season": true
    }
   },

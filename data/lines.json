@@ -4624,10 +4624,10 @@
   "away": "Orlando Magic",
   "home": "Detroit Pistons",
   "fav": "Detroit Pistons",
-  "spread": 6.5,
+  "spread": 7.5,
   "away_ml": 212,
   "home_ml": -259,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4637,7 +4637,7 @@
   "spread": 13.5,
   "away_ml": 531,
   "home_ml": -750,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4647,7 +4647,7 @@
   "spread": 13.5,
   "away_ml": -700,
   "home_ml": 503,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4657,7 +4657,7 @@
   "spread": 9.5,
   "away_ml": 319,
   "home_ml": -405,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4667,7 +4667,7 @@
   "spread": 8.5,
   "away_ml": -348,
   "home_ml": 278,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4677,6 +4677,6 @@
   "spread": 12.5,
   "away_ml": -690,
   "home_ml": 498,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
