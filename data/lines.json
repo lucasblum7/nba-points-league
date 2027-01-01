@@ -4655,8 +4655,8 @@
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
   "spread": 7.5,
-  "away_ml": 270,
-  "home_ml": -336,
+  "away_ml": 282,
+  "home_ml": -352,
   "book": "DraftKings"
  },
  {
@@ -4667,6 +4667,16 @@
   "spread": 7.5,
   "away_ml": -295,
   "home_ml": 240,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-01",
+  "away": "San Antonio Spurs",
+  "home": "Washington Wizards",
+  "fav": "San Antonio Spurs",
+  "spread": 13.5,
+  "away_ml": -940,
+  "home_ml": 630,
   "book": "DraftKings"
  }
 ]
