@@ -3,8 +3,8 @@
  "sims": 5000,
  "teams": {
   "Atlanta Hawks": {
-   "playoffs": 92.5,
-   "top6": 77.4,
+   "playoffs": 92.6,
+   "top6": 77.3,
    "playin": 22.3,
    "proj_w": 47.3,
    "proj_l": 34.7,
@@ -40,8 +40,8 @@
    "playoffs": 100.0,
    "top6": 100.0,
    "playin": 0.0,
-   "proj_w": 59.9,
-   "proj_l": 22.1,
+   "proj_w": 60.0,
+   "proj_l": 22.0,
    "seed": 1.1,
    "conf": "East",
    "rating": 6.8,
@@ -137,12 +137,12 @@
    "prev": 6.5
   },
   "Cleveland Cavaliers": {
-   "playoffs": 76.0,
-   "top6": 39.3,
-   "playin": 56.4,
+   "playoffs": 75.9,
+   "top6": 39.2,
+   "playin": 56.6,
    "proj_w": 43.2,
    "proj_l": 38.8,
-   "seed": 6.9,
+   "seed": 7.0,
    "conf": "East",
    "rating": 1.7,
    "rating_wins": 45.5,
@@ -171,7 +171,7 @@
    "prev": 74.5
   },
   "Dallas Mavericks": {
-   "playoffs": 70.4,
+   "playoffs": 70.5,
    "top6": 44.7,
    "playin": 50.8,
    "proj_w": 45.8,
@@ -201,7 +201,7 @@
     {
      "name": "Dereck Lively II",
      "status": "Out",
-     "games": 1,
+     "games": 2,
      "impact": 0.1,
      "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
     }
@@ -273,9 +273,9 @@
    "prev": 96.5
   },
   "Golden State Warriors": {
-   "playoffs": 21.4,
+   "playoffs": 21.5,
    "top6": 5.2,
-   "playin": 52.5,
+   "playin": 52.6,
    "proj_w": 39.4,
    "proj_l": 42.6,
    "seed": 9.7,
@@ -406,16 +406,24 @@
    "prior_wins": 46.5,
    "last5_margin": -2.6,
    "season_margin": 4.5,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Walker Kessler",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.69,
+     "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 10,
    "games_left": 49,
    "prev": 99.2
   },
   "Memphis Grizzlies": {
    "playoffs": 69.3,
-   "top6": 39.9,
-   "playin": 54.8,
+   "top6": 40.0,
+   "playin": 54.7,
    "proj_w": 45.2,
    "proj_l": 36.8,
    "seed": 7.2,
@@ -447,9 +455,9 @@
    "prev": 68.4
   },
   "Miami Heat": {
-   "playoffs": 91.7,
-   "top6": 76.5,
-   "playin": 22.9,
+   "playoffs": 91.6,
+   "top6": 76.4,
+   "playin": 23.0,
    "proj_w": 47.1,
    "proj_l": 34.9,
    "seed": 4.9,
@@ -567,6 +575,20 @@
      "games": 1,
      "impact": 3.99,
      "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
+    },
+    {
+     "name": "Michael Porter Jr.",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.44,
+     "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
+    },
+    {
+     "name": "Herbert Jones",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.03,
+     "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
     }
    ],
    "injury_wins": -0.1,
@@ -575,12 +597,12 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 91.2,
-   "top6": 71.6,
-   "playin": 27.8,
+   "playoffs": 91.3,
+   "top6": 71.9,
+   "playin": 27.5,
    "proj_w": 46.4,
    "proj_l": 35.6,
-   "seed": 5.3,
+   "seed": 5.2,
    "conf": "East",
    "rating": 2.9,
    "rating_wins": 48.7,
@@ -616,8 +638,8 @@
    "prev": 92.1
   },
   "Oklahoma City Thunder": {
-   "playoffs": 62.6,
-   "top6": 27.2,
+   "playoffs": 62.7,
+   "top6": 27.3,
    "playin": 61.7,
    "proj_w": 43.7,
    "proj_l": 38.3,
@@ -724,12 +746,12 @@
    "prev": 97.4
   },
   "Phoenix Suns": {
-   "playoffs": 31.6,
-   "top6": 8.3,
-   "playin": 64.4,
+   "playoffs": 31.3,
+   "top6": 8.1,
+   "playin": 64.2,
    "proj_w": 40.7,
    "proj_l": 41.3,
-   "seed": 9.2,
+   "seed": 9.3,
    "conf": "West",
    "rating": -0.2,
    "rating_wins": 40.3,
@@ -750,17 +772,24 @@
      "games": 4,
      "impact": 2.66,
      "comment": "Brooks (knee) is out for Wednesday's game against the 76ers."
+    },
+    {
+     "name": "Dejounte Murray",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.87,
+     "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
     }
    ],
-   "injury_wins": -0.5,
+   "injury_wins": -0.6,
    "sos_rank": 16,
    "games_left": 49,
    "prev": 29.3
   },
   "Portland Trail Blazers": {
-   "playoffs": 66.9,
+   "playoffs": 67.0,
    "top6": 32.9,
-   "playin": 59.6,
+   "playin": 59.7,
    "proj_w": 44.6,
    "proj_l": 37.4,
    "seed": 7.5,
@@ -838,7 +867,7 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 19.0,
+   "playoffs": 19.1,
    "top6": 3.3,
    "playin": 45.1,
    "proj_w": 36.0,
@@ -891,9 +920,30 @@
      "games": 2,
      "impact": 2.63,
      "comment": "Peterson (adductor) will be re-evaluated in one week."
+    },
+    {
+     "name": "Ace Bailey",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.38,
+     "comment": "Bailey (hip) won't play in Friday's game against the Celtics."
+    },
+    {
+     "name": "Jusuf Nurkic",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.7,
+     "comment": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+    },
+    {
+     "name": "Jaxson Hayes",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.45,
+     "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 25,
    "games_left": 48,
    "prev": 0.0
@@ -931,7 +981,7 @@
      "status": "Out",
      "games": 7,
      "impact": 1.41,
-     "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins"
+     "comment": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN."
     },
     {
      "name": "Moses Moody",
