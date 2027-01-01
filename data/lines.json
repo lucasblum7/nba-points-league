@@ -4585,9 +4585,9 @@
   "home": "New Orleans Pelicans",
   "fav": "Los Angeles Lakers",
   "spread": 11.5,
-  "away_ml": -589,
-  "home_ml": 438,
-  "book": "Draft Kings"
+  "away_ml": -610,
+  "home_ml": 451,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-31",
@@ -4595,9 +4595,9 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 2.5,
-  "away_ml": 110,
-  "home_ml": -130,
-  "book": "Draft Kings"
+  "away_ml": 114,
+  "home_ml": -135,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-31",
@@ -4605,9 +4605,9 @@
   "home": "Phoenix Suns",
   "fav": "New York Knicks",
   "spread": 1.5,
-  "away_ml": -117,
-  "home_ml": -101,
-  "book": "Draft Kings"
+  "away_ml": -119,
+  "home_ml": 101,
+  "book": "DraftKings"
  },
  {
   "date": "2026-12-31",
@@ -4627,6 +4627,6 @@
   "spread": 16.5,
   "away_ml": 730,
   "home_ml": -1160,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
