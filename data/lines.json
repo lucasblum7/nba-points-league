@@ -4654,9 +4654,9 @@
   "away": "LA Clippers",
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
-  "spread": 10.5,
-  "away_ml": 319,
-  "home_ml": -405,
+  "spread": 9.5,
+  "away_ml": 302,
+  "home_ml": -382,
   "book": "DraftKings"
  },
  {
