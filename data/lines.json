@@ -4587,7 +4587,7 @@
   "spread": 10.5,
   "away_ml": -524,
   "home_ml": 398,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-31",
@@ -4597,17 +4597,17 @@
   "spread": 2.5,
   "away_ml": 110,
   "home_ml": -130,
-  "book": "DraftKings"
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-31",
   "away": "New York Knicks",
   "home": "Phoenix Suns",
-  "fav": "Phoenix Suns",
+  "fav": "New York Knicks",
   "spread": 1.5,
-  "away_ml": 110,
-  "home_ml": -130,
-  "book": "DraftKings"
+  "away_ml": -117,
+  "home_ml": -101,
+  "book": "Draft Kings"
  },
  {
   "date": "2026-12-31",

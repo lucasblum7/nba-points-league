@@ -6,8 +6,8 @@
    "time": "5:00 PM",
    "away": "Los Angeles Lakers",
    "home": "New Orleans Pelicans",
-   "away_ml": -566,
-   "home_ml": 424
+   "away_ml": -524,
+   "home_ml": 398
   },
   {
    "date": "2026-12-31",
@@ -22,16 +22,8 @@
    "time": "6:00 PM",
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "away_ml": 110,
-   "home_ml": -130
-  },
-  {
-   "date": "2026-12-31",
-   "time": "3:00 PM",
-   "away": "Brooklyn Nets",
-   "home": "Sacramento Kings",
-   "away_ml": -204,
-   "home_ml": 170
+   "away_ml": -117,
+   "home_ml": -101
   },
   {
    "date": "2027-01-01",
