@@ -4072,5 +4072,13 @@
   "home": "Minnesota Timberwolves",
   "away_score": 123,
   "home_score": 114
+ },
+ {
+  "id": "401910231",
+  "date": "2026-12-31",
+  "away": "Brooklyn Nets",
+  "home": "Sacramento Kings",
+  "away_score": 129,
+  "home_score": 105
  }
 ]
