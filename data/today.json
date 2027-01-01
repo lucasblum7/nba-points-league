@@ -92,12 +92,12 @@
   {
    "id": "401910234",
    "time": "6:00 PM",
-   "state": "in",
-   "detail": "4:22 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "away_score": 95,
-   "home_score": 114,
+   "away_score": 102,
+   "home_score": 121,
    "cup": false
   }
  ]
