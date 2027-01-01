@@ -4627,7 +4627,7 @@
   "spread": 6.5,
   "away_ml": 212,
   "home_ml": -259,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4637,7 +4637,7 @@
   "spread": 13.5,
   "away_ml": 510,
   "home_ml": -710,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4647,7 +4647,7 @@
   "spread": 12.5,
   "away_ml": -545,
   "home_ml": 411,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4657,7 +4657,7 @@
   "spread": 9.5,
   "away_ml": 302,
   "home_ml": -382,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4667,7 +4667,7 @@
   "spread": 8.5,
   "away_ml": -298,
   "home_ml": 242,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-01",
@@ -4677,6 +4677,6 @@
   "spread": 12.5,
   "away_ml": -534,
   "home_ml": 404,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
