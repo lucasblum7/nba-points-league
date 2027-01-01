@@ -4074,6 +4074,22 @@
   "home_score": 114
  },
  {
+  "id": "401910232",
+  "date": "2026-12-31",
+  "away": "Los Angeles Lakers",
+  "home": "New Orleans Pelicans",
+  "away_score": 116,
+  "home_score": 111
+ },
+ {
+  "id": "401910233",
+  "date": "2026-12-31",
+  "away": "Miami Heat",
+  "home": "Oklahoma City Thunder",
+  "away_score": 109,
+  "home_score": 114
+ },
+ {
   "id": "401910231",
   "date": "2026-12-31",
   "away": "Brooklyn Nets",

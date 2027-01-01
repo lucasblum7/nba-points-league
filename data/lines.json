@@ -4646,7 +4646,17 @@
   "fav": "Philadelphia 76ers",
   "spread": 11.5,
   "away_ml": -610,
-  "home_ml": 447,
+  "home_ml": 446,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-01",
+  "away": "LA Clippers",
+  "home": "Toronto Raptors",
+  "fav": "Toronto Raptors",
+  "spread": 7.5,
+  "away_ml": 270,
+  "home_ml": -336,
   "book": "DraftKings"
  },
  {
