@@ -4,7 +4,7 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 93.0,
-   "top6": 79.6,
+   "top6": 79.5,
    "playin": 20.0,
    "proj_w": 47.4,
    "proj_l": 34.6,
@@ -40,8 +40,8 @@
    "playoffs": 100.0,
    "top6": 100.0,
    "playin": 0.0,
-   "proj_w": 60.0,
-   "proj_l": 22.0,
+   "proj_w": 59.9,
+   "proj_l": 22.1,
    "seed": 1.1,
    "conf": "East",
    "rating": 6.8,
@@ -49,8 +49,23 @@
    "prior_wins": 51.5,
    "last5_margin": 16.2,
    "season_margin": 10.5,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Jayson Tatum",
+     "status": "Out",
+     "games": 1,
+     "impact": 5.83,
+     "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+    },
+    {
+     "name": "Mitchell Robinson",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.4,
+     "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 17,
    "games_left": 49,
    "prev": 100.0
@@ -61,7 +76,7 @@
    "playin": 6.0,
    "proj_w": 29.7,
    "proj_l": 52.3,
-   "seed": 12.8,
+   "seed": 12.9,
    "conf": "East",
    "rating": -4.9,
    "rating_wins": 27.7,
@@ -83,9 +98,9 @@
    "prev": 1.1
   },
   "Charlotte Hornets": {
-   "playoffs": 16.1,
+   "playoffs": 16.0,
    "top6": 2.9,
-   "playin": 43.6,
+   "playin": 43.4,
    "proj_w": 35.6,
    "proj_l": 46.4,
    "seed": 10.5,
@@ -112,7 +127,7 @@
   "Chicago Bulls": {
    "playoffs": 6.4,
    "top6": 0.8,
-   "playin": 27.9,
+   "playin": 27.7,
    "proj_w": 33.8,
    "proj_l": 48.2,
    "seed": 11.4,
@@ -137,12 +152,12 @@
    "prev": 7.4
   },
   "Cleveland Cavaliers": {
-   "playoffs": 75.3,
-   "top6": 40.0,
+   "playoffs": 75.2,
+   "top6": 39.9,
    "playin": 55.8,
    "proj_w": 43.1,
    "proj_l": 38.9,
-   "seed": 6.9,
+   "seed": 7.0,
    "conf": "East",
    "rating": 1.6,
    "rating_wins": 45.4,
@@ -240,7 +255,7 @@
   },
   "Detroit Pistons": {
    "playoffs": 97.0,
-   "top6": 89.7,
+   "top6": 89.6,
    "playin": 10.2,
    "proj_w": 49.2,
    "proj_l": 32.8,
@@ -326,9 +341,9 @@
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 36.6,
+   "playoffs": 36.5,
    "top6": 10.1,
-   "playin": 64.6,
+   "playin": 64.5,
    "proj_w": 38.7,
    "proj_l": 43.3,
    "seed": 9.2,
@@ -363,8 +378,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 22.2,
-   "proj_l": 59.8,
+   "proj_w": 22.1,
+   "proj_l": 59.9,
    "seed": 13.5,
    "conf": "West",
    "rating": -5.8,
@@ -381,11 +396,25 @@
      "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
+     "name": "Darius Garland",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.42,
+     "comment": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports."
+    },
+    {
      "name": "Bradley Beal",
      "status": "Out",
      "games": 2,
      "impact": 0.17,
      "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
+    },
+    {
+     "name": "Baba Miller",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.08,
+     "comment": "Miller (foot) is out for Friday's game against Toronto."
     }
    ],
    "injury_wins": -0.3,
@@ -448,7 +477,7 @@
   },
   "Miami Heat": {
    "playoffs": 90.7,
-   "top6": 72.6,
+   "top6": 72.5,
    "playin": 26.5,
    "proj_w": 46.4,
    "proj_l": 35.6,
@@ -469,8 +498,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 19.4,
-   "proj_l": 62.6,
+   "proj_w": 19.3,
+   "proj_l": 62.7,
    "seed": 14.9,
    "conf": "East",
    "rating": -7.6,
@@ -492,9 +521,16 @@
      "games": 2,
      "impact": 2.47,
      "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
+    },
+    {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.07,
+     "comment": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers."
     }
    ],
-   "injury_wins": -0.2,
+   "injury_wins": -0.3,
    "sos_rank": 30,
    "games_left": 47,
    "prev": 0.0
@@ -567,9 +603,9 @@
    "prev": 0.0
   },
   "New York Knicks": {
-   "playoffs": 89.9,
-   "top6": 65.8,
-   "playin": 33.2,
+   "playoffs": 89.8,
+   "top6": 65.7,
+   "playin": 33.3,
    "proj_w": 45.6,
    "proj_l": 36.4,
    "seed": 5.6,
@@ -642,9 +678,9 @@
    "prev": 64.6
   },
   "Orlando Magic": {
-   "playoffs": 75.1,
+   "playoffs": 75.0,
    "top6": 43.1,
-   "playin": 52.8,
+   "playin": 52.7,
    "proj_w": 43.3,
    "proj_l": 38.7,
    "seed": 6.8,
@@ -683,11 +719,11 @@
    "prev": 75.8
   },
   "Philadelphia 76ers": {
-   "playoffs": 97.8,
-   "top6": 92.1,
-   "playin": 7.7,
-   "proj_w": 49.8,
-   "proj_l": 32.2,
+   "playoffs": 97.9,
+   "top6": 92.3,
+   "playin": 7.5,
+   "proj_w": 49.9,
+   "proj_l": 32.1,
    "seed": 3.6,
    "conf": "East",
    "rating": 1.8,
@@ -785,8 +821,8 @@
    "playoffs": 100.0,
    "top6": 100.0,
    "playin": 0.0,
-   "proj_w": 63.2,
-   "proj_l": 18.8,
+   "proj_w": 63.1,
+   "proj_l": 18.9,
    "seed": 1.2,
    "conf": "West",
    "rating": 7.9,
@@ -803,25 +839,39 @@
      "comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
     },
     {
+     "name": "Stephon Castle",
+     "status": "Out",
+     "games": 1,
+     "impact": 3.67,
+     "comment": "Castle is out for Friday's game against the Wizards due to rest."
+    },
+    {
      "name": "Keldon Johnson",
      "status": "Out",
      "games": 2,
      "impact": 1.07,
-     "comment": "Johnson (hamstring) won't play Thursday against the Hornets."
+     "comment": "Johnson (hamstring) is out for Friday's game against the Wizards."
+    },
+    {
+     "name": "Julian Champagnie",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.43,
+     "comment": "Champagnie is out for Friday's game against the Wizards due to rest."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 4,
    "games_left": 46,
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 20.3,
-   "top6": 3.4,
-   "playin": 47.4,
-   "proj_w": 36.0,
-   "proj_l": 46.0,
-   "seed": 10.4,
+   "playoffs": 20.5,
+   "top6": 3.5,
+   "playin": 47.8,
+   "proj_w": 36.1,
+   "proj_l": 45.9,
+   "seed": 10.3,
    "conf": "East",
    "rating": -0.5,
    "rating_wins": 39.8,
@@ -852,9 +902,9 @@
   "Utah Jazz": {
    "playoffs": 0.2,
    "top6": 0.0,
-   "playin": 0.8,
-   "proj_w": 28.9,
-   "proj_l": 53.1,
+   "playin": 0.9,
+   "proj_w": 29.0,
+   "proj_l": 53.0,
    "seed": 12.2,
    "conf": "West",
    "rating": -3.6,
@@ -900,9 +950,9 @@
   "Washington Wizards": {
    "playoffs": 1.0,
    "top6": 0.1,
-   "playin": 4.3,
-   "proj_w": 29.2,
-   "proj_l": 52.8,
+   "playin": 4.5,
+   "proj_w": 29.3,
+   "proj_l": 52.7,
    "seed": 13.0,
    "conf": "East",
    "rating": -4.8,

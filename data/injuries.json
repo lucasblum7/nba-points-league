@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T09",
+ "as_of": "2027-01-01T12",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -100,10 +100,10 @@
    "team": "Boston Celtics",
    "id": "4433188",
    "name": "Devin Carter",
-   "status": "Day-To-Day",
-   "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 4.0,
     "min": 6.5,
@@ -117,10 +117,10 @@
    "team": "Boston Celtics",
    "id": "4351852",
    "name": "Mitchell Robinson",
-   "status": "Day-To-Day",
-   "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 19.038462,
@@ -134,10 +134,10 @@
    "team": "Boston Celtics",
    "id": "4065648",
    "name": "Jayson Tatum",
-   "status": "Day-To-Day",
-   "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "return": "2027-01-02",
+   "fantasy": "OUT",
    "stats": {
     "gp": 30.0,
     "min": 35.033333,
@@ -668,6 +668,23 @@
    }
   },
   {
+   "team": "Houston Rockets",
+   "id": "2990992",
+   "name": "Marcus Smart",
+   "status": "Day-To-Day",
+   "comment": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
+   "return": "2027-01-01",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 27.0,
+    "min": 22.518518,
+    "pts": 7.3333335,
+    "reb": 2.5925925,
+    "ast": 2.8148148,
+    "this_season": true
+   }
+  },
+  {
    "team": "Indiana Pacers",
    "id": "4396993",
    "name": "Tyrese Haliburton",
@@ -737,12 +754,29 @@
   },
   {
    "team": "LA Clippers",
+   "id": "4396907",
+   "name": "Darius Garland",
+   "status": "Out",
+   "comment": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 29.0,
+    "min": 31.241379,
+    "pts": 19.034483,
+    "reb": 2.0,
+    "ast": 6.6896553,
+    "this_season": true
+   }
+  },
+  {
+   "team": "LA Clippers",
    "id": "5075626",
    "name": "Baba Miller",
-   "status": "Day-To-Day",
-   "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Miller (foot) is out for Friday's game against Toronto.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 12.653846,
@@ -842,9 +876,9 @@
    "id": "3134907",
    "name": "Kyle Kuzma",
    "status": "Out",
-   "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "comment": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 26.0,
     "min": 27.73077,
@@ -859,7 +893,7 @@
    "id": "4591725",
    "name": "Ryan Rollins",
    "status": "Day-To-Day",
-   "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
+   "comment": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
    "return": "2027-01-01",
    "fantasy": "GTD",
    "stats": {
@@ -912,7 +946,7 @@
    "status": "Out",
    "comment": "Clark (hamstring) is out for Thursday's game against Denver.",
    "return": "2027-01-05",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 17.0,
     "min": 14.235294,
@@ -1381,7 +1415,7 @@
    "status": "Out",
    "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets.",
    "return": "2027-01-08",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 24.0,
     "min": 16.5,
@@ -1454,6 +1488,40 @@
   },
   {
    "team": "San Antonio Spurs",
+   "id": "4845367",
+   "name": "Stephon Castle",
+   "status": "Out",
+   "comment": "Castle is out for Friday's game against the Wizards due to rest.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 35.0,
+    "min": 31.542856,
+    "pts": 17.942858,
+    "reb": 4.9714284,
+    "ast": 7.0571427,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
+   "id": "4592479",
+   "name": "Julian Champagnie",
+   "status": "Out",
+   "comment": "Champagnie is out for Friday's game against the Wizards due to rest.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 36.0,
+    "min": 28.88889,
+    "pts": 10.555555,
+    "reb": 4.9166665,
+    "ast": 1.6666666,
+    "this_season": true
+   }
+  },
+  {
+   "team": "San Antonio Spurs",
    "id": "4066259",
    "name": "De'Aaron Fox",
    "status": "Out",
@@ -1474,9 +1542,9 @@
    "id": "4395723",
    "name": "Keldon Johnson",
    "status": "Out",
-   "comment": "Johnson (hamstring) won't play Thursday against the Hornets.",
+   "comment": "Johnson (hamstring) is out for Friday's game against the Wizards.",
    "return": "2027-01-06",
-   "fantasy": "GTD",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 23.28,
@@ -2056,8 +2124,8 @@
    "name": "Richie Saunders",
    "status": "Out",
    "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
-   "return": "2027-01-18",
-   "fantasy": "OUT",
+   "return": "2027-01-02",
+   "fantasy": "GTD",
    "stats": null
   },
   {
