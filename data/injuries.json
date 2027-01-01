@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T12",
+ "as_of": "2027-01-01T15",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -39,10 +39,10 @@
    "team": "Atlanta Hawks",
    "id": "3146557",
    "name": "Jock Landale",
-   "status": "Day-To-Day",
-   "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
-   "return": "2027-01-02",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Landale (knee) is listed as out ahead of Saturday's game against Dallas.",
+   "return": "2027-01-04",
+   "fantasy": "OUT",
    "stats": {
     "gp": 19.0,
     "min": 15.947369,
@@ -169,7 +169,7 @@
    "id": "4278104",
    "name": "Michael Porter Jr.",
    "status": "Day-To-Day",
-   "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
+   "comment": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
    "return": "2027-01-02",
    "fantasy": "GTD",
    "stats": {
@@ -217,6 +217,23 @@
   },
   {
    "team": "Chicago Bulls",
+   "id": "4871145",
+   "name": "Josh Giddey",
+   "status": "Day-To-Day",
+   "comment": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers.",
+   "return": "2027-01-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 28.483871,
+    "pts": 10.451612,
+    "reb": 6.7419353,
+    "ast": 8.870968,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Chicago Bulls",
    "id": "4397189",
    "name": "Jalen Smith",
    "status": "Out",
@@ -229,6 +246,23 @@
     "pts": 12.833333,
     "reb": 7.5,
     "ast": 2.375,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "id": "4066328",
+   "name": "Jarrett Allen",
+   "status": "Day-To-Day",
+   "comment": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets.",
+   "return": "2027-01-02",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 31.0,
+    "min": 28.225807,
+    "pts": 13.032258,
+    "reb": 8.32258,
+    "ast": 1.8709677,
     "this_season": true
    }
   },
@@ -254,8 +288,8 @@
    "id": "4683747",
    "name": "Jaylon Tyson",
    "status": "Out",
-   "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers.",
-   "return": "2027-01-07",
+   "comment": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
+   "return": "2027-01-02",
    "fantasy": "GTD",
    "stats": {
     "gp": 17.0,
@@ -442,8 +476,8 @@
    "name": "Rui Hachimura",
    "status": "Out",
    "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
-   "return": "2027-01-02",
-   "fantasy": "GTD",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 25.0,
     "min": 29.6,
@@ -978,9 +1012,9 @@
    "id": "4592492",
    "name": "Bones Hyland",
    "status": "Out",
-   "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets.",
-   "return": "2027-01-02",
-   "fantasy": "GTD",
+   "comment": "Hyland (ankle) is out for Saturday's game against the Pacers.",
+   "return": "2027-01-05",
+   "fantasy": "OUT",
    "stats": {
     "gp": 29.0,
     "min": 17.896551,
@@ -1012,9 +1046,9 @@
    "id": "4432847",
    "name": "Terrence Shannon Jr.",
    "status": "Out",
-   "comment": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-   "return": "2027-01-05",
-   "fantasy": "OUT",
+   "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers.",
+   "return": "2027-01-02",
+   "fantasy": "GTD",
    "stats": {
     "gp": 23.0,
     "min": 24.782608,
@@ -1850,33 +1884,16 @@
    "team": "Washington Wizards",
    "id": "5144126",
    "name": "Will Riley",
-   "status": "Day-To-Day",
-   "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
+   "status": "Out",
+   "comment": "Riley (head) is listed as out for Friday's game against the Spurs.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
    "stats": {
     "gp": 30.0,
     "min": 14.533334,
     "pts": 5.4333334,
     "reb": 1.5,
     "ast": 0.76666665,
-    "this_season": true
-   }
-  },
-  {
-   "team": "Washington Wizards",
-   "id": "5160992",
-   "name": "Alex Sarr",
-   "status": "Day-To-Day",
-   "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-   "return": "2027-01-01",
-   "fantasy": "GTD",
-   "stats": {
-    "gp": 33.0,
-    "min": 26.90909,
-    "pts": 11.121212,
-    "reb": 6.060606,
-    "ast": 1.5454545,
     "this_season": true
    }
   },
@@ -2055,9 +2072,9 @@
    "id": "5231919",
    "name": "Karim Lopez",
    "status": "Out",
-   "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
-   "return": "2027-01-05",
-   "fantasy": "OUT",
+   "comment": "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest of the regular season, Michael Scotto of HoopsHype.com reports.",
+   "return": "2027-07-01",
+   "fantasy": "OFS",
    "stats": {
     "gp": 7.0,
     "min": 3.0,

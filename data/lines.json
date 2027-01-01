@@ -4655,8 +4655,8 @@
   "home": "Toronto Raptors",
   "fav": "Toronto Raptors",
   "spread": 9.5,
-  "away_ml": 302,
-  "home_ml": -382,
+  "away_ml": 310,
+  "home_ml": -392,
   "book": "DraftKings"
  },
  {
@@ -4665,8 +4665,8 @@
   "home": "Utah Jazz",
   "fav": "Boston Celtics",
   "spread": 8.5,
-  "away_ml": -309,
-  "home_ml": 250,
+  "away_ml": -324,
+  "home_ml": 261,
   "book": "DraftKings"
  },
  {
