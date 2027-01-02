@@ -4,12 +4,12 @@
   {
    "id": "401910235",
    "time": "2:00 PM",
-   "state": "in",
-   "detail": "2:11 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "San Antonio Spurs",
    "home": "Washington Wizards",
-   "away_score": 117,
-   "home_score": 95,
+   "away_score": 120,
+   "home_score": 101,
    "cup": false
   },
   {
