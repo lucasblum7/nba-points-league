@@ -4106,6 +4106,22 @@
   "home_score": 105
  },
  {
+  "id": "401910236",
+  "date": "2027-01-01",
+  "away": "Orlando Magic",
+  "home": "Detroit Pistons",
+  "away_score": 104,
+  "home_score": 119
+ },
+ {
+  "id": "401910237",
+  "date": "2027-01-01",
+  "away": "LA Clippers",
+  "home": "Toronto Raptors",
+  "away_score": 95,
+  "home_score": 130
+ },
+ {
   "id": "401910235",
   "date": "2027-01-01",
   "away": "San Antonio Spurs",
