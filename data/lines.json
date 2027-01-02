@@ -4725,8 +4725,8 @@
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
   "spread": 8.5,
-  "away_ml": 260,
-  "home_ml": -322,
+  "away_ml": 268,
+  "home_ml": -334,
   "book": "DraftKings"
  },
  {
@@ -4744,9 +4744,9 @@
   "away": "Miami Heat",
   "home": "New Orleans Pelicans",
   "fav": "Miami Heat",
-  "spread": 5.5,
-  "away_ml": -225,
-  "home_ml": 186,
+  "spread": 6.5,
+  "away_ml": -238,
+  "home_ml": 196,
   "book": "DraftKings"
  },
  {
@@ -4756,7 +4756,7 @@
   "fav": "Oklahoma City Thunder",
   "spread": 11.5,
   "away_ml": 427,
-  "home_ml": -571,
+  "home_ml": -570,
   "book": "DraftKings"
  },
  {
