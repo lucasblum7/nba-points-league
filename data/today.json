@@ -49,22 +49,22 @@
    "id": "401910239",
    "time": "5:30 PM",
    "state": "in",
-   "detail": "8:50 - 4th",
+   "detail": "3:04 - 4th",
    "away": "Dallas Mavericks",
    "home": "Houston Rockets",
-   "away_score": 99,
-   "home_score": 80,
+   "away_score": 109,
+   "home_score": 97,
    "cup": false
   },
   {
    "id": "401910240",
    "time": "6:30 PM",
    "state": "in",
-   "detail": "2:52 - 2nd",
+   "detail": "Halftime",
    "away": "Boston Celtics",
    "home": "Utah Jazz",
-   "away_score": 56,
-   "home_score": 55,
+   "away_score": 74,
+   "home_score": 64,
    "cup": false
   }
  ]
