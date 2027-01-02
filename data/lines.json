@@ -4694,7 +4694,7 @@
   "away": "Cleveland Cavaliers",
   "home": "Charlotte Hornets",
   "fav": "Cleveland Cavaliers",
-  "spread": 3.5,
+  "spread": 2.5,
   "away_ml": -147,
   "home_ml": 124,
   "book": "DraftKings"
@@ -4724,9 +4724,9 @@
   "away": "Brooklyn Nets",
   "home": "Golden State Warriors",
   "fav": "Golden State Warriors",
-  "spread": 8.5,
-  "away_ml": 268,
-  "home_ml": -334,
+  "spread": 7.5,
+  "away_ml": 260,
+  "home_ml": -322,
   "book": "DraftKings"
  },
  {
@@ -4745,8 +4745,8 @@
   "home": "New Orleans Pelicans",
   "fav": "Miami Heat",
   "spread": 6.5,
-  "away_ml": -249,
-  "home_ml": 205,
+  "away_ml": -264,
+  "home_ml": 216,
   "book": "DraftKings"
  },
  {
