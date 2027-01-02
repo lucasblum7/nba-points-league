@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T18",
+ "as_of": "2027-01-01T21",
  "players": [
   {
    "team": "Atlanta Hawks",
@@ -110,6 +110,23 @@
     "pts": 0,
     "reb": 2.0,
     "ast": 1.0,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Boston Celtics",
+   "id": "4251",
+   "name": "Paul George",
+   "status": "Day-To-Day",
+   "comment": "",
+   "return": "",
+   "fantasy": "",
+   "stats": {
+    "gp": 27.0,
+    "min": 30.555555,
+    "pts": 18.777779,
+    "reb": 4.888889,
+    "ast": 3.6666667,
     "this_season": true
    }
   },
@@ -472,6 +489,23 @@
   },
   {
    "team": "Denver Nuggets",
+   "id": "2991139",
+   "name": "Kris Dunn",
+   "status": "Suspension",
+   "comment": "Dunn (suspension) won't play in Saturday's game versus the Knicks.",
+   "return": "2027-01-03",
+   "fantasy": "OUT",
+   "stats": {
+    "gp": 32.0,
+    "min": 23.90625,
+    "pts": 5.875,
+    "reb": 3.71875,
+    "ast": 3.84375,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Denver Nuggets",
    "id": "4066648",
    "name": "Rui Hachimura",
    "status": "Out",
@@ -579,6 +613,23 @@
     "pts": 2.0,
     "reb": 0.6666667,
     "ast": 0.33333334,
+    "this_season": true
+   }
+  },
+  {
+   "team": "Detroit Pistons",
+   "id": "4278562",
+   "name": "Paul Reed",
+   "status": "Day-To-Day",
+   "comment": "Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+   "return": "2027-01-03",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 27.0,
+    "min": 24.185184,
+    "pts": 10.666667,
+    "reb": 6.851852,
+    "ast": 1.962963,
     "this_season": true
    }
   },
@@ -818,6 +869,23 @@
     "reb": 3.0333333,
     "ast": 2.2666667,
     "this_season": false
+   }
+  },
+  {
+   "team": "LA Clippers",
+   "id": "4398390",
+   "name": "Jalen Pickett",
+   "status": "Day-To-Day",
+   "comment": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+   "return": "2027-01-03",
+   "fantasy": "GTD",
+   "stats": {
+    "gp": 13.0,
+    "min": 11.769231,
+    "pts": 4.3846154,
+    "reb": 1.0769231,
+    "ast": 2.8461537,
+    "this_season": true
    }
   },
   {
@@ -1524,10 +1592,10 @@
    "team": "San Antonio Spurs",
    "id": "4845367",
    "name": "Stephon Castle",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Castle is out for Friday's game against the Wizards due to rest.",
    "return": "2027-01-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 35.0,
     "min": 31.542856,
@@ -1541,10 +1609,10 @@
    "team": "San Antonio Spurs",
    "id": "4592479",
    "name": "Julian Champagnie",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Champagnie is out for Friday's game against the Wizards due to rest.",
    "return": "2027-01-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 36.0,
     "min": 28.88889,
@@ -1819,7 +1887,7 @@
    "status": "Out",
    "comment": "George (right groin strain) is out for Friday's game against the Spurs.",
    "return": "2027-01-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 31.0,
     "min": 33.70968,
@@ -1884,10 +1952,10 @@
    "team": "Washington Wizards",
    "id": "5144126",
    "name": "Will Riley",
-   "status": "Out",
+   "status": "Day-To-Day",
    "comment": "Riley (head) is listed as out for Friday's game against the Spurs.",
    "return": "2027-01-03",
-   "fantasy": "OUT",
+   "fantasy": "GTD",
    "stats": {
     "gp": 30.0,
     "min": 14.533334,

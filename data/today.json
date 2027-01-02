@@ -59,12 +59,12 @@
   {
    "id": "401910240",
    "time": "6:30 PM",
-   "state": "in",
-   "detail": "5:04 - 4th",
+   "state": "post",
+   "detail": "Final",
    "away": "Boston Celtics",
    "home": "Utah Jazz",
-   "away_score": 111,
-   "home_score": 97,
+   "away_score": 121,
+   "home_score": 107,
    "cup": false
   }
  ]
