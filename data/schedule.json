@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "games": [
   {
    "date": "2027-01-02",
@@ -54,16 +54,16 @@
    "time": "4:00 PM",
    "away": "Miami Heat",
    "home": "New Orleans Pelicans",
-   "away_ml": -238,
-   "home_ml": 196
+   "away_ml": -249,
+   "home_ml": 205
   },
   {
    "date": "2027-01-02",
    "time": "5:00 PM",
    "away": "Utah Jazz",
    "home": "Oklahoma City Thunder",
-   "away_ml": 427,
-   "home_ml": -572
+   "away_ml": 453,
+   "home_ml": -620
   },
   {
    "date": "2027-01-02",
@@ -680,6 +680,42 @@
    "time": "4:30 PM",
    "away": "Miami Heat",
    "home": "Toronto Raptors"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "4:00 PM",
+   "away": "Brooklyn Nets",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "6:00 PM",
+   "away": "Charlotte Hornets",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "5:30 PM",
+   "away": "Detroit Pistons",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "5:00 PM",
+   "away": "Cleveland Cavaliers",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "4:30 PM",
+   "away": "Dallas Mavericks",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "9:30 AM",
+   "away": "Minnesota Timberwolves",
+   "home": "Philadelphia 76ers"
   }
  ]
 }

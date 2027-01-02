@@ -1,42 +1,6 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "games": [
-  {
-   "date": "2027-01-01",
-   "time": "4:30 PM",
-   "away": "Orlando Magic",
-   "home": "Detroit Pistons"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "5:30 PM",
-   "away": "Dallas Mavericks",
-   "home": "Houston Rockets"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "5:00 PM",
-   "away": "Philadelphia 76ers",
-   "home": "Milwaukee Bucks"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "4:30 PM",
-   "away": "LA Clippers",
-   "home": "Toronto Raptors"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "6:30 PM",
-   "away": "Boston Celtics",
-   "home": "Utah Jazz"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "2:00 PM",
-   "away": "San Antonio Spurs",
-   "home": "Washington Wizards"
-  },
   {
    "date": "2027-01-02",
    "time": "4:30 PM",
