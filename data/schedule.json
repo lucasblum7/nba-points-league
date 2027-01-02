@@ -63,7 +63,7 @@
    "away": "Utah Jazz",
    "home": "Oklahoma City Thunder",
    "away_ml": 427,
-   "home_ml": -570
+   "home_ml": -572
   },
   {
    "date": "2027-01-02",
@@ -78,8 +78,8 @@
    "time": "7:00 PM",
    "away": "Boston Celtics",
    "home": "Portland Trail Blazers",
-   "away_ml": -130,
-   "home_ml": 110
+   "away_ml": -124,
+   "home_ml": 104
   },
   {
    "date": "2027-01-03",
