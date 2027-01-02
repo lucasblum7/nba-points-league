@@ -4681,6 +4681,16 @@
  },
  {
   "date": "2027-01-02",
+  "away": "Dallas Mavericks",
+  "home": "Atlanta Hawks",
+  "fav": "Atlanta Hawks",
+  "spread": 6.5,
+  "away_ml": 196,
+  "home_ml": -237,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
   "away": "Cleveland Cavaliers",
   "home": "Charlotte Hornets",
   "fav": "Cleveland Cavaliers",
@@ -4737,6 +4747,16 @@
   "spread": 5.5,
   "away_ml": -225,
   "home_ml": 186,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
+  "away": "Utah Jazz",
+  "home": "Oklahoma City Thunder",
+  "fav": "Oklahoma City Thunder",
+  "spread": 11.5,
+  "away_ml": 427,
+  "home_ml": -571,
   "book": "DraftKings"
  },
  {
