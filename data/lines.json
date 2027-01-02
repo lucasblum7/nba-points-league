@@ -4711,6 +4711,16 @@
  },
  {
   "date": "2027-01-02",
+  "away": "Brooklyn Nets",
+  "home": "Golden State Warriors",
+  "fav": "Golden State Warriors",
+  "spread": 9.5,
+  "away_ml": 281,
+  "home_ml": -351,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
   "away": "Minnesota Timberwolves",
   "home": "Indiana Pacers",
   "fav": "Minnesota Timberwolves",
