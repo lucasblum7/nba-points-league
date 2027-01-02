@@ -4,8 +4,8 @@
  "teams": {
   "Atlanta Hawks": {
    "playoffs": 93.3,
-   "top6": 78.5,
-   "playin": 21.0,
+   "top6": 78.4,
+   "playin": 21.1,
    "proj_w": 47.2,
    "proj_l": 34.8,
    "seed": 4.8,
@@ -78,15 +78,15 @@
    "prev": 100.0
   },
   "Brooklyn Nets": {
-   "playoffs": 0.9,
+   "playoffs": 1.0,
    "top6": 0.1,
-   "playin": 6.4,
+   "playin": 6.7,
    "proj_w": 29.6,
    "proj_l": 52.4,
-   "seed": 12.9,
+   "seed": 12.8,
    "conf": "East",
    "rating": -5.0,
-   "rating_wins": 27.4,
+   "rating_wins": 27.5,
    "prior_wins": 24.5,
    "last5_margin": 0.0,
    "season_margin": -3.7,
@@ -105,11 +105,11 @@
    "prev": 1.1
   },
   "Charlotte Hornets": {
-   "playoffs": 15.6,
+   "playoffs": 15.5,
    "top6": 2.6,
-   "playin": 44.4,
-   "proj_w": 35.6,
-   "proj_l": 46.4,
+   "playin": 44.5,
+   "proj_w": 35.7,
+   "proj_l": 46.3,
    "seed": 10.5,
    "conf": "East",
    "rating": -1.8,
@@ -160,8 +160,8 @@
   },
   "Cleveland Cavaliers": {
    "playoffs": 76.8,
-   "top6": 41.8,
-   "playin": 54.5,
+   "top6": 41.6,
+   "playin": 54.6,
    "proj_w": 43.3,
    "proj_l": 38.7,
    "seed": 6.8,
@@ -186,11 +186,11 @@
    "prev": 75.7
   },
   "Dallas Mavericks": {
-   "playoffs": 71.1,
-   "top6": 45.6,
-   "playin": 49.0,
-   "proj_w": 46.1,
-   "proj_l": 35.9,
+   "playoffs": 70.7,
+   "top6": 44.9,
+   "playin": 49.6,
+   "proj_w": 46.0,
+   "proj_l": 36.0,
    "seed": 6.9,
    "conf": "West",
    "rating": 0.2,
@@ -199,6 +199,13 @@
    "last5_margin": 12.2,
    "season_margin": 3.1,
    "injuries": [
+    {
+     "name": "Cooper Flagg",
+     "status": "Out",
+     "games": 1,
+     "impact": 6.14,
+     "comment": "Flagg (arm) won't play in Friday's game against Houston."
+    },
     {
      "name": "P.J. Washington",
      "status": "Out",
@@ -214,22 +221,22 @@
      "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
     },
     {
-     "name": "Dereck Lively II",
+     "name": "Daniel Gafford",
      "status": "Out",
-     "games": 2,
-     "impact": 0.1,
-     "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
+     "games": 1,
+     "impact": 1.64,
+     "comment": "Gafford (knee) is listed as out for Friday's game against the Rockets."
     }
    ],
-   "injury_wins": -0.1,
+   "injury_wins": -0.2,
    "sos_rank": 12,
    "games_left": 51,
    "prev": 69.8
   },
   "Denver Nuggets": {
-   "playoffs": 97.7,
-   "top6": 91.4,
-   "playin": 8.5,
+   "playoffs": 97.6,
+   "top6": 91.3,
+   "playin": 8.6,
    "proj_w": 52.0,
    "proj_l": 30.0,
    "seed": 4.2,
@@ -245,14 +252,14 @@
      "status": "Out",
      "games": 1,
      "impact": 2.29,
-     "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com."
+     "comment": "Hachimura (illness) is listed as out for Saturday's game versus New York."
     },
     {
-     "name": "Trevon Brazile",
+     "name": "Derrick Jones Jr.",
      "status": "Out",
-     "games": 2,
-     "impact": 0.24,
-     "comment": "Brazile (thumb) has been ruled out for Monday's game against Minnesota."
+     "games": 1,
+     "impact": 1.27,
+     "comment": "Jones (adductor) is listed as out for Saturday's game versus the Knicks."
     }
    ],
    "injury_wins": -0.1,
@@ -295,15 +302,15 @@
    "prev": 97.3
   },
   "Golden State Warriors": {
-   "playoffs": 20.9,
-   "top6": 5.0,
-   "playin": 49.5,
-   "proj_w": 39.6,
-   "proj_l": 42.4,
+   "playoffs": 20.5,
+   "top6": 4.7,
+   "playin": 49.2,
+   "proj_w": 39.5,
+   "proj_l": 42.5,
    "seed": 9.8,
    "conf": "West",
    "rating": -1.0,
-   "rating_wins": 38.3,
+   "rating_wins": 38.2,
    "prior_wins": 39.5,
    "last5_margin": -2.8,
    "season_margin": -0.7,
@@ -321,19 +328,26 @@
      "games": 6,
      "impact": 1.93,
      "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice"
+    },
+    {
+     "name": "De'Anthony Melton",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.33,
+     "comment": "Melton (knee) has been ruled out for Saturday's game against Brooklyn."
     }
    ],
-   "injury_wins": -0.6,
+   "injury_wins": -0.7,
    "sos_rank": 15,
    "games_left": 48,
    "prev": 19.5
   },
   "Houston Rockets": {
-   "playoffs": 99.8,
-   "top6": 99.1,
-   "playin": 0.9,
-   "proj_w": 56.7,
-   "proj_l": 25.3,
+   "playoffs": 99.9,
+   "top6": 99.2,
+   "playin": 0.8,
+   "proj_w": 56.8,
+   "proj_l": 25.2,
    "seed": 2.6,
    "conf": "West",
    "rating": 6.5,
@@ -341,14 +355,22 @@
    "prior_wins": 48.5,
    "last5_margin": -2.2,
    "season_margin": 7.3,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "Marcus Smart",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.59,
+     "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com."
+    }
+   ],
+   "injury_wins": -0.0,
    "sos_rank": 26,
    "games_left": 49,
    "prev": 99.9
   },
   "Indiana Pacers": {
-   "playoffs": 35.8,
+   "playoffs": 35.9,
    "top6": 9.4,
    "playin": 64.7,
    "proj_w": 38.5,
@@ -385,8 +407,8 @@
    "playoffs": 0.0,
    "top6": 0.0,
    "playin": 0.0,
-   "proj_w": 22.1,
-   "proj_l": 59.9,
+   "proj_w": 22.2,
+   "proj_l": 59.8,
    "seed": 13.5,
    "conf": "West",
    "rating": -5.8,
@@ -449,8 +471,8 @@
    "prev": 99.4
   },
   "Memphis Grizzlies": {
-   "playoffs": 66.9,
-   "top6": 38.7,
+   "playoffs": 67.2,
+   "top6": 38.9,
    "playin": 55.5,
    "proj_w": 45.3,
    "proj_l": 36.7,
@@ -483,8 +505,8 @@
    "prev": 67.2
   },
   "Miami Heat": {
-   "playoffs": 91.2,
-   "top6": 74.5,
+   "playoffs": 91.3,
+   "top6": 74.6,
    "playin": 24.7,
    "proj_w": 46.5,
    "proj_l": 35.5,
@@ -530,6 +552,13 @@
      "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
     },
     {
+     "name": "Ryan Rollins",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.13,
+     "comment": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia."
+    },
+    {
      "name": "Kyle Kuzma",
      "status": "Out",
      "games": 1,
@@ -543,9 +572,9 @@
    "prev": 0.0
   },
   "Minnesota Timberwolves": {
-   "playoffs": 79.6,
-   "top6": 51.0,
-   "playin": 46.3,
+   "playoffs": 79.7,
+   "top6": 51.3,
+   "playin": 46.0,
    "proj_w": 46.6,
    "proj_l": 35.4,
    "seed": 6.6,
@@ -611,8 +640,8 @@
   },
   "New York Knicks": {
    "playoffs": 89.0,
-   "top6": 65.1,
-   "playin": 33.5,
+   "top6": 65.3,
+   "playin": 33.3,
    "proj_w": 45.5,
    "proj_l": 36.5,
    "seed": 5.6,
@@ -637,9 +666,9 @@
    "prev": 88.9
   },
   "Oklahoma City Thunder": {
-   "playoffs": 64.0,
-   "top6": 29.0,
-   "playin": 61.4,
+   "playoffs": 64.1,
+   "top6": 29.2,
+   "playin": 61.5,
    "proj_w": 44.3,
    "proj_l": 37.7,
    "seed": 7.8,
@@ -686,8 +715,8 @@
   },
   "Orlando Magic": {
    "playoffs": 74.5,
-   "top6": 41.3,
-   "playin": 54.7,
+   "top6": 41.4,
+   "playin": 54.6,
    "proj_w": 43.3,
    "proj_l": 38.7,
    "seed": 6.8,
@@ -738,14 +767,29 @@
    "prior_wins": 50.5,
    "last5_margin": 6.8,
    "season_margin": -0.1,
-   "injuries": [],
-   "injury_wins": 0.0,
+   "injuries": [
+    {
+     "name": "VJ Edgecombe",
+     "status": "Out",
+     "games": 1,
+     "impact": 2.44,
+     "comment": "Edgecombe (back) is listed as out for Friday's game in Milwaukee."
+    },
+    {
+     "name": "Kentavious Caldwell-Pope",
+     "status": "Out",
+     "games": 1,
+     "impact": 0.1,
+     "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports."
+    }
+   ],
+   "injury_wins": -0.1,
    "sos_rank": 20,
    "games_left": 48,
    "prev": 97.9
   },
   "Phoenix Suns": {
-   "playoffs": 35.8,
+   "playoffs": 35.9,
    "top6": 11.5,
    "playin": 64.9,
    "proj_w": 41.6,
@@ -779,8 +823,8 @@
    "prev": 36.4
   },
   "Portland Trail Blazers": {
-   "playoffs": 64.8,
-   "top6": 31.0,
+   "playoffs": 64.9,
+   "top6": 31.3,
    "playin": 60.7,
    "proj_w": 44.6,
    "proj_l": 37.4,
@@ -814,7 +858,7 @@
    "seed": 14.8,
    "conf": "West",
    "rating": -9.9,
-   "rating_wins": 14.1,
+   "rating_wins": 14.2,
    "prior_wins": 20.5,
    "last5_margin": -22.2,
    "season_margin": -13.1,
@@ -859,11 +903,11 @@
    "prev": 100.0
   },
   "Toronto Raptors": {
-   "playoffs": 21.0,
-   "top6": 3.9,
-   "playin": 48.8,
-   "proj_w": 36.2,
-   "proj_l": 45.8,
+   "playoffs": 20.8,
+   "top6": 3.8,
+   "playin": 48.4,
+   "proj_w": 36.1,
+   "proj_l": 45.9,
    "seed": 10.3,
    "conf": "East",
    "rating": -0.5,
@@ -885,9 +929,16 @@
      "games": 2,
      "impact": 5.74,
      "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, p"
+    },
+    {
+     "name": "Jakob Poeltl",
+     "status": "Out",
+     "games": 1,
+     "impact": 1.88,
+     "comment": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
     }
    ],
-   "injury_wins": -2.2,
+   "injury_wins": -2.3,
    "sos_rank": 19,
    "games_left": 49,
    "prev": 19.1
@@ -943,7 +994,7 @@
   "Washington Wizards": {
    "playoffs": 0.4,
    "top6": 0.0,
-   "playin": 3.1,
+   "playin": 3.2,
    "proj_w": 28.8,
    "proj_l": 53.2,
    "seed": 13.1,
