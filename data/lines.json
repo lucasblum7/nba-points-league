@@ -4678,5 +4678,25 @@
   "away_ml": -567,
   "home_ml": 424,
   "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
+  "away": "Los Angeles Lakers",
+  "home": "Chicago Bulls",
+  "fav": "Los Angeles Lakers",
+  "spread": 6.5,
+  "away_ml": -315,
+  "home_ml": 255,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
+  "away": "Minnesota Timberwolves",
+  "home": "Indiana Pacers",
+  "fav": "Minnesota Timberwolves",
+  "spread": 2.5,
+  "away_ml": -131,
+  "home_ml": 111,
+  "book": "DraftKings"
  }
 ]
