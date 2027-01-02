@@ -4755,7 +4755,7 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 11.5,
-  "away_ml": 427,
+  "away_ml": 426,
   "home_ml": -570,
   "book": "DraftKings"
  },
@@ -4767,6 +4767,16 @@
   "spread": 13.5,
   "away_ml": 483,
   "home_ml": -670,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
+  "away": "Boston Celtics",
+  "home": "Portland Trail Blazers",
+  "fav": "Boston Celtics",
+  "spread": 2.5,
+  "away_ml": -140,
+  "home_ml": 118,
   "book": "DraftKings"
  }
 ]
