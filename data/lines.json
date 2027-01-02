@@ -4665,8 +4665,8 @@
   "home": "Utah Jazz",
   "fav": "Boston Celtics",
   "spread": 8.5,
-  "away_ml": -324,
-  "home_ml": 261,
+  "away_ml": -336,
+  "home_ml": 270,
   "book": "DraftKings"
  },
  {
@@ -4685,8 +4685,8 @@
   "home": "Charlotte Hornets",
   "fav": "Cleveland Cavaliers",
   "spread": 2.5,
-  "away_ml": -142,
-  "home_ml": 120,
+  "away_ml": -146,
+  "home_ml": 123,
   "book": "DraftKings"
  },
  {
@@ -4705,8 +4705,8 @@
   "home": "Denver Nuggets",
   "fav": "Denver Nuggets",
   "spread": 4.5,
-  "away_ml": 147,
-  "home_ml": -176,
+  "away_ml": 149,
+  "home_ml": -178,
   "book": "DraftKings"
  },
  {
@@ -4727,6 +4727,16 @@
   "spread": 5.5,
   "away_ml": -230,
   "home_ml": 190,
+  "book": "DraftKings"
+ },
+ {
+  "date": "2027-01-02",
+  "away": "Sacramento Kings",
+  "home": "Phoenix Suns",
+  "fav": "Phoenix Suns",
+  "spread": 12.5,
+  "away_ml": 519,
+  "home_ml": -730,
   "book": "DraftKings"
  }
 ]

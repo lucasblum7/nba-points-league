@@ -15,23 +15,23 @@
   {
    "id": "401910236",
    "time": "4:30 PM",
-   "state": "pre",
-   "detail": "1/1 - 7:30 PM EST",
+   "state": "in",
+   "detail": "9:10 - 1st",
    "away": "Orlando Magic",
    "home": "Detroit Pistons",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 7,
+   "home_score": 8,
    "cup": false
   },
   {
    "id": "401910237",
    "time": "4:30 PM",
-   "state": "pre",
-   "detail": "1/1 - 7:30 PM EST",
+   "state": "in",
+   "detail": "10:33 - 1st",
    "away": "LA Clippers",
    "home": "Toronto Raptors",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 2,
+   "home_score": 1,
    "cup": false
   },
   {
