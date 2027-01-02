@@ -4755,7 +4755,7 @@
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
   "spread": 11.5,
-  "away_ml": 426,
+  "away_ml": 427,
   "home_ml": -570,
   "book": "DraftKings"
  },
@@ -4775,8 +4775,8 @@
   "home": "Portland Trail Blazers",
   "fav": "Boston Celtics",
   "spread": 2.5,
-  "away_ml": -140,
-  "home_ml": 118,
+  "away_ml": -130,
+  "home_ml": 110,
   "book": "DraftKings"
  }
 ]
