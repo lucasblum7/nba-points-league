@@ -4687,7 +4687,7 @@
   "spread": 6.5,
   "away_ml": 196,
   "home_ml": -237,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4697,7 +4697,7 @@
   "spread": 3.5,
   "away_ml": -147,
   "home_ml": 124,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4707,7 +4707,7 @@
   "spread": 7.5,
   "away_ml": -283,
   "home_ml": 231,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4717,7 +4717,7 @@
   "spread": 4.5,
   "away_ml": 160,
   "home_ml": -191,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4727,7 +4727,7 @@
   "spread": 8.5,
   "away_ml": 268,
   "home_ml": -334,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4737,7 +4737,7 @@
   "spread": 2.5,
   "away_ml": -147,
   "home_ml": 124,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4745,19 +4745,19 @@
   "home": "New Orleans Pelicans",
   "fav": "Miami Heat",
   "spread": 6.5,
-  "away_ml": -238,
-  "home_ml": 196,
-  "book": "Draft Kings"
+  "away_ml": -249,
+  "home_ml": 205,
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
   "away": "Utah Jazz",
   "home": "Oklahoma City Thunder",
   "fav": "Oklahoma City Thunder",
-  "spread": 11.5,
-  "away_ml": 427,
-  "home_ml": -572,
-  "book": "Draft Kings"
+  "spread": 12.5,
+  "away_ml": 440,
+  "home_ml": -592,
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4767,7 +4767,7 @@
   "spread": 13.5,
   "away_ml": 483,
   "home_ml": -670,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  },
  {
   "date": "2027-01-02",
@@ -4777,6 +4777,6 @@
   "spread": 1.5,
   "away_ml": -124,
   "home_ml": 104,
-  "book": "Draft Kings"
+  "book": "DraftKings"
  }
 ]
